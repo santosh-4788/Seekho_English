@@ -4,7 +4,7 @@ import type { AuthResponse } from './types'
  * API base URL is fixed at build time (VITE_API_BASE_URL). It is a public address, never a secret.
  * No credentials or keys are ever bundled into the frontend.
  */
-export const API_BASE = (import.meta.env.VITE_API_BASE_URL as string | undefined)?.replace(/\/$/, '') ?? 'http://localhost:5080'
+export const API_BASE = (import.meta.env.VITE_API_BASE_URL as string | undefined)?.replace(/\/$/, '') || 'http://localhost:5080'
 
 const CSRF_HEADER = { 'X-Requested-With': 'EnglishLearningPortal' }
 

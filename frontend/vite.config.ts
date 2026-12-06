@@ -16,7 +16,7 @@ function contentSecurityPolicy(): Plugin {
   return {
     name: 'seekho-csp',
     apply: 'build',
-    configResolved(c) { api = (loadEnv(c.mode, process.cwd(), 'VITE_').VITE_API_BASE_URL ?? api).replace(/\/$/, '') },
+    configResolved(c) { api = (loadEnv(c.mode, process.cwd(), 'VITE_').VITE_API_BASE_URL || api).replace(/\/$/, '') },
     transformIndexHtml() {
       const origin = new URL(api).origin
       const policy = [
