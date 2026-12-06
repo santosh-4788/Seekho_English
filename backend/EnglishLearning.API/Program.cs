@@ -178,6 +178,15 @@ app.Use(async (ctx, next) =>
     await next();
 });
 
+// Chrome's Private Network Access: a public site (e.g. github.io) may call an API on this machine or the home network
+// only if the preflight answers "Access-Control-Allow-Private-Network: true". Granted only to allowed origins.
+app.Use(async (ctx, next) =>
+{
+    if (HttpMethods.IsOptions(ctx.Request.Method) && ctx.Request.Headers["Access-Control-Request-Private-Network"] == "true"
+        && allowedOrigins.Contains(ctx.Request.Headers.Origin.ToString(), StringComparer.OrdinalIgnoreCase))
+        ctx.Response.OnStarting(() => { ctx.Response.Headers["Access-Control-Allow-Private-Network"] = "true"; return Task.CompletedTask; });
+    await next();
+});
 app.UseCors();
 app.UseAuthentication();
 app.UseRateLimiter();

@@ -80,6 +80,14 @@ Firewall: with A/B open only 80/443 inbound; with C/D open **nothing** inbound. 
 After choosing, set the frontend variable `VITE_API_BASE_URL_PRODUCTION` to the HTTPS URL and re-run the
 Pages workflow.
 
+### Quickest test from a home PC: `deployment/backend/start-public.ps1`
+Install once with `winget install --id Cloudflare.cloudflared -e`, then run
+`powershell -ExecutionPolicy Bypass -File deploymentackend\start-public.ps1`. It starts the API in Production mode
+(secret key created in `App_Data/jwt.key`, loopback only, CORS for your GitHub Pages origin) and opens a free Cloudflare
+quick tunnel, printing an `https://….trycloudflare.com` address. Put that address in the repository variable
+`VITE_API_BASE_URL_PRODUCTION` and re-run the Pages workflow. The address changes each time the tunnel starts; use a
+named tunnel (free Cloudflare account) for a permanent one.
+
 ## 5. Health checks & restart
 - `GET https://api.example.com/health` → `{"status":"ok"}` (checks the database). Use it from any free
   uptime monitor or Task Scheduler/cron.
