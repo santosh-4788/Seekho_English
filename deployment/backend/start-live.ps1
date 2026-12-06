@@ -33,7 +33,17 @@ if (-not $cf) {
 }
 if (-not $cf) { throw "cloudflared not found. Run:  winget install --id Cloudflare.cloudflared -e   (or put cloudflared.exe in E:\Portal\tools)" }
 
-if (Get-NetTCPConnection -LocalPort $Port -State Listen -ErrorAction SilentlyContinue) { throw "Port $Port is already in use. Stop the other API first." }
+# An earlier copy of this portal (API and/or tunnel) is stopped automatically; anything else on the port is not touched.
+$old = Get-CimInstance Win32_Process | Where-Object {
+  $_.ProcessId -ne $PID -and ($_.CommandLine -match 'EnglishLearning\.API\.dll' -or $_.CommandLine -match "cloudflared.*tunnel.*localhost:$Port")
+}
+foreach ($p in $old) { Write-Host "Stopping an earlier copy: $($p.Name) ($($p.ProcessId))"; Stop-Process -Id $p.ProcessId -Force -ErrorAction SilentlyContinue }
+if ($old) { Start-Sleep 2 }
+$busy = Get-NetTCPConnection -LocalPort $Port -State Listen -ErrorAction SilentlyContinue | Select-Object -First 1
+if ($busy) {
+  $who = (Get-Process -Id $busy.OwningProcess -ErrorAction SilentlyContinue).ProcessName
+  throw "Port $Port is used by another program ($who, process $($busy.OwningProcess)). Close it, or run with -Port 5085."
+}
 
 # Secret signing key, created once, kept out of git (App_Data is ignored).
 $keyFile = Join-Path $api 'App_Data\jwt.key'
