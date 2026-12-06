@@ -23,9 +23,10 @@ $dll = Join-Path $api 'bin\Debug\net9.0\EnglishLearning.API.dll'
 if (-not (Test-Path $dll)) { $dll = Join-Path $api 'bin\Release\net9.0\EnglishLearning.API.dll' }
 if (-not (Test-Path $dll)) { throw "Build the API first: dotnet build backend\EnglishLearning.API" }
 if (-not $Database) { $Database = Join-Path $api 'App_Data\demo.db' }
-if (-not (Get-Command cloudflared -ErrorAction SilentlyContinue)) {
-  throw "cloudflared is not installed. Run:  winget install --id Cloudflare.cloudflared -e   then open a new PowerShell window."
-}
+# cloudflared: from PATH, or a copy saved next to the project (e.g. E:\Portal	ools\cloudflared.exe).
+$cf = (Get-Command cloudflared -ErrorAction SilentlyContinue).Source
+if (-not $cf) { $cf = @((Join-Path $PSScriptRoot '..\..\..	ools\cloudflared.exe'), (Join-Path $PSScriptRoot '..\..	ools\cloudflared.exe')) | Where-Object { Test-Path $_ } | Select-Object -First 1 }
+if (-not $cf) { throw "cloudflared not found. Run:  winget install --id Cloudflare.cloudflared -e   then open a new PowerShell window." }
 
 # Secret signing key, created once, kept out of git (App_Data is ignored).
 $keyFile = Join-Path $api 'App_Data\jwt.key'
@@ -51,7 +52,7 @@ for ($i = 0; $i -lt 40; $i++) {
 Write-Host "Opening the Cloudflare tunnel ..."
 $log = Join-Path $env:TEMP 'seekho-tunnel.log'
 Remove-Item $log -ErrorAction SilentlyContinue
-$tunnel = Start-Process cloudflared -ArgumentList "tunnel --no-autoupdate --url http://127.0.0.1:$Port" -RedirectStandardError $log -PassThru -WindowStyle Minimized
+$tunnel = Start-Process $cf -ArgumentList "tunnel --no-autoupdate --url http://127.0.0.1:$Port" -RedirectStandardError $log -PassThru -WindowStyle Minimized
 $url = $null
 for ($i = 0; $i -lt 60 -and -not $url; $i++) {
   Start-Sleep 1
