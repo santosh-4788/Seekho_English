@@ -21,7 +21,8 @@ function contentSecurityPolicy(): Plugin {
       const origin = new URL(api).origin
       const policy = [
         "default-src 'self'", "script-src 'self'", "style-src 'self' 'unsafe-inline'",
-        `img-src 'self' data: blob: ${origin}`, `media-src 'self' blob: ${origin}`, `connect-src 'self' ${origin}`,
+        `img-src 'self' data: blob: ${origin} https://*.trycloudflare.com`, `media-src 'self' blob: ${origin} https://*.trycloudflare.com`,
+        `connect-src 'self' ${origin} https://*.trycloudflare.com`,
         "font-src 'self'", "worker-src 'self'", "manifest-src 'self'", "object-src 'none'", "base-uri 'self'", "form-action 'self'",
       ].join('; ')
       return [{ tag: 'meta', attrs: { 'http-equiv': 'Content-Security-Policy', content: policy }, injectTo: 'head-prepend' }]

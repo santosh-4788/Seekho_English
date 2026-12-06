@@ -5,8 +5,10 @@ import { AuthProvider } from './context/AuthContext'
 import { ThemeProvider } from './context/ThemeContext'
 import { ToastProvider } from './context/ToastContext'
 import './styles/index.css'
+import { loadRuntimeApiBase } from './services/api'
 
-createRoot(document.getElementById('root')!).render(
+// The API address may come from api-url.json (home server behind a changing tunnel); read it before anything calls the API.
+void loadRuntimeApiBase().finally(() => createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <ThemeProvider>
       <ToastProvider>
@@ -16,4 +18,4 @@ createRoot(document.getElementById('root')!).render(
       </ToastProvider>
     </ThemeProvider>
   </StrictMode>,
-)
+))

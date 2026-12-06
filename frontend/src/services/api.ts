@@ -1,10 +1,31 @@
 import type { AuthResponse } from './types'
 
 /**
- * API base URL is fixed at build time (VITE_API_BASE_URL). It is a public address, never a secret.
+ * API base URL: built in (VITE_API_BASE_URL), and can be replaced at start-up by `api-url.json` published with the site,
+ * so a home server's changing tunnel address needs no rebuild. It is a public address, never a secret.
  * No credentials or keys are ever bundled into the frontend.
  */
-export const API_BASE = (import.meta.env.VITE_API_BASE_URL as string | undefined)?.replace(/\/$/, '') || 'http://localhost:5080'
+export let API_BASE = (import.meta.env.VITE_API_BASE_URL as string | undefined)?.replace(/\/$/, '') || 'http://localhost:5080'
+
+const RUNTIME_KEY = 'seekho-api-base'
+/**
+ * Reads `<site>/api-url.json` ({ "apiBaseUrl": "https://..." }) before the app starts. Offline, the last address that
+ * worked is used. Only http(s) addresses are accepted; anything else keeps the built-in address.
+ */
+export async function loadRuntimeApiBase(): Promise<void> {
+  if (import.meta.env.DEV) return   // local development always talks to the local API
+  const accept = (u: unknown) => typeof u === 'string' && /^https?:\/\/[^\s/]+$/i.test(u.replace(/\/$/, '')) ? u.replace(/\/$/, '') : null
+  try {
+    const ctrl = new AbortController()
+    const t = setTimeout(() => ctrl.abort(), 4000)
+    const res = await fetch(`${import.meta.env.BASE_URL}api-url.json`, { cache: 'no-store', signal: ctrl.signal })
+    clearTimeout(t)
+    const url = res.ok ? accept(((await res.json()) as { apiBaseUrl?: unknown }).apiBaseUrl) : null
+    if (url) { API_BASE = url; localStorage.setItem(RUNTIME_KEY, url); return }
+  } catch { /* offline or not published: fall back below */ }
+  const saved = accept(localStorage.getItem(RUNTIME_KEY))
+  if (saved) API_BASE = saved
+}
 
 const CSRF_HEADER = { 'X-Requested-With': 'EnglishLearningPortal' }
 
