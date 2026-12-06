@@ -35,7 +35,7 @@ if (-not (Test-Path $keyFile)) {
 }
 
 $env:ASPNETCORE_ENVIRONMENT = 'Production'
-$env:ASPNETCORE_URLS = "http://127.0.0.1:$Port"
+$env:ASPNETCORE_URLS = "http://localhost:$Port"   # both 127.0.0.1 and [::1]: browsers may resolve localhost to either
 $env:Jwt__SigningKey = (Get-Content -Raw $keyFile).Trim()
 $env:ConnectionStrings__Default = "Data Source=$Database"
 $env:Cors__AllowedOrigins__0 = $SiteOrigin
