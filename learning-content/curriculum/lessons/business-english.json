@@ -1,0 +1,109 @@
+{
+  "slug": "business-english",
+  "kind": "lesson",
+  "title": "Business English",
+  "hindiTitle": "बिज़नेस इंग्लिश",
+  "minutes": 25,
+  "intro": {
+    "en": "Talk confidently about companies, customers, numbers and deals. Learn the core vocabulary of finance and sales, how to describe performance, and how to make polite requests and offers to clients.",
+    "hi": "कंपनी, ग्राहक, आँकड़ों और डील के बारे में आत्मविश्वास से बात करना सीखिए। फ़ाइनेंस और सेल्स की मुख्य शब्दावली, परफ़ॉर्मेंस बताने का तरीका, और क्लाइंट से विनम्रता से अनुरोध व ऑफ़र करने की भाषा।"
+  },
+  "sections": [
+    {
+      "heading": "Core business vocabulary",
+      "en": "These terms come up in almost every business conversation, whether you work in a bank, an IT services firm or an insurance company.",
+      "hi": "ये शब्द लगभग हर बिज़नेस बातचीत में आते हैं — चाहे आप बैंक में हों, IT कंपनी में या इंश्योरेंस में। इनका सही अर्थ और फ़र्क़ साफ़ होना चाहिए, क्योंकि 'revenue' और 'profit' को मिला देना बड़ी ग़लती मानी जाती है।",
+      "table": {
+        "columns": ["Term", "Meaning", "Hindi"],
+        "rows": [
+          ["revenue / turnover", "total money earned from sales", "कुल आय / बिक्री"],
+          ["profit margin", "profit as a percentage of revenue", "मुनाफ़े का प्रतिशत"],
+          ["overheads", "regular running costs (rent, salaries, power)", "चालू ख़र्चे"],
+          ["stakeholder", "anyone affected by or interested in a project", "हितधारक"],
+          ["deliverable", "a specific output promised in a project", "तय किया गया परिणाम"],
+          ["lead / prospect", "a possible future customer", "संभावित ग्राहक"],
+          ["churn", "customers who stop using a service", "ग्राहकों का छोड़कर जाना"],
+          ["ROI (return on investment)", "gain compared with the cost", "निवेश पर रिटर्न"],
+          ["quotation / quote", "a formal price offer", "कोटेशन / मूल्य-प्रस्ताव"]
+        ]
+      },
+      "rules": [
+        { "en": "Revenue is not profit: revenue minus costs = profit.", "hi": "Revenue और profit एक नहीं हैं: revenue में से ख़र्चे घटाने पर profit बचता है।" },
+        { "en": "'Business' as a countable noun means a company: 'She runs two businesses.' Uncountable means trade: 'Business is good this year.'", "hi": "'A business' = एक कंपनी; 'business' (बिना a) = कारोबार।" }
+      ]
+    },
+    {
+      "heading": "Describing performance",
+      "en": "In monthly reviews you must report results clearly: the figure, the direction, the comparison and the reason. A strong update answers 'how much, compared with what, and why'.",
+      "hi": "मासिक रिव्यू में नतीजे साफ़-साफ़ बताने होते हैं: आँकड़ा, दिशा (बढ़ा/घटा), तुलना किससे, और कारण क्या। एक अच्छा अपडेट तीन सवालों का जवाब देता है — कितना, किसकी तुलना में, और क्यों।",
+      "examples": [
+        { "en": "Our motor insurance premium grew 18% year on year, driven mainly by new dealer tie-ups.", "hi": "हमारा मोटर इंश्योरेंस प्रीमियम पिछले साल के मुक़ाबले 18% बढ़ा, मुख्य रूप से नए डीलर टाई-अप की वजह से।", "note": "figure + comparison + reason" },
+        { "en": "We are 6% behind target for the quarter, largely because two large renewals slipped to next month.", "hi": "हम इस तिमाही के टारगेट से 6% पीछे हैं, ज़्यादातर इसलिए कि दो बड़े renewals अगले महीने खिसक गए।" },
+        { "en": "Operating costs have come down by ₹1.2 crore since we automated reconciliation.", "hi": "Reconciliation को automate करने के बाद से परिचालन ख़र्च 1.2 करोड़ रुपये कम हो गया है।" },
+        { "en": "Compared with last quarter, customer churn is flat at 4%.", "hi": "पिछली तिमाही की तुलना में ग्राहकों का छोड़ना 4% पर स्थिर है।" }
+      ],
+      "table": {
+        "columns": ["Phrase", "Use"],
+        "rows": [
+          ["year on year (YoY)", "compared with the same period last year"],
+          ["ahead of / behind target", "above or below the goal"],
+          ["driven by / due to / on the back of", "giving the reason"],
+          ["on track to", "likely to achieve"],
+          ["in line with expectations", "as predicted"]
+        ]
+      }
+    },
+    {
+      "heading": "Polite requests, offers and responses",
+      "en": "With clients and senior colleagues, direct commands sound rude in English even if they are normal in Hindi. Soften requests with 'Could you…', 'Would it be possible to…' and offers with 'Would you like…', 'I'd be happy to…'.",
+      "hi": "हिंदी में 'ये भेज दीजिए' बिल्कुल विनम्र लगता है, पर अंग्रेज़ी में 'Send this' आदेश जैसा सुनाई देता है। क्लाइंट और सीनियर्स के साथ 'Could you…', 'Would it be possible to…' से अनुरोध कीजिए, और 'I'd be happy to…' से मदद ऑफ़र कीजिए। 'Please' लगाने भर से आदेश विनम्र नहीं बनता।",
+      "table": {
+        "columns": ["Too direct", "Professional"],
+        "rows": [
+          ["Send me the PO today.", "Could you send me the PO by end of day?"],
+          ["Give a discount.", "Would there be any flexibility on the price?"],
+          ["Call me tomorrow.", "Would you be available for a quick call tomorrow?"],
+          ["We can't do that.", "Unfortunately, that won't be possible, but we could …"],
+          ["You must pay by Friday.", "We would appreciate payment by Friday."]
+        ]
+      },
+      "examples": [
+        { "en": "I'd be happy to arrange a product demo for your team.", "hi": "मुझे आपकी टीम के लिए प्रोडक्ट डेमो रखने में ख़ुशी होगी।", "note": "Offer" },
+        { "en": "That sounds reasonable. Let me check with my manager and confirm by tomorrow.", "hi": "यह ठीक लगता है। मैं अपने मैनेजर से पूछकर कल तक पक्का बता दूँगा।", "note": "Positive but non-committal response" }
+      ]
+    },
+    {
+      "heading": "A short sales conversation",
+      "en": "Read how an insurance relationship manager handles a corporate client politely, uses business vocabulary, and closes with a clear next step.",
+      "hi": "देखिए कि एक इंश्योरेंस रिलेशनशिप मैनेजर कॉर्पोरेट क्लाइंट से कैसे विनम्रता से बात करती है, बिज़नेस शब्दावली का इस्तेमाल करती है, और बातचीत को एक साफ़ अगले क़दम पर ख़त्म करती है।",
+      "examples": [
+        { "en": "Neha: Thanks for your time, Mr Kapoor. I understand your group health policy is up for renewal next month.", "hi": "नेहा: समय देने के लिए धन्यवाद, कपूर जी। मुझे पता है कि आपकी ग्रुप हेल्थ पॉलिसी अगले महीने renew होनी है।" },
+        { "en": "Mr Kapoor: Yes, and frankly, last year's premium went up a lot. We're looking at other options.", "hi": "कपूर जी: हाँ, और सच कहूँ तो पिछले साल प्रीमियम बहुत बढ़ गया था। हम दूसरे विकल्प देख रहे हैं।" },
+        { "en": "Neha: That's completely understandable. The increase was driven by a high claims ratio, but we've put together a plan that keeps cover the same while bringing the premium down by about 8%.", "hi": "नेहा: यह बिल्कुल समझ में आता है। बढ़ोतरी ज़्यादा क्लेम रेशियो की वजह से थी, पर हमने ऐसा प्लान बनाया है जिसमें कवर उतना ही रहे और प्रीमियम लगभग 8% कम हो जाए।", "note": "Acknowledge → explain → offer" },
+        { "en": "Mr Kapoor: Interesting. Could you send me a detailed quote?", "hi": "कपूर जी: दिलचस्प है। क्या आप मुझे विस्तृत कोटेशन भेज सकती हैं?" },
+        { "en": "Neha: Certainly. I'll email it by Thursday, and perhaps we could set up a short call on Friday to walk you through it?", "hi": "नेहा: ज़रूर। मैं गुरुवार तक ईमेल कर दूँगी, और शायद शुक्रवार को एक छोटी कॉल रख लें ताकि मैं आपको सब समझा सकूँ?", "note": "Clear next step with a date" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "rewrite", "prompt": "Make it polite for a client: Send the signed contract today.", "answer": "Could you send the signed contract today?", "accept": ["Could you please send the signed contract today?", "Would you be able to send the signed contract today?", "Could you send me the signed contract today?", "Would it be possible to send the signed contract today?"], "explanation": "Turn commands into questions with 'Could you…' or 'Would it be possible…'." },
+    { "id": "p2", "type": "fill", "prompt": "Our revenue grew 12% year ___ year.", "answer": "on", "accept": [], "explanation": "Fixed phrase: year on year." },
+    { "id": "p3", "type": "fill", "prompt": "Customers who stop using a service are called ___.", "answer": "churn", "accept": ["churned customers"], "explanation": "Churn = customers lost over a period." },
+    { "id": "p4", "type": "translate", "prompt": "हम इस तिमाही के टारगेट से आगे हैं।", "answer": "We are ahead of target this quarter.", "accept": ["We're ahead of target this quarter.", "We are ahead of our target this quarter.", "We're ahead of our target this quarter.", "We are ahead of target for this quarter.", "We are ahead of the target this quarter."], "explanation": "ahead of target = टारगेट से आगे." },
+    { "id": "p5", "type": "rewrite", "prompt": "Make it professional: We can't give a 20% discount.", "answer": "Unfortunately, we won't be able to offer a 20% discount.", "accept": ["Unfortunately, we are unable to offer a 20% discount.", "Unfortunately, a 20% discount won't be possible.", "I'm afraid we can't offer a 20% discount.", "I'm afraid we won't be able to offer a 20% discount."], "explanation": "Soften refusals with 'Unfortunately' or 'I'm afraid'." },
+    { "id": "p6", "type": "answer", "prompt": "Revenue is ₹100 crore and costs are ₹85 crore. What is the profit margin (as a percentage)?", "answer": "15%", "accept": ["15", "15 percent", "15 per cent", "fifteen percent"], "explanation": "Profit = 15; 15 ÷ 100 = 15%." },
+    { "id": "p7", "type": "fill", "prompt": "Growth was driven ___ strong demand in Tier-2 cities.", "answer": "by", "accept": [], "explanation": "driven by + reason." },
+    { "id": "p8", "type": "translate", "prompt": "मुझे आपके लिए डेमो रखने में ख़ुशी होगी।", "answer": "I'd be happy to arrange a demo for you.", "accept": ["I would be happy to arrange a demo for you.", "I'd be happy to set up a demo for you.", "I would be happy to set up a demo for you.", "I'd be glad to arrange a demo for you."], "explanation": "Offers: I'd be happy to…" }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "What is the difference between revenue and profit?", "options": ["They mean the same.", "Profit is revenue minus costs.", "Revenue is profit minus costs.", "Revenue is only from exports."], "answer": 1, "explanation": "Profit = revenue − costs.", "explanationHindi": "Profit = revenue में से ख़र्चे घटाकर।" },
+    { "id": "q2", "question": "Which request is most appropriate for a new client?", "options": ["Pay the invoice now.", "Please pay the invoice now, okay?", "Could you let us know when the invoice will be processed?", "Invoice pending. Pay."], "answer": 2, "explanation": "An indirect question is polite and professional.", "explanationHindi": "नए क्लाइंट के साथ सवाल के रूप में अनुरोध सबसे विनम्र है।" },
+    { "id": "q3", "question": "'Overheads' refers to…", "options": ["senior managers", "regular running costs", "extra profit", "a type of tax"], "answer": 1, "explanation": "Overheads = rent, utilities, salaries etc.", "explanationHindi": "Overheads यानी किराया, बिजली, वेतन जैसे चालू ख़र्चे।" },
+    { "id": "q4", "question": "Which update is the most complete?", "options": ["Sales are good.", "Sales rose.", "Sales rose 9% versus last quarter, mainly due to the festive season.", "We did sales."], "answer": 2, "explanation": "It gives the figure, comparison and reason.", "explanationHindi": "इसमें आँकड़ा, तुलना और कारण तीनों हैं।" },
+    { "id": "q5", "question": "'We are on track to hit our annual target' means…", "options": ["We have missed the target.", "We are likely to achieve the target.", "We have changed the target.", "We are travelling for work."], "answer": 1, "explanation": "On track to = likely to achieve.", "explanationHindi": "On track to = लक्ष्य हासिल करने की राह पर।" },
+    { "id": "q6", "question": "Which is the most professional way to refuse?", "options": ["No, not possible.", "I'm afraid that won't be possible, but we could offer a longer warranty instead.", "Forget it.", "We don't do this."], "answer": 1, "explanation": "Soft refusal + alternative keeps the relationship positive.", "explanationHindi": "विनम्र मना करना और साथ में दूसरा विकल्प देना रिश्ते को अच्छा रखता है।" },
+    { "id": "q7", "question": "A 'prospect' is…", "options": ["a possible future customer", "a finished project", "a company's annual report", "a type of contract"], "answer": 0, "explanation": "Prospect = potential customer.", "explanationHindi": "Prospect = संभावित ग्राहक।" },
+    { "id": "q8", "question": "Choose the correct sentence.", "options": ["She runs two business.", "She runs two businesses.", "She runs two businesss.", "She runs a two business."], "answer": 1, "explanation": "Countable 'business' (company) → plural 'businesses'.", "explanationHindi": "कंपनी के अर्थ में 'business' गिना जाता है, plural 'businesses'।" },
+    { "id": "q9", "question": "What is the best way to end a sales call?", "options": ["Okay bye.", "Let me know.", "I'll send the proposal by Wednesday; could we speak again on Thursday at 11?", "We will see."], "answer": 2, "explanation": "A clear next step with dates keeps the deal moving.", "explanationHindi": "तारीख़ के साथ साफ़ अगला क़दम बताने से डील आगे बढ़ती है।" }
+  ]
+}

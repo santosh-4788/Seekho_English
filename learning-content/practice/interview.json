@@ -1,0 +1,673 @@
+{
+  "id": "interview-v1",
+  "title": "Interview practice",
+  "note": "Sample answers are models to adapt, not scripts to memorise. Replace the details with your own experience.",
+  "roles": [
+    {
+      "id": "hr-general",
+      "title": "Common HR questions",
+      "hindiTitle": "सामान्य HR प्रश्न",
+      "icon": "users",
+      "description": "Asked in almost every interview, for any job.",
+      "questions": [
+        {
+          "id": "tell-me-about-yourself",
+          "question": "Tell me about yourself.",
+          "hindi": "अपने बारे में बताइए।",
+          "tip": "Keep it to 60–90 seconds: present role, key experience, one achievement, why this job. Don't repeat your whole CV or talk about family details.",
+          "tipHindi": "60–90 सेकंड में: अभी क्या करते हैं, अनुभव, एक उपलब्धि, और यह नौकरी क्यों चाहिए।",
+          "answer": "I'm Priya, and I have three years of experience in customer service with a leading telecom company. In my current role, I handle around sixty customer queries a day and I was rated the top performer in my team last quarter. I enjoy solving problems and explaining things clearly. I'm now looking for a role where I can take on more responsibility, and this position matches my skills and my goals.",
+          "keyPhrases": ["I have three years of experience", "In my current role", "I enjoy", "I'm now looking for"]
+        },
+        {
+          "id": "why-this-company",
+          "question": "Why do you want to work for our company?",
+          "hindi": "आप हमारी कंपनी में काम क्यों करना चाहते हैं?",
+          "tip": "Show you researched the company. Mention something specific: their product, values, growth or reputation, and connect it to yourself.",
+          "tipHindi": "कंपनी के बारे में कोई खास बात बताइए और उसे अपने लक्ष्य से जोड़िए।",
+          "answer": "I've followed your company for some time, and I'm impressed by how quickly you have grown while keeping a strong focus on customers. I also read about your training programmes for employees. I want to work in a place where I can keep learning and contribute to real growth, and I believe your company offers exactly that.",
+          "keyPhrases": ["I'm impressed by", "I want to work in a place where", "I believe"]
+        },
+        {
+          "id": "strengths",
+          "question": "What are your strengths?",
+          "hindi": "आपकी ताकत (खूबियाँ) क्या हैं?",
+          "tip": "Pick two or three strengths that matter for this job and prove each with a short example.",
+          "tipHindi": "दो-तीन खूबियाँ बताइए और हर एक का छोटा उदाहरण दीजिए।",
+          "answer": "My biggest strengths are patience and good communication. For example, when an angry customer calls, I listen calmly, understand the real problem and explain the solution step by step. I'm also well organised. I keep a daily task list, so I rarely miss a deadline.",
+          "keyPhrases": ["My biggest strengths are", "For example", "I'm also"]
+        },
+        {
+          "id": "weakness",
+          "question": "What is your greatest weakness?",
+          "hindi": "आपकी सबसे बड़ी कमज़ोरी क्या है?",
+          "tip": "Choose a real but harmless weakness and explain what you are doing to improve it. Never say 'I have no weaknesses'.",
+          "tipHindi": "एक असली पर छोटी कमज़ोरी बताइए और उसे सुधारने के लिए क्या कर रहे हैं, वह भी।",
+          "answer": "Earlier, I found it difficult to speak in front of large groups. To improve, I started volunteering to present in our weekly team meetings, and I also practise speaking English every day. I'm much more confident now, although I'm still working on it.",
+          "keyPhrases": ["I found it difficult to", "To improve", "I'm still working on it"]
+        },
+        {
+          "id": "five-years",
+          "question": "Where do you see yourself in five years?",
+          "hindi": "पाँच साल बाद आप खुद को कहाँ देखते हैं?",
+          "tip": "Show ambition that fits the company. Talk about skills and responsibility, not a specific title or leaving the company.",
+          "tipHindi": "आगे बढ़ने की इच्छा दिखाइए, पर कंपनी के साथ रहते हुए।",
+          "answer": "In five years, I see myself as an expert in my field, leading a small team and helping new members learn. I want to grow with the company and take on bigger responsibilities as I gain experience.",
+          "keyPhrases": ["I see myself as", "I want to grow with the company"]
+        },
+        {
+          "id": "why-leave",
+          "question": "Why are you leaving your current job?",
+          "hindi": "आप अपनी मौजूदा नौकरी क्यों छोड़ रहे हैं?",
+          "tip": "Stay positive. Never criticise your current employer. Focus on growth and learning.",
+          "tipHindi": "पुरानी कंपनी की बुराई मत कीजिए; सीखने और आगे बढ़ने की बात कीजिए।",
+          "answer": "I've learned a lot in my current job, and I'm grateful for the experience. However, I feel I've reached a point where there is limited scope for growth. I'm looking for a new challenge where I can use my skills and learn new ones.",
+          "keyPhrases": ["I've learned a lot", "limited scope for growth", "I'm looking for a new challenge"]
+        },
+        {
+          "id": "why-hire-you",
+          "question": "Why should we hire you?",
+          "hindi": "हम आपको नौकरी क्यों दें?",
+          "tip": "Summarise: your relevant skills + experience + attitude = value for them.",
+          "tipHindi": "अपने हुनर, अनुभव और रवैये को जोड़कर बताइए कि आप कंपनी के लिए क्यों फ़ायदेमंद हैं।",
+          "answer": "You should hire me because I have the right experience for this role and I learn quickly. I've already handled similar work, so I can start contributing from the first week. I'm also reliable and hard-working, and I care about doing the job well.",
+          "keyPhrases": ["You should hire me because", "I can start contributing", "I'm also reliable"]
+        },
+        {
+          "id": "salary",
+          "question": "What are your salary expectations?",
+          "hindi": "आपको कितनी तनख्वाह की उम्मीद है?",
+          "tip": "Research the market range first. Give a range and show flexibility.",
+          "tipHindi": "पहले बाज़ार का रेट पता कीजिए; एक रेंज बताइए और लचीलापन दिखाइए।",
+          "answer": "Based on my experience and the market rate for this role, I'm expecting between four and a half and five lakh rupees per year. However, I'm open to discussion, and the growth opportunities here are also very important to me.",
+          "keyPhrases": ["Based on my experience", "I'm expecting between", "I'm open to discussion"]
+        },
+        {
+          "id": "pressure",
+          "question": "How do you handle pressure or tight deadlines?",
+          "hindi": "आप दबाव या कम समय वाले काम को कैसे संभालते हैं?",
+          "tip": "Describe a method (prioritise, plan, communicate) and give a real example.",
+          "tipHindi": "अपना तरीका बताइए — प्राथमिकता तय करना, योजना बनाना, बात करना — और एक उदाहरण दीजिए।",
+          "answer": "When I'm under pressure, I first list all the tasks and decide what is most urgent. Then I break the work into small steps and keep my manager updated. Last month, we had to finish a report in two days instead of a week. I planned each hour carefully, and we submitted it on time.",
+          "keyPhrases": ["When I'm under pressure", "decide what is most urgent", "keep my manager updated"]
+        },
+        {
+          "id": "questions-for-us",
+          "question": "Do you have any questions for us?",
+          "hindi": "क्या आप हमसे कुछ पूछना चाहते हैं?",
+          "tip": "Always ask one or two questions. Ask about the work, the team or success in the role — not leave or salary first.",
+          "tipHindi": "हमेशा एक-दो सवाल पूछिए — काम, टीम या ट्रेनिंग के बारे में।",
+          "answer": "Yes, thank you. Could you tell me what a typical day in this role looks like? And how do you measure success for this position in the first six months?",
+          "keyPhrases": ["Could you tell me", "what a typical day", "how do you measure success"]
+        }
+      ]
+    },
+    {
+      "id": "fresher",
+      "title": "Freshers / first job",
+      "hindiTitle": "फ्रेशर / पहली नौकरी",
+      "icon": "graduation",
+      "description": "For students and recent graduates with no work experience.",
+      "questions": [
+        {
+          "id": "introduce-fresher",
+          "question": "Please introduce yourself.",
+          "hindi": "कृपया अपना परिचय दीजिए।",
+          "tip": "Name, qualification, key project or internship, skills, and what you want to do.",
+          "tipHindi": "नाम, पढ़ाई, कोई प्रोजेक्ट या इंटर्नशिप, हुनर, और आप क्या करना चाहते हैं।",
+          "answer": "Good morning. My name is Rahul Sharma. I recently completed my B.Com from Pune University with seventy-eight percent. During my final year, I did a two-month internship at a local accounting firm, where I learned to prepare GST invoices and use Tally. I'm a quick learner, and I'm excited to start my career in finance.",
+          "keyPhrases": ["I recently completed", "During my final year", "I'm a quick learner", "I'm excited to start my career"]
+        },
+        {
+          "id": "no-experience",
+          "question": "You don't have any work experience. Why should we choose you?",
+          "hindi": "आपके पास कोई अनुभव नहीं है। हम आपको क्यों चुनें?",
+          "tip": "Turn it into a positive: fresh energy, willingness to learn, projects and internships.",
+          "tipHindi": "इसे सकारात्मक बनाइए — सीखने की लगन, प्रोजेक्ट और इंटर्नशिप का अनुभव।",
+          "answer": "It's true that I don't have full-time experience yet, but I have practical knowledge from my internship and college projects. I'm eager to learn, I adapt quickly, and I don't have any fixed habits, so I can learn your way of working from the start.",
+          "keyPhrases": ["It's true that", "I'm eager to learn", "I adapt quickly"]
+        },
+        {
+          "id": "final-project",
+          "question": "Tell me about your final year project.",
+          "hindi": "अपने आखिरी साल के प्रोजेक्ट के बारे में बताइए।",
+          "tip": "Explain the problem, your role, the tools used and the result. Use 'I' for your own part.",
+          "tipHindi": "समस्या, आपकी भूमिका, इस्तेमाल किए टूल और नतीजा बताइए।",
+          "answer": "Our final year project was a mobile app to help small shops track their stock. I was responsible for designing the database and testing the app. We tested it in two shops near our college, and the owners said it saved them about an hour every day.",
+          "keyPhrases": ["Our final year project was", "I was responsible for", "it saved them"]
+        },
+        {
+          "id": "relocate",
+          "question": "Are you willing to relocate or work in shifts?",
+          "hindi": "क्या आप दूसरे शहर में जाने या शिफ्ट में काम करने को तैयार हैं?",
+          "tip": "Answer honestly. If yes, say it clearly. If there is a limit, explain it politely.",
+          "tipHindi": "ईमानदारी से जवाब दीजिए; अगर कोई सीमा है तो विनम्रता से बताइए।",
+          "answer": "Yes, I'm willing to relocate, and I'm comfortable working in shifts. At this stage of my career, gaining experience is my priority, and I'm flexible about the location.",
+          "keyPhrases": ["I'm willing to", "I'm comfortable", "I'm flexible about"]
+        },
+        {
+          "id": "hobbies",
+          "question": "What do you do in your free time?",
+          "hindi": "खाली समय में आप क्या करते हैं?",
+          "tip": "Mention one or two real hobbies and what they teach you.",
+          "tipHindi": "एक-दो असली शौक बताइए और उनसे क्या सीखते हैं।",
+          "answer": "In my free time, I play cricket with my friends on weekends, and I read about new technology. Playing in a team has taught me cooperation, and reading keeps me updated.",
+          "keyPhrases": ["In my free time", "has taught me", "keeps me updated"]
+        },
+        {
+          "id": "teamwork-college",
+          "question": "Give an example of teamwork from college.",
+          "hindi": "कॉलेज से टीमवर्क का एक उदाहरण दीजिए।",
+          "tip": "Use the STAR method: Situation, Task, Action, Result.",
+          "tipHindi": "STAR तरीका अपनाइए: स्थिति, काम, आपने क्या किया, नतीजा।",
+          "answer": "In my third year, I helped organise our college's annual fest with a team of fifteen students. My task was to manage the sponsors. I divided the list of companies among four of us and we met every evening to share updates. In the end, we raised thirty percent more money than the previous year.",
+          "keyPhrases": ["My task was to", "In the end", "we raised"]
+        }
+      ]
+    },
+    {
+      "id": "software-developer",
+      "title": "Software developer / IT",
+      "hindiTitle": "सॉफ्टवेयर डेवलपर / आईटी",
+      "icon": "code",
+      "description": "Technical and behavioural questions for IT roles.",
+      "questions": [
+        {
+          "id": "recent-project",
+          "question": "Walk me through a recent project you worked on.",
+          "hindi": "अपने किसी हाल के प्रोजेक्ट के बारे में विस्तार से बताइए।",
+          "tip": "Explain the business problem first, then the technology, your contribution and the impact.",
+          "tipHindi": "पहले बिज़नेस समस्या, फिर टेक्नोलॉजी, आपका योगदान और असर बताइए।",
+          "answer": "Recently, I worked on an online appointment system for a chain of clinics. The front end was built in React and the back end in ASP.NET Core with a SQL Server database. I designed the booking API and wrote most of the unit tests. After launch, phone bookings dropped by forty percent, which reduced the load on reception staff.",
+          "keyPhrases": ["Recently, I worked on", "I designed", "After launch"]
+        },
+        {
+          "id": "bug-production",
+          "question": "How do you handle a bug in production?",
+          "hindi": "लाइव सिस्टम (प्रोडक्शन) में बग आए तो आप क्या करते हैं?",
+          "tip": "Show calm process: assess impact, communicate, fix or roll back, find root cause, prevent repeat.",
+          "tipHindi": "शांत तरीका दिखाइए: असर समझना, टीम को बताना, ठीक करना, असली कारण ढूँढना।",
+          "answer": "First, I check how many users are affected and inform my lead. If the impact is serious, we roll back to the previous version. Then I reproduce the bug, find the root cause and fix it with a test, so it doesn't happen again. Finally, I write a short note about what happened and what we learned.",
+          "keyPhrases": ["First, I check", "find the root cause", "so it doesn't happen again"]
+        },
+        {
+          "id": "disagree-reviewer",
+          "question": "What do you do if you disagree with a code review comment?",
+          "hindi": "अगर कोड रिव्यू की किसी टिप्पणी से आप असहमत हों तो क्या करेंगे?",
+          "tip": "Respectful, data-based discussion; willingness to accept a better idea.",
+          "tipHindi": "सम्मान से, तथ्यों के आधार पर बात कीजिए; बेहतर सुझाव मानने को तैयार रहिए।",
+          "answer": "I first try to understand the reviewer's point of view, because they may know something I don't. If I still disagree, I explain my reasons politely, with examples or performance numbers. If we can't agree, we ask a senior developer, and I'm happy to go with the team's decision.",
+          "keyPhrases": ["I first try to understand", "I explain my reasons politely", "go with the team's decision"]
+        },
+        {
+          "id": "learn-new-tech",
+          "question": "How do you keep your technical skills up to date?",
+          "hindi": "आप अपनी तकनीकी जानकारी को नया कैसे रखते हैं?",
+          "tip": "Name concrete habits: documentation, small side projects, online courses, communities.",
+          "tipHindi": "ठोस आदतें बताइए: डॉक्यूमेंटेशन पढ़ना, छोटे प्रोजेक्ट, ऑनलाइन कोर्स।",
+          "answer": "I read official documentation and release notes regularly, and I build small side projects to try new features. For example, last month I built a small expense tracker to learn a new testing framework. I also follow a few developer communities to learn from others' experience.",
+          "keyPhrases": ["I read official documentation", "I build small side projects", "learn from others' experience"]
+        },
+        {
+          "id": "explain-non-technical",
+          "question": "How would you explain an API to a non-technical person?",
+          "hindi": "आप किसी गैर-तकनीकी व्यक्ति को API कैसे समझाएँगे?",
+          "tip": "Use a simple real-life comparison. This tests communication, not technical depth.",
+          "tipHindi": "रोज़मर्रा की आसान मिसाल दीजिए — यहाँ बातचीत का हुनर परखा जाता है।",
+          "answer": "I would compare an API to a waiter in a restaurant. You don't go into the kitchen yourself; you tell the waiter what you want, the waiter takes the order to the kitchen and brings your food back. In the same way, an API takes a request from one program to another and brings back the answer.",
+          "keyPhrases": ["I would compare", "In the same way"]
+        },
+        {
+          "id": "estimate-missed",
+          "question": "Tell me about a time you missed a deadline.",
+          "hindi": "ऐसा कोई समय बताइए जब आप समय-सीमा पूरी नहीं कर पाए।",
+          "tip": "Be honest, show responsibility, and focus on what you changed afterwards.",
+          "tipHindi": "ईमानदारी से बताइए, ज़िम्मेदारी लीजिए, और बाद में क्या बदला वह बताइए।",
+          "answer": "Early in my career, I underestimated a feature that depended on another team's service, and I was two days late. I informed my manager as soon as I realised it, but I should have raised it earlier. Since then, I check dependencies at the start and share risks in the daily stand-up.",
+          "keyPhrases": ["I underestimated", "I should have", "Since then"]
+        }
+      ]
+    },
+    {
+      "id": "customer-support",
+      "title": "Customer support / BPO",
+      "hindiTitle": "कस्टमर सपोर्ट / बीपीओ",
+      "icon": "headset",
+      "description": "Voice and chat support, call centres, help desks.",
+      "questions": [
+        {
+          "id": "angry-customer",
+          "question": "How would you handle an angry customer?",
+          "hindi": "आप नाराज़ ग्राहक को कैसे संभालेंगे?",
+          "tip": "Listen, apologise for the experience, take ownership, give a clear next step.",
+          "tipHindi": "ध्यान से सुनिए, माफ़ी माँगिए, ज़िम्मेदारी लीजिए, अगला कदम साफ़ बताइए।",
+          "answer": "I would let the customer speak without interrupting, because they need to feel heard. Then I would say, 'I'm sorry for the trouble this has caused. Let me check this for you right away.' I would explain clearly what I can do and by when, and I would follow up to make sure the issue is solved.",
+          "keyPhrases": ["without interrupting", "I'm sorry for the trouble", "Let me check this for you", "follow up"]
+        },
+        {
+          "id": "dont-know-answer",
+          "question": "What will you do if you don't know the answer to a customer's question?",
+          "hindi": "अगर ग्राहक के सवाल का जवाब आपको न पता हो तो क्या करेंगे?",
+          "tip": "Never guess. Be honest, put on hold politely, check with a senior, come back.",
+          "tipHindi": "अंदाज़ा मत लगाइए; ईमानदारी से कहिए, सीनियर से पूछिए और वापस आइए।",
+          "answer": "I would never give wrong information. I would say, 'That's a good question. May I put you on hold for two minutes while I check with my team?' Then I would confirm the correct answer and get back to the customer.",
+          "keyPhrases": ["May I put you on hold", "while I check", "get back to the customer"]
+        },
+        {
+          "id": "why-support",
+          "question": "Why do you want to work in customer support?",
+          "hindi": "आप कस्टमर सपोर्ट में काम क्यों करना चाहते हैं?",
+          "tip": "Show that you enjoy helping people and communicating.",
+          "tipHindi": "दिखाइए कि आपको लोगों की मदद करना और बात करना पसंद है।",
+          "answer": "I enjoy talking to people and helping them solve their problems. It gives me real satisfaction when a customer who called in frustration ends the call with a thank you. This job will also help me improve my communication skills every day.",
+          "keyPhrases": ["I enjoy talking to people", "It gives me real satisfaction", "improve my communication skills"]
+        },
+        {
+          "id": "night-shift",
+          "question": "Are you comfortable with night shifts and rotational week-offs?",
+          "hindi": "क्या आप नाइट शिफ्ट और बदलते साप्ताहिक अवकाश के साथ ठीक हैं?",
+          "tip": "Be clear and honest; mention how you will manage it.",
+          "tipHindi": "साफ़ और ईमानदार जवाब दीजिए; बताइए कि आप इसे कैसे संभालेंगे।",
+          "answer": "Yes, I'm comfortable with night shifts. My family is supportive, and I have already planned my routine for sleep and travel. I understand that rotational week-offs are part of a support role.",
+          "keyPhrases": ["I'm comfortable with", "My family is supportive", "I understand that"]
+        },
+        {
+          "id": "average-handle-time",
+          "question": "How do you balance call quality with average handling time?",
+          "hindi": "आप कॉल की गुणवत्ता और औसत समय (AHT) में संतुलन कैसे रखेंगे?",
+          "tip": "Show you understand both metrics: solve the issue fully but efficiently.",
+          "tipHindi": "दोनों का महत्व समझाइए: समस्या पूरी हल हो, पर कम समय में।",
+          "answer": "I focus on understanding the problem correctly in the first minute by asking the right questions. I use our knowledge base and standard steps so I don't waste time. Solving the issue in one call is better than a short call that makes the customer call again.",
+          "keyPhrases": ["asking the right questions", "I use our knowledge base", "Solving the issue in one call"]
+        },
+        {
+          "id": "role-play-refund",
+          "question": "Role-play: a customer wants a refund that the policy doesn't allow. What do you say?",
+          "hindi": "रोल-प्ले: ग्राहक ऐसा रिफ़ंड माँग रहा है जो पॉलिसी में नहीं है। आप क्या कहेंगे?",
+          "tip": "Empathise, explain the policy simply, offer an alternative.",
+          "tipHindi": "सहानुभूति दिखाइए, नियम आसानी से समझाइए, कोई दूसरा विकल्प दीजिए।",
+          "answer": "I completely understand why you're asking for a refund, and I'm sorry the product didn't meet your expectations. Unfortunately, our policy allows refunds only within seven days of delivery. However, I can offer you a free replacement or store credit for the full amount. Which would you prefer?",
+          "keyPhrases": ["I completely understand", "Unfortunately", "However, I can offer you", "Which would you prefer"]
+        }
+      ]
+    },
+    {
+      "id": "sales",
+      "title": "Sales & marketing",
+      "hindiTitle": "सेल्स और मार्केटिंग",
+      "icon": "trending",
+      "description": "Field sales, inside sales, business development, marketing.",
+      "questions": [
+        {
+          "id": "sell-this-pen",
+          "question": "Sell me this pen.",
+          "hindi": "यह पेन मुझे बेचकर दिखाइए।",
+          "tip": "Don't start with features. Ask questions about the buyer's needs first, then connect the pen to that need.",
+          "tipHindi": "पहले ग्राहक की ज़रूरत पूछिए, फिर उसी ज़रूरत से पेन को जोड़िए।",
+          "answer": "Before I tell you about this pen, may I ask how often you sign documents or take notes in meetings? Many managers tell me cheap pens leak or stop working at the wrong moment. This pen writes smoothly, never leaks and looks professional when you sign in front of a client. If it helps you look prepared in every meeting, shall I give you two, one for the office and one for your bag?",
+          "keyPhrases": ["may I ask", "Many managers tell me", "If it helps you", "shall I"]
+        },
+        {
+          "id": "handle-rejection",
+          "question": "How do you deal with rejection?",
+          "hindi": "आप 'ना' सुनने (अस्वीकृति) से कैसे निपटते हैं?",
+          "tip": "Show resilience and learning, not just 'I don't mind'.",
+          "tipHindi": "दिखाइए कि आप हिम्मत नहीं हारते और हर 'ना' से सीखते हैं।",
+          "answer": "Rejection is a normal part of sales, so I don't take it personally. After every 'no', I ask myself what I could have done better, and sometimes I politely ask the customer for feedback. I keep a positive attitude because the next call could be a 'yes'.",
+          "keyPhrases": ["a normal part of sales", "I don't take it personally", "what I could have done better"]
+        },
+        {
+          "id": "target-achievement",
+          "question": "Tell me about a time you exceeded your target.",
+          "hindi": "ऐसा समय बताइए जब आपने अपना लक्ष्य पार किया।",
+          "tip": "Use numbers. Explain what you did differently.",
+          "tipHindi": "आँकड़े दीजिए और बताइए कि आपने क्या अलग किया।",
+          "answer": "Last year, my quarterly target was twenty lakh rupees. I noticed that most of my old customers had not been contacted for months, so I called each of them and offered a renewal discount. I closed twenty-six lakh rupees, which was thirty percent above my target.",
+          "keyPhrases": ["my quarterly target was", "I noticed that", "above my target"]
+        },
+        {
+          "id": "new-market",
+          "question": "How would you find new customers in a new area?",
+          "hindi": "किसी नए इलाके में आप नए ग्राहक कैसे ढूँढेंगे?",
+          "tip": "Show a plan: research, referrals, local networks, follow-up.",
+          "tipHindi": "योजना दिखाइए: जानकारी जुटाना, रेफ़रल, स्थानीय नेटवर्क, फॉलो-अप।",
+          "answer": "First, I would study the area to understand who our ideal customers are. Then I would use referrals from existing clients, join local business groups and visit shops personally. I would keep a simple record of every lead and follow up within forty-eight hours.",
+          "keyPhrases": ["First, I would study", "Then I would use referrals", "follow up within"]
+        },
+        {
+          "id": "price-objection",
+          "question": "A customer says, 'Your price is too high.' How do you respond?",
+          "hindi": "ग्राहक कहता है, 'आपकी कीमत बहुत ज़्यादा है।' आप क्या जवाब देंगे?",
+          "tip": "Agree with the feeling, then explain value; don't immediately cut the price.",
+          "tipHindi": "पहले उनकी बात मानिए, फिर कीमत के बदले मिलने वाला फ़ायदा समझाइए।",
+          "answer": "I understand that price is important. May I ask what you are comparing it with? Our product costs a little more, but it comes with free installation and a three-year service warranty, so over time you actually save money.",
+          "keyPhrases": ["I understand that price is important", "May I ask what you are comparing it with", "over time you actually save money"]
+        },
+        {
+          "id": "crm-reporting",
+          "question": "How do you keep track of your leads and follow-ups?",
+          "hindi": "आप अपने लीड्स और फॉलो-अप का हिसाब कैसे रखते हैं?",
+          "tip": "Mention tools and discipline: CRM, daily review, reminders.",
+          "tipHindi": "टूल और अनुशासन बताइए: CRM, रोज़ की समीक्षा, रिमाइंडर।",
+          "answer": "I update every call and meeting in the CRM on the same day. Every morning, I review my follow-ups and plan my calls. This way, no lead is forgotten and my manager can always see the status of my pipeline.",
+          "keyPhrases": ["I update every call", "Every morning, I review", "no lead is forgotten"]
+        }
+      ]
+    },
+    {
+      "id": "accounts",
+      "title": "Accounts & finance",
+      "hindiTitle": "अकाउंट्स और फ़ाइनेंस",
+      "icon": "calculator",
+      "description": "Accountant, accounts assistant, finance executive.",
+      "questions": [
+        {
+          "id": "daily-work-accounts",
+          "question": "What was your daily work in your previous accounts job?",
+          "hindi": "पिछली अकाउंट्स नौकरी में आपका रोज़ का काम क्या था?",
+          "tip": "List concrete tasks and tools; mention accuracy and deadlines.",
+          "tipHindi": "ठोस काम और सॉफ़्टवेयर बताइए; सटीकता और समय-सीमा का ज़िक्र कीजिए।",
+          "answer": "My daily work included recording purchase and sales entries in Tally, preparing invoices, and doing bank reconciliation. At the end of each month, I helped prepare the GST returns and the TDS statements. I always double-check my entries because accuracy is very important in accounts.",
+          "keyPhrases": ["My daily work included", "At the end of each month", "accuracy is very important"]
+        },
+        {
+          "id": "reconciliation-mismatch",
+          "question": "What would you do if the bank balance doesn't match the books?",
+          "hindi": "अगर बैंक बैलेंस और खाते मेल न खाएँ तो आप क्या करेंगे?",
+          "tip": "Show a step-by-step method.",
+          "tipHindi": "कदम-दर-कदम तरीका बताइए।",
+          "answer": "I would start a bank reconciliation. I would compare each entry in the bank statement with the books and look for cheques not yet cleared, bank charges, interest or entries posted twice. I would correct the errors, record the missing entries and report anything unusual to my senior.",
+          "keyPhrases": ["I would compare each entry", "look for", "report anything unusual"]
+        },
+        {
+          "id": "gst-basics",
+          "question": "Can you explain the difference between CGST, SGST and IGST?",
+          "hindi": "CGST, SGST और IGST में क्या अंतर है, समझाइए।",
+          "tip": "Short and correct. Interviewers check basics.",
+          "tipHindi": "छोटा और सही जवाब दीजिए; यहाँ बुनियादी ज्ञान देखा जाता है।",
+          "answer": "When goods are sold within the same state, both CGST and SGST are charged, and the tax is shared between the central and the state government. When goods are sold from one state to another, IGST is charged, and it is collected by the central government.",
+          "keyPhrases": ["within the same state", "from one state to another", "collected by the central government"]
+        },
+        {
+          "id": "confidential",
+          "question": "How do you handle confidential financial information?",
+          "hindi": "आप गोपनीय वित्तीय जानकारी को कैसे संभालते हैं?",
+          "tip": "Show trustworthiness with specific practices.",
+          "tipHindi": "विशेष आदतें बताकर भरोसेमंद होना दिखाइए।",
+          "answer": "I share financial information only with people who are authorised to see it. I lock my computer whenever I leave my desk, I never send salary or bank details on personal messaging apps, and I store documents only in approved folders.",
+          "keyPhrases": ["only with people who are authorised", "I lock my computer", "I never send"]
+        },
+        {
+          "id": "excel-skills",
+          "question": "How good are your Excel skills?",
+          "hindi": "आपकी Excel की जानकारी कितनी अच्छी है?",
+          "tip": "Be specific: name functions you actually use and an example.",
+          "tipHindi": "साफ़ बताइए कि कौन-से फ़ंक्शन इस्तेमाल करते हैं, एक उदाहरण के साथ।",
+          "answer": "I'm comfortable with Excel. I regularly use VLOOKUP, SUMIF, pivot tables and conditional formatting. For example, I created a pivot table report that showed monthly expenses by department, and it saved my manager about two hours every month.",
+          "keyPhrases": ["I'm comfortable with", "I regularly use", "it saved my manager"]
+        },
+        {
+          "id": "mistake-accounts",
+          "question": "Tell me about a mistake you made and how you corrected it.",
+          "hindi": "कोई गलती बताइए जो आपसे हुई और आपने उसे कैसे सुधारा।",
+          "tip": "Own it, explain the fix and the prevention.",
+          "tipHindi": "गलती मानिए, सुधार और दोबारा न होने के उपाय बताइए।",
+          "answer": "Once, I entered a supplier invoice twice, and the payment was almost made twice. I noticed it during my weekly check, informed my manager immediately and cancelled the duplicate entry. After that, I started checking invoice numbers before every entry, and it has not happened again.",
+          "keyPhrases": ["I noticed it", "informed my manager immediately", "it has not happened again"]
+        }
+      ]
+    },
+    {
+      "id": "insurance",
+      "title": "Insurance advisor / operations",
+      "hindiTitle": "बीमा सलाहकार / ऑपरेशन्स",
+      "icon": "shield",
+      "description": "Insurance sales, policy servicing, claims and operations.",
+      "questions": [
+        {
+          "id": "explain-term-insurance",
+          "question": "How would you explain term insurance to a first-time buyer?",
+          "hindi": "पहली बार बीमा लेने वाले को आप टर्म इंश्योरेंस कैसे समझाएँगे?",
+          "tip": "Simple words, one clear example, no jargon.",
+          "tipHindi": "आसान शब्द, एक साफ़ उदाहरण, कठिन शब्द नहीं।",
+          "answer": "I would say that term insurance is pure protection for your family. You pay a small amount every year, and if something happens to you during the policy period, your family receives a large amount, for example one crore rupees. It doesn't give money back at the end, which is why the premium is low.",
+          "keyPhrases": ["pure protection for your family", "for example", "which is why the premium is low"]
+        },
+        {
+          "id": "claim-rejected",
+          "question": "A customer's claim was rejected and they are upset. What do you do?",
+          "hindi": "ग्राहक का क्लेम रिजेक्ट हो गया है और वह परेशान है। आप क्या करेंगे?",
+          "tip": "Empathy, explain the reason with the policy document, guide next steps (appeal/ombudsman).",
+          "tipHindi": "सहानुभूति, पॉलिसी के आधार पर कारण समझाना, आगे के रास्ते (अपील) बताना।",
+          "answer": "First, I would listen and acknowledge how stressful this is for them. Then I would check the rejection letter and the policy terms and explain the exact reason in simple words. If there is any missing document or a chance to appeal, I would guide them step by step and keep them updated.",
+          "keyPhrases": ["acknowledge how stressful this is", "explain the exact reason in simple words", "guide them step by step"]
+        },
+        {
+          "id": "mis-selling",
+          "question": "What does ethical selling mean to you in insurance?",
+          "hindi": "बीमा में ईमानदार (नैतिक) बिक्री का आपके लिए क्या मतलब है?",
+          "tip": "Suitability over commission; full disclosure.",
+          "tipHindi": "कमीशन से ज़्यादा ग्राहक की ज़रूरत; पूरी जानकारी देना।",
+          "answer": "Ethical selling means recommending a policy only if it truly suits the customer's needs and budget. I explain the exclusions and charges clearly, not just the benefits. A customer who trusts me will renew the policy and refer others, which is better than one quick sale.",
+          "keyPhrases": ["only if it truly suits", "I explain the exclusions", "a customer who trusts me"]
+        },
+        {
+          "id": "renewal-follow-up",
+          "question": "How would you improve policy renewals?",
+          "hindi": "आप पॉलिसी रिन्यूअल कैसे बढ़ाएँगे?",
+          "tip": "Mention reminders, early contact, and solving reasons for lapse.",
+          "tipHindi": "समय पर याद दिलाना, जल्दी संपर्क और पॉलिसी छोड़ने के कारण हल करना।",
+          "answer": "I would contact customers thirty days before the due date, then send reminders by SMS, email and WhatsApp. If someone doesn't want to renew, I would ask the reason. Often it is a payment problem, so I can offer an easier payment mode or a change in the plan.",
+          "keyPhrases": ["thirty days before the due date", "I would ask the reason", "an easier payment mode"]
+        },
+        {
+          "id": "data-accuracy",
+          "question": "In operations, how do you make sure policy data is entered correctly?",
+          "hindi": "ऑपरेशन्स में आप यह कैसे पक्का करते हैं कि पॉलिसी का डेटा सही भरा गया है?",
+          "tip": "Checks, cross-verification with documents, reports.",
+          "tipHindi": "जाँच, दस्तावेज़ों से मिलान, और रिपोर्ट।",
+          "answer": "I always verify the entry against the proposal form and KYC documents, especially the name, date of birth, premium and nominee. At the end of the day, I run a mismatch report and correct any errors before the data goes to the next team.",
+          "keyPhrases": ["I always verify", "especially", "I run a mismatch report"]
+        },
+        {
+          "id": "irdai",
+          "question": "Why is regulatory compliance important in insurance?",
+          "hindi": "बीमा में नियामक नियमों (कंप्लायंस) का पालन क्यों ज़रूरी है?",
+          "tip": "Mention customer protection, trust and penalties.",
+          "tipHindi": "ग्राहक की सुरक्षा, भरोसा और जुर्माने का ज़िक्र कीजिए।",
+          "answer": "Compliance protects customers and the company. Rules from the regulator make sure that customers get correct information and fair treatment. If we don't follow them, the company can face heavy penalties and lose the trust of customers.",
+          "keyPhrases": ["Compliance protects customers", "make sure that", "lose the trust of customers"]
+        }
+      ]
+    },
+    {
+      "id": "teacher",
+      "title": "Teacher / tutor",
+      "hindiTitle": "शिक्षक / ट्यूटर",
+      "icon": "book",
+      "description": "School teachers, tutors and trainers.",
+      "questions": [
+        {
+          "id": "why-teaching",
+          "question": "Why did you choose teaching as a career?",
+          "hindi": "आपने शिक्षण को करियर क्यों चुना?",
+          "tip": "Share a genuine reason and your teaching values.",
+          "tipHindi": "सच्चा कारण और पढ़ाने के अपने मूल्य बताइए।",
+          "answer": "I chose teaching because I love the moment when a student finally understands something difficult. One of my own teachers changed my life by believing in me, and I want to do the same for my students.",
+          "keyPhrases": ["I chose teaching because", "I want to do the same"]
+        },
+        {
+          "id": "weak-student",
+          "question": "How do you help a student who is falling behind?",
+          "hindi": "आप पीछे रह रहे विद्यार्थी की मदद कैसे करते हैं?",
+          "tip": "Identify the gap, personal attention, parents' involvement, track progress.",
+          "tipHindi": "कमी पहचानना, अलग से ध्यान, माता-पिता से बात, प्रगति पर नज़र।",
+          "answer": "First, I find out exactly where the student is struggling by giving a short test and talking to them. Then I give extra practice at the right level and some one-to-one time. I also speak to the parents so we can support the child together, and I track progress every week.",
+          "keyPhrases": ["I find out exactly where", "one-to-one time", "support the child together"]
+        },
+        {
+          "id": "classroom-discipline",
+          "question": "How do you manage discipline in the classroom?",
+          "hindi": "आप कक्षा में अनुशासन कैसे बनाए रखते हैं?",
+          "tip": "Clear rules, consistency, positive reinforcement, calm handling.",
+          "tipHindi": "साफ़ नियम, हमेशा एक जैसा व्यवहार, तारीफ़, और शांत रहना।",
+          "answer": "On the first day, I set a few clear rules with the students, so they feel responsible for them. I praise good behaviour openly and deal with problems calmly and privately. Most discipline problems disappear when lessons are interesting and students are busy.",
+          "keyPhrases": ["I set a few clear rules", "I praise good behaviour", "deal with problems calmly"]
+        },
+        {
+          "id": "use-technology",
+          "question": "How do you use technology in your teaching?",
+          "hindi": "आप पढ़ाने में टेक्नोलॉजी का उपयोग कैसे करते हैं?",
+          "tip": "Give practical examples; technology supports learning, not replaces it.",
+          "tipHindi": "व्यावहारिक उदाहरण दीजिए; टेक्नोलॉजी मदद के लिए है, जगह लेने के लिए नहीं।",
+          "answer": "I use short videos to introduce new topics and online quizzes to check understanding quickly. I also share notes and homework in a class group so that absent students don't miss anything. But I keep a balance, because discussion in the class is still the most important part.",
+          "keyPhrases": ["I use short videos", "online quizzes", "I keep a balance"]
+        },
+        {
+          "id": "parent-complaint",
+          "question": "A parent complains about their child's marks. How do you respond?",
+          "hindi": "एक अभिभावक बच्चे के अंकों के बारे में शिकायत करते हैं। आप क्या करेंगे?",
+          "tip": "Listen, show evidence (answer sheet), agree on a plan.",
+          "tipHindi": "सुनिए, कॉपी दिखाइए, मिलकर सुधार की योजना बनाइए।",
+          "answer": "I would thank the parent for coming and listen to their concern. Then I would show the answer sheet and explain where the marks were lost. Finally, we would agree on a simple plan for improvement, and I would update the parent after two weeks.",
+          "keyPhrases": ["thank the parent for coming", "explain where the marks were lost", "agree on a simple plan"]
+        },
+        {
+          "id": "demo-lesson",
+          "question": "How would you start a demo lesson on 'adjectives' for class five?",
+          "hindi": "पाँचवीं कक्षा के लिए 'विशेषण' पर डेमो लेसन कैसे शुरू करेंगे?",
+          "tip": "Show an engaging hook and student participation.",
+          "tipHindi": "रोचक शुरुआत और बच्चों की भागीदारी दिखाइए।",
+          "answer": "I would hold up an apple and ask the students to describe it in one word. They will say red, round, sweet and shiny. I would write their words on the board and say, 'All these describing words are called adjectives.' Then they would describe their own school bag to a partner.",
+          "keyPhrases": ["I would hold up", "describing words are called adjectives", "to a partner"]
+        }
+      ]
+    },
+    {
+      "id": "healthcare",
+      "title": "Nurse / healthcare",
+      "hindiTitle": "नर्स / स्वास्थ्य सेवा",
+      "icon": "heart",
+      "description": "Nursing, hospital staff, clinic assistants.",
+      "questions": [
+        {
+          "id": "why-nursing",
+          "question": "Why did you become a nurse?",
+          "hindi": "आप नर्स क्यों बनीं/बने?",
+          "tip": "Speak about care, responsibility and a personal reason.",
+          "tipHindi": "सेवा, ज़िम्मेदारी और कोई निजी कारण बताइए।",
+          "answer": "When my grandmother was in hospital, I saw how the nurses cared for her with patience and kindness. That experience inspired me. I want to be the person who makes patients and their families feel safe during a difficult time.",
+          "keyPhrases": ["That experience inspired me", "I want to be the person who"]
+        },
+        {
+          "id": "difficult-patient",
+          "question": "How do you deal with a difficult or anxious patient?",
+          "hindi": "आप मुश्किल या घबराए हुए मरीज़ से कैसे पेश आते हैं?",
+          "tip": "Calm communication, explanation, respect, involve family when appropriate.",
+          "tipHindi": "शांत बातचीत, प्रक्रिया समझाना, सम्मान, ज़रूरत हो तो परिवार को शामिल करना।",
+          "answer": "I speak slowly and calmly, and I explain every procedure before I do it. Often patients are difficult because they are scared or in pain. When they understand what is happening, they usually feel more relaxed and cooperate.",
+          "keyPhrases": ["I explain every procedure", "because they are scared", "they usually feel more relaxed"]
+        },
+        {
+          "id": "emergency",
+          "question": "Describe how you handled an emergency.",
+          "hindi": "बताइए कि आपने किसी आपात स्थिति को कैसे संभाला।",
+          "tip": "STAR method, stay factual and calm.",
+          "tipHindi": "STAR तरीका अपनाइए; तथ्यों के साथ शांत रहकर बताइए।",
+          "answer": "During a night shift, a patient's oxygen level suddenly dropped. I called the doctor on duty immediately, started oxygen as per protocol and kept monitoring his vital signs. The doctor arrived within minutes, and the patient was stable by morning.",
+          "keyPhrases": ["I called the doctor on duty immediately", "as per protocol", "kept monitoring"]
+        },
+        {
+          "id": "medication-error",
+          "question": "What would you do if you noticed a medication error?",
+          "hindi": "अगर आपको दवा देने में गलती दिखे तो आप क्या करेंगे?",
+          "tip": "Patient safety first, report immediately, document honestly.",
+          "tipHindi": "पहले मरीज़ की सुरक्षा, तुरंत रिपोर्ट, सच्चाई से रिकॉर्ड।",
+          "answer": "Patient safety comes first. I would check the patient's condition, inform the doctor and the nursing supervisor immediately, and follow their instructions. Then I would report the error honestly in the incident record so that the system can be improved.",
+          "keyPhrases": ["Patient safety comes first", "inform the doctor", "report the error honestly"]
+        },
+        {
+          "id": "teamwork-hospital",
+          "question": "How do you work with doctors and other staff?",
+          "hindi": "आप डॉक्टरों और बाकी स्टाफ़ के साथ कैसे काम करते हैं?",
+          "tip": "Clear communication, handover, respect.",
+          "tipHindi": "साफ़ बातचीत, सही हैंडओवर, सम्मान।",
+          "answer": "Good communication is very important in a hospital. I give clear and complete handovers at the end of every shift, I ask questions if an instruction is not clear, and I respect every member of the team, from doctors to ward helpers.",
+          "keyPhrases": ["Good communication is very important", "clear and complete handovers", "I ask questions if"]
+        },
+        {
+          "id": "stress-nursing",
+          "question": "How do you manage stress in such a demanding job?",
+          "hindi": "इतनी मेहनत वाली नौकरी में आप तनाव कैसे संभालते हैं?",
+          "tip": "Healthy habits and support systems.",
+          "tipHindi": "अच्छी आदतें और सहारा देने वाले लोग।",
+          "answer": "I take short breaks when possible, talk with my colleagues after difficult shifts and make sure I sleep well on my days off. I also do yoga for twenty minutes every morning, which keeps me calm and focused.",
+          "keyPhrases": ["I take short breaks", "talk with my colleagues", "keeps me calm and focused"]
+        }
+      ]
+    },
+    {
+      "id": "office-admin",
+      "title": "Office admin / receptionist",
+      "hindiTitle": "ऑफ़िस एडमिन / रिसेप्शनिस्ट",
+      "icon": "building",
+      "description": "Front desk, office assistant, admin executive.",
+      "questions": [
+        {
+          "id": "greet-visitor",
+          "question": "How would you greet a visitor at the reception?",
+          "hindi": "आप रिसेप्शन पर आगंतुक का स्वागत कैसे करेंगे?",
+          "tip": "Demonstrate the actual words; warm and professional.",
+          "tipHindi": "असली शब्द बोलकर दिखाइए — गर्मजोशी और शिष्टता के साथ।",
+          "answer": "I would stand up, smile and say, 'Good morning, welcome to Sunrise Technologies. How may I help you?' Then I would ask for their name and whom they are here to meet, request them to sign the visitor register and offer them a seat and some water while I inform the person.",
+          "keyPhrases": ["How may I help you", "whom they are here to meet", "offer them a seat"]
+        },
+        {
+          "id": "multiple-tasks",
+          "question": "The phone is ringing, a visitor is waiting and your manager needs a document. What do you do?",
+          "hindi": "फ़ोन बज रहा है, आगंतुक इंतज़ार कर रहा है और मैनेजर को एक दस्तावेज़ चाहिए। आप क्या करेंगे?",
+          "tip": "Show quick prioritisation and polite communication.",
+          "tipHindi": "जल्दी प्राथमिकता तय करना और विनम्रता से बात करना दिखाइए।",
+          "answer": "I would smile at the visitor and say, 'I'll be with you in a moment.' I would answer the phone, take a quick message or ask the caller to hold, then attend to the visitor. After that, I would get the document for my manager and tell them it is on the way.",
+          "keyPhrases": ["I'll be with you in a moment", "ask the caller to hold", "attend to the visitor"]
+        },
+        {
+          "id": "phone-etiquette",
+          "question": "How do you answer an official phone call?",
+          "hindi": "आप ऑफ़िस का फ़ोन कैसे उठाते हैं?",
+          "tip": "Show the exact greeting and message-taking.",
+          "tipHindi": "सही अभिवादन और संदेश लेने का तरीका दिखाइए।",
+          "answer": "I answer within three rings and say, 'Good afternoon, Sunrise Technologies, this is Neha speaking. How can I help you?' If the person they want is busy, I take the caller's name, number and message, and I repeat it back to make sure it is correct.",
+          "keyPhrases": ["this is Neha speaking", "How can I help you", "repeat it back"]
+        },
+        {
+          "id": "office-supplies",
+          "question": "How do you manage office supplies and vendors?",
+          "hindi": "आप ऑफ़िस का सामान और वेंडर कैसे संभालते हैं?",
+          "tip": "Mention stock tracking, comparison of quotes, records.",
+          "tipHindi": "स्टॉक का हिसाब, कोटेशन की तुलना, रिकॉर्ड रखना।",
+          "answer": "I keep a simple stock register in Excel and check it every Friday. When something is running low, I take quotations from at least two vendors, get approval and place the order. I keep all bills in a file for the accounts team.",
+          "keyPhrases": ["I keep a simple stock register", "take quotations from at least two vendors", "get approval"]
+        },
+        {
+          "id": "confidential-admin",
+          "question": "What would you do if an employee asked you for another employee's personal details?",
+          "hindi": "अगर कोई कर्मचारी आपसे किसी दूसरे कर्मचारी की निजी जानकारी माँगे तो आप क्या करेंगे?",
+          "tip": "Politely refuse and redirect to HR.",
+          "tipHindi": "विनम्रता से मना कीजिए और HR के पास भेजिए।",
+          "answer": "I would politely say, 'I'm sorry, I'm not allowed to share personal details. Please contact HR, and they will help you.' Protecting employees' privacy is part of my responsibility.",
+          "keyPhrases": ["I'm not allowed to share", "Please contact HR", "part of my responsibility"]
+        },
+        {
+          "id": "meeting-arrangement",
+          "question": "How would you arrange an important client meeting?",
+          "hindi": "आप किसी ज़रूरी क्लाइंट मीटिंग की व्यवस्था कैसे करेंगे?",
+          "tip": "Checklist thinking: room, invite, equipment, refreshments, reminders.",
+          "tipHindi": "चेकलिस्ट: कमरा, निमंत्रण, उपकरण, नाश्ता, रिमाइंडर।",
+          "answer": "I would book the meeting room, send the calendar invitation with the agenda and directions, and check the projector and Wi-Fi a day before. On the day, I would arrange water and tea, inform security about the guests' arrival, and send a reminder one hour before the meeting.",
+          "keyPhrases": ["book the meeting room", "a day before", "send a reminder"]
+        }
+      ]
+    }
+  ]
+}

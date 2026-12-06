@@ -1,0 +1,105 @@
+{
+  "slug": "leadership-communication",
+  "kind": "lesson",
+  "title": "Leadership Communication",
+  "hindiTitle": "नेतृत्व का संवाद",
+  "minutes": 30,
+  "intro": {
+    "en": "Lead people through language: give feedback that changes behaviour, motivate a team without empty slogans, delegate clearly, and handle difficult conversations with respect and firmness.",
+    "hi": "भाषा के ज़रिए नेतृत्व कीजिए: ऐसा feedback दीजिए जिससे व्यवहार सच में बदले, खोखले नारों के बिना टीम को प्रेरित कीजिए, काम साफ़ तरीके से सौंपिए, और मुश्किल बातचीत सम्मान और दृढ़ता के साथ संभालिए।"
+  },
+  "sections": [
+    {
+      "heading": "Giving feedback: the SBI model",
+      "en": "Vague feedback ('good job', 'you need to improve') doesn't change anything. The SBI model makes it specific: Situation (when and where), Behaviour (what the person actually did — observable, not personality), Impact (the effect it had). Then invite their view and agree a next step. Use it for praise as well as for correction.",
+      "hi": "धुँधला feedback ('good job', 'you need to improve') कुछ नहीं बदलता। SBI मॉडल उसे ठोस बनाता है: Situation (कब और कहाँ), Behaviour (व्यक्ति ने असल में क्या किया — जो दिखा, उसकी पर्सनैलिटी नहीं), Impact (उसका क्या असर हुआ)। फिर उनकी राय पूछिए और आगे का क़दम तय कीजिए। तारीफ़ के लिए भी यही ढाँचा अपनाइए — 'well done' से कहीं ज़्यादा असर होता है।",
+      "examples": [
+        { "en": "In yesterday's client review (S), you answered the pricing question with exact figures from the renewal file (B). The client told me afterwards that it gave them real confidence in us (I).", "hi": "कल की क्लाइंट रिव्यू में (S), आपने प्राइसिंग वाले सवाल का जवाब renewal फ़ाइल के सटीक आँकड़ों के साथ दिया (B)। क्लाइंट ने बाद में बताया कि इससे उन्हें हम पर पूरा भरोसा हुआ (I)।", "note": "Positive SBI" },
+        { "en": "In this morning's stand-up (S), you said the report was done, but the regional figures were still missing (B). As a result, I gave the zonal head incomplete numbers (I). Can you help me understand what happened?", "hi": "आज सुबह के stand-up में (S), आपने कहा रिपोर्ट तैयार है, पर रीजनल आँकड़े अभी भी नहीं थे (B)। इसकी वजह से मैंने ज़ोनल हेड को अधूरे आँकड़े दे दिए (I)। क्या आप समझा सकते हैं कि क्या हुआ?", "note": "Corrective SBI + open question" }
+      ],
+      "table": {
+        "columns": ["Judging the person", "Describing behaviour"],
+        "rows": [
+          ["You're careless.", "Three entries in the reconciliation sheet had the wrong dates."],
+          ["You have an attitude problem.", "In the meeting, you rolled your eyes when Neha presented."],
+          ["You're always late.", "You joined the last three client calls about ten minutes late."]
+        ]
+      },
+      "rules": [
+        { "en": "Avoid 'always' and 'never' — they invite argument and are rarely true.", "hi": "'always' और 'never' से बचिए — ये बहस छेड़ते हैं और शायद ही कभी सच होते हैं।" },
+        { "en": "Give corrective feedback in private and soon after the event.", "hi": "सुधार वाला feedback अकेले में और घटना के जल्द बाद दीजिए।" }
+      ]
+    },
+    {
+      "heading": "Motivating and delegating",
+      "en": "Motivation comes from meaning, ownership and recognition, not from slogans. Explain why the work matters, give people real ownership, and recognise specific contributions. When delegating, be explicit about the outcome, the deadline, the level of authority and the support available.",
+      "hi": "प्रेरणा नारों से नहीं, अर्थ, ज़िम्मेदारी और पहचान से आती है। बताइए कि काम क्यों मायने रखता है, लोगों को असली ownership दीजिए, और उनके ठोस योगदान की सराहना कीजिए। काम सौंपते (delegate) समय साफ़ बताइए: नतीजा क्या चाहिए, कब तक, उन्हें कितना फ़ैसला लेने का अधिकार है, और मदद कहाँ से मिलेगी।",
+      "examples": [
+        { "en": "Every claim we close a day earlier is a family that gets money for a hospital bill a day sooner.", "hi": "हर क्लेम जिसे हम एक दिन पहले बंद करते हैं, उसका मतलब है किसी परिवार को अस्पताल के बिल का पैसा एक दिन पहले मिलना।", "note": "Meaning" },
+        { "en": "I'd like you to own the vendor evaluation end to end. You decide the shortlist; just loop me in before we sign anything.", "hi": "मैं चाहता हूँ कि vendor evaluation की पूरी ज़िम्मेदारी आप लें। शॉर्टलिस्ट आप तय करें; बस कुछ भी साइन करने से पहले मुझे शामिल कर लें।", "note": "Ownership + authority limit" },
+        { "en": "The outcome I need is a one-page recommendation by the 20th. If you hit a roadblock, come to me early rather than late.", "hi": "मुझे 20 तारीख़ तक एक पेज की सिफ़ारिश चाहिए। कोई रुकावट आए तो देर से नहीं, जल्दी मेरे पास आइए।", "note": "Outcome + deadline + support" },
+        { "en": "Special thanks to Farhan, who stayed back on Friday to rerun the failed batch — that's why customers never noticed the issue.", "hi": "फ़रहान का विशेष धन्यवाद, जो शुक्रवार को रुककर fail हुआ batch दोबारा चलाते रहे — इसी वजह से ग्राहकों को दिक़्क़त का पता ही नहीं चला।", "note": "Specific recognition" }
+      ]
+    },
+    {
+      "heading": "Difficult conversations",
+      "en": "Performance problems, bad news about promotions, or conflict between team members need courage and care. Prepare your opening line, state the issue clearly in the first minute, listen genuinely, and end with agreed actions. Being kind does not mean being vague.",
+      "hi": "परफ़ॉर्मेंस की समस्या, प्रमोशन न मिलने की बुरी ख़बर, या टीम के सदस्यों में टकराव — इन बातचीतों में हिम्मत और संवेदनशीलता दोनों चाहिए। शुरुआती वाक्य पहले से तैयार रखिए, पहले मिनट में ही मुद्दा साफ़ कहिए, सच में ध्यान से सुनिए, और तय कार्यों के साथ बातचीत ख़त्म कीजिए। दयालु होने का मतलब गोलमोल बात करना नहीं है — अस्पष्ट बात सामने वाले के साथ अन्याय है।",
+      "table": {
+        "columns": ["Stage", "Useful language"],
+        "rows": [
+          ["Opening", "I'd like to talk about something that's been on my mind. / This isn't an easy conversation, but I think it's important."],
+          ["Stating the issue", "The quality of the last two audit reports hasn't been at the level we need."],
+          ["Listening", "Help me understand your side. / What's getting in the way?"],
+          ["Acknowledging feelings", "I can see this is frustrating for you. / That's understandable."],
+          ["Holding firm", "I hear you, and the deadline still needs to be met."],
+          ["Agreeing actions", "So, to summarise, you'll…, and I'll… Let's review this in two weeks."]
+        ]
+      },
+      "examples": [
+        { "en": "I know you were hoping for the promotion this cycle, and I want to be straight with you: it hasn't come through. I'd like to walk you through the reasons and, more importantly, what we can do to get you there next time.", "hi": "मैं जानता हूँ कि आप इस बार प्रमोशन की उम्मीद कर रहे थे, और मैं आपसे साफ़ बात करना चाहता हूँ: यह इस बार नहीं हो पाया। मैं आपको कारण बताना चाहता हूँ और, उससे भी ज़रूरी, यह कि अगली बार हम वहाँ कैसे पहुँचें।", "note": "Clear, early, forward-looking" }
+      ],
+      "rules": [
+        { "en": "'I hear you, and…' is often better than 'I hear you, but…' — 'but' cancels the acknowledgement.", "hi": "'I hear you, but…' कहने से पहली बात मिट जाती है; 'I hear you, and…' ज़्यादा सम्मानजनक है।" }
+      ]
+    },
+    {
+      "heading": "Language that builds trust",
+      "en": "Leaders are judged by small words. Admit mistakes, credit others publicly, use inclusive language and ask more questions than you answer.",
+      "hi": "नेताओं को छोटे-छोटे शब्दों से परखा जाता है। अपनी ग़लती मानिए, दूसरों को सबके सामने श्रेय दीजिए, सबको शामिल करने वाली भाषा बोलिए, और जवाब देने से ज़्यादा सवाल पूछिए।",
+      "table": {
+        "columns": ["Erodes trust", "Builds trust"],
+        "rows": [
+          ["I did this project.", "The team pulled this off — especially Ritu and Manoj."],
+          ["Who made this mistake?", "What happened, and how do we stop it happening again?"],
+          ["Just do what I say.", "Here's my thinking — what am I missing?"],
+          ["That was the team's fault.", "I should have spotted that earlier. Here's what I'll change."]
+        ]
+      },
+      "rules": [
+        { "en": "Use open questions (What, How) to coach; closed questions (Did you…?) only to check facts.", "hi": "Coaching के लिए खुले सवाल (What, How); सिर्फ़ तथ्य जाँचने के लिए बंद सवाल (Did you…?)।" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "rewrite", "prompt": "Describe behaviour, not personality: You are so careless.", "answer": "There were three errors in yesterday's report.", "accept": ["I noticed three errors in yesterday's report.", "Yesterday's report had three errors.", "There were several errors in yesterday's report.", "I noticed some errors in yesterday's report."], "explanation": "Feedback should describe observable behaviour." },
+    { "id": "p2", "type": "answer", "prompt": "What does the 'I' in the SBI feedback model stand for?", "answer": "Impact", "accept": ["impact"], "explanation": "Situation, Behaviour, Impact." },
+    { "id": "p3", "type": "rewrite", "prompt": "Make it more respectful: I hear you, but the deadline can't change.", "answer": "I hear you, and the deadline still needs to be met.", "accept": ["I hear you, and the deadline can't change.", "I understand, and the deadline still needs to be met.", "I hear you, and we still need to meet the deadline."], "explanation": "'And' keeps the acknowledgement; 'but' cancels it." },
+    { "id": "p4", "type": "translate", "prompt": "आपकी तरफ़ की बात समझने में मेरी मदद कीजिए।", "answer": "Help me understand your side.", "accept": ["Help me understand your side of things.", "Please help me understand your side.", "Help me understand your point of view.", "Help me understand your perspective."], "explanation": "An open, non-judgemental listening phrase." },
+    { "id": "p5", "type": "rewrite", "prompt": "Make it inclusive: I did this project.", "answer": "The team did this project together.", "accept": ["We did this project together.", "The team delivered this project.", "We delivered this project as a team.", "The team pulled this off together."], "explanation": "Leaders share credit." },
+    { "id": "p6", "type": "fill", "prompt": "Just ___ me in before you sign anything. (शामिल रखना)", "answer": "loop", "accept": ["keep"], "explanation": "Loop someone in = include them." },
+    { "id": "p7", "type": "rewrite", "prompt": "Make it an open coaching question: Did you not check the data?", "answer": "How did you check the data?", "accept": ["What checks did you run on the data?", "How was the data checked?", "What happened when you checked the data?", "What checks did you do on the data?"], "explanation": "Open questions start with What/How and don't accuse." },
+    { "id": "p8", "type": "translate", "prompt": "मुझे यह पहले देख लेना चाहिए था।", "answer": "I should have spotted that earlier.", "accept": ["I should have noticed that earlier.", "I should have seen that earlier.", "I should have caught that earlier.", "I should have noticed it earlier.", "I should have spotted it earlier."], "explanation": "Should have + past participle = past regret; admitting it builds trust." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Which is the best piece of feedback?", "options": ["Good job!", "You're brilliant.", "In today's demo, you handled the client's objection with real data, and they agreed to a pilot.", "Keep it up."], "answer": 2, "explanation": "It is specific: situation, behaviour and impact.", "explanationHindi": "इसमें स्थिति, व्यवहार और असर — तीनों ठोस हैं।" },
+    { "id": "q2", "question": "Why avoid 'You always…' in feedback?", "options": ["It's grammatically wrong.", "It exaggerates and invites argument.", "It's too short.", "It's too polite."], "answer": 1, "explanation": "Absolute words are rarely accurate and make people defensive.", "explanationHindi": "'Always' जैसे शब्द अतिशयोक्ति हैं और सामने वाला बचाव में आ जाता है।" },
+    { "id": "q3", "question": "Where should corrective feedback be given?", "options": ["In the team WhatsApp group", "In private, soon after the event", "At the annual appraisal only", "In front of clients"], "answer": 1, "explanation": "Private and timely feedback protects dignity and is more useful.", "explanationHindi": "अकेले में और समय पर — इससे सम्मान बना रहता है और feedback काम का होता है।" },
+    { "id": "q4", "question": "Which delegation instruction is the clearest?", "options": ["Handle the vendor thing.", "Do something about vendors.", "Please own the vendor shortlist; I need a one-page recommendation by the 20th, and check with me before signing.", "Vendors are important."], "answer": 2, "explanation": "Outcome, deadline and authority limits are explicit.", "explanationHindi": "नतीजा, समय-सीमा और अधिकार की सीमा — सब साफ़ है।" },
+    { "id": "q5", "question": "In a difficult conversation, when should you state the issue?", "options": ["After 20 minutes of small talk", "Early, within the first minute", "Never directly", "Only by email afterwards"], "answer": 1, "explanation": "Delaying the point increases anxiety and confusion.", "explanationHindi": "मुद्दे को टालने से घबराहट और उलझन बढ़ती है।" },
+    { "id": "q6", "question": "Which question is best for coaching?", "options": ["Why did you mess this up?", "Did you even try?", "What do you think got in the way?", "Are you serious?"], "answer": 2, "explanation": "Open, non-blaming questions encourage reflection.", "explanationHindi": "खुले, बिना दोष वाले सवाल सोचने के लिए प्रेरित करते हैं।" },
+    { "id": "q7", "question": "Which statement builds the most trust after a team failure?", "options": ["That was the team's fault.", "I should have spotted that earlier; here's what I'll change.", "It wasn't my department.", "These things happen."], "answer": 1, "explanation": "Leaders take responsibility and show a fix.", "explanationHindi": "नेता ज़िम्मेदारी लेता है और सुधार का रास्ता दिखाता है।" },
+    { "id": "q8", "question": "What is most likely to motivate a team in the long term?", "options": ["Slogans on the wall", "Meaning, ownership and specific recognition", "Constant pressure", "Long emails"], "answer": 1, "explanation": "Lasting motivation is intrinsic.", "explanationHindi": "लंबे समय की प्रेरणा काम के अर्थ, ज़िम्मेदारी और पहचान से आती है।" },
+    { "id": "q9", "question": "'Kind but vague' feedback is a problem because…", "options": ["it is too harsh", "the person doesn't know what to change", "it takes too long", "it uses difficult words"], "answer": 1, "explanation": "Clarity is a form of respect.", "explanationHindi": "साफ़ बात कहना भी सम्मान का ही रूप है; गोलमोल बात से सुधार नहीं होता।" }
+  ]
+}

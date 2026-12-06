@@ -1,0 +1,93 @@
+{
+  "slug": "fruits",
+  "kind": "lesson",
+  "title": "Fruits",
+  "hindiTitle": "फल",
+  "minutes": 10,
+  "intro": {
+    "en": "Learn the names of fruits we eat in India, words for how they taste, and how to say what you like.",
+    "hi": "भारत में खाए जाने वाले फलों के नाम, उनके स्वाद बताने वाले शब्द, और अपनी पसंद बताना सीखिए।"
+  },
+  "sections": [
+    {
+      "heading": "Common fruits",
+      "en": "Look at each fruit, say its name, and read the sentence.",
+      "hi": "हर फल को देखिए, उसका नाम बोलिए, और वाक्य पढ़िए।",
+      "words": [
+        { "en": "apple", "hi": "सेब", "emoji": "🍎", "example": "An apple a day is good for you." },
+        { "en": "banana", "hi": "केला", "emoji": "🍌", "example": "Bananas are yellow." },
+        { "en": "mango", "hi": "आम", "emoji": "🥭", "example": "The mango is the king of fruits." },
+        { "en": "orange", "hi": "संतरा", "emoji": "🍊", "example": "This orange is juicy." },
+        { "en": "grapes", "hi": "अंगूर", "emoji": "🍇", "example": "I bought green grapes." },
+        { "en": "watermelon", "hi": "तरबूज़", "emoji": "🍉", "example": "We eat watermelon in summer." },
+        { "en": "pineapple", "hi": "अनानास", "emoji": "🍍", "example": "Pineapple is sweet and sour." },
+        { "en": "coconut", "hi": "नारियल", "emoji": "🥥", "example": "Coconut water is fresh." },
+        { "en": "pear", "hi": "नाशपाती", "emoji": "🍐", "example": "The pear is soft." },
+        { "en": "strawberry", "hi": "स्ट्रॉबेरी", "emoji": "🍓", "example": "Strawberries are red." },
+        { "en": "muskmelon", "hi": "ख़रबूज़ा", "emoji": "🍈", "example": "Muskmelon is sweet." }
+      ]
+    },
+    {
+      "heading": "More Indian fruits",
+      "en": "These fruits are very common in India. Learn their English names too.",
+      "hi": "ये फल भारत में बहुत आम हैं। इनके अंग्रेज़ी नाम भी सीखिए।",
+      "words": [
+        { "en": "guava", "hi": "अमरूद", "example": "Guava is good in winter." },
+        { "en": "papaya", "hi": "पपीता", "example": "Papaya is orange inside." },
+        { "en": "pomegranate", "hi": "अनार", "example": "A pomegranate has many red seeds." },
+        { "en": "lychee", "hi": "लीची", "example": "Lychees come in summer." },
+        { "en": "custard apple", "hi": "सीताफल / शरीफ़ा", "example": "The custard apple is very sweet." },
+        { "en": "sapodilla (chikoo)", "hi": "चीकू", "example": "Most people in India just say 'chikoo'." },
+        { "en": "jackfruit", "hi": "कटहल", "example": "Jackfruit is very big." }
+      ]
+    },
+    {
+      "heading": "How does it taste?",
+      "en": "Use these words to describe fruit.",
+      "hi": "फल के बारे में बताने के लिए ये शब्द इस्तेमाल कीजिए।",
+      "table": {
+        "columns": ["English", "Hindi", "Example"],
+        "rows": [
+          ["sweet", "मीठा", "Mangoes are sweet."],
+          ["sour", "खट्टा", "Lemons are sour."],
+          ["juicy", "रसीला", "This orange is juicy."],
+          ["ripe", "पका हुआ", "The banana is ripe."],
+          ["raw / unripe", "कच्चा", "Raw mangoes are green."],
+          ["fresh", "ताज़ा", "These grapes are fresh."]
+        ]
+      }
+    },
+    {
+      "heading": "a, an and some; I like…",
+      "en": "Say 'a' or 'an' for one fruit. Use the plural (with -s) to talk about fruits in general.",
+      "hi": "एक फल के लिए 'a' या 'an' लगाइए। फलों के बारे में आम तौर पर बात करने के लिए plural (-s) इस्तेमाल कीजिए।",
+      "rules": [
+        { "en": "an apple, an orange (vowel sound) — a banana, a mango (consonant sound)", "hi": "an apple, an orange (vowel की आवाज़) — a banana, a mango (consonant की आवाज़)" },
+        { "en": "I like mangoes. (all mangoes in general, with -es)", "hi": "I like mangoes — मुझे आम पसंद हैं (सामान्य बात, plural में)।" },
+        { "en": "Grapes are usually plural: some grapes, a bunch of grapes.", "hi": "अंगूर के लिए आमतौर पर plural: some grapes, a bunch of grapes (अंगूर का गुच्छा)।" }
+      ],
+      "examples": [
+        { "en": "I like bananas.", "hi": "मुझे केले पसंद हैं।" },
+        { "en": "I don't like papaya.", "hi": "मुझे पपीता पसंद नहीं है।" },
+        { "en": "What is your favourite fruit? — My favourite fruit is mango.", "hi": "तुम्हारा पसंदीदा फल कौन-सा है? — मेरा पसंदीदा फल आम है।" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "translate", "prompt": "मुझे आम पसंद हैं।", "answer": "I like mangoes.", "accept": ["I like mangos.", "I like mango."], "explanation": "Talking in general, use the plural: I like mangoes." },
+    { "id": "p2", "type": "fill", "prompt": "I eat ___ apple every day. (a / an)", "answer": "an", "accept": [], "explanation": "apple starts with a vowel sound: an apple." },
+    { "id": "p3", "type": "translate", "prompt": "नींबू खट्टा होता है।", "answer": "Lemons are sour.", "accept": ["A lemon is sour.", "Lemon is sour.", "The lemon is sour."], "explanation": "खट्टा = sour." },
+    { "id": "p4", "type": "answer", "prompt": "What is 'अनार' in English?", "answer": "pomegranate", "accept": ["a pomegranate", "It is a pomegranate."], "explanation": "अनार = pomegranate." },
+    { "id": "p5", "type": "answer", "prompt": "What is your favourite fruit?", "answer": "My favourite fruit is mango.", "accept": ["Mango.", "I like mangoes.", "My favourite fruit is banana.", "My favourite fruit is apple.", "My favourite fruit is orange.", "My favourite fruit is guava.", "My favourite fruit is grapes."], "explanation": "Answer with: My favourite fruit is ___. Any fruit is fine." },
+    { "id": "p6", "type": "rewrite", "prompt": "Make it negative: I like papaya.", "answer": "I don't like papaya.", "accept": ["I do not like papaya."], "explanation": "Add don't (do not) before like." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "What is 'केला' in English?", "options": ["mango", "banana", "apple", "guava"], "answer": 1, "explanation": "केला = banana.", "explanationHindi": "केला = banana।" },
+    { "id": "q2", "question": "Which fruit is called 'the king of fruits' in India?", "options": ["apple", "orange", "mango", "grapes"], "answer": 2, "explanation": "The mango is often called the king of fruits.", "explanationHindi": "आम को फलों का राजा कहा जाता है।" },
+    { "id": "q3", "question": "Choose the correct one.", "options": ["a orange", "an orange", "an banana", "an mango"], "answer": 1, "explanation": "orange starts with a vowel sound: an orange.", "explanationHindi": "orange vowel की आवाज़ से शुरू होता है, इसलिए an।" },
+    { "id": "q4", "question": "'खट्टा' in English is…", "options": ["sweet", "sour", "fresh", "ripe"], "answer": 1, "explanation": "खट्टा = sour.", "explanationHindi": "खट्टा = sour, मीठा = sweet।" },
+    { "id": "q5", "question": "'अमरूद' in English is…", "options": ["papaya", "pear", "guava", "lychee"], "answer": 2, "explanation": "अमरूद = guava.", "explanationHindi": "अमरूद = guava।" },
+    { "id": "q6", "question": "Which fruit is big, green outside and red inside?", "options": ["watermelon", "banana", "grapes", "coconut"], "answer": 0, "explanation": "A watermelon (तरबूज़) is green outside and red inside.", "explanationHindi": "तरबूज़ बाहर से हरा और अंदर से लाल होता है।" },
+    { "id": "q7", "question": "Choose the correct sentence.", "options": ["I like banana.", "I likes bananas.", "I like bananas.", "I liking bananas."], "answer": 2, "explanation": "With 'I', use 'like'; for fruit in general, use the plural.", "explanationHindi": "I के साथ like, और सामान्य बात के लिए plural (bananas)।" }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "slug": "conditionals",
+  "title": "Conditionals (If-Clauses)",
+  "hindiTitle": "शर्त वाले वाक्य (Conditionals — If…)",
+  "category": "sentences",
+  "level": "B1",
+  "order": 22,
+  "summary": "Sentences with 'if' that describe facts, real future possibilities, imaginary situations and past regrets — zero, first, second, third and mixed conditionals.",
+  "hindiExplanation": "Conditional यानी 'अगर… तो…' वाले वाक्य। इनमें दो हिस्से होते हैं — if-clause (शर्त) और main clause (नतीजा)। Zero conditional हमेशा सच बातों के लिए है (If you heat ice, it melts)। First conditional आने वाले समय की असली संभावना बताता है (If it rains, we will stay home)। Second conditional काल्पनिक या मुश्किल बात के लिए है (If I had a car, I would drive to Goa — अभी कार नहीं है)। Third conditional बीते समय की उस बात के लिए है जो हुई ही नहीं — अक्सर पछतावा (If I had studied, I would have passed)। सबसे आम गलती: if वाले हिस्से में will लगाना — If it will rain गलत है, If it rains सही है।",
+  "definition": "A conditional sentence has an if-clause (the condition) and a main clause (the result). The tense pattern shows whether the situation is always true, a real future possibility, imaginary in the present/future, or imaginary in the past.",
+  "rules": [
+    { "en": "Zero conditional — general truths and habits: If + present simple, present simple. If you mix red and yellow, you get orange.", "hi": "Zero conditional — हमेशा सच बातें या आदतें: If + present simple, present simple।" },
+    { "en": "First conditional — real, likely future: If + present simple, will + V1. Do not use 'will' in the if-clause: If he calls, I will tell him (not If he will call).", "hi": "First conditional — आगे की असली संभावना: If + present simple, will + V1। If वाले हिस्से में will नहीं लगता — If he calls, न कि If he will call।" },
+    { "en": "Second conditional — imaginary or unlikely present/future: If + past simple, would + V1. The past tense here does not mean past time: If I won the lottery, I would buy a house.", "hi": "Second conditional — काल्पनिक या मुश्किल बात (अभी/आगे): If + past simple, would + V1। यहाँ past form का मतलब बीता समय नहीं, बल्कि 'काल्पनिक' है।" },
+    { "en": "With 'be' in the second conditional, 'If I/he/she/it were' is the standard and formal form; 'If I was' is common in everyday speech. 'If I were you, I would…' is the fixed form for giving advice.", "hi": "Second conditional में 'If I/he/she were' मानक और औपचारिक रूप है; बोलचाल में 'If I was' भी सुनाई देता है। सलाह देने के लिए हमेशा 'If I were you, I would…'।" },
+    { "en": "Third conditional — imaginary past (it did not happen): If + had + V3, would have + V3. If we had left earlier, we would have caught the train.", "hi": "Third conditional — बीते समय की काल्पनिक बात (जो हुई नहीं): If + had + V3, would have + V3। अक्सर पछतावा बताता है।" },
+    { "en": "'Unless' means 'if … not': Unless you hurry, you will miss the bus = If you don't hurry, you will miss the bus. Don't add another 'not' after unless. The two clauses can be in either order; use a comma when the if-clause comes first.", "hi": "'Unless' = 'if … not' (जब तक… नहीं)। Unless के बाद दोबारा not नहीं लगाते। If-clause पहले आए तो बीच में comma लगता है; बाद में आए तो comma की ज़रूरत नहीं।" }
+  ],
+  "formulas": [
+    { "formula": "Zero: If + present simple, present simple", "example": "If you press this button, the machine stops." },
+    { "formula": "First: If + present simple, will / can / may + V1", "example": "If it rains, the match will be delayed." },
+    { "formula": "Second: If + past simple (were), would / could / might + V1", "example": "If I were the captain, I would bowl first." },
+    { "formula": "Third: If + had + V3, would / could / might + have + V3", "example": "If you had told me, I would have helped you." },
+    { "formula": "Mixed (past condition → present result): If + had + V3, would + V1", "example": "If I had taken that job, I would be in Pune now." },
+    { "formula": "Unless + positive verb = If + not", "example": "Unless you apologise, she won't talk to you." }
+  ],
+  "examples": {
+    "basic": [
+      { "en": "If you heat ice, it melts.", "hi": "अगर बर्फ़ को गरम करो, तो वह पिघल जाती है।" },
+      { "en": "If it rains, we will stay at home.", "hi": "अगर बारिश हुई, तो हम घर पर रहेंगे।" },
+      { "en": "If you study hard, you will pass.", "hi": "अगर तुम मेहनत से पढ़ोगे, तो पास हो जाओगे।" },
+      { "en": "If I am late, my mother gets worried.", "hi": "अगर मैं देर से आऊँ, तो माँ परेशान हो जाती हैं।" },
+      { "en": "Call me if you need anything.", "hi": "कुछ भी चाहिए हो तो मुझे फ़ोन करना।" }
+    ],
+    "intermediate": [
+      { "en": "If I had a car, I would drive to Shimla.", "hi": "अगर मेरे पास कार होती, तो मैं शिमला गाड़ी चलाकर जाता।" },
+      { "en": "If I were you, I would accept the offer.", "hi": "अगर मैं तुम्हारी जगह होता, तो यह ऑफ़र मान लेता।" },
+      { "en": "Unless you book now, you won't get a Diwali ticket.", "hi": "अगर अभी बुक नहीं करोगे, तो दिवाली का टिकट नहीं मिलेगा।" },
+      { "en": "What would you do if you saw a snake in your room?", "hi": "अगर तुम्हें अपने कमरे में साँप दिखे, तो तुम क्या करोगे?" },
+      { "en": "If the train is late, I'll take an auto from the station.", "hi": "अगर ट्रेन लेट हुई, तो मैं स्टेशन से ऑटो ले लूँगा।" }
+    ],
+    "advanced": [
+      { "en": "If India had taken that catch, they would have won the final.", "hi": "अगर भारत ने वह कैच पकड़ लिया होता, तो वे फ़ाइनल जीत गए होते।" },
+      { "en": "If I had saved money in my twenties, I would be more relaxed now.", "hi": "अगर मैंने बीस-पच्चीस की उम्र में पैसे बचाए होते, तो आज मैं ज़्यादा निश्चिंत होता।" },
+      { "en": "If she weren't so shy, she would have spoken at the meeting.", "hi": "अगर वह इतनी शर्मीली न होती, तो मीटिंग में बोल चुकी होती।" },
+      { "en": "Had I known about the traffic, I would have left earlier.", "hi": "अगर मुझे ट्रैफ़िक के बारे में पता होता, तो मैं पहले निकल जाता।" },
+      { "en": "We might have missed the flight if the driver hadn't known a shortcut.", "hi": "अगर ड्राइवर को छोटा रास्ता न पता होता, तो शायद हमारी फ़्लाइट छूट जाती।" }
+    ]
+  },
+  "correctIncorrect": [
+    { "incorrect": "If it will rain, we will cancel the picnic.", "correct": "If it rains, we will cancel the picnic.", "why": "In the first conditional, the if-clause uses the present simple, not 'will'.", "whyHindi": "If वाले हिस्से में will नहीं लगता — If it rains।" },
+    { "incorrect": "If I would be rich, I would help the poor.", "correct": "If I were rich, I would help the poor.", "why": "'Would' goes in the main clause; the if-clause takes the past simple (were).", "whyHindi": "Would सिर्फ़ नतीजे वाले हिस्से में आता है; if वाले हिस्से में were।" },
+    { "incorrect": "If I had known, I would helped you.", "correct": "If I had known, I would have helped you.", "why": "Third conditional result: would have + V3.", "whyHindi": "Third conditional में 'would have + V3' — would have helped।" },
+    { "incorrect": "Unless you don't study, you will fail.", "correct": "Unless you study, you will fail.", "why": "'Unless' already means 'if not'; don't add another 'not'.", "whyHindi": "Unless में पहले से 'नहीं' का अर्थ है; दोबारा don't मत लगाओ।" },
+    { "incorrect": "If you will come early, we can talk.", "correct": "If you come early, we can talk.", "why": "Use the present simple after 'if' for the future.", "whyHindi": "भविष्य की शर्त के लिए भी if के बाद present simple।" },
+    { "incorrect": "If he had studied, he will pass.", "correct": "If he had studied, he would have passed.", "why": "A past imaginary condition needs a past imaginary result (would have + V3).", "whyHindi": "बीते समय की काल्पनिक शर्त के साथ नतीजा भी would have + V3 होगा।" }
+  ],
+  "dailyUse": [
+    { "en": "If you're free, let's have lunch.", "hi": "अगर तुम ख़ाली हो, तो लंच करते हैं।" },
+    { "en": "I'll call you if I'm late.", "hi": "अगर मुझे देर हुई, तो मैं फ़ोन कर दूँगा।" },
+    { "en": "If I were you, I'd take a break.", "hi": "मैं तुम्हारी जगह होता, तो थोड़ा आराम कर लेता।" },
+    { "en": "If only I had listened to my father!", "hi": "काश मैंने पापा की बात सुनी होती!" },
+    { "en": "Don't go out unless it's necessary.", "hi": "ज़रूरी न हो तो बाहर मत जाना।" }
+  ],
+  "exercises": {
+    "mcq": [
+      { "id": "m1", "question": "If you ___ water to 100 °C, it boils.", "options": ["heat", "will heat", "heated", "would heat"], "answer": 0, "explanation": "Zero conditional: If + present simple, present simple.", "explanationHindi": "हमेशा सच वाली बात — zero conditional, present simple।" },
+      { "id": "m2", "question": "If she ___ the bus, she will be late for office.", "options": ["will miss", "misses", "missed", "had missed"], "answer": 1, "explanation": "First conditional: If + present simple, will + V1.", "explanationHindi": "First conditional — if के बाद present simple (misses)।" },
+      { "id": "m3", "question": "If I ___ a bird, I would fly over the Himalayas.", "options": ["am", "will be", "were", "had been"], "answer": 2, "explanation": "Second conditional, imaginary present: If I were…", "explanationHindi": "काल्पनिक बात — If I were…" },
+      { "id": "m4", "question": "If we had left on time, we ___ the train.", "options": ["will catch", "would catch", "would have caught", "had caught"], "answer": 2, "explanation": "Third conditional: would have + V3.", "explanationHindi": "Third conditional — would have + V3।" },
+      { "id": "m5", "question": "___ you water the plants, they will dry up.", "options": ["If", "Unless", "When", "Because"], "answer": 1, "explanation": "'Unless you water' = 'If you don't water'.", "explanationHindi": "Unless = अगर… नहीं — पानी नहीं दोगे तो पौधे सूख जाएँगे।" },
+      { "id": "m6", "question": "Which sentence gives advice correctly?", "options": ["If I am you, I will apologise.", "If I were you, I would apologise.", "If I was you, I will apologise.", "If I would be you, I apologise."], "answer": 1, "explanation": "The fixed advice pattern is 'If I were you, I would…'.", "explanationHindi": "सलाह का तय रूप — If I were you, I would…" },
+      { "id": "m7", "question": "If I had taken the medicine yesterday, I ___ better now.", "options": ["would feel", "will feel", "would have felt", "felt"], "answer": 0, "explanation": "Mixed conditional: past condition, present result → would + V1.", "explanationHindi": "शर्त बीते कल की, नतीजा अभी का — mixed conditional: would + V1।" },
+      { "id": "m8", "question": "What does this sentence tell us? 'If he had a passport, he would travel abroad.'", "options": ["He has a passport.", "He doesn't have a passport.", "He had a passport in the past.", "He will get a passport soon."], "answer": 1, "explanation": "The second conditional shows an unreal present situation.", "explanationHindi": "Second conditional काल्पनिक है — असल में उसके पास पासपोर्ट नहीं है।" },
+      { "id": "m9", "question": "Choose the correctly punctuated sentence.", "options": ["If you finish early you can leave.", "If you finish early, you can leave.", "If, you finish early you can leave.", "If you finish, early you can leave."], "answer": 1, "explanation": "When the if-clause comes first, put a comma after it.", "explanationHindi": "If-clause पहले आए तो उसके बाद comma लगाते हैं।" }
+    ],
+    "fillBlank": [
+      { "id": "f1", "sentence": "If you ___ hard, you will clear the exam. (work, first conditional)", "answer": "work", "accept": [], "hint": "present simple", "explanation": "First conditional: if + present simple." },
+      { "id": "f2", "sentence": "If I had more time, I ___ yoga every day. (do, second conditional, two words)", "answer": "would do", "accept": ["'d do"], "hint": "would + V1", "explanation": "Second conditional result: would + V1." },
+      { "id": "f3", "sentence": "If she had asked me, I ___ her. (help, third conditional, three words)", "answer": "would have helped", "accept": ["'d have helped"], "hint": "would have + V3", "explanation": "Third conditional result: would have + V3." },
+      { "id": "f4", "sentence": "If it ___ tomorrow, the match will be cancelled. (rain)", "answer": "rains", "accept": [], "hint": "no 'will' after if", "explanation": "Use present simple in the if-clause." },
+      { "id": "f5", "sentence": "If I ___ the Prime Minister, I would build more schools. (be, formal form)", "answer": "were", "accept": [], "hint": "formal second conditional", "explanation": "Formal second conditional uses 'were' for all subjects." },
+      { "id": "f6", "sentence": "You won't get a seat ___ you reach early. (one word meaning 'if … not')", "answer": "unless", "accept": [], "hint": "if not", "explanation": "'Unless' means 'if not'." }
+    ],
+    "correction": [
+      { "id": "c1", "incorrect": "If he will come, tell him to wait.", "correct": "If he comes, tell him to wait.", "accept": [], "explanation": "No 'will' in the if-clause." },
+      { "id": "c2", "incorrect": "If I knew her number, I will call her.", "correct": "If I knew her number, I would call her.", "accept": ["If I know her number, I will call her."], "explanation": "Second conditional needs would + V1 in the result; or use the first conditional throughout." },
+      { "id": "c3", "incorrect": "If they had invited us, we would come.", "correct": "If they had invited us, we would have come.", "accept": [], "explanation": "Third conditional result: would have + V3." },
+      { "id": "c4", "incorrect": "Unless you don't hurry, we will be late.", "correct": "Unless you hurry, we will be late.", "accept": ["If you don't hurry, we will be late.", "If you do not hurry, we will be late."], "explanation": "Unless already contains 'not'." },
+      { "id": "c5", "incorrect": "If I would have known, I would have come.", "correct": "If I had known, I would have come.", "accept": ["Had I known, I would have come."], "explanation": "The if-clause in the third conditional uses had + V3, not 'would have'." }
+    ]
+  }
+}

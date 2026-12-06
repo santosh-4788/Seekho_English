@@ -1,0 +1,90 @@
+{
+  "slug": "verbs",
+  "title": "Verbs",
+  "hindiTitle": "क्रिया (Verb)",
+  "category": "parts-of-speech",
+  "level": "A1",
+  "order": 3,
+  "summary": "Words that show an action, a state, or being — the heart of every sentence.",
+  "hindiExplanation": "Verb यानी क्रिया — वह शब्द जो बताता है कि कोई क्या करता है (run, eat, write) या क्या है/कैसा है (is, am, are, seem)। हर पूरे English वाक्य में कम से कम एक verb ज़रूर होता है। हर verb के तीन मुख्य रूप होते हैं: V1 (present — go), V2 (past — went) और V3 (past participle — gone)। जिन verbs का V2 और V3 सिर्फ़ -ed लगाकर बनता है वे regular हैं (play → played → played), बाकी irregular हैं जिन्हें याद करना पड़ता है (eat → ate → eaten)। कुछ verbs को object चाहिए (I read a book) — ये transitive हैं; कुछ को नहीं चाहिए (The baby sleeps) — ये intransitive हैं।",
+  "definition": "A verb is a word that expresses an action (run, write), a state (know, like), or being (am, is, are); every complete sentence has at least one verb.",
+  "rules": [
+    { "en": "Every complete English sentence needs a verb. In Hindi 'वह डॉक्टर' can feel complete, but English needs 'is': She is a doctor.", "hi": "English के हर पूरे वाक्य में verb चाहिए। 'She a doctor' अधूरा है — She is a doctor सही है।" },
+    { "en": "Action verbs show what someone does (eat, play, write); being/linking verbs (am, is, are, was, were, seem, become) connect the subject to more information about it.", "hi": "Action verb काम बताते हैं (खाना, खेलना); be-verbs (am, is, are, was, were) बताते हैं कि कोई क्या है या कैसा है — Ravi is tall।" },
+    { "en": "Every verb has three main forms: V1 (base/present), V2 (simple past), V3 (past participle used with have/has/had and in the passive).", "hi": "हर verb के तीन रूप — V1 (write), V2 (wrote), V3 (written)। V3 हमेशा have/has/had या be के साथ आता है।" },
+    { "en": "Regular verbs add -ed (or -d) for V2 and V3: walk → walked → walked; live → lived → lived. Irregular verbs change in their own way and must be learnt: go → went → gone.", "hi": "Regular verbs में -ed/-d लगता है; irregular verbs के रूप अलग होते हैं — इन्हें याद करना पड़ता है।" },
+    { "en": "In the simple present, add -s or -es to V1 when the subject is he, she, it, or one person/thing: She goes, Ravi plays.", "hi": "Present में he/she/it या एक व्यक्ति के साथ verb में -s/-es लगता है — He eats, Priya watches।" },
+    { "en": "After do/does/did, can, will, should, must, and 'to', always use V1 with no -s or -ed: Did you go? She can swim.", "hi": "do/does/did, can, will, must और to के बाद हमेशा V1 आता है — Did he go (Did he went गलत)।" },
+    { "en": "Transitive verbs take an object (She bought a saree); intransitive verbs do not (The baby is sleeping). Some verbs can be both.", "hi": "जिस verb के बाद 'क्या/किसे' का जवाब (object) आए वह transitive है; जिसके बाद object न आए वह intransitive है।" }
+  ],
+  "formulas": [
+    { "formula": "Subject + V1 (+s/es) + object", "example": "Meena cooks dinner." },
+    { "formula": "Subject + am/is/are + noun/adjective", "example": "My father is a farmer." },
+    { "formula": "Subject + V2 + object (past)", "example": "We watched the match yesterday." },
+    { "formula": "Subject + has/have + V3", "example": "Ravi has finished his homework." },
+    { "formula": "did / can / will / to + V1", "example": "Did you eat? I want to learn." }
+  ],
+  "examples": {
+    "basic": [
+      { "en": "I drink milk every morning.", "hi": "मैं हर सुबह दूध पीता हूँ।" },
+      { "en": "She is happy today.", "hi": "वह आज खुश है।" },
+      { "en": "The children play in the park.", "hi": "बच्चे पार्क में खेलते हैं।" },
+      { "en": "Ravi went to Pune yesterday.", "hi": "रवि कल पुणे गया।" },
+      { "en": "The baby is sleeping.", "hi": "बच्चा सो रहा है।" }
+    ],
+    "intermediate": [
+      { "en": "My grandmother tells us stories every night.", "hi": "मेरी दादी हमें हर रात कहानियाँ सुनाती हैं।" },
+      { "en": "Have you ever eaten Hyderabadi biryani?", "hi": "क्या तुमने कभी हैदराबादी बिरयानी खाई है?" },
+      { "en": "Priya bought a new saree and wore it at the wedding.", "hi": "प्रिया ने नई साड़ी खरीदी और शादी में पहनी।" },
+      { "en": "The weather seems pleasant today.", "hi": "आज मौसम सुहाना लग रहा है।" }
+    ],
+    "advanced": [
+      { "en": "The bridge was built in 1990 and has been repaired twice since then.", "hi": "पुल 1990 में बना था और तब से दो बार उसकी मरम्मत हो चुकी है।" },
+      { "en": "She had already left the station when the train arrived.", "hi": "जब ट्रेन आई, तब तक वह स्टेशन से जा चुकी थी।" },
+      { "en": "The prices rose sharply, so the government raised the subsidy.", "hi": "दाम तेज़ी से बढ़े, इसलिए सरकार ने सब्सिडी बढ़ा दी।" },
+      { "en": "He lay on the bed after he had laid the files on the table.", "hi": "फ़ाइलें मेज़ पर रखने के बाद वह बिस्तर पर लेट गया।" }
+    ]
+  },
+  "correctIncorrect": [
+    { "incorrect": "She a teacher.", "correct": "She is a teacher.", "why": "Every sentence needs a verb; here the linking verb 'is' is missing.", "whyHindi": "Hindi में 'है' कभी छूट जाता है, पर English में is/am/are ज़रूरी है।" },
+    { "incorrect": "Did you went to the market?", "correct": "Did you go to the market?", "why": "After 'did', always use V1. 'Did' already shows the past.", "whyHindi": "did ख़ुद past बता देता है, इसलिए उसके बाद V1 (go) आता है, went नहीं।" },
+    { "incorrect": "He don't like spicy food.", "correct": "He doesn't like spicy food.", "why": "With he/she/it in the present, use 'does/doesn't'.", "whyHindi": "He/she/it के साथ does/doesn't लगता है, don't नहीं।" },
+    { "incorrect": "I have went to Goa twice.", "correct": "I have been to Goa twice.", "why": "After 'have', use V3. 'Have been to' means you visited and came back.", "whyHindi": "have के बाद V3 आता है; 'घूम आया हूँ' के लिए have been to बोलते हैं।" },
+    { "incorrect": "My brother can drives a car.", "correct": "My brother can drive a car.", "why": "After 'can', use V1 without -s.", "whyHindi": "can के बाद हमेशा V1 आता है, बिना s के।" },
+    { "incorrect": "Yesterday I buyed a new phone.", "correct": "Yesterday I bought a new phone.", "why": "'Buy' is irregular: buy → bought → bought.", "whyHindi": "Buy irregular verb है — उसका V2 bought है, buyed नहीं।" }
+  ],
+  "dailyUse": [
+    { "en": "I am coming in five minutes.", "hi": "मैं पाँच मिनट में आ रहा हूँ।" },
+    { "en": "Did you have breakfast?", "hi": "क्या तुमने नाश्ता किया?" },
+    { "en": "Please switch off the fan.", "hi": "कृपया पंखा बंद कर दो।" },
+    { "en": "I have sent you the bill on WhatsApp.", "hi": "मैंने आपको WhatsApp पर बिल भेज दिया है।" },
+    { "en": "She works in a bank.", "hi": "वह बैंक में काम करती है।" }
+  ],
+  "exercises": {
+    "mcq": [
+      { "id": "m1", "question": "Which word is a verb? 'The old man walks slowly.'", "options": ["old", "man", "walks", "slowly"], "answer": 2, "explanation": "'Walks' shows the action. Old is an adjective, man a noun, slowly an adverb.", "explanationHindi": "Walks काम बताता है, इसलिए verb है।" },
+      { "id": "m2", "question": "What is the V2 (past) form of 'write'?", "options": ["writed", "wrote", "written", "writing"], "answer": 1, "explanation": "Write is irregular: write → wrote → written.", "explanationHindi": "Write का V2 wrote और V3 written है।" },
+      { "id": "m3", "question": "Which verb is regular?", "options": ["sing", "cook", "take", "begin"], "answer": 1, "explanation": "Cook → cooked → cooked uses -ed. The others are irregular (sang, took, began).", "explanationHindi": "Cook में -ed लगता है, इसलिए regular है।" },
+      { "id": "m4", "question": "'Ravi ___ cricket every Sunday.'", "options": ["play", "plays", "playing", "is play"], "answer": 1, "explanation": "Ravi is one person (he) in the simple present, so add -s: plays.", "explanationHindi": "Ravi = he, present में -s लगेगा — plays।" },
+      { "id": "m5", "question": "Choose the correct sentence.", "options": ["She didn't came yesterday.", "She didn't come yesterday.", "She doesn't came yesterday.", "She not came yesterday."], "answer": 1, "explanation": "Past negative: did not (didn't) + V1.", "explanationHindi": "Past में मना करने के लिए didn't + V1 — didn't come।" },
+      { "id": "m6", "question": "In which sentence is the verb intransitive (no object)?", "options": ["She opened the door.", "The guests arrived late.", "I ate an apple.", "He kicked the ball."], "answer": 1, "explanation": "'Arrived' has no object; 'late' tells when, not what. The others have objects (door, apple, ball).", "explanationHindi": "Arrived के बाद कोई object नहीं है — यह intransitive है।" },
+      { "id": "m7", "question": "'They have ___ their lunch.'", "options": ["eat", "ate", "eaten", "eats"], "answer": 2, "explanation": "After 'have', use V3: eat → ate → eaten.", "explanationHindi": "have के बाद V3 — eaten।" },
+      { "id": "m8", "question": "Which is the correct V1–V2–V3 set?", "options": ["go – goed – gone", "go – went – gone", "go – went – went", "go – gone – went"], "answer": 1, "explanation": "Go is irregular: go → went → gone.", "explanationHindi": "Go के रूप: go, went, gone।" }
+    ],
+    "fillBlank": [
+      { "id": "f1", "sentence": "My mother ___ tea every morning. (make, present)", "answer": "makes", "accept": [], "hint": "he/she/it + s", "explanation": "With a singular subject in the simple present, add -s: makes." },
+      { "id": "f2", "sentence": "We ___ a film last night. (watch)", "answer": "watched", "accept": [], "hint": "regular past", "explanation": "Watch is regular, so the past is watched." },
+      { "id": "f3", "sentence": "Priya has ___ a letter to her grandfather. (write)", "answer": "written", "accept": [], "hint": "V3", "explanation": "After 'has', use V3: written." },
+      { "id": "f4", "sentence": "I ___ a student of Class 8. (be, present)", "answer": "am", "accept": [], "hint": "linking verb with I", "explanation": "With 'I', the present form of 'be' is 'am'." },
+      { "id": "f5", "sentence": "Did you ___ the news? (hear)", "answer": "hear", "accept": [], "hint": "after did", "explanation": "After 'did', the verb stays in V1: hear." },
+      { "id": "f6", "sentence": "The train ___ on time yesterday. (leave)", "answer": "left", "accept": [], "hint": "irregular past", "explanation": "Leave is irregular: leave → left → left." }
+    ],
+    "correction": [
+      { "id": "c1", "incorrect": "He go to work by bus.", "correct": "He goes to work by bus.", "accept": [], "explanation": "With 'he' in the simple present, add -es: goes." },
+      { "id": "c2", "incorrect": "Does she knows the answer?", "correct": "Does she know the answer?", "accept": [], "explanation": "After 'does', use V1 without -s." },
+      { "id": "c3", "incorrect": "I have saw this movie.", "correct": "I have seen this movie.", "accept": ["I saw this movie."], "explanation": "After 'have', use V3 'seen', not V2 'saw'." },
+      { "id": "c4", "incorrect": "My father a doctor.", "correct": "My father is a doctor.", "accept": ["My father was a doctor."], "explanation": "The sentence needs a verb; add 'is'." },
+      { "id": "c5", "incorrect": "She teached us English last year.", "correct": "She taught us English last year.", "accept": [], "explanation": "Teach is irregular: teach → taught → taught." }
+    ]
+  }
+}

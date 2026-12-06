@@ -1,0 +1,97 @@
+{
+  "slug": "common-objects",
+  "kind": "lesson",
+  "title": "Common Objects",
+  "hindiTitle": "रोज़ की चीज़ें",
+  "minutes": 12,
+  "intro": {
+    "en": "Learn the names of things we see and use every day — at home, at school or the office, and in our bags.",
+    "hi": "उन चीज़ों के नाम सीखिए जिन्हें हम रोज़ देखते और इस्तेमाल करते हैं — घर में, स्कूल या ऑफ़िस में, और अपने बैग में।"
+  },
+  "sections": [
+    {
+      "heading": "Things at home",
+      "en": "Look around your home. Can you find these things?",
+      "hi": "अपने घर में चारों ओर देखिए। क्या आपको ये चीज़ें दिख रही हैं?",
+      "words": [
+        { "en": "door", "hi": "दरवाज़ा", "emoji": "🚪", "example": "Please close the door." },
+        { "en": "window", "hi": "खिड़की", "emoji": "🪟", "example": "Open the window." },
+        { "en": "chair", "hi": "कुर्सी", "emoji": "🪑", "example": "Sit on the chair." },
+        { "en": "bed", "hi": "पलंग / बिस्तर", "emoji": "🛏️", "example": "I sleep on my bed." },
+        { "en": "light bulb", "hi": "बल्ब", "emoji": "💡", "example": "The bulb is not working." },
+        { "en": "television (TV)", "hi": "टीवी", "emoji": "📺", "example": "We watch TV in the evening." },
+        { "en": "clock", "hi": "घड़ी (दीवार वाली)", "emoji": "⏰", "example": "The clock is on the wall." },
+        { "en": "spoon", "hi": "चम्मच", "emoji": "🥄", "example": "I eat rice with a spoon." },
+        { "en": "glass", "hi": "गिलास", "emoji": "🥛", "example": "Give me a glass of water, please." },
+        { "en": "broom", "hi": "झाड़ू", "emoji": "🧹", "example": "Where is the broom?" },
+        { "en": "soap", "hi": "साबुन", "emoji": "🧼", "example": "Wash your hands with soap." },
+        { "en": "toothbrush", "hi": "टूथब्रश", "emoji": "🪥", "example": "My toothbrush is blue." }
+      ]
+    },
+    {
+      "heading": "Things at school and the office",
+      "en": "We use these things to study and work.",
+      "hi": "पढ़ने और काम करने के लिए हम इन चीज़ों का इस्तेमाल करते हैं।",
+      "words": [
+        { "en": "book", "hi": "किताब", "emoji": "📖", "example": "This is my English book." },
+        { "en": "notebook", "hi": "कॉपी", "emoji": "📓", "example": "Write it in your notebook." },
+        { "en": "pen", "hi": "पेन / क़लम", "emoji": "🖊️", "example": "Can I borrow your pen?" },
+        { "en": "pencil", "hi": "पेंसिल", "emoji": "✏️", "example": "My pencil is broken." },
+        { "en": "scissors", "hi": "कैंची", "emoji": "✂️", "example": "Cut the paper with scissors." },
+        { "en": "computer", "hi": "कंप्यूटर", "emoji": "🖥️", "example": "The computer is on the desk." },
+        { "en": "laptop", "hi": "लैपटॉप", "emoji": "💻", "example": "I work on my laptop." },
+        { "en": "table / desk", "hi": "मेज़", "example": "Put the books on the table." }
+      ],
+      "rules": [
+        { "en": "In India people say 'copy', but the English word is 'notebook'.", "hi": "भारत में लोग 'copy' बोलते हैं, पर सही अंग्रेज़ी शब्द 'notebook' है।" }
+      ]
+    },
+    {
+      "heading": "Things in my bag",
+      "en": "These are personal things we carry with us.",
+      "hi": "ये निजी चीज़ें हैं जो हम अपने साथ रखते हैं।",
+      "words": [
+        { "en": "bag", "hi": "थैला / बैग", "emoji": "🎒", "example": "My school bag is heavy." },
+        { "en": "mobile phone", "hi": "मोबाइल फ़ोन", "emoji": "📱", "example": "My mobile phone is in my pocket." },
+        { "en": "key", "hi": "चाबी", "emoji": "🔑", "example": "I can't find my keys." },
+        { "en": "wallet / purse", "hi": "बटुआ / पर्स", "emoji": "👛", "example": "My money is in my wallet." },
+        { "en": "watch", "hi": "घड़ी (हाथ वाली)", "emoji": "⌚", "example": "My watch shows 10 o'clock." },
+        { "en": "glasses / spectacles", "hi": "चश्मा", "emoji": "👓", "example": "Grandpa wears glasses." },
+        { "en": "umbrella", "hi": "छाता", "emoji": "☂️", "example": "Take an umbrella; it is raining." },
+        { "en": "water bottle", "hi": "पानी की बोतल", "example": "Fill your water bottle." }
+      ],
+      "rules": [
+        { "en": "A clock is on the wall; a watch is on your wrist. Hindi uses 'घड़ी' for both.", "hi": "दीवार वाली घड़ी = clock; हाथ वाली घड़ी = watch। हिंदी में दोनों को 'घड़ी' कहते हैं।" },
+        { "en": "Some words are always plural: glasses, scissors, trousers. Say 'My glasses are new'.", "hi": "कुछ शब्द हमेशा plural होते हैं: glasses (चश्मा), scissors (कैंची)। कहिए 'My glasses are new'।" }
+      ]
+    },
+    {
+      "heading": "What is this?",
+      "en": "Point at a thing and ask 'What is this?'. Answer with 'It is a…' or 'It is an…'.",
+      "hi": "किसी चीज़ की ओर इशारा करके पूछिए 'What is this?' (यह क्या है?)। जवाब दीजिए 'It is a…' या 'It is an…'।",
+      "examples": [
+        { "en": "What is this? — It is a pen.", "hi": "यह क्या है? — यह एक पेन है।" },
+        { "en": "What is this? — It is an umbrella.", "hi": "यह क्या है? — यह एक छाता है।", "note": "umbrella starts with a vowel sound → an" },
+        { "en": "What is that? — That is a clock.", "hi": "वह क्या है? — वह एक घड़ी है।", "note": "this = यह (near), that = वह (far)" },
+        { "en": "Where is my phone? — It is on the bed.", "hi": "मेरा फ़ोन कहाँ है? — वह बिस्तर पर है।" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "translate", "prompt": "यह एक किताब है।", "answer": "This is a book.", "accept": ["It is a book.", "It's a book."], "explanation": "यह = this, एक = a, किताब = book." },
+    { "id": "p2", "type": "fill", "prompt": "Take ___ umbrella. (a / an)", "answer": "an", "accept": [], "explanation": "umbrella starts with a vowel sound: an umbrella." },
+    { "id": "p3", "type": "translate", "prompt": "मेरी चाबी कहाँ है?", "answer": "Where is my key?", "accept": ["Where are my keys?", "Where's my key?"], "explanation": "कहाँ = where; चाबी = key." },
+    { "id": "p4", "type": "answer", "prompt": "What do you call the 'घड़ी' that you wear on your wrist?", "answer": "watch", "accept": ["a watch", "It is a watch.", "wristwatch", "a wristwatch"], "explanation": "On the wrist = watch; on the wall = clock." },
+    { "id": "p5", "type": "translate", "prompt": "कृपया दरवाज़ा बंद कीजिए।", "answer": "Please close the door.", "accept": ["Close the door, please.", "Please shut the door.", "Shut the door, please."], "explanation": "दरवाज़ा = door; बंद करना = close." },
+    { "id": "p6", "type": "rewrite", "prompt": "Correct it: My glasses is new.", "answer": "My glasses are new.", "accept": [], "explanation": "'glasses' (चश्मा) is always plural, so use 'are'." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "What is 'कुर्सी' in English?", "options": ["table", "chair", "bed", "door"], "answer": 1, "explanation": "कुर्सी = chair.", "explanationHindi": "कुर्सी = chair।" },
+    { "id": "q2", "question": "What is 'कैंची' in English?", "options": ["scissors", "spoon", "soap", "key"], "answer": 0, "explanation": "कैंची = scissors.", "explanationHindi": "कैंची = scissors (हमेशा plural)।" },
+    { "id": "q3", "question": "The 'घड़ी' on the wall is a…", "options": ["watch", "clock", "bulb", "window"], "answer": 1, "explanation": "A clock is on the wall; a watch is on your wrist.", "explanationHindi": "दीवार की घड़ी = clock।" },
+    { "id": "q4", "question": "Choose the correct answer: What is this?", "options": ["It is a umbrella.", "It is an umbrella.", "It an umbrella.", "Is it umbrella."], "answer": 1, "explanation": "'umbrella' starts with a vowel sound: an umbrella.", "explanationHindi": "umbrella vowel की आवाज़ से शुरू होता है, इसलिए an।" },
+    { "id": "q5", "question": "What is the English word for 'कॉपी' (for writing)?", "options": ["copy book", "notebook", "letter", "paper book"], "answer": 1, "explanation": "The English word is notebook.", "explanationHindi": "अंग्रेज़ी में इसे notebook कहते हैं।" },
+    { "id": "q6", "question": "'छाता' in English is…", "options": ["umbrella", "bag", "broom", "wallet"], "answer": 0, "explanation": "छाता = umbrella.", "explanationHindi": "छाता = umbrella।" },
+    { "id": "q7", "question": "We use ___ to wash our hands.", "options": ["a broom", "soap", "a pen", "a key"], "answer": 1, "explanation": "We wash our hands with soap (साबुन).", "explanationHindi": "हाथ साबुन से धोते हैं।" }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "slug": "adjectives",
+  "title": "Adjectives",
+  "hindiTitle": "विशेषण (Adjective)",
+  "category": "parts-of-speech",
+  "level": "A1",
+  "order": 4,
+  "summary": "Words that describe a noun — its size, colour, quality, number, or kind.",
+  "hindiExplanation": "Adjective यानी विशेषण — वह शब्द जो किसी noun की विशेषता बताता है: कैसा, कितना, कौन-सा। जैसे a red ball, a tall boy, three mangoes। English में adjective आम तौर पर noun से पहले आता है (a big house), या be-verb के बाद (The house is big)। Adjective का रूप कभी नहीं बदलता — एक के लिए भी good, कई के लिए भी good (good boys, goods boys नहीं)। तुलना करने के लिए comparative (taller, more beautiful) और सबसे ज़्यादा बताने के लिए superlative (tallest, most beautiful) का इस्तेमाल होता है।",
+  "definition": "An adjective is a word that describes or gives more information about a noun or pronoun, such as big, honest, blue, or five.",
+  "rules": [
+    { "en": "An adjective usually comes before the noun (a cold drink) or after a linking verb such as be, look, seem, feel (The drink is cold).", "hi": "Adjective या तो noun से पहले आता है — a cold drink, या is/look/seem के बाद — The drink is cold।" },
+    { "en": "Adjectives never take a plural -s in English: good students, not goods students.", "hi": "English में adjective का plural नहीं बनता — two big houses, न कि two bigs houses।" },
+    { "en": "Short adjectives (one syllable) add -er / -est: tall → taller → tallest. Use 'than' after a comparative and 'the' before a superlative.", "hi": "छोटे adjective में -er/-est लगता है — tall, taller, tallest। Comparative के बाद than, superlative से पहले the लगता है।" },
+    { "en": "Long adjectives (most words of two or more syllables) use more / most: beautiful → more beautiful → most beautiful. Two-syllable adjectives ending in -y change y to i: happy → happier → happiest.", "hi": "लंबे adjective के साथ more/most लगाते हैं — more beautiful। -y वाले दो अक्षरों के शब्द में y की जगह i — happier, easiest।" },
+    { "en": "Some adjectives are irregular: good → better → best; bad → worse → worst; far → farther/further → farthest/furthest; little → less → least; many/much → more → most.", "hi": "कुछ adjective irregular हैं — good, better, best; bad, worse, worst — इन्हें याद करना होगा।" },
+    { "en": "Never use 'more' together with -er (more taller) or 'most' with -est (most tallest).", "hi": "more और -er एक साथ नहीं आते — more better, most tallest दोनों गलत हैं।" },
+    { "en": "When several adjectives come together, the usual order is: opinion – size – age – shape – colour – origin – material – purpose + noun: a lovely big old round brown Indian wooden dining table.", "hi": "कई adjective एक साथ हों तो क्रम होता है: राय – आकार – उम्र – बनावट – रंग – कहाँ का – किस चीज़ का – किस काम का, फिर noun — a beautiful small red silk saree।" }
+  ],
+  "formulas": [
+    { "formula": "a / an / the + adjective + noun", "example": "an honest man" },
+    { "formula": "Subject + be / look / seem + adjective", "example": "The tea is hot." },
+    { "formula": "A + be + adjective-er / more + adjective + than + B", "example": "Delhi is bigger than Shimla." },
+    { "formula": "A + be + the + adjective-est / most + adjective + (in/of ...)", "example": "Ravi is the tallest boy in the class." },
+    { "formula": "as + adjective + as", "example": "Priya is as clever as her brother." }
+  ],
+  "examples": {
+    "basic": [
+      { "en": "I have a red bag.", "hi": "मेरे पास एक लाल बैग है।" },
+      { "en": "The mangoes are sweet.", "hi": "आम मीठे हैं।" },
+      { "en": "She is a kind teacher.", "hi": "वह एक दयालु टीचर हैं।" },
+      { "en": "My brother is taller than me.", "hi": "मेरा भाई मुझसे लंबा है।" },
+      { "en": "We have three cows.", "hi": "हमारे पास तीन गायें हैं।" }
+    ],
+    "intermediate": [
+      { "en": "Mumbai is more crowded than Pune.", "hi": "मुंबई पुणे से ज़्यादा भीड़भाड़ वाला है।" },
+      { "en": "This is the best biryani in Hyderabad.", "hi": "यह हैदराबाद की सबसे अच्छी बिरयानी है।" },
+      { "en": "The exam was easier than I expected.", "hi": "परीक्षा मेरी उम्मीद से आसान थी।" },
+      { "en": "Your idea is as good as mine.", "hi": "तुम्हारा आइडिया भी मेरे जितना ही अच्छा है।" }
+    ],
+    "advanced": [
+      { "en": "She wore a beautiful long red silk saree to the reception.", "hi": "उसने रिसेप्शन में एक सुंदर, लंबी, लाल रेशमी साड़ी पहनी।" },
+      { "en": "Grandpa sold his lovely old wooden rocking chair.", "hi": "दादाजी ने अपनी प्यारी पुरानी लकड़ी की झूलने वाली कुर्सी बेच दी।" },
+      { "en": "The more you practise, the more confident you become.", "hi": "जितना ज़्यादा अभ्यास करोगे, उतना ज़्यादा आत्मविश्वास आएगा।" },
+      { "en": "This is by far the most difficult decision I have ever made.", "hi": "यह अब तक का मेरा सबसे कठिन फ़ैसला है।" }
+    ]
+  },
+  "correctIncorrect": [
+    { "incorrect": "He is more taller than his father.", "correct": "He is taller than his father.", "why": "'Taller' already means 'more tall'; do not add 'more'.", "whyHindi": "taller में ही 'ज़्यादा' का मतलब है, इसलिए more नहीं लगेगा।" },
+    { "incorrect": "This is the most best hotel in Ooty.", "correct": "This is the best hotel in Ooty.", "why": "'Best' is already superlative; 'most best' is a double superlative.", "whyHindi": "best अपने आप में 'सबसे अच्छा' है — most लगाना गलत है।" },
+    { "incorrect": "They are goods players.", "correct": "They are good players.", "why": "Adjectives do not take plural -s.", "whyHindi": "Adjective का plural नहीं बनता — good players।" },
+    { "incorrect": "Riya is clever than Sonu.", "correct": "Riya is cleverer than Sonu.", "why": "When comparing two people with 'than', use the comparative form. 'More clever' is also acceptable.", "whyHindi": "दो की तुलना में comparative चाहिए — cleverer than (या more clever than)।" },
+    { "incorrect": "She bought a silk red beautiful saree.", "correct": "She bought a beautiful red silk saree.", "why": "Order: opinion (beautiful) – colour (red) – material (silk).", "whyHindi": "क्रम: पहले राय (beautiful), फिर रंग (red), फिर किस चीज़ का (silk)।" },
+    { "incorrect": "This road is more better than that one.", "correct": "This road is better than that one.", "why": "'Better' is the comparative of 'good'; never add 'more'.", "whyHindi": "better ख़ुद comparative है — more better गलत है।" }
+  ],
+  "dailyUse": [
+    { "en": "The food is very tasty.", "hi": "खाना बहुत स्वादिष्ट है।" },
+    { "en": "Do you have a smaller size?", "hi": "क्या आपके पास इससे छोटा साइज़ है?" },
+    { "en": "It's too hot today.", "hi": "आज बहुत ज़्यादा गर्मी है।" },
+    { "en": "This is the cheapest option.", "hi": "यह सबसे सस्ता विकल्प है।" },
+    { "en": "You look tired. Take some rest.", "hi": "तुम थके हुए लग रहे हो। थोड़ा आराम कर लो।" }
+  ],
+  "exercises": {
+    "mcq": [
+      { "id": "m1", "question": "Which word is an adjective? 'Meena has a beautiful voice.'", "options": ["Meena", "has", "beautiful", "voice"], "answer": 2, "explanation": "'Beautiful' describes the noun 'voice'.", "explanationHindi": "Beautiful आवाज़ की विशेषता बताता है — adjective।" },
+      { "id": "m2", "question": "'An elephant is ___ than a horse.'", "options": ["big", "bigger", "biggest", "more big"], "answer": 1, "explanation": "Comparing two animals with 'than' needs the comparative: big → bigger (double the g).", "explanationHindi": "दो की तुलना और than — bigger।" },
+      { "id": "m3", "question": "'Mount Everest is the ___ mountain in the world.'", "options": ["high", "higher", "highest", "most high"], "answer": 2, "explanation": "Comparing with all mountains needs the superlative: the highest.", "explanationHindi": "सबमें से सबसे ऊँचा — the highest।" },
+      { "id": "m4", "question": "Choose the correct comparative of 'bad'.", "options": ["badder", "more bad", "worse", "worst"], "answer": 2, "explanation": "Bad is irregular: bad → worse → worst.", "explanationHindi": "Bad के रूप: bad, worse, worst।" },
+      { "id": "m5", "question": "Choose the correct sentence.", "options": ["This sum is more easier.", "This sum is easier.", "This sum is more easy than.", "This sum is easyer."], "answer": 1, "explanation": "Easy → easier (y becomes i, add -er), with no 'more'.", "explanationHindi": "easy → easier; more की ज़रूरत नहीं।" },
+      { "id": "m6", "question": "'Gold is ___ than silver.'", "options": ["expensiver", "more expensive", "most expensive", "expensivest"], "answer": 1, "explanation": "Long adjectives use 'more' in the comparative: more expensive.", "explanationHindi": "लंबे adjective के साथ more — more expensive।" },
+      { "id": "m7", "question": "Which order is correct?", "options": ["a wooden small old box", "a small old wooden box", "an old wooden small box", "a wooden old small box"], "answer": 1, "explanation": "Size (small) – age (old) – material (wooden) + noun.", "explanationHindi": "क्रम: आकार – उम्र – किस चीज़ का — small old wooden box।" },
+      { "id": "m8", "question": "'My bag is as ___ as yours.'", "options": ["heavy", "heavier", "heaviest", "more heavy"], "answer": 0, "explanation": "In 'as ... as' we use the plain adjective.", "explanationHindi": "as ... as के बीच सामान्य adjective आता है — as heavy as।" }
+    ],
+    "fillBlank": [
+      { "id": "f1", "sentence": "Kerala is ___ than Rajasthan in the monsoon. (green)", "answer": "greener", "accept": [], "hint": "comparative", "explanation": "One-syllable adjective + -er: greener." },
+      { "id": "f2", "sentence": "Sachin was one of the ___ batsmen in the world. (great)", "answer": "greatest", "accept": [], "hint": "superlative", "explanation": "'One of the' is followed by a superlative: greatest." },
+      { "id": "f3", "sentence": "Today is ___ than yesterday. (hot)", "answer": "hotter", "accept": [], "hint": "double the last letter", "explanation": "Short vowel + one consonant: double it and add -er: hotter." },
+      { "id": "f4", "sentence": "This is the ___ film I have ever seen. (interesting)", "answer": "most interesting", "accept": [], "hint": "long adjective, superlative", "explanation": "Long adjectives form the superlative with 'most'." },
+      { "id": "f5", "sentence": "My handwriting is ___ than my brother's. (good)", "answer": "better", "accept": [], "hint": "irregular comparative", "explanation": "Good → better → best." },
+      { "id": "f6", "sentence": "Diwali is the ___ festival of the year for our family. (happy)", "answer": "happiest", "accept": [], "hint": "y → i + est", "explanation": "Happy → happier → happiest." }
+    ],
+    "correction": [
+      { "id": "c1", "incorrect": "She is the most cleverest girl in the class.", "correct": "She is the cleverest girl in the class.", "accept": ["She is the most clever girl in the class."], "explanation": "Use either -est or 'most', never both." },
+      { "id": "c2", "incorrect": "These are fresh vegetables and sweets fruits.", "correct": "These are fresh vegetables and sweet fruits.", "accept": [], "explanation": "Adjectives do not take plural -s: sweet fruits." },
+      { "id": "c3", "incorrect": "My house is more bigger than yours.", "correct": "My house is bigger than yours.", "accept": [], "explanation": "'Bigger' already means 'more big'; remove 'more'." },
+      { "id": "c4", "incorrect": "Chennai is hot than Bengaluru.", "correct": "Chennai is hotter than Bengaluru.", "accept": [], "explanation": "Before 'than', use the comparative form: hotter." },
+      { "id": "c5", "incorrect": "He bought a plastic blue big bottle.", "correct": "He bought a big blue plastic bottle.", "accept": [], "explanation": "Order: size (big) – colour (blue) – material (plastic)." }
+    ]
+  }
+}

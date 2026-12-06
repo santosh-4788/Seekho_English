@@ -1,0 +1,111 @@
+{
+  "slug": "future-tenses",
+  "title": "Future tenses",
+  "hindiTitle": "भविष्य काल (Future Tenses)",
+  "category": "tenses",
+  "level": "A2",
+  "order": 16,
+  "summary": "Talking about the future: will, going to, present continuous for plans, and the four future tenses (simple, continuous, perfect, perfect continuous).",
+  "hindiExplanation": "भविष्य की बात करने के कई तरीक़े हैं। (1) Simple Future — will + V1; 'गा / गी / गे' — I will call you (मैं तुम्हें फ़ोन करूँगा)। अचानक लिया फ़ैसला, वादा, अंदाज़ा। (2) Going to — पहले से सोचा हुआ इरादा या सामने दिख रहे सबूत से अंदाज़ा — I am going to buy a scooter; Look at the clouds, it is going to rain। (3) Present Continuous — पक्का तय प्लान (टिकट, समय, जगह तय) — We are flying to Kochi on Friday। (4) Future Continuous — will be + V-ing; 'रहा होगा' — भविष्य के किसी पल पर चल रहा काम। (5) Future Perfect — will have + V3; 'चुका होगा' — किसी समय तक पूरा हो जाएगा। (6) Future Perfect Continuous — will have been + V-ing; 'से … रहा होगा'। ध्यान रखें: when, after, before, as soon as, if के बाद will नहीं लगता — 'When I reach, I will call you' सही है, 'When I will reach' गलत।",
+  "definition": "English has no single future form. We use will + V1 for decisions, promises and predictions; be going to for intentions and evidence-based predictions; the present continuous for fixed arrangements; will be + V-ing for actions in progress at a future time; will have + V3 for actions completed by a future time; and will have been + V-ing for duration up to a future time.",
+  "rules": [
+    { "en": "Simple future: will + V1 for all subjects (no -s): She will come. Negative: will not (won't) + V1. Question: Will + subject + V1?", "hi": "Simple Future: सभी subjects के साथ will + V1 — She will come (will comes नहीं)। Negative: won't come; सवाल: Will she come?" },
+    { "en": "Use will for decisions made at the moment of speaking, promises, offers, and predictions based on opinion: I'll get the door. I promise I'll help you. I think India will win.", "hi": "Will — उसी पल लिया फ़ैसला (Phone बज रहा है, मैं उठाता हूँ = I'll get it), वादा, मदद की पेशकश, या राय से अंदाज़ा (I think it will be a good match)।" },
+    { "en": "Use am/is/are going to + V1 for plans already decided and for predictions based on what we can see now.", "hi": "Going to — पहले से तय इरादा (I am going to learn swimming this summer) या सामने दिख रहे संकेत से अंदाज़ा (Look at those clouds — it's going to rain)।" },
+    { "en": "Use the present continuous for fixed arrangements with a time or place: I am meeting the doctor at 5 tomorrow.", "hi": "जब प्लान पक्का हो (समय/जगह/टिकट तय), तो present continuous — I'm meeting the doctor at 5 tomorrow (कल 5 बजे डॉक्टर से मिलना तय है)।" },
+    { "en": "Future continuous: will be + V-ing, for an action in progress at a particular future time: This time tomorrow, I will be travelling to Jaipur.", "hi": "Future Continuous: will be + V-ing — 'रहा होगा / रहा हूँगा'। कल इस समय मैं जयपुर जा रहा हूँगा = This time tomorrow I will be travelling to Jaipur।" },
+    { "en": "Future perfect: will have + V3, for an action that will be finished before a future time, usually with 'by': By 2030, they will have built the new airport.", "hi": "Future Perfect: will have + V3 — 'चुका होगा'। किसी समय तक काम पूरा हो चुका होगा — By 8 p.m., I will have finished my work।" },
+    { "en": "Future perfect continuous: will have been + V-ing, for how long an action will have continued by a future time: By next June, I will have been teaching for twenty years.", "hi": "Future Perfect Continuous: will have been + V-ing — 'से … रहा होगा'। अगले जून तक मुझे पढ़ाते हुए बीस साल हो जाएँगे = I will have been teaching for twenty years।" },
+    { "en": "After time and condition words — when, after, before, until, as soon as, if, unless — use the simple present, not will: I'll call you when I reach home.", "hi": "When, after, before, as soon as, until, if के बाद will नहीं लगता — I'll call you when I reach home ('when I will reach' गलत)।" },
+    { "en": "Will vs shall: in modern English, will is used with all subjects. Shall is mainly used with I/we in offers and suggestions: Shall I open the window? Shall we go?", "hi": "आजकल सभी subjects के साथ will चलता है। Shall मुख्य रूप से I/we के साथ सवाल में सुझाव या पेशकश के लिए — Shall I help you? (मैं मदद करूँ?), Shall we start? (शुरू करें?)।" },
+    { "en": "Hindi clues: 'गा / गी / गे' → will + V1; 'रहा होगा' → future continuous; 'चुका होगा' → future perfect; 'से … रहा होगा' → future perfect continuous; 'वाला है / का इरादा है' → going to.", "hi": "पहचान: 'करूँगा / जाएगी' → will + V1; 'रहा होगा' → Future Continuous; 'चुका होगा' → Future Perfect; 'से … रहा होगा' → Future Perfect Continuous; 'करने वाला हूँ' → going to।" }
+  ],
+  "formulas": [
+    { "formula": "Simple future (+): Subject + will + V1", "example": "I will send you the photos tonight." },
+    { "formula": "Simple future (–): Subject + will not (won't) + V1", "example": "She won't tell anyone." },
+    { "formula": "Simple future (?): Will + subject + V1 …?", "example": "Will you come to my wedding?" },
+    { "formula": "Going to: Subject + am/is/are + going to + V1", "example": "We are going to paint the house before Diwali." },
+    { "formula": "Plan: Subject + am/is/are + V-ing + future time", "example": "My cousins are arriving on Saturday." },
+    { "formula": "Future continuous (+): Subject + will be + V-ing", "example": "At 9 tomorrow, I will be writing my exam." },
+    { "formula": "Future continuous (–/?): won't be + V-ing / Will + subject + be + V-ing?", "example": "Will you be using the car this evening?" },
+    { "formula": "Future perfect (+): Subject + will have + V3", "example": "By Friday, the tailor will have stitched your kurta." },
+    { "formula": "Future perfect (–/?): won't have + V3 / Will + subject + have + V3?", "example": "Will they have reached by midnight?" },
+    { "formula": "Future perfect continuous (+): Subject + will have been + V-ing + for", "example": "By March, she will have been working here for two years." },
+    { "formula": "Future perfect continuous (–/?): won't have been + V-ing / Will + subject + have been + V-ing?", "example": "How long will you have been living in Pune by next year?" },
+    { "formula": "Main clause with will + when/if/as soon as + simple present", "example": "I will tell him as soon as he comes." },
+    { "formula": "Shall + I / we + V1 …? (offer / suggestion)", "example": "Shall we order some food?" }
+  ],
+  "examples": {
+    "basic": [
+      { "en": "I will call you tomorrow.", "hi": "मैं तुम्हें कल फ़ोन करूँगा। (Simple Future)" },
+      { "en": "It will be very hot in May.", "hi": "मई में बहुत गर्मी होगी। (अंदाज़ा — will)" },
+      { "en": "We are going to visit our grandparents this summer.", "hi": "इस गर्मी में हम दादा-दादी से मिलने जाने वाले हैं। (पहले से तय इरादा — going to)" },
+      { "en": "Shall I make some tea?", "hi": "मैं चाय बना दूँ? (पेशकश — shall)" },
+      { "en": "He won't come today.", "hi": "वह आज नहीं आएगा। (Simple Future, negative)" }
+    ],
+    "intermediate": [
+      { "en": "Look at those dark clouds. It's going to rain.", "hi": "उन काले बादलों को देखो। बारिश होने वाली है। (सबूत से अंदाज़ा — going to)" },
+      { "en": "I'm meeting Neha at the café at six.", "hi": "मुझे छह बजे कैफ़े में नेहा से मिलना है। (पक्का प्लान — present continuous)" },
+      { "en": "Don't call me at 10; I will be attending a meeting.", "hi": "मुझे 10 बजे फ़ोन मत करना; उस समय मैं मीटिंग में रहूँगा। (Future Continuous)" },
+      { "en": "I'll text you as soon as I reach the hotel.", "hi": "होटल पहुँचते ही मैं तुम्हें मैसेज करूँगा। (as soon as + simple present)" },
+      { "en": "The phone is ringing. — Don't worry, I'll get it.", "hi": "फ़ोन बज रहा है। — चिंता मत करो, मैं उठा लेता हूँ। (उसी पल का फ़ैसला — will)" },
+      { "en": "Will you be coming to the office on Saturday?", "hi": "क्या तुम शनिवार को ऑफ़िस आ रहे हो? (शिष्ट तरीक़े से प्लान पूछना — Future Continuous)" }
+    ],
+    "advanced": [
+      { "en": "By the time you get here, we will have finished dinner.", "hi": "जब तक तुम यहाँ पहुँचोगे, हम खाना खा चुके होंगे। (Future Perfect)" },
+      { "en": "Next month, my parents will have been married for thirty years.", "hi": "अगले महीने मेरे माता-पिता की शादी को तीस साल हो जाएँगे। (Future Perfect — be married stative है)" },
+      { "en": "By December, I will have been preparing for this exam for a whole year.", "hi": "दिसंबर तक मुझे इस परीक्षा की तैयारी करते हुए पूरा एक साल हो जाएगा। (Future Perfect Continuous)" },
+      { "en": "This time next week, we will be relaxing on a beach in Goa.", "hi": "अगले हफ़्ते इस समय हम गोवा के किसी बीच पर आराम कर रहे होंगे। (Future Continuous)" },
+      { "en": "If the rain stops, the match will start at four.", "hi": "अगर बारिश रुक गई तो मैच चार बजे शुरू होगा। (if + simple present)" },
+      { "en": "The new metro line is going to make travel much easier — work has already started.", "hi": "नई मेट्रो लाइन से सफ़र काफ़ी आसान होने वाला है — काम शुरू हो चुका है। (सबूत से अंदाज़ा — going to)" }
+    ]
+  },
+  "correctIncorrect": [
+    { "incorrect": "I will call you when I will reach home.", "correct": "I will call you when I reach home.", "why": "After 'when', use the simple present, not will.", "whyHindi": "When के बाद will नहीं लगता — 'when I reach'।" },
+    { "incorrect": "She will comes tomorrow.", "correct": "She will come tomorrow.", "why": "After will, always use V1 without -s.", "whyHindi": "Will के बाद V1 — come, comes नहीं।" },
+    { "incorrect": "If it will rain, we will stay home.", "correct": "If it rains, we will stay home.", "why": "In an 'if' clause about the future, use the simple present.", "whyHindi": "If वाले हिस्से में will नहीं — If it rains।" },
+    { "incorrect": "Look at the clouds! It will rain.", "correct": "Look at the clouds! It's going to rain.", "why": "A prediction based on present evidence uses 'going to'.", "whyHindi": "सामने दिख रहे संकेत से अंदाज़ा — going to ज़्यादा सही है।" },
+    { "incorrect": "By tomorrow I will finish the project.", "correct": "By tomorrow I will have finished the project.", "why": "'By + future time' for something completed before then → future perfect.", "whyHindi": "'कल तक पूरा कर चुका हूँगा' — by + समय → will have finished।" },
+    { "incorrect": "I am going to the market for buy vegetables.", "correct": "I am going to the market to buy vegetables.", "why": "Purpose is shown with 'to + V1', not 'for + V1'.", "whyHindi": "मक़सद बताने के लिए to + V1 — 'to buy', 'for buy' नहीं।" },
+    { "incorrect": "Will I help you with the bags?", "correct": "Shall I help you with the bags?", "why": "To offer help with I/we, use 'Shall I…?'.", "whyHindi": "मदद की पेशकश (मैं मदद करूँ?) के लिए Shall I…? कहते हैं।" }
+  ],
+  "dailyUse": [
+    { "en": "I'll be there in ten minutes.", "hi": "मैं दस मिनट में वहाँ पहुँच जाऊँगा।" },
+    { "en": "Shall we go for a walk?", "hi": "चलें, टहलने चलें?" },
+    { "en": "I'm going to start going to the gym from Monday.", "hi": "मैं सोमवार से जिम जाना शुरू करने वाला हूँ।" },
+    { "en": "What are you doing this weekend?", "hi": "इस वीकेंड तुम्हारा क्या प्लान है?" },
+    { "en": "Don't worry, I won't forget.", "hi": "चिंता मत करो, मैं नहीं भूलूँगा।" },
+    { "en": "Call me when you reach.", "hi": "पहुँचकर फ़ोन करना।" }
+  ],
+  "exercises": {
+    "mcq": [
+      { "id": "m1", "question": "Don't worry, I ___ you with your homework.", "options": ["help", "will help", "helped", "am helped"], "answer": 1, "explanation": "A promise or offer → will + V1.", "explanationHindi": "वादा/मदद → will help।" },
+      { "id": "m2", "question": "She ___ arrive tomorrow.", "options": ["will arrives", "will arrive", "will arriving", "wills arrive"], "answer": 1, "explanation": "will + V1 with every subject.", "explanationHindi": "Will के बाद V1 — arrive।" },
+      { "id": "m3", "question": "I'll phone you when I ___ Delhi.", "options": ["will reach", "reach", "reached", "will have reached"], "answer": 1, "explanation": "After 'when' (future meaning), use the simple present.", "explanationHindi": "When के बाद simple present — reach।" },
+      { "id": "m4", "question": "Watch out! You ___ fall!", "options": ["are going to", "will be", "shall", "are"], "answer": 0, "explanation": "We can see it is about to happen → going to + V1.", "explanationHindi": "सामने दिख रहा है कि गिरने वाले हो → are going to fall।" },
+      { "id": "m5", "question": "At 7 p.m. tomorrow, we ___ dinner with our relatives.", "options": ["will have", "will be having", "have had", "had"], "answer": 1, "explanation": "An action in progress at a specific future time → future continuous.", "explanationHindi": "कल 7 बजे खाना चल रहा होगा → will be having।" },
+      { "id": "m6", "question": "By the end of this year, I ___ 50 books.", "options": ["will read", "will have read", "am reading", "will be read"], "answer": 1, "explanation": "'By the end of…' + completed → future perfect: will have read.", "explanationHindi": "'तक पढ़ चुका हूँगा' → will have read।" },
+      { "id": "m7", "question": "By 2027, he ___ in this company for ten years.", "options": ["will work", "will be working", "will have been working", "works"], "answer": 2, "explanation": "Duration ('for ten years') up to a future point → future perfect continuous.", "explanationHindi": "'2027 तक दस साल से काम कर रहा होगा' → will have been working।" },
+      { "id": "m8", "question": "___ I open the window? It's very hot.", "options": ["Will", "Shall", "Am", "Do"], "answer": 1, "explanation": "An offer with I → Shall I…?", "explanationHindi": "पेशकश (खिड़की खोल दूँ?) → Shall I…?" },
+      { "id": "m9", "question": "Which sentence shows a fixed arrangement?", "options": ["I think I'll visit Mysore one day.", "I'm flying to Mysore on 12th March; I've booked the ticket.", "Maybe I will go to Mysore.", "I go to Mysore."], "answer": 1, "explanation": "A booked plan with a date → present continuous for arrangements.", "explanationHindi": "टिकट बुक, तारीख़ तय → present continuous।" },
+      { "id": "m10", "question": "If you ___ hard, you will pass.", "options": ["will study", "study", "studied", "will have studied"], "answer": 1, "explanation": "After 'if' about the future, use the simple present.", "explanationHindi": "If के बाद simple present — study।" }
+    ],
+    "fillBlank": [
+      { "id": "f1", "sentence": "I promise I ___ late again. (not / be)", "answer": "won't be", "accept": ["will not be"], "hint": "promise, negative", "explanation": "A negative promise → will not (won't) + V1." },
+      { "id": "f2", "sentence": "We ___ buy a new car next year; we have already saved the money. (going to)", "answer": "are going to", "accept": ["'re going to"], "hint": "planned intention", "explanation": "A plan already decided → am/is/are going to + V1." },
+      { "id": "f3", "sentence": "Please don't disturb me at 3 p.m. I ___ a test then. (take)", "answer": "will be taking", "accept": ["'ll be taking"], "hint": "in progress at a future time", "explanation": "In progress at 3 p.m. in the future → future continuous." },
+      { "id": "f4", "sentence": "By the time we reach, the show ___ . (start)", "answer": "will have started", "accept": ["'ll have started"], "hint": "completed before a future time", "explanation": "Completed before we reach → future perfect." },
+      { "id": "f5", "sentence": "Call me as soon as the results ___ out. (come)", "answer": "come", "accept": [], "hint": "after 'as soon as'", "explanation": "After 'as soon as', use the simple present." },
+      { "id": "f6", "sentence": "___ we start the meeting now? (Shall / Will)", "answer": "Shall", "accept": [], "hint": "suggestion with we", "explanation": "A suggestion with we → Shall we…?" },
+      { "id": "f7", "sentence": "By next April, my sister ___ in Canada for five years. (live)", "answer": "will have been living", "accept": ["will have lived", "'ll have been living", "'ll have lived"], "hint": "duration up to a future time", "explanation": "Duration ('for five years') up to a future point → future perfect continuous (with 'live', future perfect is also fine)." }
+    ],
+    "correction": [
+      { "id": "c1", "incorrect": "He will goes to Kolkata next week.", "correct": "He will go to Kolkata next week.", "accept": [], "explanation": "After will, use V1 without -s." },
+      { "id": "c2", "incorrect": "I will wait here until you will come back.", "correct": "I will wait here until you come back.", "accept": [], "explanation": "After 'until', use the simple present." },
+      { "id": "c3", "incorrect": "By 6 o'clock, she will finish her shift.", "correct": "By 6 o'clock, she will have finished her shift.", "accept": [], "explanation": "'By + time' for completion → future perfect." },
+      { "id": "c4", "incorrect": "This time tomorrow I will travel to Shimla.", "correct": "This time tomorrow I will be travelling to Shimla.", "accept": ["This time tomorrow I will be traveling to Shimla.", "This time tomorrow I'll be travelling to Shimla."], "explanation": "An action in progress at a future moment → future continuous." },
+      { "id": "c5", "incorrect": "If he will call, tell him I am busy.", "correct": "If he calls, tell him I am busy.", "accept": ["If he calls, tell him I'm busy."], "explanation": "After 'if' about the future, use the simple present." },
+      { "id": "c6", "incorrect": "We are going to visiting Ooty next month.", "correct": "We are going to visit Ooty next month.", "accept": ["We're going to visit Ooty next month."], "explanation": "going to + V1, not V-ing." }
+    ]
+  }
+}

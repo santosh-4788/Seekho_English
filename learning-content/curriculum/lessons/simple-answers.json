@@ -1,0 +1,93 @@
+{
+  "slug": "simple-answers",
+  "kind": "lesson",
+  "title": "Simple Answers",
+  "hindiTitle": "आसान जवाब देना",
+  "minutes": 15,
+  "intro": {
+    "en": "Native speakers rarely answer with just 'yes' or 'no'. They use short answers like 'Yes, I do.' or 'No, she isn't.' Learn how to give short, polite and complete answers.",
+    "hi": "अंग्रेज़ी बोलने वाले सिर्फ़ 'yes' या 'no' कहकर बात ख़त्म नहीं करते। वे 'Yes, I do.' या 'No, she isn't.' जैसे छोटे जवाब देते हैं। इस पाठ में आप छोटे, विनम्र और पूरे जवाब देना सीखेंगे।"
+  },
+  "sections": [
+    {
+      "heading": "The short-answer rule",
+      "en": "A short answer repeats the helper verb from the question. If the question starts with 'Are', the answer uses 'am/are'; if it starts with 'Does', the answer uses 'does'. Use a pronoun, not the name.",
+      "hi": "छोटे जवाब का नियम सीधा है — सवाल में जो helper verb है (are, does, did, can, will), वही जवाब में दोहराइए। Name की जगह pronoun लगाइए: 'Is Rohan here?' का जवाब 'Yes, he is.' होगा, 'Yes, Rohan is.' नहीं। और 'No' वाले जवाब में आमतौर पर छोटा रूप (isn't, don't) बोलते हैं।",
+      "table": {
+        "columns": ["Question", "Yes", "No"],
+        "rows": [
+          ["Are you busy?", "Yes, I am.", "No, I'm not."],
+          ["Is she your sister?", "Yes, she is.", "No, she isn't."],
+          ["Do you like cricket?", "Yes, I do.", "No, I don't."],
+          ["Does he live here?", "Yes, he does.", "No, he doesn't."],
+          ["Did they come?", "Yes, they did.", "No, they didn't."],
+          ["Can you swim?", "Yes, I can.", "No, I can't."],
+          ["Will it rain?", "Yes, it will.", "No, it won't."],
+          ["Was the movie good?", "Yes, it was.", "No, it wasn't."]
+        ]
+      },
+      "rules": [
+        { "en": "Do not contract a 'yes' short answer: say 'Yes, I am', not 'Yes, I'm'.", "hi": "Yes वाले छोटे जवाब में contraction नहीं: Yes, I am — 'Yes, I'm' ग़लत है।" },
+        { "en": "Answer with the right person: 'Are you…?' → 'I am'.", "hi": "Are you…? पूछा जाए तो जवाब I am से — सवाल का you, जवाब में I बन जाता है।" }
+      ]
+    },
+    {
+      "heading": "Adding a little more",
+      "en": "A bare 'Yes, I do.' can sound cold. Add one extra piece of information to keep the conversation friendly.",
+      "hi": "सिर्फ़ 'Yes, I do.' कहना कभी-कभी रूखा लगता है। एक छोटी-सी जानकारी और जोड़ दीजिए, बातचीत अपने-आप आगे बढ़ेगी।",
+      "examples": [
+        { "en": "Do you like cricket? — Yes, I do. I watch every IPL match.", "hi": "क्या तुम्हें क्रिकेट पसंद है? — हाँ। मैं IPL का हर मैच देखता हूँ।" },
+        { "en": "Are you from Delhi? — No, I'm not. I'm from Lucknow.", "hi": "क्या आप दिल्ली से हैं? — नहीं, मैं लखनऊ से हूँ।" },
+        { "en": "Did you finish the report? — Yes, I did. I sent it this morning.", "hi": "रिपोर्ट पूरी हो गई? — हाँ, आज सुबह भेज दी।" },
+        { "en": "Can you come on Sunday? — Sorry, I can't. We have a family function.", "hi": "क्या तुम रविवार को आ सकते हो? — माफ़ करना, नहीं आ पाऊँगा। घर में फ़ंक्शन है।" }
+      ]
+    },
+    {
+      "heading": "Answering wh-questions",
+      "en": "For wh-questions you can give a full sentence or just the key information. Both are correct; the short form is common in speech.",
+      "hi": "Wh- वाले सवाल का जवाब पूरे वाक्य में भी दे सकते हैं और सिर्फ़ ज़रूरी जानकारी देकर भी। दोनों सही हैं; बोलचाल में छोटा जवाब ज़्यादा चलता है।",
+      "table": {
+        "columns": ["Question", "Full answer", "Short answer"],
+        "rows": [
+          ["Where do you work?", "I work in a bank.", "In a bank."],
+          ["When is your exam?", "My exam is on Monday.", "On Monday."],
+          ["How do you come to office?", "I come by metro.", "By metro."],
+          ["Who is your best friend?", "My best friend is Kabir.", "Kabir."],
+          ["Why are you late?", "I'm late because the bus broke down.", "Because the bus broke down."]
+        ]
+      }
+    },
+    {
+      "heading": "Polite ways to say yes and no",
+      "en": "Sometimes 'no' sounds rude. These phrases help you agree or refuse politely.",
+      "hi": "कभी-कभी सीधा 'No' कहना रूखा लगता है, ख़ासकर बड़ों या ऑफ़िस में। ये वाक्य विनम्रता से हाँ या ना कहने में मदद करते हैं।",
+      "examples": [
+        { "en": "Would you like some tea? — Yes, please.", "hi": "चाय लेंगे? — जी हाँ, ज़रूर।" },
+        { "en": "Would you like some more rice? — No, thank you. I'm full.", "hi": "थोड़े और चावल? — नहीं, धन्यवाद। पेट भर गया।" },
+        { "en": "Can you help me? — Sure. / Of course.", "hi": "मदद करोगे? — हाँ, ज़रूर।" },
+        { "en": "Is the shop open? — I think so. / I don't think so.", "hi": "दुकान खुली है? — शायद हाँ। / शायद नहीं।" },
+        { "en": "Are you coming to the party? — I'm afraid not.", "hi": "पार्टी में आ रहे हो? — माफ़ करना, नहीं आ पाऊँगा।" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "answer", "prompt": "Do you like tea? (Yes — short answer)", "answer": "Yes, I do.", "accept": [], "explanation": "Do → do: Yes, I do." },
+    { "id": "p2", "type": "answer", "prompt": "Is your brother a teacher? (No — short answer)", "answer": "No, he isn't.", "accept": ["No, he is not.", "No, he's not."], "explanation": "Is → is; brother → he." },
+    { "id": "p3", "type": "answer", "prompt": "Did they win the match? (Yes — short answer)", "answer": "Yes, they did.", "accept": [], "explanation": "Did → did." },
+    { "id": "p4", "type": "answer", "prompt": "Can you drive a car? (No — short answer)", "answer": "No, I can't.", "accept": ["No, I cannot.", "No, I can not."], "explanation": "Can → can't." },
+    { "id": "p5", "type": "answer", "prompt": "Are you busy? (Yes — short answer)", "answer": "Yes, I am.", "accept": [], "explanation": "Are you → I am; no contraction in 'yes' answers." },
+    { "id": "p6", "type": "answer", "prompt": "Does Meera live in Chennai? (No — short answer)", "answer": "No, she doesn't.", "accept": ["No, she does not."], "explanation": "Does → doesn't; Meera → she." },
+    { "id": "p7", "type": "fill", "prompt": "Will it rain today? — No, it ___.", "answer": "won't", "accept": ["will not"], "explanation": "will not = won't." },
+    { "id": "p8", "type": "translate", "prompt": "नहीं, धन्यवाद। मेरा पेट भर गया।", "answer": "No, thank you. I'm full.", "accept": ["No, thank you. I am full.", "No, thanks. I'm full.", "No thanks, I'm full.", "No, thank you, I'm full."], "explanation": "Polite refusal at the dinner table." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Does your mother cook well? — Yes, ___.", "options": ["she is", "she does", "she do", "she cooks well does"], "answer": 1, "explanation": "Does → does.", "explanationHindi": "सवाल में does है, तो जवाब में भी does।" },
+    { "id": "q2", "question": "Are you a student? — Yes, ___.", "options": ["I'm.", "I am.", "you are.", "I do."], "answer": 1, "explanation": "Don't contract in a 'yes' short answer.", "explanationHindi": "Yes वाले छोटे जवाब में I'm नहीं, I am।" },
+    { "id": "q3", "question": "Did you see the film? — No, ___.", "options": ["I don't", "I didn't", "I haven't", "I wasn't"], "answer": 1, "explanation": "Did → didn't.", "explanationHindi": "Did वाले सवाल का ना वाला जवाब: didn't।" },
+    { "id": "q4", "question": "Is Arjun at home? — No, ___.", "options": ["Arjun isn't", "he isn't", "he doesn't", "isn't he"], "answer": 1, "explanation": "Use a pronoun: he isn't.", "explanationHindi": "नाम की जगह pronoun: he isn't।" },
+    { "id": "q5", "question": "Which is the most polite way to refuse more food?", "options": ["No.", "No, I don't want.", "No, thank you. I'm full.", "Stop giving."], "answer": 2, "explanation": "'No, thank you' plus a reason is polite.", "explanationHindi": "No, thank you के साथ कारण बताना विनम्र है।" },
+    { "id": "q6", "question": "Will you come tomorrow? — Yes, ___.", "options": ["I will", "I'll", "I come", "I do"], "answer": 0, "explanation": "Short 'yes' answers are not contracted: I will.", "explanationHindi": "Yes वाले छोटे जवाब में I'll नहीं, I will।" },
+    { "id": "q7", "question": "Where do you work? — Best short answer:", "options": ["Yes, I do.", "In a hospital.", "I am work in hospital.", "Hospital I work."], "answer": 1, "explanation": "A wh-question needs information, not yes/no.", "explanationHindi": "Wh- सवाल का जवाब जानकारी है, yes/no नहीं।" },
+    { "id": "q8", "question": "Can they speak Tamil? — No, ___.", "options": ["they don't", "they can't", "they aren't", "they not"], "answer": 1, "explanation": "Can → can't.", "explanationHindi": "Can वाले सवाल का जवाब can/can't से।" }
+  ]
+}

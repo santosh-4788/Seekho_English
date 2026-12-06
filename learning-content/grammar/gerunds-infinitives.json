@@ -1,0 +1,95 @@
+{
+  "slug": "gerunds-infinitives",
+  "title": "Gerunds and Infinitives",
+  "hindiTitle": "Gerund और Infinitive (-ing और to + verb)",
+  "category": "verbs",
+  "level": "B2",
+  "order": 24,
+  "summary": "When to use verb + -ing (gerund) and when to use to + verb (infinitive) after another verb, adjective or preposition.",
+  "hindiExplanation": "जब एक verb के बाद दूसरा verb आता है, तो दूसरा verb या तो -ing रूप में आता है (gerund, जैसे swimming) या to के साथ आता है (infinitive, जैसे to swim)। यह पहले वाले verb पर निर्भर करता है — enjoy, avoid, finish, mind के बाद -ing आता है; want, decide, hope, plan के बाद to + verb आता है। कुछ verbs (like, love, start, begin) के बाद दोनों चल जाते हैं और मतलब लगभग वही रहता है। लेकिन stop, remember, forget, try के बाद -ing और to लगाने से मतलब बदल जाता है — यही सबसे ज़रूरी हिस्सा है। Preposition (in, of, about, for, without) के बाद हमेशा -ing आता है, और 'look forward to' में to एक preposition है, इसलिए 'look forward to meeting' सही है, 'look forward to meet' नहीं।",
+  "definition": "A gerund is the -ing form of a verb used as a noun (Swimming is fun). An infinitive is the base form of a verb, usually with 'to' (I want to swim). Which one follows a verb depends on that verb.",
+  "rules": [
+    { "en": "Use a gerund (-ing) after verbs such as enjoy, avoid, finish, mind, keep, suggest, consider, practise, deny, admit, miss and can't help.", "hi": "enjoy, avoid, finish, mind, keep, suggest, consider, practise, deny, admit, miss, can't help के बाद verb का -ing रूप आता है — I enjoy cooking, न कि I enjoy to cook।" },
+    { "en": "Use an infinitive (to + verb) after verbs such as want, decide, hope, plan, agree, refuse, promise, offer, manage, afford, expect and would like.", "hi": "want, decide, hope, plan, agree, refuse, promise, offer, manage, afford, expect, would like के बाद to + verb आता है — She decided to resign।" },
+    { "en": "After like, love, hate, prefer, start, begin and continue, both forms are possible with little or no change in meaning.", "hi": "like, love, hate, prefer, start, begin, continue के बाद दोनों रूप चलते हैं — It started raining = It started to rain।" },
+    { "en": "Stop, remember, forget and try change their meaning: stop doing = quit the activity; stop to do = pause in order to do something. Remember/forget doing = a memory of the past; remember/forget to do = a duty for now or the future. Try doing = experiment to see if it works; try to do = make an effort.", "hi": "stop, remember, forget, try के साथ मतलब बदलता है। stop smoking = सिगरेट पीना छोड़ देना; stop to smoke = सिगरेट पीने के लिए रुकना। remember locking = ताला लगाना याद है (पहले हो चुका); remember to lock = ताला लगाना याद रखना (आगे करना है)। try restarting = आज़माकर देखो; try to finish = पूरी कोशिश करो।" },
+    { "en": "After a preposition (in, on, at, of, about, for, without, before, after, by) always use the -ing form.", "hi": "Preposition के बाद हमेशा -ing आता है — interested in learning, good at singing, without saying, before leaving।" },
+    { "en": "In look forward to, be used to, get used to, object to and be committed to, 'to' is a preposition, so it is followed by -ing.", "hi": "look forward to, be used to, get used to, object to, committed to — इनमें to एक preposition है, इसलिए इसके बाद -ing आएगा: I look forward to hearing from you।" }
+  ],
+  "formulas": [
+    { "formula": "Subject + enjoy/avoid/finish/mind + verb-ing", "example": "Priya enjoys reading Hindi novels." },
+    { "formula": "Subject + want/decide/hope/plan + to + verb", "example": "We plan to visit Jaipur in December." },
+    { "formula": "Preposition + verb-ing", "example": "He left without saying goodbye." },
+    { "formula": "look forward to / be used to + verb-ing", "example": "I look forward to working with your team." },
+    { "formula": "Gerund as subject + verb", "example": "Walking every morning keeps you fit." }
+  ],
+  "examples": {
+    "basic": [
+      { "en": "I enjoy playing cricket on Sundays.", "hi": "मुझे रविवार को क्रिकेट खेलना अच्छा लगता है।" },
+      { "en": "She wants to become a doctor.", "hi": "वह डॉक्टर बनना चाहती है।" },
+      { "en": "Swimming is good exercise.", "hi": "तैरना एक अच्छी कसरत है।" },
+      { "en": "We decided to eat at home tonight.", "hi": "हमने आज रात घर पर खाने का फ़ैसला किया।" },
+      { "en": "Please finish writing your answer.", "hi": "कृपया अपना उत्तर लिखना पूरा करो।" }
+    ],
+    "intermediate": [
+      { "en": "Do you mind closing the window? It's very cold.", "hi": "क्या आप खिड़की बंद कर देंगे? बहुत ठंड है।" },
+      { "en": "Rahul is interested in learning data science.", "hi": "राहुल को डेटा साइंस सीखने में रुचि है।" },
+      { "en": "My father stopped smoking five years ago.", "hi": "मेरे पापा ने पाँच साल पहले सिगरेट पीना छोड़ दिया।" },
+      { "en": "On the way to Agra, we stopped to have tea at a dhaba.", "hi": "आगरा जाते समय हम एक ढाबे पर चाय पीने के लिए रुके।" },
+      { "en": "Don't forget to recharge your metro card.", "hi": "अपना मेट्रो कार्ड रिचार्ज करना मत भूलना।" }
+    ],
+    "advanced": [
+      { "en": "I clearly remember switching off the geyser, so why is it still hot?", "hi": "मुझे साफ़ याद है कि मैंने गीज़र बंद किया था, फिर यह अभी भी गर्म क्यों है?" },
+      { "en": "If the app keeps crashing, try clearing the cache.", "hi": "अगर ऐप बार-बार बंद हो रहा है, तो कैशे साफ़ करके देखो।" },
+      { "en": "I tried to call you several times, but the line was busy.", "hi": "मैंने तुम्हें कई बार फ़ोन करने की कोशिश की, लेकिन लाइन व्यस्त थी।" },
+      { "en": "We look forward to receiving your feedback on the proposal.", "hi": "हमें प्रस्ताव पर आपकी राय मिलने का इंतज़ार रहेगा।" },
+      { "en": "Having grown up in Chennai, she wasn't used to wearing woollens.", "hi": "चेन्नई में पली-बढ़ी होने के कारण उसे ऊनी कपड़े पहनने की आदत नहीं थी।" },
+      { "en": "The manager suggested postponing the launch until the bugs were fixed.", "hi": "मैनेजर ने सुझाव दिया कि बग ठीक होने तक लॉन्च टाल दिया जाए।" }
+    ]
+  },
+  "correctIncorrect": [
+    { "incorrect": "I look forward to meet you.", "correct": "I look forward to meeting you.", "why": "In 'look forward to', 'to' is a preposition, so the verb takes -ing.", "whyHindi": "look forward to में to एक preposition है, इसलिए इसके बाद meeting आएगा, meet नहीं।" },
+    { "incorrect": "She avoided to answer my question.", "correct": "She avoided answering my question.", "why": "Avoid is always followed by a gerund.", "whyHindi": "avoid के बाद हमेशा -ing रूप आता है।" },
+    { "incorrect": "He is good in to speak English.", "correct": "He is good at speaking English.", "why": "The adjective 'good' takes 'at', and a preposition is followed by -ing.", "whyHindi": "good के साथ at आता है, और preposition के बाद -ing आता है।" },
+    { "incorrect": "I want going home early today.", "correct": "I want to go home early today.", "why": "Want is followed by to + verb.", "whyHindi": "want के बाद to + verb आता है।" },
+    { "incorrect": "I am used to get up at 5 a.m.", "correct": "I am used to getting up at 5 a.m.", "why": "'Be used to' means 'be accustomed to'; its 'to' is a preposition, so use -ing.", "whyHindi": "be used to (आदत होना) के बाद -ing आता है — getting up।" },
+    { "incorrect": "Thank you for give me this chance.", "correct": "Thank you for giving me this chance.", "why": "After the preposition 'for', use the -ing form.", "whyHindi": "for एक preposition है, इसलिए giving आएगा।" },
+    { "incorrect": "He suggested to take a cab.", "correct": "He suggested taking a cab.", "why": "Suggest is followed by a gerund (or a that-clause), not by to + verb.", "whyHindi": "suggest के बाद to + verb नहीं आता; suggested taking a cab या suggested that we take a cab कहें।" }
+  ],
+  "dailyUse": [
+    { "en": "Would you mind waiting for five minutes?", "hi": "क्या आप पाँच मिनट रुक सकते हैं?" },
+    { "en": "I'm planning to take a few days off next week.", "hi": "मैं अगले हफ़्ते कुछ दिन की छुट्टी लेने की सोच रहा हूँ।" },
+    { "en": "Remember to carry your ID card tomorrow.", "hi": "कल अपना आईडी कार्ड साथ लाना याद रखना।" },
+    { "en": "Thanks for helping me with the move.", "hi": "सामान शिफ़्ट करने में मदद के लिए धन्यवाद।" },
+    { "en": "Looking forward to seeing you at the wedding!", "hi": "शादी में तुमसे मिलने का इंतज़ार है!" },
+    { "en": "I can't afford to miss this train.", "hi": "मैं यह ट्रेन छोड़ने का जोखिम नहीं ले सकता।" }
+  ],
+  "exercises": {
+    "mcq": [
+      { "id": "m1", "question": "My grandmother enjoys ___ old Hindi songs.", "options": ["listen to", "to listen to", "listening to", "listened to"], "answer": 2, "explanation": "Enjoy is followed by a gerund: enjoys listening to.", "explanationHindi": "enjoy के बाद -ing आता है — listening।" },
+      { "id": "m2", "question": "We have decided ___ a new flat in Noida.", "options": ["buying", "to buy", "buy", "bought"], "answer": 1, "explanation": "Decide is followed by an infinitive: decided to buy.", "explanationHindi": "decide के बाद to + verb आता है।" },
+      { "id": "m3", "question": "Which sentence means the person no longer drinks tea?", "options": ["He stopped to drink tea.", "He stopped drinking tea.", "He stopped for drink tea.", "He stopped to drinking tea."], "answer": 1, "explanation": "Stop + -ing means to quit an activity. Stop + to means to pause in order to do something.", "explanationHindi": "stopped drinking tea = चाय पीना छोड़ दिया। stopped to drink tea = चाय पीने के लिए रुका।" },
+      { "id": "m4", "question": "I'm sure I posted the letter. I remember ___ it into the post box.", "options": ["to drop", "dropping", "drop", "to dropping"], "answer": 1, "explanation": "Remember + -ing refers to a memory of something already done.", "explanationHindi": "पहले किया हुआ काम याद है, इसलिए remember dropping।" },
+      { "id": "m5", "question": "Choose the correct ending: 'We look forward to ___'", "options": ["hear from you.", "hearing from you.", "heard from you.", "be hearing from you."], "answer": 1, "explanation": "'To' in 'look forward to' is a preposition, so it takes -ing.", "explanationHindi": "look forward to के बाद -ing — hearing from you।" },
+      { "id": "m6", "question": "The laptop won't start. Try ___ it to the charger first.", "options": ["connecting", "to connecting", "connect", "connected"], "answer": 0, "explanation": "Try + -ing means 'do this as an experiment and see if it solves the problem'.", "explanationHindi": "try + -ing = आज़माकर देखो कि काम बनता है या नहीं।" },
+      { "id": "m7", "question": "She left the meeting without ___ a word.", "options": ["say", "to say", "saying", "said"], "answer": 2, "explanation": "Without is a preposition, so it is followed by -ing.", "explanationHindi": "without एक preposition है, इसलिए saying आएगा।" },
+      { "id": "m8", "question": "Which sentence is correct?", "options": ["He refused paying the fine.", "He refused to pay the fine.", "He refused pay the fine.", "He refused for paying the fine."], "answer": 1, "explanation": "Refuse is followed by to + verb.", "explanationHindi": "refuse के बाद to + verb आता है।" },
+      { "id": "m9", "question": "Don't forget ___ the lights when you leave the office.", "options": ["switching off", "to switch off", "switch off", "switched off"], "answer": 1, "explanation": "Forget + to is about a duty you must do in the future.", "explanationHindi": "आगे करने वाला काम है, इसलिए forget to switch off।" }
+    ],
+    "fillBlank": [
+      { "id": "f1", "sentence": "Would you mind ___ the door, please? (open)", "answer": "opening", "accept": [], "hint": "mind + ?", "explanation": "Mind is followed by a gerund." },
+      { "id": "f2", "sentence": "Ankit hopes ___ the bank exam this year. (clear)", "answer": "to clear", "accept": [], "hint": "hope + ?", "explanation": "Hope is followed by to + verb." },
+      { "id": "f3", "sentence": "She is very good at ___ problems. (solve)", "answer": "solving", "accept": [], "hint": "after a preposition", "explanation": "'At' is a preposition, so the verb takes -ing." },
+      { "id": "f4", "sentence": "I've finally got used to ___ on the left side of the road. (drive)", "answer": "driving", "accept": [], "hint": "get used to + ?", "explanation": "In 'get used to', 'to' is a preposition, so use -ing." },
+      { "id": "f5", "sentence": "We stopped at Lonavala ___ some chikki. (buy, for a purpose)", "answer": "to buy", "accept": [], "hint": "stop for a purpose", "explanation": "Stop + to + verb means stopping in order to do something." },
+      { "id": "f6", "sentence": "I'll never forget ___ the Taj Mahal for the first time. (see, a past memory)", "answer": "seeing", "accept": [], "hint": "memory of the past", "explanation": "Forget + -ing refers to a past experience." }
+    ],
+    "correction": [
+      { "id": "c1", "incorrect": "I am looking forward to see you in Goa.", "correct": "I am looking forward to seeing you in Goa.", "accept": ["I'm looking forward to seeing you in Goa."], "explanation": "'Look forward to' is followed by -ing." },
+      { "id": "c2", "incorrect": "He admitted to steal the money.", "correct": "He admitted stealing the money.", "accept": ["He admitted to stealing the money.", "He admitted having stolen the money.", "He admitted to having stolen the money."], "explanation": "Admit is followed by -ing (or 'to + -ing'), not by to + base verb." },
+      { "id": "c3", "incorrect": "Is she interested to join our team?", "correct": "Is she interested in joining our team?", "accept": [], "explanation": "Interested takes 'in', and a preposition is followed by -ing." },
+      { "id": "c4", "incorrect": "They can't afford buying a car right now.", "correct": "They can't afford to buy a car right now.", "accept": ["They cannot afford to buy a car right now."], "explanation": "Afford is followed by to + verb." },
+      { "id": "c5", "incorrect": "Keep to practise every day and you will improve.", "correct": "Keep practising every day and you will improve.", "accept": ["Keep practicing every day and you will improve."], "explanation": "Keep is followed by -ing." }
+    ]
+  }
+}

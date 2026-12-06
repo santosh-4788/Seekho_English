@@ -1,0 +1,104 @@
+{
+  "slug": "simple-questions",
+  "kind": "lesson",
+  "title": "Simple Questions",
+  "hindiTitle": "आसान प्रश्न बनाना",
+  "minutes": 18,
+  "intro": {
+    "en": "Learn the two main types of English questions: yes/no questions and wh-questions (what, where, when, who, why, how). You will learn the word order, which is very different from Hindi.",
+    "hi": "अंग्रेज़ी में दो मुख्य तरह के सवाल होते हैं: हाँ/ना वाले सवाल और wh- वाले सवाल (what, where, when, who, why, how)। इस पाठ में आप सवालों का शब्द-क्रम सीखेंगे, जो हिंदी से काफ़ी अलग है।"
+  },
+  "sections": [
+    {
+      "heading": "Yes/No questions with am, is, are",
+      "en": "In Hindi we make a question just by adding 'क्या' or changing our tone. In English we must change the word order: am/is/are moves to the front, before the subject.",
+      "hi": "हिंदी में हम 'क्या' जोड़कर या आवाज़ का उतार-चढ़ाव बदलकर सवाल बना लेते हैं। अंग्रेज़ी में शब्दों का क्रम बदलना पड़ता है — am/is/are को subject से पहले, वाक्य की शुरुआत में ले आते हैं। 'You are tired?' बोलचाल में चल जाता है, पर सही सवाल है 'Are you tired?'",
+      "table": {
+        "columns": ["Statement", "Question", "Hindi"],
+        "rows": [
+          ["You are tired.", "Are you tired?", "क्या तुम थके हुए हो?"],
+          ["She is a doctor.", "Is she a doctor?", "क्या वह डॉक्टर है?"],
+          ["They are at home.", "Are they at home?", "क्या वे घर पर हैं?"],
+          ["It was cold.", "Was it cold?", "क्या ठंड थी?"]
+        ]
+      },
+      "rules": [
+        { "en": "Move am/is/are/was/were before the subject.", "hi": "am/is/are/was/were को subject से पहले रखिए।" },
+        { "en": "Do not translate 'क्या' as 'what' in a yes/no question.", "hi": "हाँ/ना वाले सवाल में 'क्या' का अनुवाद what नहीं होता — वह सिर्फ़ सवाल का संकेत है।" }
+      ]
+    },
+    {
+      "heading": "Yes/No questions with do, does, did",
+      "en": "When the sentence has a main verb (eat, go, like…) and no helping verb, we add do, does or did at the start. After does and did, the main verb goes back to its base form.",
+      "hi": "जब वाक्य में कोई helping verb न हो, सिर्फ़ main verb हो (जैसे eat, go, like), तब सवाल बनाने के लिए शुरू में do, does या did लगाते हैं। ध्यान दीजिए — does और did लगाने के बाद main verb अपने पहले रूप में लौट आता है: Does she like? (likes नहीं), Did you go? (went नहीं)।",
+      "table": {
+        "columns": ["Subject", "Helper", "Example"],
+        "rows": [
+          ["I / you / we / they", "Do", "Do you like mangoes?"],
+          ["he / she / it / one name", "Does", "Does Neha work here?"],
+          ["any subject (past)", "Did", "Did they win the match?"]
+        ]
+      },
+      "examples": [
+        { "en": "Do you speak Marathi?", "hi": "क्या तुम मराठी बोलते हो?" },
+        { "en": "Does your father drive?", "hi": "क्या तुम्हारे पापा गाड़ी चलाते हैं?" },
+        { "en": "Did you eat lunch?", "hi": "क्या तुमने खाना खाया?", "note": "Not 'Did you ate lunch?'" }
+      ]
+    },
+    {
+      "heading": "Wh-question words",
+      "en": "Wh-questions ask for information, so the answer is not just yes or no. Learn these question words first.",
+      "hi": "Wh- वाले सवाल जानकारी माँगते हैं, इनका जवाब सिर्फ़ हाँ या ना नहीं होता। पहले ये प्रश्नवाचक शब्द याद कीजिए।",
+      "words": [
+        { "en": "what", "hi": "क्या", "emoji": "❓", "example": "What is your name?" },
+        { "en": "where", "hi": "कहाँ", "emoji": "📍", "example": "Where do you live?" },
+        { "en": "when", "hi": "कब", "emoji": "🕒", "example": "When does the shop open?" },
+        { "en": "who", "hi": "कौन", "emoji": "🧑", "example": "Who is your class teacher?" },
+        { "en": "why", "hi": "क्यों", "emoji": "🤔", "example": "Why are you late?" },
+        { "en": "how", "hi": "कैसे / कैसा", "emoji": "🛠️", "example": "How do you go to work?" },
+        { "en": "which", "hi": "कौन-सा", "emoji": "👉", "example": "Which bus goes to Andheri?" },
+        { "en": "whose", "hi": "किसका", "emoji": "🎒", "example": "Whose bag is this?" },
+        { "en": "how much", "hi": "कितना (दाम/मात्रा)", "emoji": "💰", "example": "How much is the ticket?" },
+        { "en": "how many", "hi": "कितने (गिनती)", "emoji": "🔢", "example": "How many brothers do you have?" }
+      ]
+    },
+    {
+      "heading": "Word order in wh-questions",
+      "en": "The pattern is: Wh-word + helper (am/is/are/do/does/did/will) + subject + rest. In Hindi the question word sits in the middle ('तुम कहाँ रहते हो?'), but in English it always comes first.",
+      "hi": "पैटर्न याद रखिए: Wh-word + helper + subject + बाकी वाक्य। हिंदी में प्रश्नवाचक शब्द बीच में आता है ('तुम कहाँ रहते हो?'), पर अंग्रेज़ी में वह हमेशा सबसे पहले आता है: Where do you live? 'Where you live?' ग़लत है — helper छूटना नहीं चाहिए।",
+      "rules": [
+        { "en": "Wh-word + am/is/are + subject: Where is the bank?", "hi": "Wh-word + am/is/are + subject: Where is the bank? (बैंक कहाँ है?)" },
+        { "en": "Wh-word + do/does/did + subject + V1: What did you eat?", "hi": "Wh-word + do/does/did + subject + V1: What did you eat? (तुमने क्या खाया?)" },
+        { "en": "Wh-word + will + subject + V1: When will you come?", "hi": "Wh-word + will + subject + V1: When will you come? (तुम कब आओगे?)" },
+        { "en": "When 'who' is the subject, no do/does: Who broke the glass?", "hi": "जब who ख़ुद subject हो, तो do/does नहीं लगता: Who broke the glass? (गिलास किसने तोड़ा?)" }
+      ],
+      "examples": [
+        { "en": "Why is the train late?", "hi": "ट्रेन लेट क्यों है?" },
+        { "en": "Where does your sister work?", "hi": "तुम्हारी बहन कहाँ काम करती है?" },
+        { "en": "How many runs did Virat score?", "hi": "विराट ने कितने रन बनाए?" },
+        { "en": "Who called you?", "hi": "तुम्हें किसने फ़ोन किया?" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "translate", "prompt": "क्या तुम भूखे हो?", "answer": "Are you hungry?", "accept": [], "explanation": "Are + you + hungry?" },
+    { "id": "p2", "type": "translate", "prompt": "तुम कहाँ रहते हो?", "answer": "Where do you live?", "accept": ["Where do you stay?"], "explanation": "Where + do + you + live?" },
+    { "id": "p3", "type": "translate", "prompt": "क्या उसने होमवर्क किया?", "answer": "Did he do the homework?", "accept": ["Did he do his homework?", "Did she do the homework?", "Did she do her homework?", "Did he do homework?", "Did she do homework?"], "explanation": "Did + subject + V1 (do), not 'did'." },
+    { "id": "p4", "type": "rewrite", "prompt": "Make a question: She likes tea.", "answer": "Does she like tea?", "accept": [], "explanation": "Does + she + like (no -s)." },
+    { "id": "p5", "type": "rewrite", "prompt": "Make a question: They are from Kerala.", "answer": "Are they from Kerala?", "accept": [], "explanation": "Move 'are' to the front." },
+    { "id": "p6", "type": "fill", "prompt": "___ is your birthday? (कब)", "answer": "When", "accept": [], "explanation": "कब = when." },
+    { "id": "p7", "type": "fill", "prompt": "How ___ brothers do you have?", "answer": "many", "accept": [], "explanation": "Brothers can be counted → how many." },
+    { "id": "p8", "type": "translate", "prompt": "मैच कब शुरू होगा?", "answer": "When will the match start?", "accept": ["When will the match begin?", "What time will the match start?"], "explanation": "When + will + the match + start?" }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Choose the correct question.", "options": ["Where you live?", "Where do you live?", "Where you do live?", "Where are you live?"], "answer": 1, "explanation": "Wh-word + do + subject + verb.", "explanationHindi": "Where + do + you + live — helper ज़रूरी है।" },
+    { "id": "q2", "question": "___ she work in a bank?", "options": ["Do", "Does", "Is", "Are"], "answer": 1, "explanation": "She + main verb → does.", "explanationHindi": "She के साथ main verb हो तो does।" },
+    { "id": "q3", "question": "Which is correct?", "options": ["Did you went home?", "Did you go home?", "Do you went home?", "Did you goes home?"], "answer": 1, "explanation": "After did, use the base verb: go.", "explanationHindi": "Did के बाद verb का पहला रूप आता है।" },
+    { "id": "q4", "question": "'किसका' in English is…", "options": ["who", "whom", "whose", "which"], "answer": 2, "explanation": "किसका = whose.", "explanationHindi": "किसका = whose, जैसे Whose bag is this?" },
+    { "id": "q5", "question": "How ___ is this saree?", "options": ["many", "much", "more", "long many"], "answer": 1, "explanation": "Price → how much.", "explanationHindi": "दाम पूछने के लिए how much।" },
+    { "id": "q6", "question": "Which question is correct when 'who' is the subject?", "options": ["Who did call you?", "Who called you?", "Who does called you?", "Who you called?"], "answer": 1, "explanation": "Who is the subject, so no did.", "explanationHindi": "जब who ख़ुद subject हो तो did नहीं लगता।" },
+    { "id": "q7", "question": "'क्या वह डॉक्टर है?' is…", "options": ["What is she doctor?", "She is a doctor?", "Is she a doctor?", "Does she a doctor?"], "answer": 2, "explanation": "Yes/no question: Is + she + a doctor?", "explanationHindi": "यहाँ 'क्या' का मतलब what नहीं है; Is she a doctor? सही है।" },
+    { "id": "q8", "question": "Which word asks for a reason?", "options": ["where", "why", "when", "which"], "answer": 1, "explanation": "Why = for what reason.", "explanationHindi": "कारण पूछने के लिए why (क्यों)।" },
+    { "id": "q9", "question": "___ will the guests arrive? — At seven.", "options": ["Where", "Who", "When", "Whose"], "answer": 2, "explanation": "The answer is a time → when.", "explanationHindi": "जवाब समय है, इसलिए when।" }
+  ]
+}

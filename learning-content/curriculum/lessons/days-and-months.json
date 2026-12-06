@@ -1,0 +1,119 @@
+{
+  "slug": "days-and-months",
+  "kind": "lesson",
+  "title": "Days, Months and Seasons",
+  "hindiTitle": "दिन, महीने और मौसम",
+  "minutes": 13,
+  "intro": {
+    "en": "Learn the seven days of the week, the twelve months, the seasons in India, and how to say and write dates.",
+    "hi": "हफ़्ते के सात दिन, साल के बारह महीने, भारत के मौसम, और तारीख़ बोलना व लिखना सीखिए।"
+  },
+  "sections": [
+    {
+      "heading": "Days of the week",
+      "en": "A week has seven days. Day names always start with a capital letter.",
+      "hi": "एक हफ़्ते में सात दिन होते हैं। दिनों के नाम हमेशा बड़े अक्षर (capital letter) से शुरू होते हैं।",
+      "table": {
+        "columns": ["English", "Short form", "Hindi", "Say it like"],
+        "rows": [
+          ["Monday", "Mon", "सोमवार", "मन्डे"],
+          ["Tuesday", "Tue", "मंगलवार", "ट्यूज़्डे"],
+          ["Wednesday", "Wed", "बुधवार", "वेन्ज़डे"],
+          ["Thursday", "Thu", "गुरुवार / बृहस्पतिवार", "थ़र्ज़डे"],
+          ["Friday", "Fri", "शुक्रवार", "फ़्राइडे"],
+          ["Saturday", "Sat", "शनिवार", "सैटर्डे"],
+          ["Sunday", "Sun", "रविवार / इतवार", "सन्डे"]
+        ]
+      },
+      "examples": [
+        { "en": "Today is Monday.", "hi": "आज सोमवार है।" },
+        { "en": "Saturday and Sunday are the weekend.", "hi": "शनिवार और रविवार को weekend (सप्ताहांत) कहते हैं।" },
+        { "en": "Tomorrow is Friday.", "hi": "कल शुक्रवार है।", "note": "tomorrow = आने वाला कल; yesterday = बीता हुआ कल." }
+      ]
+    },
+    {
+      "heading": "Months of the year",
+      "en": "A year has twelve months. Month names also start with a capital letter.",
+      "hi": "एक साल में बारह महीने होते हैं। महीनों के नाम भी बड़े अक्षर से शुरू होते हैं।",
+      "table": {
+        "columns": ["No.", "Month", "Short form", "Say it like"],
+        "rows": [
+          ["1", "January", "Jan", "जैन्युअरी"],
+          ["2", "February", "Feb", "फ़ेब्रुअरी"],
+          ["3", "March", "Mar", "मार्च"],
+          ["4", "April", "Apr", "एप्रिल"],
+          ["5", "May", "May", "मे"],
+          ["6", "June", "Jun", "जून"],
+          ["7", "July", "Jul", "जुलाई"],
+          ["8", "August", "Aug", "ऑगस्ट"],
+          ["9", "September", "Sep", "सेप्टेम्बर"],
+          ["10", "October", "Oct", "ऑक्टोबर"],
+          ["11", "November", "Nov", "नवेम्बर"],
+          ["12", "December", "Dec", "डिसेम्बर"]
+        ]
+      }
+    },
+    {
+      "heading": "Seasons in India",
+      "en": "In India we usually talk about these seasons. The months are only a rough guide; they change from place to place.",
+      "hi": "भारत में हम आमतौर पर इन मौसमों की बात करते हैं। महीने बस अंदाज़े के लिए हैं; अलग-अलग जगह पर ये बदल जाते हैं।",
+      "words": [
+        { "en": "summer", "hi": "गर्मी", "emoji": "☀️", "example": "Summer is very hot in Delhi (April to June)." },
+        { "en": "monsoon / rainy season", "hi": "बरसात / मानसून", "emoji": "🌧️", "example": "It rains a lot in the monsoon (July to September)." },
+        { "en": "autumn", "hi": "पतझड़ / शरद", "emoji": "🍂", "example": "The weather is pleasant in autumn (October–November)." },
+        { "en": "winter", "hi": "सर्दी / जाड़ा", "emoji": "❄️", "example": "We wear sweaters in winter (December to February)." },
+        { "en": "spring", "hi": "बसंत", "emoji": "🌸", "example": "Flowers bloom in spring (around March)." }
+      ]
+    },
+    {
+      "heading": "on Monday, in July",
+      "en": "Use 'on' with days and dates. Use 'in' with months, seasons and years.",
+      "hi": "दिनों और तारीख़ों के साथ 'on' लगाइए। महीनों, मौसमों और सालों के साथ 'in' लगाइए।",
+      "rules": [
+        { "en": "on + day: on Monday, on Sunday morning", "hi": "दिन के साथ on: on Monday (सोमवार को)" },
+        { "en": "on + date: on 15 August, on my birthday", "hi": "तारीख़ के साथ on: on 15 August (15 अगस्त को)" },
+        { "en": "in + month: in July, in December", "hi": "महीने के साथ in: in July (जुलाई में)" },
+        { "en": "in + season / year: in winter, in 2025", "hi": "मौसम और साल के साथ in: in winter (सर्दियों में), in 2025" }
+      ],
+      "examples": [
+        { "en": "The shop is closed on Sunday.", "hi": "दुकान रविवार को बंद रहती है।" },
+        { "en": "My birthday is in May.", "hi": "मेरा जन्मदिन मई में है।" },
+        { "en": "School starts on 1 April.", "hi": "स्कूल 1 अप्रैल को शुरू होता है।" }
+      ]
+    },
+    {
+      "heading": "Saying and writing dates",
+      "en": "In India we write the day first, then the month, then the year. When we speak, we use ordinal numbers: 'the fifteenth of August'.",
+      "hi": "भारत में पहले दिन, फिर महीना, फिर साल लिखते हैं। बोलते समय क्रम वाली संख्या (first, second…) का इस्तेमाल करते हैं: 'the fifteenth of August'।",
+      "table": {
+        "columns": ["Written", "Spoken"],
+        "rows": [
+          ["15 August 1947", "the fifteenth of August, nineteen forty-seven"],
+          ["26/01/2025", "the twenty-sixth of January, twenty twenty-five"],
+          ["2 October", "the second of October / October the second"],
+          ["1st March", "the first of March"]
+        ]
+      },
+      "rules": [
+        { "en": "In the USA, the month comes first: 01/26/2025. So 03/04 can mean different dates — write the month as a word when it matters.", "hi": "अमेरिका में महीना पहले लिखते हैं: 01/26/2025। इसलिए 03/04 का मतलब अलग-अलग हो सकता है — ज़रूरी हो तो महीने का नाम शब्दों में लिखिए।" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "translate", "prompt": "आज बुधवार है।", "answer": "Today is Wednesday.", "accept": ["It is Wednesday today.", "It's Wednesday today."], "explanation": "बुधवार = Wednesday (capital W)." },
+    { "id": "p2", "type": "fill", "prompt": "My birthday is ___ June.", "answer": "in", "accept": [], "explanation": "Use 'in' with months." },
+    { "id": "p3", "type": "fill", "prompt": "We have a test ___ Friday.", "answer": "on", "accept": [], "explanation": "Use 'on' with days." },
+    { "id": "p4", "type": "answer", "prompt": "Which day comes after Tuesday?", "answer": "Wednesday", "accept": ["It is Wednesday.", "Wednesday comes after Tuesday."], "explanation": "Monday, Tuesday, Wednesday…" },
+    { "id": "p5", "type": "answer", "prompt": "What is the twelfth (12th) month of the year?", "answer": "December", "accept": ["It is December.", "Dec"], "explanation": "The last month is December." },
+    { "id": "p6", "type": "translate", "prompt": "सर्दियों में बहुत ठंड होती है।", "answer": "It is very cold in winter.", "accept": ["It's very cold in winter.", "Winter is very cold.", "In winter it is very cold."], "explanation": "सर्दी = winter; use 'in' with seasons." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "How many days are there in a week?", "options": ["five", "six", "seven", "eight"], "answer": 2, "explanation": "A week has seven days.", "explanationHindi": "हफ़्ते में सात दिन होते हैं।" },
+    { "id": "q2", "question": "Which month comes after March?", "options": ["May", "April", "February", "June"], "answer": 1, "explanation": "January, February, March, April…", "explanationHindi": "मार्च के बाद अप्रैल आता है।" },
+    { "id": "q3", "question": "Choose the correct sentence.", "options": ["I was born on July.", "I was born at July.", "I was born in July.", "I was born July in."], "answer": 2, "explanation": "Use 'in' with months: in July.", "explanationHindi": "महीने के साथ 'in' लगता है।" },
+    { "id": "q4", "question": "'शनिवार' in English is…", "options": ["Sunday", "Saturday", "Thursday", "Tuesday"], "answer": 1, "explanation": "शनिवार = Saturday.", "explanationHindi": "शनिवार = Saturday।" },
+    { "id": "q5", "question": "Which is written correctly?", "options": ["on monday", "on Monday", "On monday", "in Monday"], "answer": 1, "explanation": "Days start with a capital letter and take 'on'.", "explanationHindi": "दिन का नाम बड़े अक्षर से लिखते हैं और उसके साथ 'on' लगता है।" },
+    { "id": "q6", "question": "How do we say '2 October' aloud?", "options": ["the two of October", "the second of October", "the twoth of October", "October two of"], "answer": 1, "explanation": "We use the ordinal number: the second of October.", "explanationHindi": "तारीख़ बोलते समय ordinal (second) का इस्तेमाल होता है।" },
+    { "id": "q7", "question": "In which season does it rain the most in India?", "options": ["winter", "summer", "monsoon", "spring"], "answer": 2, "explanation": "The monsoon is the rainy season.", "explanationHindi": "मानसून बरसात का मौसम है।" }
+  ]
+}

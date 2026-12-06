@@ -1,0 +1,82 @@
+# Builds, tests and deploys the React frontend to GitHub Pages.
+# Only static files are published. The backend is deployed separately (deployment/documentation).
+#
+# One-time setup in the GitHub repository:
+#   Settings → Pages → Source: "GitHub Actions"
+#   Settings → Secrets and variables → Actions → Variables:
+#     VITE_API_BASE_URL_PRODUCTION = https://api.your-domain.example   (public URL, not a secret)
+#     VITE_API_BASE_URL_STAGING    = https://staging-api.your-domain.example (optional)
+#     PAGES_BASE_PATH              = /english-learning-portal/   (omit or "/" for a custom domain)
+name: Frontend → GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths: ['frontend/**', 'learning-content/**', '.github/workflows/deploy-frontend.yml']
+  pull_request:
+    paths: ['frontend/**', 'learning-content/**']
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: Which API the build talks to
+        type: choice
+        options: [production, staging]
+        default: production
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      deploy: ${{ steps.build.outputs.deploy }}
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      - name: Unit tests
+        run: npm test
+      - name: Build
+        id: build
+        env:
+          VITE_BASE_PATH: ${{ vars.PAGES_BASE_PATH || format('/{0}/', github.event.repository.name) }}
+          VITE_API_BASE_URL: ${{ (github.event.inputs.environment == 'staging' && vars.VITE_API_BASE_URL_STAGING) || vars.VITE_API_BASE_URL_PRODUCTION }}
+        run: |
+          if [ -z "$VITE_API_BASE_URL" ]; then
+            echo "::warning::Not deployed: set the VITE_API_BASE_URL_PRODUCTION repository variable to your public API address (see deployment/documentation/github-pages.md)."
+            npm run build
+            echo "deploy=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          npm run build
+          echo "deploy=true" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name != 'pull_request' && steps.build.outputs.deploy == 'true'
+        with:
+          path: frontend/dist
+
+  deploy:
+    if: github.event_name != 'pull_request' && needs.build.outputs.deploy == 'true'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

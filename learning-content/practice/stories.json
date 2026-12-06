@@ -1,0 +1,482 @@
+{
+  "id": "stories-v1",
+  "title": "Stories for life",
+  "note": "Original short stories about good behaviour, mindset, staying calm and handling real situations. Each has a moral, Hindi support, new words, questions and phrases to use in real life.",
+  "themes": [
+    { "id": "good-behaviour", "title": "Good behaviour", "hindiTitle": "अच्छा व्यवहार", "icon": "smile" },
+    { "id": "mindset", "title": "Mindset & confidence", "hindiTitle": "सोच और आत्मविश्वास", "icon": "sprout" },
+    { "id": "staying-calm", "title": "Staying calm", "hindiTitle": "शांत रहना", "icon": "wind" },
+    { "id": "handling-situations", "title": "Handling situations", "hindiTitle": "हालात संभालना", "icon": "compass" }
+  ],
+  "stories": [
+    {
+      "id": "lost-wallet",
+      "theme": "good-behaviour",
+      "title": "The Lost Wallet",
+      "hindiTitle": "खोया हुआ बटुआ",
+      "audience": "kids",
+      "level": "A2",
+      "minutes": 3,
+      "paragraphs": [
+        "One evening, ten-year-old Aarav was walking home from his cricket practice. Near the vegetable market, he saw a brown wallet lying on the road. He picked it up and opened it. Inside, there were three thousand rupees, an Aadhaar card and a small photo of an old man with a child.",
+        "Aarav's friend Sahil said, \"Wow! Let's keep the money. Nobody saw us.\" Aarav thought for a moment. Then he said, \"If I lost my money, I would want someone to return it. This money belongs to someone who needs it.\"",
+        "They took the wallet to Ramesh Uncle's tea stall, because everyone in the market knew him. Ramesh Uncle looked at the card and said, \"This is Sharma ji's wallet. He was here an hour ago, looking very worried.\" He called Sharma ji at once.",
+        "Ten minutes later, an old man arrived, almost running. When he saw his wallet, his eyes filled with tears. \"This money is for my grandson's school fees,\" he said. \"Thank you, beta. You are an honest boy.\" He offered Aarav two hundred rupees, but Aarav smiled and said, \"No, thank you, Uncle. I'm just happy you found it.\"",
+        "On the way home, Sahil was quiet. Then he said, \"Did you see how happy he was? I think that felt better than keeping the money.\" Aarav nodded. It was the best feeling of his day."
+      ],
+      "hindiSummary": "आरव को सड़क पर पैसों से भरा बटुआ मिला। दोस्त ने पैसे रखने को कहा, पर आरव ने सोचा कि अगर उसका पैसा खोता तो वह भी वापसी चाहता। उसने बटुआ असली मालिक तक पहुँचाया, जिसके पैसे पोते की स्कूल फ़ीस के लिए थे।",
+      "moral": "Honesty means doing the right thing even when nobody is watching.",
+      "moralHindi": "ईमानदारी का मतलब है सही काम करना, तब भी जब कोई देख न रहा हो।",
+      "vocabulary": [
+        { "word": "wallet", "hi": "बटुआ", "meaning": "a small case for keeping money and cards" },
+        { "word": "belongs to", "hi": "किसी का होना", "meaning": "is owned by" },
+        { "word": "worried", "hi": "चिंतित", "meaning": "feeling that something bad may happen" },
+        { "word": "honest", "hi": "ईमानदार", "meaning": "always telling the truth and not stealing" }
+      ],
+      "questions": [
+        { "q": "What did Aarav find near the market?", "options": ["A phone", "A wallet", "A school bag", "A bicycle"], "answer": 1, "explanation": "He found a brown wallet lying on the road." },
+        { "q": "Why did Aarav take the wallet to Ramesh Uncle?", "options": ["Because Ramesh Uncle was a policeman", "Because he wanted a reward", "Because everyone in the market knew him", "Because Sahil told him to"], "answer": 2, "explanation": "Everyone in the market knew Ramesh Uncle, so he could find the owner." },
+        { "q": "What was the money for?", "options": ["A new phone", "Medicine", "His grandson's school fees", "A holiday"], "answer": 2, "explanation": "Sharma ji said the money was for his grandson's school fees." }
+      ],
+      "reflection": "What would you do if you found money on the road and nobody was around?",
+      "reflectionHindi": "अगर आपको सड़क पर पैसे मिलें और आसपास कोई न हो, तो आप क्या करेंगे?",
+      "usefulPhrases": [
+        { "en": "This belongs to someone else. Let's return it.", "hi": "यह किसी और का है। चलो इसे लौटा देते हैं।" },
+        { "en": "I'm just happy you found it.", "hi": "मैं बस खुश हूँ कि आपको यह मिल गया।" }
+      ]
+    },
+    {
+      "id": "new-girl",
+      "theme": "good-behaviour",
+      "title": "The New Girl",
+      "hindiTitle": "नई लड़की",
+      "audience": "kids",
+      "level": "A2",
+      "minutes": 3,
+      "paragraphs": [
+        "Zoya joined Class 5B in the middle of the year. Her family had moved from Lucknow, and she didn't know anyone. During lunch break, she sat alone on a bench and slowly ate her paratha while the other children laughed and played.",
+        "Kabir noticed her. Some of his friends whispered, \"She talks differently. Let's not play with her.\" Kabir remembered his first day at a new school two years ago. He had felt the same — lonely and scared.",
+        "He walked to the bench and said, \"Hi, I'm Kabir. Do you want to play kho-kho with us? We need one more player.\" Zoya looked surprised. Then she smiled and said, \"Yes, I'd love to!\"",
+        "It turned out that Zoya was the fastest runner in the class. Kabir's team won easily. The same friends who had whispered now said, \"Zoya, will you be on our team tomorrow?\"",
+        "That evening, Zoya told her mother, \"Today was a good day. I made a friend.\" Kabir never knew that his small question had changed her whole week."
+      ],
+      "hindiSummary": "ज़ोया नई स्कूल में अकेली बैठी थी। कुछ बच्चे उसका मज़ाक उड़ा रहे थे, लेकिन कबीर को अपना पहला दिन याद आया और उसने ज़ोया को खेल में बुलाया। एक छोटे से सवाल ने ज़ोया का पूरा हफ़्ता बदल दिया।",
+      "moral": "A small act of kindness can make someone feel they belong.",
+      "moralHindi": "दया का छोटा-सा काम किसी को अपनापन महसूस करा सकता है।",
+      "vocabulary": [
+        { "word": "lonely", "hi": "अकेलापन महसूस करना", "meaning": "sad because you have no friends with you" },
+        { "word": "whispered", "hi": "फुसफुसाया", "meaning": "spoke very quietly" },
+        { "word": "noticed", "hi": "ध्यान दिया", "meaning": "saw or paid attention to" },
+        { "word": "belong", "hi": "अपनापन होना", "meaning": "to feel happy and accepted in a group" }
+      ],
+      "questions": [
+        { "q": "Why was Zoya sitting alone?", "options": ["She was angry", "She was new and didn't know anyone", "She was ill", "She didn't like games"], "answer": 1, "explanation": "Her family had just moved, and she didn't know anyone." },
+        { "q": "Why did Kabir understand how Zoya felt?", "options": ["His sister was new too", "He had been new at a school before", "The teacher told him", "Zoya told him"], "answer": 1, "explanation": "He remembered his own first day at a new school." },
+        { "q": "What did the other children learn about Zoya?", "options": ["She was the fastest runner", "She was a good singer", "She was the teacher's daughter", "She was very tall"], "answer": 0, "explanation": "She turned out to be the fastest runner in the class." }
+      ],
+      "reflection": "Is there someone in your class, office or building who often sits alone? What could you say to them?",
+      "reflectionHindi": "क्या आपकी कक्षा, ऑफ़िस या इमारत में कोई अक्सर अकेला रहता है? आप उससे क्या कह सकते हैं?",
+      "usefulPhrases": [
+        { "en": "Hi, I'm Kabir. Do you want to join us?", "hi": "हाय, मैं कबीर हूँ। क्या तुम हमारे साथ खेलोगे?" },
+        { "en": "Would you like to sit with us?", "hi": "क्या आप हमारे साथ बैठना चाहेंगे?" }
+      ]
+    },
+    {
+      "id": "two-minutes-late",
+      "theme": "good-behaviour",
+      "title": "No Excuses",
+      "hindiTitle": "कोई बहाना नहीं",
+      "audience": "all",
+      "level": "B1",
+      "minutes": 3,
+      "paragraphs": [
+        "Meera was late for the team meeting again. As she opened the door, everyone looked at her. On the way, she had prepared a long excuse about traffic, a slow lift and a phone call from her bank.",
+        "But when she saw her manager, Mr. Iyer, she remembered something her father always said: \"People forgive mistakes, but they stop trusting excuses.\"",
+        "So she simply said, \"I'm sorry I'm late. I didn't leave home on time. It won't happen again.\" Mr. Iyer nodded and said, \"Thank you for being honest. Please take a seat.\"",
+        "After the meeting, Meera made a small plan. She set her alarm fifteen minutes earlier and prepared her bag the night before. For the next three months, she was never late.",
+        "When the team needed someone reliable to lead a new project, Mr. Iyer chose Meera. \"I remember the day you apologised without an excuse,\" he said. \"That's when I knew I could trust you.\""
+      ],
+      "hindiSummary": "मीरा मीटिंग में देर से पहुँची। उसने लंबा बहाना सोचा था, पर उसने सीधी माफ़ी माँगी और ज़िम्मेदारी ली। फिर उसने अपनी आदत सुधारी, और मैनेजर का भरोसा जीतकर नया प्रोजेक्ट पाया।",
+      "moral": "Owning your mistake builds trust; excuses destroy it.",
+      "moralHindi": "अपनी गलती मानने से भरोसा बनता है; बहाने भरोसा तोड़ते हैं।",
+      "vocabulary": [
+        { "word": "excuse", "hi": "बहाना", "meaning": "a reason you give to avoid blame" },
+        { "word": "forgive", "hi": "माफ़ करना", "meaning": "to stop being angry with someone" },
+        { "word": "reliable", "hi": "भरोसेमंद", "meaning": "someone you can depend on" },
+        { "word": "apologise", "hi": "माफ़ी माँगना", "meaning": "to say sorry" }
+      ],
+      "questions": [
+        { "q": "What had Meera prepared on the way?", "options": ["A presentation", "A long excuse", "Breakfast", "A report"], "answer": 1, "explanation": "She had prepared a long excuse about traffic, the lift and a phone call." },
+        { "q": "What did Meera actually say?", "options": ["The traffic was terrible", "My bank called me", "I didn't leave home on time", "The lift was slow"], "answer": 2, "explanation": "She took responsibility: 'I didn't leave home on time.'" },
+        { "q": "Why did Mr. Iyer choose Meera for the project?", "options": ["She was the oldest", "She trusted her after the honest apology", "She asked for it", "She was the fastest typist"], "answer": 1, "explanation": "He trusted her because she apologised honestly and then changed her habit." }
+      ],
+      "reflection": "Think of the last time you were late or made a mistake. Did you give a reason or an excuse?",
+      "reflectionHindi": "पिछली बार जब आपसे देर या गलती हुई, आपने कारण बताया या बहाना बनाया?",
+      "usefulPhrases": [
+        { "en": "I'm sorry I'm late. It won't happen again.", "hi": "देर से आने के लिए माफ़ी चाहता हूँ। दोबारा नहीं होगा।" },
+        { "en": "That was my mistake, and I'll fix it.", "hi": "वह मेरी गलती थी, और मैं उसे ठीक करूँगा।" }
+      ]
+    },
+    {
+      "id": "hundred-mistakes",
+      "theme": "mindset",
+      "title": "The Hundred Mistakes",
+      "hindiTitle": "सौ गलतियाँ",
+      "audience": "all",
+      "level": "A2",
+      "minutes": 3,
+      "paragraphs": [
+        "Riya wanted to speak English, but she was afraid of making mistakes. Whenever someone spoke to her in English, she smiled and replied in Hindi.",
+        "Her English teacher, Mrs. D'Souza, gave her an unusual challenge. \"I want you to make one hundred mistakes in English this month,\" she said. \"Write each mistake in this notebook, with the correct sentence next to it.\"",
+        "Riya laughed. \"One hundred mistakes? That's easy!\" But to make mistakes, she had to speak. She ordered her food in English, asked questions in class and chatted with her cousin in English every evening.",
+        "Her notebook filled up quickly: \"I am agree\" — \"I agree\". \"He don't know\" — \"He doesn't know\". By the third week, something strange happened. It became difficult to find new mistakes, because she wasn't repeating the old ones.",
+        "At the end of the month, Riya had only seventy-two mistakes in her notebook. \"I failed the challenge,\" she told Mrs. D'Souza with a big smile — in English. Her teacher laughed. \"No, Riya. You won.\""
+      ],
+      "hindiSummary": "रिया गलती के डर से अंग्रेज़ी नहीं बोलती थी। टीचर ने उसे महीने में सौ गलतियाँ करने और लिखने की चुनौती दी। बोलने से गलतियाँ हुईं, लिखने से सुधरीं, और महीने के अंत तक रिया आत्मविश्वास से अंग्रेज़ी बोलने लगी।",
+      "moral": "Mistakes are not failures — they are the steps of learning.",
+      "moralHindi": "गलतियाँ हार नहीं हैं — वे सीखने की सीढ़ियाँ हैं।",
+      "vocabulary": [
+        { "word": "afraid", "hi": "डरा हुआ", "meaning": "feeling fear" },
+        { "word": "challenge", "hi": "चुनौती", "meaning": "a difficult task that tests you" },
+        { "word": "unusual", "hi": "अनोखा", "meaning": "not common; strange" },
+        { "word": "repeat", "hi": "दोहराना", "meaning": "to do or say again" }
+      ],
+      "questions": [
+        { "q": "Why didn't Riya speak English at first?", "options": ["She didn't like English", "She was afraid of making mistakes", "Nobody spoke English around her", "She had no time"], "answer": 1, "explanation": "She was afraid of making mistakes." },
+        { "q": "What was the challenge?", "options": ["Read one hundred books", "Learn one hundred words", "Make and write down one hundred mistakes", "Speak for one hundred minutes"], "answer": 2, "explanation": "She had to make one hundred mistakes and write the correct sentences." },
+        { "q": "Why did she find fewer new mistakes later?", "options": ["She stopped speaking", "She wasn't repeating old mistakes", "Her notebook was lost", "Her teacher helped her cheat"], "answer": 1, "explanation": "She had learned from her old mistakes, so she stopped repeating them." }
+      ],
+      "reflection": "What is one thing you avoid because you are afraid of making mistakes?",
+      "reflectionHindi": "ऐसा कौन-सा काम है जो आप गलती के डर से टालते हैं?",
+      "usefulPhrases": [
+        { "en": "Please correct me if I'm wrong.", "hi": "अगर मैं गलत हूँ तो कृपया मुझे सुधारिए।" },
+        { "en": "I'm still learning, but I'll try.", "hi": "मैं अभी सीख रहा हूँ, पर मैं कोशिश करूँगा।" }
+      ]
+    },
+    {
+      "id": "not-yet",
+      "theme": "mindset",
+      "title": "Not Yet",
+      "hindiTitle": "अभी नहीं",
+      "audience": "kids",
+      "level": "A1",
+      "minutes": 2,
+      "paragraphs": [
+        "Arjun got four out of twenty in his maths test. He threw his pencil on the desk and said, \"I'm bad at maths. I can't do it.\"",
+        "His teacher, Mr. Khan, sat next to him. \"Let's change one word,\" he said. \"Say, 'I can't do it yet.'\" Arjun was confused. \"Why 'yet'?\"",
+        "\"Because 'yet' means you are on the way,\" Mr. Khan said. \"When you were a baby, you couldn't walk. You fell many times. Did you say, 'I'm bad at walking'?\" Arjun laughed. \"No!\"",
+        "Every day after that, Arjun practised five sums with his father. Some days were hard, but he kept saying, \"Not yet — but soon.\"",
+        "Two months later, he got sixteen out of twenty. He ran to Mr. Khan with his paper. \"I can do it now!\" Mr. Khan smiled. \"You always could. You just needed time and practice.\""
+      ],
+      "hindiSummary": "अर्जुन को गणित में कम अंक मिले और उसने कहा 'मैं नहीं कर सकता।' टीचर ने उसे 'अभी नहीं' कहना सिखाया। रोज़ थोड़े अभ्यास से दो महीने में उसके अंक बहुत बढ़ गए।",
+      "moral": "Add the word 'yet'. Skills grow with time and practice.",
+      "moralHindi": "'अभी नहीं' कहिए। हुनर समय और अभ्यास से बढ़ता है।",
+      "vocabulary": [
+        { "word": "yet", "hi": "अभी तक", "meaning": "until now; it can still happen later" },
+        { "word": "confused", "hi": "उलझन में", "meaning": "not able to understand" },
+        { "word": "practised", "hi": "अभ्यास किया", "meaning": "did something many times to get better" },
+        { "word": "sum", "hi": "सवाल (गणित का)", "meaning": "a maths problem" }
+      ],
+      "questions": [
+        { "q": "How many marks did Arjun get first?", "options": ["Four", "Ten", "Sixteen", "Twenty"], "answer": 0, "explanation": "He got four out of twenty." },
+        { "q": "What word did Mr. Khan add?", "options": ["Never", "Yet", "Today", "Maybe"], "answer": 1, "explanation": "He asked Arjun to say 'I can't do it yet.'" },
+        { "q": "What did Arjun do every day?", "options": ["Played games", "Watched TV", "Practised five sums with his father", "Read stories"], "answer": 2, "explanation": "He practised five sums daily with his father." }
+      ],
+      "reflection": "Finish the sentence: \"I can't ______ yet, but I am learning.\"",
+      "reflectionHindi": "वाक्य पूरा कीजिए: \"मैं अभी ______ नहीं कर पाता, पर सीख रहा हूँ।\"",
+      "usefulPhrases": [
+        { "en": "I can't do it yet, but I'm learning.", "hi": "मैं अभी यह नहीं कर पाता, पर सीख रहा हूँ।" },
+        { "en": "Can you show me one more time?", "hi": "क्या आप मुझे एक बार और दिखा सकते हैं?" }
+      ]
+    },
+    {
+      "id": "small-daily-step",
+      "theme": "mindset",
+      "title": "Ten Minutes a Day",
+      "hindiTitle": "रोज़ दस मिनट",
+      "audience": "adults",
+      "level": "B1",
+      "minutes": 3,
+      "paragraphs": [
+        "Mr. Desai was fifty-two years old and ran a small hardware shop. When his son moved to Australia, he wanted to speak to his grandchildren, but they spoke mostly English. \"I'm too old to learn now,\" he told his wife.",
+        "His wife replied, \"You learned to use UPI last year. Nobody thought you could do that either.\" He had no answer.",
+        "He didn't join an expensive course. Instead, he made one rule: ten minutes of English every day, no matter what. In the morning, before opening the shop, he read five sentences aloud. In the afternoon, he learned three new words from the products in his shop — screwdriver, hinge, adhesive.",
+        "Some days he felt silly. Some days he was too tired. On those days, he did only five minutes, but he never did zero.",
+        "After a year, he video-called his granddaughter and asked, \"What did you learn at school today?\" She answered in English, and he understood every word. She shouted, \"Mummy! Dadaji speaks English!\" Ten minutes a day had become sixty hours of learning."
+      ],
+      "hindiSummary": "52 साल के देसाई जी अपने पोते-पोतियों से अंग्रेज़ी में बात करना चाहते थे। उन्होंने रोज़ सिर्फ़ दस मिनट पढ़ने का नियम बनाया और कभी शून्य दिन नहीं छोड़ा। एक साल में वे पोती से अंग्रेज़ी में बात करने लगे।",
+      "moral": "Small daily steps beat big plans that never start. It's never too late to learn.",
+      "moralHindi": "रोज़ के छोटे कदम, कभी न शुरू होने वाली बड़ी योजनाओं से बेहतर हैं। सीखने की कोई उम्र नहीं होती।",
+      "vocabulary": [
+        { "word": "no matter what", "hi": "चाहे कुछ भी हो", "meaning": "in every situation" },
+        { "word": "aloud", "hi": "ज़ोर से (बोलकर)", "meaning": "in a voice others can hear" },
+        { "word": "silly", "hi": "बेवकूफ़ाना", "meaning": "foolish" },
+        { "word": "expensive", "hi": "महँगा", "meaning": "costing a lot of money" }
+      ],
+      "questions": [
+        { "q": "Why did Mr. Desai want to learn English?", "options": ["For his shop", "To talk to his grandchildren", "To travel", "For a job"], "answer": 1, "explanation": "His grandchildren in Australia spoke mostly English." },
+        { "q": "What was his one rule?", "options": ["One hour every Sunday", "Ten minutes every day", "A course every month", "Watch English films"], "answer": 1, "explanation": "Ten minutes of English every day, no matter what." },
+        { "q": "What did he do on tired days?", "options": ["Nothing", "Five minutes, never zero", "Twice as much the next day", "Paid a tutor"], "answer": 1, "explanation": "He did five minutes but never zero." }
+      ],
+      "reflection": "What is your 'ten minutes a day' habit going to be? When will you do it?",
+      "reflectionHindi": "आपकी 'रोज़ दस मिनट' वाली आदत क्या होगी? आप उसे कब करेंगे?",
+      "usefulPhrases": [
+        { "en": "It's never too late to learn.", "hi": "सीखने में कभी देर नहीं होती।" },
+        { "en": "A little every day is enough.", "hi": "रोज़ थोड़ा-थोड़ा काफ़ी है।" }
+      ]
+    },
+    {
+      "id": "count-of-ten",
+      "theme": "staying-calm",
+      "title": "The Count of Ten",
+      "hindiTitle": "दस तक गिनती",
+      "audience": "kids",
+      "level": "A2",
+      "minutes": 2,
+      "paragraphs": [
+        "Rohan had spent three days building a Lego aeroplane. When he came back from school, he found it broken on the floor. His little brother Neel was sitting next to it, holding a wing.",
+        "Rohan felt hot anger rising in his chest. He wanted to shout and grab the piece from Neel's hand. Then he remembered what his mother had taught him: \"When you're angry, stop, breathe and count to ten before you speak.\"",
+        "He closed his eyes. He breathed in slowly through his nose and out through his mouth. One… two… three… By the time he reached ten, his hands had stopped shaking.",
+        "Neel was crying. \"I just wanted to fly it,\" he said. \"I'm sorry.\" Rohan sat down next to him. \"I'm upset because I worked hard on it,\" he said calmly. \"But we can fix it together. Next time, please ask me first.\"",
+        "They rebuilt the aeroplane together. This time, Neel helped, and it had two extra wings. Later, their mother said, \"I'm proud of how you handled that, Rohan.\""
+      ],
+      "hindiSummary": "रोहन का बनाया हुआ लेगो हवाई जहाज़ छोटे भाई ने तोड़ दिया। गुस्से में चिल्लाने की बजाय रोहन ने रुककर साँस ली और दस तक गिना। फिर उसने शांति से अपनी बात कही और दोनों ने मिलकर जहाज़ फिर से बनाया।",
+      "moral": "Pause before you react. Calm words solve problems; angry words create new ones.",
+      "moralHindi": "प्रतिक्रिया से पहले रुकिए। शांत शब्द समस्या सुलझाते हैं; गुस्से के शब्द नई समस्या बनाते हैं।",
+      "vocabulary": [
+        { "word": "anger", "hi": "गुस्सा", "meaning": "a strong feeling when something seems wrong or unfair" },
+        { "word": "breathe", "hi": "साँस लेना", "meaning": "to take air in and out" },
+        { "word": "upset", "hi": "दुखी / परेशान", "meaning": "unhappy or worried" },
+        { "word": "handled", "hi": "संभाला", "meaning": "dealt with a situation" }
+      ],
+      "questions": [
+        { "q": "What did Rohan find when he came home?", "options": ["A new toy", "His Lego aeroplane broken", "His homework torn", "His brother sleeping"], "answer": 1, "explanation": "His Lego aeroplane was broken on the floor." },
+        { "q": "What did Rohan do before speaking?", "options": ["Shouted", "Called his mother", "Breathed and counted to ten", "Went to his room"], "answer": 2, "explanation": "He stopped, breathed slowly and counted to ten." },
+        { "q": "What did Rohan ask Neel to do next time?", "options": ["Stay away", "Ask first", "Buy a new one", "Say sorry to Mummy"], "answer": 1, "explanation": "He said, 'Next time, please ask me first.'" }
+      ],
+      "reflection": "What makes you angry quickly? Practise: stop, breathe, count to ten, then say how you feel.",
+      "reflectionHindi": "आपको किस बात पर जल्दी गुस्सा आता है? अभ्यास कीजिए: रुकिए, साँस लीजिए, दस तक गिनिए, फिर अपनी भावना बताइए।",
+      "usefulPhrases": [
+        { "en": "I'm upset because…", "hi": "मैं परेशान हूँ क्योंकि…" },
+        { "en": "Next time, please ask me first.", "hi": "अगली बार, कृपया पहले मुझसे पूछ लेना।" },
+        { "en": "Give me a minute to calm down.", "hi": "मुझे शांत होने के लिए एक मिनट दो।" }
+      ]
+    },
+    {
+      "id": "angry-customer",
+      "theme": "staying-calm",
+      "title": "The Man at Counter Three",
+      "hindiTitle": "काउंटर तीन वाला आदमी",
+      "audience": "adults",
+      "level": "B1",
+      "minutes": 3,
+      "paragraphs": [
+        "Pooja worked at counter three of a busy bank branch. One afternoon, a man walked up and slammed his passbook on the counter. \"Your bank has stolen my money!\" he shouted. \"Two thousand rupees are missing. This is the third time I've come here!\"",
+        "The whole branch went quiet. Pooja's heart started beating fast. Her first thought was to defend herself: \"I didn't take your money!\" But she knew that would only make him angrier.",
+        "She took a slow breath, lowered her voice and said, \"Sir, I understand you're upset, and I'm sorry you've had to come three times. Let me look into this right now.\" She turned her screen towards him so he could see what she was checking.",
+        "The money had been deducted as an annual debit card fee. Pooja explained it clearly and showed him the bank's notice. Then she added, \"Since you hardly use the card, I can change it to a free basic card, so this won't happen next year.\"",
+        "The man was quiet for a moment. \"Thank you for explaining,\" he said. \"Nobody told me this before. I'm sorry I shouted.\" Pooja smiled. \"That's okay, sir. Anyone would be upset.\""
+      ],
+      "hindiSummary": "एक नाराज़ ग्राहक ने बैंक में चिल्लाकर कहा कि उसके पैसे गायब हैं। पूजा ने खुद का बचाव करने की बजाय शांत आवाज़ में उसकी भावना स्वीकारी, स्क्रीन दिखाकर कारण समझाया और समाधान दिया। ग्राहक ने खुद माफ़ी माँगी।",
+      "moral": "When others are angry, stay calm: listen, acknowledge the feeling, then solve the problem.",
+      "moralHindi": "जब सामने वाला गुस्से में हो, आप शांत रहिए: सुनिए, उसकी भावना मानिए, फिर समस्या हल कीजिए।",
+      "vocabulary": [
+        { "word": "slammed", "hi": "ज़ोर से पटका", "meaning": "put down with force and noise" },
+        { "word": "defend", "hi": "बचाव करना", "meaning": "to protect yourself from blame" },
+        { "word": "deducted", "hi": "काटा गया", "meaning": "taken away from an amount" },
+        { "word": "acknowledge", "hi": "स्वीकार करना", "meaning": "to accept or show you understand" }
+      ],
+      "questions": [
+        { "q": "What was Pooja's first thought?", "options": ["To call the manager", "To defend herself", "To leave the counter", "To shout back"], "answer": 1, "explanation": "She first wanted to defend herself but chose not to." },
+        { "q": "Why was the money missing?", "options": ["Someone stole it", "A system error", "An annual debit card fee", "A loan payment"], "answer": 2, "explanation": "It was deducted as an annual debit card fee." },
+        { "q": "Why did Pooja turn her screen towards him?", "options": ["To show she was hiding nothing", "To play a video", "Because it was broken", "To show the time"], "answer": 0, "explanation": "Showing what she was checking built trust." }
+      ],
+      "reflection": "Remember a time someone shouted at you. What words could you have used to calm the situation?",
+      "reflectionHindi": "याद कीजिए जब किसी ने आप पर चिल्लाया था। स्थिति शांत करने के लिए आप कौन-से शब्द बोल सकते थे?",
+      "usefulPhrases": [
+        { "en": "I understand you're upset. Let me look into this right now.", "hi": "मैं समझता हूँ आप परेशान हैं। मैं अभी इसे देखता हूँ।" },
+        { "en": "Anyone would be upset in this situation.", "hi": "इस स्थिति में कोई भी परेशान होता।" }
+      ]
+    },
+    {
+      "id": "exam-morning",
+      "theme": "staying-calm",
+      "title": "Exam Morning",
+      "hindiTitle": "परीक्षा की सुबह",
+      "audience": "all",
+      "level": "A2",
+      "minutes": 3,
+      "paragraphs": [
+        "On the morning of her board exam, Tanvi couldn't eat breakfast. Her stomach hurt and her hands were cold. \"What if I forget everything?\" she said to her elder brother, Aditya.",
+        "Aditya had felt the same before his own exams. \"Let's do the box breathing I learned,\" he said. \"Breathe in for four seconds, hold for four, breathe out for four, hold for four. Do it four times.\" Tanvi tried it. Her shoulders slowly relaxed.",
+        "Then Aditya took a piece of paper and drew a line down the middle. On one side he wrote \"Things I can control\", and on the other, \"Things I can't control\". Tanvi filled it in: she could control her sleep, her revision and reading the questions carefully. She couldn't control which questions came or how others performed.",
+        "\"Now forget the right side,\" Aditya said. \"Put all your energy into the left side.\"",
+        "In the exam hall, when Tanvi saw a difficult question, she felt the panic again. She put her pen down, did one round of box breathing and moved to a question she knew. Later, she came back to the hard one and solved half of it. She walked out of the hall tired, but calm and proud."
+      ],
+      "hindiSummary": "परीक्षा की सुबह तन्वी बहुत घबराई हुई थी। भाई ने उसे 'बॉक्स ब्रीदिंग' (4-4-4-4) सिखाई और उन चीज़ों पर ध्यान देने को कहा जो उसके नियंत्रण में हैं। परीक्षा में कठिन सवाल देखकर उसने साँस ली, आसान सवाल पहले किए और शांत रही।",
+      "moral": "Breathe slowly and focus only on what you can control.",
+      "moralHindi": "धीरे साँस लीजिए और केवल उन बातों पर ध्यान दीजिए जो आपके बस में हैं।",
+      "vocabulary": [
+        { "word": "panic", "hi": "घबराहट", "meaning": "sudden strong fear" },
+        { "word": "control", "hi": "नियंत्रण", "meaning": "the power to decide or change something" },
+        { "word": "relaxed", "hi": "ढीला / आराम में", "meaning": "calm, not tense" },
+        { "word": "revision", "hi": "दोहराना (पढ़ाई)", "meaning": "studying again before an exam" }
+      ],
+      "questions": [
+        { "q": "How does box breathing work?", "options": ["Breathe fast for one minute", "In 4, hold 4, out 4, hold 4", "Hold your breath as long as possible", "Breathe only through the mouth"], "answer": 1, "explanation": "Breathe in, hold, breathe out and hold — four seconds each." },
+        { "q": "Which is something Tanvi could control?", "options": ["Which questions came", "Her sleep and revision", "Other students' marks", "The weather"], "answer": 1, "explanation": "She could control sleep, revision and reading questions carefully." },
+        { "q": "What did Tanvi do when she saw a hard question?", "options": ["Left the exam", "Cried", "Breathed and moved to a question she knew", "Copied from a friend"], "answer": 2, "explanation": "She breathed, answered an easier question, then came back." }
+      ],
+      "reflection": "Make your own two lists for something that worries you: what you can control, and what you can't.",
+      "reflectionHindi": "किसी चिंता के लिए दो सूचियाँ बनाइए: क्या आपके बस में है और क्या नहीं।",
+      "usefulPhrases": [
+        { "en": "Let me take a deep breath first.", "hi": "पहले मुझे एक गहरी साँस लेने दो।" },
+        { "en": "I'll focus on what I can control.", "hi": "मैं उस पर ध्यान दूँगा जो मेरे बस में है।" }
+      ]
+    },
+    {
+      "id": "lost-in-market",
+      "theme": "handling-situations",
+      "title": "Lost in the Crowd",
+      "hindiTitle": "भीड़ में खो जाना",
+      "audience": "kids",
+      "level": "A1",
+      "minutes": 2,
+      "paragraphs": [
+        "It was the week before Diwali, and there was a huge crowd in the market. Seven-year-old Isha was holding her mother's hand. She stopped to look at a shop full of shining lamps. When she turned around, her mother was gone.",
+        "Isha's eyes filled with tears. She wanted to run and search everywhere. Then she remembered the family safety rule: \"If you get lost, stay where you are. Find a shopkeeper, a police officer or a mother with children. Tell them your parent's phone number.\"",
+        "Isha stayed near the lamp shop. She went to the lady at the counter and said, \"Excuse me, Aunty. I can't find my mother. Can you please call her? Her number is 98765 43210.\"",
+        "The lady called the number at once. \"Your daughter is safe with me at the lamp shop near the temple gate,\" she said. Two minutes later, Isha's mother came running and hugged her tightly.",
+        "\"You did everything right,\" her mother said. \"You stayed calm, you stayed in one place and you asked a safe person for help.\" Isha smiled. Knowing her mother's phone number by heart had been the most useful thing she had ever learned."
+      ],
+      "hindiSummary": "दिवाली के बाज़ार में ईशा अपनी माँ से बिछड़ गई। उसने परिवार का सुरक्षा नियम याद किया — एक जगह रुको, किसी दुकानदार या पुलिस से मदद माँगो, और माँ का फ़ोन नंबर बताओ। दुकानदार ने फ़ोन किया और माँ तुरंत आ गईं।",
+      "moral": "If you are lost: stay where you are, ask a safe person, and know your parent's phone number by heart.",
+      "moralHindi": "अगर खो जाओ: वहीं रुको, किसी सुरक्षित व्यक्ति से मदद माँगो, और माता-पिता का फ़ोन नंबर याद रखो।",
+      "vocabulary": [
+        { "word": "crowd", "hi": "भीड़", "meaning": "a lot of people together" },
+        { "word": "safe", "hi": "सुरक्षित", "meaning": "not in danger" },
+        { "word": "by heart", "hi": "ज़बानी याद", "meaning": "remembered perfectly" },
+        { "word": "hugged", "hi": "गले लगाया", "meaning": "held someone close with your arms" }
+      ],
+      "questions": [
+        { "q": "What is the first rule if you get lost?", "options": ["Run and search", "Stay where you are", "Go home alone", "Hide"], "answer": 1, "explanation": "Stay where you are so your family can find you." },
+        { "q": "Whom did Isha ask for help?", "options": ["A stranger on a bike", "The lady at the shop counter", "Another child", "Nobody"], "answer": 1, "explanation": "She asked the lady at the shop counter, a safe person." },
+        { "q": "What information helped the most?", "options": ["Her school name", "Her mother's phone number", "Her house colour", "Her age"], "answer": 1, "explanation": "Knowing her mother's number by heart let the shopkeeper call her." }
+      ],
+      "reflection": "Parents: practise this with your child today. Can they say your phone number without looking?",
+      "reflectionHindi": "माता-पिता: आज ही बच्चे के साथ अभ्यास कीजिए। क्या वे बिना देखे आपका फ़ोन नंबर बोल सकते हैं?",
+      "usefulPhrases": [
+        { "en": "Excuse me, I can't find my mother. Can you please call her?", "hi": "माफ़ कीजिए, मुझे मेरी मम्मी नहीं मिल रहीं। क्या आप उन्हें फ़ोन कर देंगे?" },
+        { "en": "My mother's number is…", "hi": "मेरी मम्मी का नंबर है…" }
+      ]
+    },
+    {
+      "id": "mistake-at-work",
+      "theme": "handling-situations",
+      "title": "The Wrong Report",
+      "hindiTitle": "गलत रिपोर्ट",
+      "audience": "adults",
+      "level": "B1",
+      "minutes": 3,
+      "paragraphs": [
+        "At 6:40 p.m., Vikram was packing his bag when he noticed something terrible. The sales report he had sent to the regional head an hour earlier used last month's figures. The meeting with the director was at nine the next morning.",
+        "His first instinct was to stay quiet and hope nobody noticed. His second was to blame the system. Instead, he sat down, took a breath and asked himself three questions: What exactly went wrong? How serious is it? What can I do right now?",
+        "He corrected the report in thirty minutes and checked every number twice. Then he called his manager, Ms. Kapoor. \"I made a mistake in today's report — I used last month's data,\" he said. \"I've already prepared the corrected version. Shall I send it to the regional head with a short note?\"",
+        "Ms. Kapoor was silent for a second. Then she said, \"Thank you for telling me tonight and not tomorrow at nine. Yes, send it, and copy me.\"",
+        "The next week, Vikram added a simple checklist to his reporting process: check the date range, compare totals with the previous report, and get a second pair of eyes for important files. The mistake never happened again, and his manager began trusting him with bigger reports."
+      ],
+      "hindiSummary": "विक्रम ने गलत आँकड़ों वाली रिपोर्ट भेज दी थी। चुप रहने या सिस्टम पर दोष डालने की बजाय उसने शांत होकर गलती सुधारी, तुरंत मैनेजर को बताया और समाधान के साथ पहुँचा। फिर उसने चेकलिस्ट बनाई ताकि गलती दोबारा न हो।",
+      "moral": "When you make a mistake: pause, fix what you can, tell the right people early, and prevent it next time.",
+      "moralHindi": "गलती हो जाए तो: रुकिए, जो सुधार सकते हैं सुधारिए, सही लोगों को जल्दी बताइए, और आगे के लिए रोकथाम कीजिए।",
+      "vocabulary": [
+        { "word": "instinct", "hi": "सहज प्रवृत्ति", "meaning": "a natural first reaction" },
+        { "word": "blame", "hi": "दोष देना", "meaning": "to say something is someone else's fault" },
+        { "word": "figures", "hi": "आँकड़े", "meaning": "numbers" },
+        { "word": "a second pair of eyes", "hi": "किसी और से जाँच करवाना", "meaning": "another person to check your work" }
+      ],
+      "questions": [
+        { "q": "What was wrong with the report?", "options": ["It was late", "It used last month's figures", "It was sent to the wrong person", "It was too long"], "answer": 1, "explanation": "The report used last month's figures." },
+        { "q": "What did Vikram do before calling his manager?", "options": ["Went home", "Corrected the report", "Blamed the system", "Deleted the email"], "answer": 1, "explanation": "He corrected and double-checked the report first, so he called with a solution." },
+        { "q": "Why did Ms. Kapoor thank him?", "options": ["For working late", "For telling her early", "For a new idea", "For a good sale"], "answer": 1, "explanation": "He told her the same evening, not at the meeting the next day." }
+      ],
+      "reflection": "The three questions: What exactly went wrong? How serious is it? What can I do right now? Try them on a problem you have this week.",
+      "reflectionHindi": "तीन सवाल: ठीक-ठीक क्या गलत हुआ? कितना गंभीर है? मैं अभी क्या कर सकता हूँ? इस हफ़्ते की किसी समस्या पर आज़माइए।",
+      "usefulPhrases": [
+        { "en": "I made a mistake, and I've already prepared the corrected version.", "hi": "मुझसे गलती हुई, और मैंने सुधारा हुआ संस्करण तैयार कर लिया है।" },
+        { "en": "Could you please double-check this for me?", "hi": "क्या आप कृपया इसे एक बार फिर से जाँच देंगे?" }
+      ]
+    },
+    {
+      "id": "say-no-politely",
+      "theme": "handling-situations",
+      "title": "Saying No to Friends",
+      "hindiTitle": "दोस्तों को ना कहना",
+      "audience": "all",
+      "level": "A2",
+      "minutes": 3,
+      "paragraphs": [
+        "During the maths exam, Karan's best friend Varun pushed a small paper towards him. \"Quick, write the answers to questions three and four,\" he whispered. \"We're friends, right?\"",
+        "Karan's heart was beating fast. He didn't want to lose his friend, but he knew cheating was wrong. If the teacher saw, both of them would get zero.",
+        "He gently pushed the paper back and wrote his own answers. After the exam, Varun was angry. \"Some friend you are,\" he said.",
+        "Karan stayed calm. \"I'm your friend, and that's why I said no,\" he said. \"If we were caught, we'd both be in big trouble. But I can help you properly. Let's study together every evening before the next exam.\"",
+        "Varun didn't speak to him for two days. On the third day, he came to Karan's house with his maths book. \"Okay,\" he said, \"teach me question four.\" A month later, Varun passed the test on his own, and he was prouder of those marks than of any mark he had ever copied."
+      ],
+      "hindiSummary": "परीक्षा में दोस्त वरुण ने करण से नकल करवाने को कहा। करण ने विनम्रता से मना किया और बाद में शांति से समझाया कि सच्चा दोस्त ही ना कहता है, और साथ पढ़ने की पेशकश की। वरुण ने खुद पढ़कर परीक्षा पास की।",
+      "moral": "A true friend can say no. Refuse politely, explain why, and offer a better way.",
+      "moralHindi": "सच्चा दोस्त ना भी कह सकता है। विनम्रता से मना कीजिए, कारण बताइए, और बेहतर रास्ता सुझाइए।",
+      "vocabulary": [
+        { "word": "cheating", "hi": "नकल / धोखा", "meaning": "breaking rules to get an advantage" },
+        { "word": "gently", "hi": "धीरे से / नरमी से", "meaning": "in a soft, kind way" },
+        { "word": "caught", "hi": "पकड़े गए", "meaning": "found doing something wrong" },
+        { "word": "refuse", "hi": "मना करना", "meaning": "to say no" }
+      ],
+      "questions": [
+        { "q": "What did Varun ask Karan to do?", "options": ["Lend a pen", "Write answers for him", "Leave early", "Ask the teacher"], "answer": 1, "explanation": "Varun asked Karan to write the answers to two questions." },
+        { "q": "What better way did Karan offer?", "options": ["To cheat next time", "To study together every evening", "To tell the teacher", "To change schools"], "answer": 1, "explanation": "He offered to study together before the next exam." },
+        { "q": "How did Varun feel about his marks a month later?", "options": ["Ashamed", "Proud, because he earned them", "Angry", "Bored"], "answer": 1, "explanation": "He was prouder of marks he earned himself." }
+      ],
+      "reflection": "Practise saying no politely: \"No, I can't do that, because… But I can…\"",
+      "reflectionHindi": "विनम्रता से ना कहने का अभ्यास कीजिए: \"नहीं, मैं यह नहीं कर सकता, क्योंकि… लेकिन मैं… कर सकता हूँ।\"",
+      "usefulPhrases": [
+        { "en": "No, I can't do that, but I can help you in another way.", "hi": "नहीं, मैं यह नहीं कर सकता, लेकिन मैं दूसरे तरीके से तुम्हारी मदद कर सकता हूँ।" },
+        { "en": "I'm saying no because I care about you.", "hi": "मैं ना इसलिए कह रहा हूँ क्योंकि मुझे तुम्हारी परवाह है।" }
+      ]
+    },
+    {
+      "id": "fraud-call",
+      "theme": "handling-situations",
+      "title": "The Call from the 'Bank'",
+      "hindiTitle": "'बैंक' से आया फ़ोन",
+      "audience": "all",
+      "level": "B1",
+      "minutes": 3,
+      "paragraphs": [
+        "Sunita Aunty was making tea when her phone rang. A polite voice said, \"Madam, I'm calling from your bank. Your account will be blocked in thirty minutes because your KYC is not updated. I've sent you an OTP. Please tell me the number quickly.\"",
+        "She felt scared. Her pension came into that account. The man kept saying, \"Hurry, madam, only twenty-five minutes left.\" Her hands were shaking as she opened the message.",
+        "Then she noticed the words in the SMS: \"Do not share this OTP with anyone, including bank staff.\" She remembered the family rule her son had written on the fridge: \"Banks never ask for OTP or PIN on the phone. If someone hurries you, hang up.\"",
+        "Sunita Aunty took a breath and said firmly, \"I will visit my branch myself. Thank you.\" She disconnected the call. The man called again twice; she didn't answer.",
+        "The next day, at the bank, the manager told her there was no problem with her account. \"You did exactly the right thing,\" he said. \"Fraudsters create panic so that people don't think. You stayed calm and protected your money.\" That evening, she told the story to her friends in the building, so they would be safe too."
+      ],
+      "hindiSummary": "सुनीता आंटी को 'बैंक' के नाम पर फ़ोन आया, जिसमें डर दिखाकर OTP माँगा गया। उन्होंने SMS की चेतावनी और परिवार का नियम याद किया — बैंक कभी फ़ोन पर OTP नहीं माँगता। उन्होंने फ़ोन काट दिया और खुद बैंक जाकर पता किया। उनका खाता सुरक्षित था।",
+      "moral": "Fraud works by creating panic. Slow down, never share OTP or PIN, and verify by going to the source yourself.",
+      "moralHindi": "धोखेबाज़ घबराहट पैदा करते हैं। रुकिए, OTP या PIN कभी मत बताइए, और खुद असली स्रोत से जाँच कीजिए।",
+      "vocabulary": [
+        { "word": "fraudster", "hi": "धोखेबाज़", "meaning": "a person who tricks people to steal money" },
+        { "word": "firmly", "hi": "दृढ़ता से", "meaning": "in a strong, clear way" },
+        { "word": "disconnected", "hi": "फ़ोन काट दिया", "meaning": "ended the call" },
+        { "word": "verify", "hi": "पुष्टि करना", "meaning": "to check that something is true" }
+      ],
+      "questions": [
+        { "q": "What did the caller want?", "options": ["Her address", "The OTP", "Her pension book", "A meeting"], "answer": 1, "explanation": "He asked her to tell him the OTP." },
+        { "q": "Why did the caller keep saying 'hurry'?", "options": ["The bank was closing", "To create panic so she wouldn't think", "Her tea was boiling", "He was busy"], "answer": 1, "explanation": "Fraudsters create panic so that people don't think." },
+        { "q": "What did Sunita Aunty do?", "options": ["Shared the OTP", "Hung up and visited her branch", "Sent money", "Gave her PIN"], "answer": 1, "explanation": "She disconnected and verified at her own branch." }
+      ],
+      "reflection": "Write your family's money-safety rules and put them where everyone can see them.",
+      "reflectionHindi": "अपने परिवार के पैसों की सुरक्षा के नियम लिखिए और ऐसी जगह लगाइए जहाँ सब देख सकें।",
+      "usefulPhrases": [
+        { "en": "I don't share OTPs on the phone. I'll visit my branch myself.", "hi": "मैं फ़ोन पर OTP नहीं बताता। मैं खुद अपनी शाखा जाऊँगा।" },
+        { "en": "Let me check and call you back on the official number.", "hi": "मैं जाँच करके आधिकारिक नंबर पर वापस फ़ोन करूँगा।" }
+      ]
+    }
+  ]
+}

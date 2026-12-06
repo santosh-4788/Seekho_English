@@ -1,0 +1,9 @@
+# Caddy (Apache-2.0, free) as an HTTPS reverse proxy in front of the API.
+# Caddy obtains and renews a free Let's Encrypt certificate automatically.
+# Requirements: a DNS name pointing at this machine and ports 80 + 443 reachable from the internet.
+api.your-domain.example {
+    encode gzip
+    reverse_proxy 127.0.0.1:5080
+    # Never serve anything else from this host.
+    header -Server
+}

@@ -1,0 +1,440 @@
+{
+  "mascot": {
+    "name": "Mitthu",
+    "hindiName": "मिट्ठू",
+    "kind": "parrot",
+    "greetings": [
+      { "en": "Hello, friend! Let's learn!", "hi": "नमस्ते दोस्त! चलो सीखें!" },
+      { "en": "Hi! I am Mitthu, your parrot friend!", "hi": "हाय! मैं मिट्ठू हूँ, तुम्हारा तोता दोस्त!" },
+      { "en": "Good to see you again!", "hi": "तुम्हें फिर से देखकर बहुत अच्छा लगा!" },
+      { "en": "Are you ready to play and learn?", "hi": "क्या तुम खेलने और सीखने के लिए तैयार हो?" },
+      { "en": "Welcome back, little star!", "hi": "वापस आने पर स्वागत है, छोटे सितारे!" },
+      { "en": "Let's learn some new words today!", "hi": "चलो आज कुछ नए शब्द सीखते हैं!" },
+      { "en": "Flap, flap! Mitthu is here!", "hi": "फड़-फड़! मिट्ठू आ गया!" }
+    ],
+    "praise": [
+      { "en": "Super!", "hi": "शाबाश!" },
+      { "en": "Well done!", "hi": "बहुत बढ़िया!" },
+      { "en": "You got it right!", "hi": "तुमने सही जवाब दिया!" },
+      { "en": "Wow, you are so clever!", "hi": "वाह, तुम तो बहुत होशियार हो!" },
+      { "en": "Great job, friend!", "hi": "कमाल कर दिया, दोस्त!" },
+      { "en": "That's correct!", "hi": "बिल्कुल सही!" },
+      { "en": "You are a star!", "hi": "तुम तो सितारे हो!" },
+      { "en": "Mitthu is so happy!", "hi": "मिट्ठू बहुत खुश है!" },
+      { "en": "Excellent! Keep going!", "hi": "बहुत अच्छे! ऐसे ही आगे बढ़ो!" },
+      { "en": "Perfect answer!", "hi": "एकदम सही जवाब!" },
+      { "en": "High five!", "hi": "ताली दो!" },
+      { "en": "You learn so fast!", "hi": "तुम कितनी जल्दी सीखते हो!" }
+    ],
+    "encourage": [
+      { "en": "Try again!", "hi": "फिर से कोशिश करो!" },
+      { "en": "Oops! Let's try once more.", "hi": "अरे! चलो एक बार और कोशिश करें।" },
+      { "en": "That's okay. You can do it!", "hi": "कोई बात नहीं। तुम कर सकते हो!" },
+      { "en": "Almost! Look again.", "hi": "बस थोड़ा सा! फिर से देखो।" },
+      { "en": "Mistakes help us learn.", "hi": "गलतियों से ही हम सीखते हैं।" },
+      { "en": "Don't worry, Mitthu will help you.", "hi": "चिंता मत करो, मिट्ठू तुम्हारी मदद करेगा।" },
+      { "en": "Think a little and try again.", "hi": "थोड़ा सोचो और फिर से कोशिश करो।" }
+    ]
+  },
+  "themes": [
+    {
+      "slug": "alphabet", "title": "Alphabet", "hindiTitle": "वर्णमाला (ABC)", "emoji": "🔤", "ages": "4-12",
+      "items": [
+        { "word": "A", "emoji": "🍎", "hindi": "सेब", "sentence": "A is for apple." },
+        { "word": "B", "emoji": "🍌", "hindi": "केला", "sentence": "B is for banana." },
+        { "word": "C", "emoji": "🐱", "hindi": "बिल्ली", "sentence": "C is for cat." },
+        { "word": "D", "emoji": "🐶", "hindi": "कुत्ता", "sentence": "D is for dog." },
+        { "word": "E", "emoji": "🐘", "hindi": "हाथी", "sentence": "E is for elephant." },
+        { "word": "F", "emoji": "🐟", "hindi": "मछली", "sentence": "F is for fish." },
+        { "word": "G", "emoji": "🍇", "hindi": "अंगूर", "sentence": "G is for grapes." },
+        { "word": "H", "emoji": "🏠", "hindi": "घर", "sentence": "H is for house." },
+        { "word": "I", "emoji": "🍦", "hindi": "आइसक्रीम", "sentence": "I is for ice cream." },
+        { "word": "J", "emoji": "🧃", "hindi": "जूस", "sentence": "J is for juice." },
+        { "word": "K", "emoji": "🪁", "hindi": "पतंग", "sentence": "K is for kite." },
+        { "word": "L", "emoji": "🦁", "hindi": "शेर", "sentence": "L is for lion." },
+        { "word": "M", "emoji": "🥭", "hindi": "आम", "sentence": "M is for mango." },
+        { "word": "N", "emoji": "🪺", "hindi": "घोंसला", "sentence": "N is for nest." },
+        { "word": "O", "emoji": "🍊", "hindi": "संतरा", "sentence": "O is for orange." },
+        { "word": "P", "emoji": "🦜", "hindi": "तोता", "sentence": "P is for parrot." },
+        { "word": "Q", "emoji": "👸", "hindi": "रानी", "sentence": "Q is for queen." },
+        { "word": "R", "emoji": "🐰", "hindi": "खरगोश", "sentence": "R is for rabbit." },
+        { "word": "S", "emoji": "☀️", "hindi": "सूरज", "sentence": "S is for sun." },
+        { "word": "T", "emoji": "🐯", "hindi": "बाघ", "sentence": "T is for tiger." },
+        { "word": "U", "emoji": "☂️", "hindi": "छाता", "sentence": "U is for umbrella." },
+        { "word": "V", "emoji": "🚐", "hindi": "वैन", "sentence": "V is for van." },
+        { "word": "W", "emoji": "⌚", "hindi": "घड़ी", "sentence": "W is for watch." },
+        { "word": "X", "emoji": "🩻", "hindi": "एक्स-रे", "sentence": "X is for X-ray." },
+        { "word": "Y", "emoji": "🪀", "hindi": "यो-यो", "sentence": "Y is for yo-yo." },
+        { "word": "Z", "emoji": "🦓", "hindi": "ज़ेबरा", "sentence": "Z is for zebra." }
+      ]
+    },
+    {
+      "slug": "animals", "title": "Animals", "hindiTitle": "जानवर", "emoji": "🐘", "ages": "4-12",
+      "items": [
+        { "word": "elephant", "emoji": "🐘", "hindi": "हाथी", "sentence": "The elephant is big." },
+        { "word": "lion", "emoji": "🦁", "hindi": "शेर", "sentence": "The lion can roar." },
+        { "word": "tiger", "emoji": "🐯", "hindi": "बाघ", "sentence": "The tiger has stripes." },
+        { "word": "monkey", "emoji": "🐒", "hindi": "बंदर", "sentence": "The monkey eats a banana." },
+        { "word": "cow", "emoji": "🐄", "hindi": "गाय", "sentence": "The cow gives us milk." },
+        { "word": "dog", "emoji": "🐕", "hindi": "कुत्ता", "sentence": "My dog wags its tail." },
+        { "word": "cat", "emoji": "🐈", "hindi": "बिल्ली", "sentence": "The cat says meow." },
+        { "word": "horse", "emoji": "🐎", "hindi": "घोड़ा", "sentence": "The horse runs fast." },
+        { "word": "camel", "emoji": "🐪", "hindi": "ऊँट", "sentence": "The camel lives in the desert." },
+        { "word": "goat", "emoji": "🐐", "hindi": "बकरी", "sentence": "The goat eats grass." },
+        { "word": "rabbit", "emoji": "🐇", "hindi": "खरगोश", "sentence": "The rabbit can hop." },
+        { "word": "peacock", "emoji": "🦚", "hindi": "मोर", "sentence": "The peacock is dancing." },
+        { "word": "parrot", "emoji": "🦜", "hindi": "तोता", "sentence": "The parrot is green." },
+        { "word": "fish", "emoji": "🐟", "hindi": "मछली", "sentence": "The fish swims in water." },
+        { "word": "frog", "emoji": "🐸", "hindi": "मेंढक", "sentence": "The frog can jump." },
+        { "word": "snake", "emoji": "🐍", "hindi": "साँप", "sentence": "The snake is long." },
+        { "word": "bear", "emoji": "🐻", "hindi": "भालू", "sentence": "The bear likes honey." },
+        { "word": "duck", "emoji": "🦆", "hindi": "बत्तख", "sentence": "The duck says quack." },
+        { "word": "hen", "emoji": "🐔", "hindi": "मुर्गी", "sentence": "The hen lays eggs." },
+        { "word": "mouse", "emoji": "🐭", "hindi": "चूहा", "sentence": "The mouse is small." }
+      ]
+    },
+    {
+      "slug": "fruits", "title": "Fruits", "hindiTitle": "फल", "emoji": "🥭", "ages": "4-12",
+      "items": [
+        { "word": "mango", "emoji": "🥭", "hindi": "आम", "sentence": "The mango is sweet." },
+        { "word": "apple", "emoji": "🍎", "hindi": "सेब", "sentence": "I eat a red apple." },
+        { "word": "banana", "emoji": "🍌", "hindi": "केला", "sentence": "The banana is yellow." },
+        { "word": "grapes", "emoji": "🍇", "hindi": "अंगूर", "sentence": "I like green grapes." },
+        { "word": "orange", "emoji": "🍊", "hindi": "संतरा", "sentence": "The orange is juicy." },
+        { "word": "watermelon", "emoji": "🍉", "hindi": "तरबूज़", "sentence": "Watermelon is good in summer." },
+        { "word": "pineapple", "emoji": "🍍", "hindi": "अनानास", "sentence": "The pineapple has spiky leaves." },
+        { "word": "coconut", "emoji": "🥥", "hindi": "नारियल", "sentence": "The coconut is hard." },
+        { "word": "strawberry", "emoji": "🍓", "hindi": "स्ट्रॉबेरी", "sentence": "The strawberry is red." },
+        { "word": "cherries", "emoji": "🍒", "hindi": "चेरी", "sentence": "I have two cherries." },
+        { "word": "pear", "emoji": "🍐", "hindi": "नाशपाती", "sentence": "The pear is green." },
+        { "word": "peach", "emoji": "🍑", "hindi": "आड़ू", "sentence": "The peach is soft." },
+        { "word": "lemon", "emoji": "🍋", "hindi": "नींबू", "sentence": "The lemon is sour." },
+        { "word": "kiwi", "emoji": "🥝", "hindi": "कीवी", "sentence": "The kiwi is green inside." },
+        { "word": "melon", "emoji": "🍈", "hindi": "खरबूजा", "sentence": "Mama cuts a melon." },
+        { "word": "blueberries", "emoji": "🫐", "hindi": "ब्लूबेरी", "sentence": "Blueberries are small and blue." }
+      ]
+    },
+    {
+      "slug": "vegetables", "title": "Vegetables", "hindiTitle": "सब्ज़ियाँ", "emoji": "🥕", "ages": "4-12",
+      "items": [
+        { "word": "carrot", "emoji": "🥕", "hindi": "गाजर", "sentence": "The carrot is orange." },
+        { "word": "potato", "emoji": "🥔", "hindi": "आलू", "sentence": "I like potato curry." },
+        { "word": "tomato", "emoji": "🍅", "hindi": "टमाटर", "sentence": "The tomato is red." },
+        { "word": "onion", "emoji": "🧅", "hindi": "प्याज़", "sentence": "Onions make me cry." },
+        { "word": "garlic", "emoji": "🧄", "hindi": "लहसुन", "sentence": "Garlic smells strong." },
+        { "word": "brinjal", "emoji": "🍆", "hindi": "बैंगन", "sentence": "The brinjal is purple." },
+        { "word": "corn", "emoji": "🌽", "hindi": "भुट्टा", "sentence": "We eat corn in the rain." },
+        { "word": "cucumber", "emoji": "🥒", "hindi": "खीरा", "sentence": "The cucumber is cool." },
+        { "word": "chilli", "emoji": "🌶️", "hindi": "मिर्च", "sentence": "The chilli is very hot." },
+        { "word": "capsicum", "emoji": "🫑", "hindi": "शिमला मिर्च", "sentence": "The capsicum is green." },
+        { "word": "broccoli", "emoji": "🥦", "hindi": "ब्रोकली", "sentence": "Broccoli looks like a tree." },
+        { "word": "mushroom", "emoji": "🍄", "hindi": "मशरूम", "sentence": "The mushroom is small." },
+        { "word": "peas", "emoji": "🫛", "hindi": "मटर", "sentence": "Peas are in a pod." },
+        { "word": "ginger", "emoji": "🫚", "hindi": "अदरक", "sentence": "Papa puts ginger in tea." },
+        { "word": "sweet potato", "emoji": "🍠", "hindi": "शकरकंद", "sentence": "The sweet potato is tasty." },
+        { "word": "spinach", "emoji": "🥬", "hindi": "पालक", "sentence": "Spinach makes us strong." }
+      ]
+    },
+    {
+      "slug": "colours", "title": "Colours", "hindiTitle": "रंग", "emoji": "🌈", "ages": "4-12",
+      "items": [
+        { "word": "red", "emoji": "🔴", "hindi": "लाल", "sentence": "The apple is red." },
+        { "word": "green", "emoji": "🟢", "hindi": "हरा", "sentence": "The leaf is green." },
+        { "word": "blue", "emoji": "🔵", "hindi": "नीला", "sentence": "The sky is blue." },
+        { "word": "yellow", "emoji": "🟡", "hindi": "पीला", "sentence": "The sun is yellow." },
+        { "word": "orange", "emoji": "🟠", "hindi": "नारंगी", "sentence": "The carrot is orange." },
+        { "word": "purple", "emoji": "🟣", "hindi": "बैंगनी", "sentence": "The grapes are purple." },
+        { "word": "brown", "emoji": "🟤", "hindi": "भूरा", "sentence": "The bear is brown." },
+        { "word": "black", "emoji": "⚫", "hindi": "काला", "sentence": "The crow is black." },
+        { "word": "white", "emoji": "⚪", "hindi": "सफ़ेद", "sentence": "Milk is white." },
+        { "word": "pink", "emoji": "🩷", "hindi": "गुलाबी", "sentence": "My frock is pink." },
+        { "word": "grey", "emoji": "🩶", "hindi": "स्लेटी", "sentence": "The elephant is grey." }
+      ]
+    },
+    {
+      "slug": "numbers", "title": "Numbers", "hindiTitle": "गिनती", "emoji": "🔢", "ages": "4-12",
+      "items": [
+        { "word": "one", "emoji": "☀️", "hindi": "एक", "sentence": "I see one sun." },
+        { "word": "two", "emoji": "👀", "hindi": "दो", "sentence": "I have two eyes." },
+        { "word": "three", "emoji": "✏️", "hindi": "तीन", "sentence": "I have three pencils." },
+        { "word": "four", "emoji": "🪁", "hindi": "चार", "sentence": "I have four kites." },
+        { "word": "five", "emoji": "🖐️", "hindi": "पाँच", "sentence": "I have five fingers." },
+        { "word": "six", "emoji": "🥚", "hindi": "छह", "sentence": "I see six eggs." },
+        { "word": "seven", "emoji": "🌈", "hindi": "सात", "sentence": "A rainbow has seven colours." },
+        { "word": "eight", "emoji": "🐙", "hindi": "आठ", "sentence": "An octopus has eight arms." },
+        { "word": "nine", "emoji": "🎈", "hindi": "नौ", "sentence": "I have nine balloons." },
+        { "word": "ten", "emoji": "🔟", "hindi": "दस", "sentence": "I have ten toes." },
+        { "word": "eleven", "emoji": "⚽", "hindi": "ग्यारह", "sentence": "Eleven players play football." },
+        { "word": "twelve", "emoji": "🍌", "hindi": "बारह", "sentence": "I have twelve bananas." },
+        { "word": "thirteen", "emoji": "🍬", "hindi": "तेरह", "sentence": "She has thirteen sweets." },
+        { "word": "fourteen", "emoji": "🖍️", "hindi": "चौदह", "sentence": "I have fourteen crayons." },
+        { "word": "fifteen", "emoji": "🌸", "hindi": "पंद्रह", "sentence": "I see fifteen flowers." },
+        { "word": "sixteen", "emoji": "🐟", "hindi": "सोलह", "sentence": "There are sixteen fish." },
+        { "word": "seventeen", "emoji": "🍪", "hindi": "सत्रह", "sentence": "We have seventeen cookies." },
+        { "word": "eighteen", "emoji": "🦆", "hindi": "अठारह", "sentence": "I see eighteen ducks." },
+        { "word": "nineteen", "emoji": "⭐", "hindi": "उन्नीस", "sentence": "I see nineteen stars." },
+        { "word": "twenty", "emoji": "🍎", "hindi": "बीस", "sentence": "I have twenty apples." }
+      ]
+    },
+    {
+      "slug": "family", "title": "Family", "hindiTitle": "परिवार", "emoji": "👪", "ages": "4-12",
+      "items": [
+        { "word": "mother", "emoji": "👩", "hindi": "माँ", "sentence": "My mother loves me." },
+        { "word": "father", "emoji": "👨", "hindi": "पापा", "sentence": "My father is tall." },
+        { "word": "brother", "emoji": "👦", "hindi": "भाई", "sentence": "My brother plays cricket." },
+        { "word": "sister", "emoji": "👧", "hindi": "बहन", "sentence": "My sister sings well." },
+        { "word": "grandmother", "emoji": "👵", "hindi": "दादी / नानी", "sentence": "Grandmother tells me stories." },
+        { "word": "grandfather", "emoji": "👴", "hindi": "दादा / नाना", "sentence": "Grandfather walks with me." },
+        { "word": "baby", "emoji": "👶", "hindi": "छोटा बच्चा", "sentence": "The baby is sleeping." },
+        { "word": "uncle", "emoji": "🧔", "hindi": "चाचा / मामा", "sentence": "My uncle has a beard." },
+        { "word": "aunt", "emoji": "👩‍🦱", "hindi": "चाची / मौसी", "sentence": "My aunt makes tasty food." },
+        { "word": "son", "emoji": "🧒", "hindi": "बेटा", "sentence": "Raju is their son." },
+        { "word": "daughter", "emoji": "👧", "hindi": "बेटी", "sentence": "Meera is their daughter." },
+        { "word": "family", "emoji": "👪", "hindi": "परिवार", "sentence": "I love my family." }
+      ]
+    },
+    {
+      "slug": "body-parts", "title": "Body Parts", "hindiTitle": "शरीर के अंग", "emoji": "🧍", "ages": "4-12",
+      "items": [
+        { "word": "eye", "emoji": "👁️", "hindi": "आँख", "sentence": "I see with my eyes." },
+        { "word": "ear", "emoji": "👂", "hindi": "कान", "sentence": "I hear with my ears." },
+        { "word": "nose", "emoji": "👃", "hindi": "नाक", "sentence": "I smell with my nose." },
+        { "word": "mouth", "emoji": "👄", "hindi": "मुँह", "sentence": "I eat with my mouth." },
+        { "word": "tongue", "emoji": "👅", "hindi": "जीभ", "sentence": "My tongue tastes food." },
+        { "word": "tooth", "emoji": "🦷", "hindi": "दाँत", "sentence": "I brush my teeth." },
+        { "word": "hand", "emoji": "✋", "hindi": "हाथ", "sentence": "Wash your hands." },
+        { "word": "finger", "emoji": "👆", "hindi": "उँगली", "sentence": "I point with my finger." },
+        { "word": "arm", "emoji": "💪", "hindi": "बाँह", "sentence": "My arm is strong." },
+        { "word": "leg", "emoji": "🦵", "hindi": "टाँग", "sentence": "I kick with my leg." },
+        { "word": "foot", "emoji": "🦶", "hindi": "पैर", "sentence": "I stand on my feet." },
+        { "word": "face", "emoji": "🙂", "hindi": "चेहरा", "sentence": "My face is smiling." },
+        { "word": "brain", "emoji": "🧠", "hindi": "दिमाग", "sentence": "I think with my brain." },
+        { "word": "heart", "emoji": "🫀", "hindi": "दिल", "sentence": "My heart goes thump." },
+        { "word": "lungs", "emoji": "🫁", "hindi": "फेफड़े", "sentence": "I breathe with my lungs." },
+        { "word": "bone", "emoji": "🦴", "hindi": "हड्डी", "sentence": "Milk makes bones strong." }
+      ]
+    },
+    {
+      "slug": "basic-words", "title": "Basic Words", "hindiTitle": "रोज़ के शब्द", "emoji": "🎒", "ages": "4-12",
+      "items": [
+        { "word": "ball", "emoji": "⚽", "hindi": "गेंद", "sentence": "I kick the ball." },
+        { "word": "book", "emoji": "📕", "hindi": "किताब", "sentence": "I read a book." },
+        { "word": "chair", "emoji": "🪑", "hindi": "कुर्सी", "sentence": "Sit on the chair." },
+        { "word": "bag", "emoji": "🎒", "hindi": "बस्ता", "sentence": "My bag is heavy." },
+        { "word": "bed", "emoji": "🛏️", "hindi": "बिस्तर", "sentence": "I sleep on my bed." },
+        { "word": "cup", "emoji": "☕", "hindi": "कप", "sentence": "The cup is hot." },
+        { "word": "door", "emoji": "🚪", "hindi": "दरवाज़ा", "sentence": "Please shut the door." },
+        { "word": "home", "emoji": "🏠", "hindi": "घर", "sentence": "I love my home." },
+        { "word": "school", "emoji": "🏫", "hindi": "स्कूल", "sentence": "I go to school." },
+        { "word": "car", "emoji": "🚗", "hindi": "कार", "sentence": "The car is red." },
+        { "word": "bus", "emoji": "🚌", "hindi": "बस", "sentence": "The school bus is yellow." },
+        { "word": "tree", "emoji": "🌳", "hindi": "पेड़", "sentence": "The tree is tall." },
+        { "word": "sun", "emoji": "☀️", "hindi": "सूरज", "sentence": "The sun is hot." },
+        { "word": "moon", "emoji": "🌙", "hindi": "चाँद", "sentence": "The moon shines at night." },
+        { "word": "star", "emoji": "⭐", "hindi": "तारा", "sentence": "I see a star." },
+        { "word": "water", "emoji": "💧", "hindi": "पानी", "sentence": "Drink clean water." },
+        { "word": "milk", "emoji": "🥛", "hindi": "दूध", "sentence": "I drink milk daily." },
+        { "word": "toy", "emoji": "🧸", "hindi": "खिलौना", "sentence": "This is my toy." },
+        { "word": "clock", "emoji": "🕰️", "hindi": "घड़ी", "sentence": "The clock says ten." },
+        { "word": "phone", "emoji": "📱", "hindi": "फ़ोन", "sentence": "Mama's phone is ringing." }
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "slug": "riya-shares-her-mangoes", "title": "Riya Shares Her Mangoes", "hindiTitle": "रिया ने आम बाँटे", "ages": "4-7", "emoji": "🥭",
+      "pages": [
+        { "emoji": "👧🥭", "text": "Riya has three big mangoes. She is happy.", "hindi": "रिया के पास तीन बड़े आम हैं। वह खुश है।" },
+        { "emoji": "👦😢", "text": "Her friend Sonu has no mango. He looks sad.", "hindi": "उसके दोस्त सोनू के पास कोई आम नहीं है। वह उदास दिखता है।" },
+        { "emoji": "👧🤝👦", "text": "Riya gives Sonu one mango.", "hindi": "रिया सोनू को एक आम देती है।" },
+        { "emoji": "👦😊🥭", "text": "Sonu smiles. \"Thank you, Riya!\"", "hindi": "सोनू मुस्कुराता है। \"धन्यवाद, रिया!\"" },
+        { "emoji": "👧👦💛", "text": "Sharing makes two friends happy.", "hindi": "बाँटने से दोनों दोस्त खुश हो जाते हैं।" }
+      ],
+      "questions": [
+        { "question": "What does Riya have?", "options": ["🥭 mangoes", "🍌 bananas", "🍎 apples"], "answer": 0 },
+        { "question": "How did Sonu feel first?", "options": ["😊 happy", "😢 sad"], "answer": 1 },
+        { "question": "What did Riya do?", "options": ["🏃 She ran away.", "🤝 She shared a mango.", "😴 She slept."], "answer": 1 },
+        { "question": "How many mangoes did Riya have?", "options": ["2️⃣ two", "3️⃣ three", "5️⃣ five"], "answer": 1 }
+      ]
+    },
+    {
+      "slug": "the-lost-puppy", "title": "The Lost Puppy", "hindiTitle": "खोया हुआ पिल्ला", "ages": "4-7", "emoji": "🐶",
+      "pages": [
+        { "emoji": "🐶🌧️", "text": "A little puppy is wet. It is cold.", "hindi": "एक छोटा पिल्ला भीगा हुआ है। उसे ठंड लग रही है।" },
+        { "emoji": "👦🐶", "text": "Aman sees the puppy. He wants to help.", "hindi": "अमन पिल्ले को देखता है। वह मदद करना चाहता है।" },
+        { "emoji": "👦👩", "text": "Aman asks his mother first.", "hindi": "अमन पहले अपनी माँ से पूछता है।" },
+        { "emoji": "👩🥛🐶", "text": "Mother gives the puppy milk and a towel.", "hindi": "माँ पिल्ले को दूध और एक तौलिया देती है।" },
+        { "emoji": "🐶💤❤️", "text": "The puppy is warm now. It sleeps happily.", "hindi": "अब पिल्ले को गर्मी मिल गई है। वह आराम से सो जाता है।" }
+      ],
+      "questions": [
+        { "question": "Who was wet and cold?", "options": ["🐶 the puppy", "🐱 the cat", "🐦 the bird"], "answer": 0 },
+        { "question": "Who did Aman ask first?", "options": ["👨 his father", "👩 his mother"], "answer": 1 },
+        { "question": "What did the puppy drink?", "options": ["🥛 milk", "🧃 juice", "☕ tea"], "answer": 0 }
+      ]
+    },
+    {
+      "slug": "tidy-up-time", "title": "Tidy-Up Time", "hindiTitle": "सफ़ाई का समय", "ages": "4-7", "emoji": "🧸",
+      "pages": [
+        { "emoji": "🧸🚗📚", "text": "Toys are all over the floor.", "hindi": "खिलौने पूरे फ़र्श पर बिखरे हैं।" },
+        { "emoji": "👧🔍", "text": "Pari cannot find her teddy bear.", "hindi": "परी को अपना टेडी बियर नहीं मिल रहा।" },
+        { "emoji": "👧🧺", "text": "Pari puts her toys in the box. One by one!", "hindi": "परी अपने खिलौने डिब्बे में रखती है। एक-एक करके!" },
+        { "emoji": "👧🧸", "text": "Look! Teddy was under the cars.", "hindi": "देखो! टेडी गाड़ियों के नीचे था।" },
+        { "emoji": "🏠✨😊", "text": "The room is clean. Pari is proud.", "hindi": "कमरा साफ़ हो गया। परी को खुद पर गर्व है।" }
+      ],
+      "questions": [
+        { "question": "What did Pari lose?", "options": ["🧸 her teddy", "⚽ her ball", "📕 her book"], "answer": 0 },
+        { "question": "Where did Pari put her toys?", "options": ["🛏️ on the bed", "🧺 in the box", "🚪 near the door"], "answer": 1 },
+        { "question": "How was the room at the end?", "options": ["✨ clean", "🗑️ messy"], "answer": 0 }
+      ]
+    },
+    {
+      "slug": "the-honest-coin", "title": "The Honest Coin", "hindiTitle": "ईमानदार सिक्का", "ages": "4-7", "emoji": "🪙",
+      "pages": [
+        { "emoji": "👦🪙", "text": "Kabir finds a coin in class.", "hindi": "कबीर को कक्षा में एक सिक्का मिलता है।" },
+        { "emoji": "👦🤔", "text": "He thinks, \"This is not my coin.\"", "hindi": "वह सोचता है, \"यह मेरा सिक्का नहीं है।\"" },
+        { "emoji": "👦👩‍🏫", "text": "Kabir gives the coin to his teacher.", "hindi": "कबीर सिक्का अपनी टीचर को दे देता है।" },
+        { "emoji": "👧😊🪙", "text": "It is Neha's coin. She is very happy.", "hindi": "वह नेहा का सिक्का है। वह बहुत खुश होती है।" },
+        { "emoji": "👩‍🏫⭐👦", "text": "Teacher says, \"Kabir, you are honest!\"", "hindi": "टीचर कहती हैं, \"कबीर, तुम ईमानदार हो!\"" }
+      ],
+      "questions": [
+        { "question": "What did Kabir find?", "options": ["🪙 a coin", "✏️ a pencil", "🍬 a sweet"], "answer": 0 },
+        { "question": "Who did Kabir give it to?", "options": ["👩‍🏫 his teacher", "👨 his father"], "answer": 0 },
+        { "question": "Whose coin was it?", "options": ["👦 Kabir's", "👧 Neha's", "👩‍🏫 the teacher's"], "answer": 1 },
+        { "question": "What kind of boy is Kabir?", "options": ["⭐ honest", "😠 angry"], "answer": 0 }
+      ]
+    },
+    {
+      "slug": "tara-tries-again", "title": "Tara Tries Again", "hindiTitle": "तारा ने फिर कोशिश की", "ages": "4-7", "emoji": "🚲",
+      "pages": [
+        { "emoji": "👧🚲", "text": "Tara has a new red cycle.", "hindi": "तारा के पास एक नई लाल साइकिल है।" },
+        { "emoji": "👧💥😢", "text": "She falls down. Ouch!", "hindi": "वह गिर जाती है। आउच!" },
+        { "emoji": "👨👧", "text": "Papa says, \"Try again. I am here.\"", "hindi": "पापा कहते हैं, \"फिर से कोशिश करो। मैं यहीं हूँ।\"" },
+        { "emoji": "👧🚲💨", "text": "Tara tries again and again.", "hindi": "तारा बार-बार कोशिश करती है।" },
+        { "emoji": "👧🚲🎉", "text": "Now she can ride! Tara is so happy.", "hindi": "अब वह साइकिल चला सकती है! तारा बहुत खुश है।" }
+      ],
+      "questions": [
+        { "question": "What does Tara have?", "options": ["🚲 a cycle", "🚗 a car", "🪁 a kite"], "answer": 0 },
+        { "question": "What happened first?", "options": ["💥 She fell down.", "🏆 She won a prize."], "answer": 0 },
+        { "question": "Who helped Tara?", "options": ["👵 Grandmother", "👨 Papa", "👩‍🏫 Teacher"], "answer": 1 }
+      ]
+    },
+    {
+      "slug": "the-little-tulsi-plant", "title": "The Little Tulsi Plant", "hindiTitle": "छोटा तुलसी का पौधा", "ages": "4-7", "emoji": "🌱",
+      "pages": [
+        { "emoji": "👵🌱", "text": "Dadi gives Arjun a small plant.", "hindi": "दादी अर्जुन को एक छोटा पौधा देती हैं।" },
+        { "emoji": "🌱🥀", "text": "The plant looks weak. Its leaves are dry.", "hindi": "पौधा कमज़ोर दिखता है। उसकी पत्तियाँ सूखी हैं।" },
+        { "emoji": "👦💧🌱", "text": "Arjun gives it water every morning.", "hindi": "अर्जुन हर सुबह उसे पानी देता है।" },
+        { "emoji": "☀️🌱", "text": "He keeps it in the sun.", "hindi": "वह उसे धूप में रखता है।" },
+        { "emoji": "🌿😊👵", "text": "Soon it is green and tall. Dadi smiles.", "hindi": "जल्दी ही पौधा हरा और लंबा हो जाता है। दादी मुस्कुराती हैं।" }
+      ],
+      "questions": [
+        { "question": "Who gave Arjun the plant?", "options": ["👵 Dadi", "👨 Papa", "👧 his sister"], "answer": 0 },
+        { "question": "What did Arjun give the plant?", "options": ["🥛 milk", "💧 water"], "answer": 1 },
+        { "question": "How was the plant at the end?", "options": ["🥀 dry", "🌿 green and tall"], "answer": 1 }
+      ]
+    },
+    {
+      "slug": "the-stranger-at-the-gate", "title": "The Stranger at the Gate", "hindiTitle": "गेट पर अजनबी", "ages": "8-12", "emoji": "🚪",
+      "pages": [
+        { "emoji": "🏫🎒👧", "text": "School was over, and Ananya waited at the gate for her mother.", "hindi": "स्कूल की छुट्टी हो गई थी, और अनन्या गेट पर अपनी माँ का इंतज़ार कर रही थी।" },
+        { "emoji": "🧑🚗", "text": "A man she did not know stopped his car near her.", "hindi": "एक आदमी, जिसे वह नहीं जानती थी, उसके पास अपनी कार रोकता है।" },
+        { "emoji": "🧑🍫", "text": "\"Your mother is busy. Come with me, I have chocolates,\" he said.", "hindi": "उसने कहा, \"तुम्हारी माँ व्यस्त हैं। मेरे साथ चलो, मेरे पास चॉकलेट हैं।\"" },
+        { "emoji": "👧✋", "text": "Ananya remembered her safety rule. She said, \"No, thank you,\" and stepped back.", "hindi": "अनन्या को अपना सुरक्षा नियम याद आया। उसने कहा, \"नहीं, धन्यवाद,\" और पीछे हट गई।" },
+        { "emoji": "👧🏃👮", "text": "She ran inside to the school guard and told him everything.", "hindi": "वह दौड़कर स्कूल के गार्ड के पास गई और उसे सब कुछ बता दिया।" },
+        { "emoji": "👮📞👩", "text": "The guard called her mother. She was only five minutes away.", "hindi": "गार्ड ने उसकी माँ को फ़ोन किया। वे बस पाँच मिनट की दूरी पर थीं।" },
+        { "emoji": "👩🤗👧", "text": "Mother hugged Ananya. \"You did the right thing. Always tell a grown-up you trust.\"", "hindi": "माँ ने अनन्या को गले लगाया। \"तुमने सही किया। हमेशा किसी भरोसेमंद बड़े को बताना।\"" }
+      ],
+      "questions": [
+        { "question": "Who was Ananya waiting for?", "options": ["👩 her mother", "👨 her uncle", "🧑 a stranger"], "answer": 0 },
+        { "question": "What did the stranger offer her?", "options": ["🍫 chocolates", "🎈 balloons", "📕 a book"], "answer": 0 },
+        { "question": "What did Ananya do?", "options": ["🚗 She got into the car.", "🏃 She told the school guard.", "🍫 She took the chocolates."], "answer": 1 },
+        { "question": "What is the safety rule?", "options": ["🗣️ Tell a grown-up you trust.", "🤫 Keep it a secret."], "answer": 0 }
+      ]
+    },
+    {
+      "slug": "the-new-girl-in-class", "title": "The New Girl in Class", "hindiTitle": "कक्षा में नई लड़की", "ages": "8-12", "emoji": "🏫",
+      "pages": [
+        { "emoji": "🏫👧", "text": "One Monday, a new girl named Zoya joined Class 5.", "hindi": "एक सोमवार, ज़ोया नाम की एक नई लड़की कक्षा 5 में आई।" },
+        { "emoji": "👧😟", "text": "She sat alone and did not talk to anyone.", "hindi": "वह अकेली बैठी रही और किसी से बात नहीं की।" },
+        { "emoji": "👦🤔", "text": "Rohan remembered his own first day. He had felt scared too.", "hindi": "रोहन को अपना पहला दिन याद आया। उसे भी डर लगा था।" },
+        { "emoji": "👦🍱👧", "text": "At lunch, he sat next to Zoya and shared his parathas.", "hindi": "लंच में वह ज़ोया के पास बैठा और अपने पराठे बाँटे।" },
+        { "emoji": "👧📕👦", "text": "They talked about books and found they both loved stories about space.", "hindi": "उन्होंने किताबों के बारे में बात की और पता चला कि दोनों को अंतरिक्ष की कहानियाँ पसंद हैं।" },
+        { "emoji": "👧😊👦🚀", "text": "Soon Zoya had many friends, but Rohan was her best friend.", "hindi": "जल्दी ही ज़ोया के कई दोस्त बन गए, पर रोहन उसका सबसे अच्छा दोस्त था।" }
+      ],
+      "questions": [
+        { "question": "Who was the new girl?", "options": ["👧 Zoya", "👧 Ananya", "👧 Pari"], "answer": 0 },
+        { "question": "How did Zoya feel at first?", "options": ["😟 alone and scared", "😄 very excited"], "answer": 0 },
+        { "question": "What did Rohan share?", "options": ["🍱 his parathas", "✏️ his pencils", "⚽ his ball"], "answer": 0 },
+        { "question": "What did they both love?", "options": ["🚀 stories about space", "🏏 cricket", "🎨 painting"], "answer": 0 }
+      ]
+    },
+    {
+      "slug": "the-bird-with-a-hurt-wing", "title": "The Bird with a Hurt Wing", "hindiTitle": "घायल पंख वाली चिड़िया", "ages": "8-12", "emoji": "🐦",
+      "pages": [
+        { "emoji": "🌳🐦", "text": "Vikram heard a soft cheep under the neem tree in the park.", "hindi": "विक्रम ने पार्क में नीम के पेड़ के नीचे एक धीमी चीं-चीं सुनी।" },
+        { "emoji": "🐦🩹", "text": "A little sparrow was on the ground. One wing was hurt.", "hindi": "एक छोटी गौरैया ज़मीन पर थी। उसका एक पंख घायल था।" },
+        { "emoji": "👦👴", "text": "Vikram did not touch it. He called his grandfather to help.", "hindi": "विक्रम ने उसे नहीं छुआ। उसने मदद के लिए अपने दादा को बुलाया।" },
+        { "emoji": "👴📦🐦", "text": "Grandfather gently put the bird in a box with soft cloth.", "hindi": "दादा ने चिड़िया को धीरे से नरम कपड़े वाले डिब्बे में रखा।" },
+        { "emoji": "🏥🐦", "text": "They took it to an animal doctor near the market.", "hindi": "वे उसे बाज़ार के पास एक पशु डॉक्टर के पास ले गए।" },
+        { "emoji": "💧🌾🐦", "text": "For a week, Vikram gave the sparrow water and grains.", "hindi": "एक हफ़्ते तक विक्रम ने गौरैया को पानी और दाने दिए।" },
+        { "emoji": "🐦🕊️☀️", "text": "One sunny morning, the sparrow flew away. Vikram waved goodbye.", "hindi": "एक धूप भरी सुबह, गौरैया उड़ गई। विक्रम ने हाथ हिलाकर अलविदा कहा।" }
+      ],
+      "questions": [
+        { "question": "What did Vikram find?", "options": ["🐦 a sparrow", "🐱 a kitten", "🐢 a turtle"], "answer": 0 },
+        { "question": "Who did Vikram call for help?", "options": ["👴 his grandfather", "👮 a policeman"], "answer": 0 },
+        { "question": "Where did they take the bird?", "options": ["🏫 to school", "🏥 to an animal doctor", "🛒 to a shop"], "answer": 1 },
+        { "question": "What happened at the end?", "options": ["🕊️ The bird flew away.", "😴 The bird slept forever."], "answer": 0 }
+      ]
+    },
+    {
+      "slug": "the-broken-vase", "title": "The Broken Vase", "hindiTitle": "टूटा हुआ फूलदान", "ages": "8-12", "emoji": "🏺",
+      "pages": [
+        { "emoji": "👦⚽🏠", "text": "Ishaan was playing football inside the house, though Mummy had said not to.", "hindi": "ईशान घर के अंदर फ़ुटबॉल खेल रहा था, जबकि मम्मी ने मना किया था।" },
+        { "emoji": "⚽💥🏺", "text": "The ball hit Mummy's blue vase, and it broke into pieces.", "hindi": "गेंद मम्मी के नीले फूलदान से टकराई, और वह टुकड़े-टुकड़े हो गया।" },
+        { "emoji": "👦😨🐈", "text": "Ishaan thought, \"I can say the cat did it.\"", "hindi": "ईशान ने सोचा, \"मैं कह सकता हूँ कि बिल्ली ने तोड़ा।\"" },
+        { "emoji": "👦🤔", "text": "But he felt bad. Blaming the cat was not fair.", "hindi": "पर उसे बुरा लगा। बिल्ली पर दोष डालना ठीक नहीं था।" },
+        { "emoji": "👦🗣️👩", "text": "When Mummy came home, Ishaan told her the truth and said sorry.", "hindi": "जब मम्मी घर आईं, ईशान ने उन्हें सच बताया और माफ़ी माँगी।" },
+        { "emoji": "👩🤗👦", "text": "Mummy was sad about the vase, but proud that he was honest.", "hindi": "मम्मी को फूलदान का दुख हुआ, पर उन्हें गर्व था कि वह सच बोला।" },
+        { "emoji": "👦🧹👩", "text": "Together they cleaned up, and Ishaan played football in the park after that.", "hindi": "दोनों ने मिलकर सफ़ाई की, और उसके बाद ईशान पार्क में फ़ुटबॉल खेलने लगा।" }
+      ],
+      "questions": [
+        { "question": "What broke the vase?", "options": ["⚽ a football", "🐈 the cat", "🏏 a bat"], "answer": 0 },
+        { "question": "Who did Ishaan want to blame first?", "options": ["👧 his sister", "🐈 the cat"], "answer": 1 },
+        { "question": "What did Ishaan do in the end?", "options": ["🤫 He hid the pieces.", "🗣️ He told the truth.", "🏃 He ran away."], "answer": 1 },
+        { "question": "Where does Ishaan play football now?", "options": ["🏠 in the house", "🌳 in the park"], "answer": 1 }
+      ]
+    }
+  ],
+  "stickers": [
+    { "slug": "happy-star", "emoji": "⭐", "name": "Happy Star", "stars": 3 },
+    { "slug": "little-chick", "emoji": "🐥", "name": "Little Chick", "stars": 5 },
+    { "slug": "sunny-sun", "emoji": "🌞", "name": "Sunny Sun", "stars": 8 },
+    { "slug": "busy-bee", "emoji": "🐝", "name": "Busy Bee", "stars": 10 },
+    { "slug": "rainbow-smile", "emoji": "🌈", "name": "Rainbow Smile", "stars": 12 },
+    { "slug": "jolly-frog", "emoji": "🐸", "name": "Jolly Frog", "stars": 15 },
+    { "slug": "sweet-mango", "emoji": "🥭", "name": "Sweet Mango", "stars": 20 },
+    { "slug": "flying-kite", "emoji": "🪁", "name": "Flying Kite", "stars": 25 },
+    { "slug": "cuddly-panda", "emoji": "🐼", "name": "Cuddly Panda", "stars": 30 },
+    { "slug": "dancing-peacock", "emoji": "🦚", "name": "Dancing Peacock", "stars": 35 },
+    { "slug": "bright-balloon", "emoji": "🎈", "name": "Bright Balloon", "stars": 40 },
+    { "slug": "clever-owl", "emoji": "🦉", "name": "Clever Owl", "stars": 45 },
+    { "slug": "cool-penguin", "emoji": "🐧", "name": "Cool Penguin", "stars": 50 },
+    { "slug": "gentle-elephant", "emoji": "🐘", "name": "Gentle Elephant", "stars": 60 },
+    { "slug": "magic-butterfly", "emoji": "🦋", "name": "Magic Butterfly", "stars": 70 },
+    { "slug": "speedy-race-car", "emoji": "🏎️", "name": "Speedy Race Car", "stars": 80 },
+    { "slug": "brave-lion", "emoji": "🦁", "name": "Brave Lion", "stars": 90 },
+    { "slug": "friendly-dolphin", "emoji": "🐬", "name": "Friendly Dolphin", "stars": 100 },
+    { "slug": "party-cake", "emoji": "🎂", "name": "Party Cake", "stars": 115 },
+    { "slug": "wise-turtle", "emoji": "🐢", "name": "Wise Turtle", "stars": 130 },
+    { "slug": "shiny-diya", "emoji": "🪔", "name": "Shiny Diya", "stars": 145 },
+    { "slug": "big-tiger", "emoji": "🐯", "name": "Big Tiger", "stars": 160 },
+    { "slug": "space-rocket", "emoji": "🚀", "name": "Space Rocket", "stars": 175 },
+    { "slug": "happy-unicorn", "emoji": "🦄", "name": "Happy Unicorn", "stars": 190 },
+    { "slug": "friendly-dragon", "emoji": "🐉", "name": "Friendly Dragon", "stars": 210 },
+    { "slug": "golden-medal", "emoji": "🏅", "name": "Golden Medal", "stars": 230 },
+    { "slug": "magic-wand", "emoji": "🪄", "name": "Magic Wand", "stars": 250 },
+    { "slug": "royal-crown", "emoji": "👑", "name": "Royal Crown", "stars": 265 },
+    { "slug": "champion-trophy", "emoji": "🏆", "name": "Champion Trophy", "stars": 280 },
+    { "slug": "mitthu-superstar", "emoji": "🦜", "name": "Mitthu Superstar", "stars": 300 }
+  ]
+}

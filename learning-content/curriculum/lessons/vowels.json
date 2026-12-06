@@ -1,0 +1,84 @@
+{
+  "slug": "vowels",
+  "kind": "lesson",
+  "title": "Vowels",
+  "hindiTitle": "स्वर (Vowels)",
+  "minutes": 12,
+  "intro": {
+    "en": "Five letters in English are vowels: A, E, I, O, U. Every word needs vowel sounds. Let us learn them and their short and long sounds.",
+    "hi": "अंग्रेज़ी में पाँच अक्षर स्वर (vowels) हैं: A, E, I, O, U। हर शब्द में स्वर की आवाज़ ज़रूरी होती है। आइए इन्हें और इनकी छोटी व लंबी आवाज़ें सीखें।"
+  },
+  "sections": [
+    {
+      "heading": "What is a vowel?",
+      "en": "A vowel is a letter whose sound comes out freely from an open mouth. The vowel letters are A, E, I, O and U. The other 21 letters are consonants.",
+      "hi": "Vowel वह अक्षर है जिसकी आवाज़ खुले मुँह से बिना रुकावट निकलती है — जैसे हिंदी में अ, आ, इ, ई, उ। अंग्रेज़ी में vowel अक्षर हैं A, E, I, O और U। बाक़ी 21 अक्षर consonants (व्यंजन) हैं।",
+      "rules": [
+        { "en": "The five vowels are: a, e, i, o, u.", "hi": "पाँच स्वर हैं: a, e, i, o, u।" },
+        { "en": "Almost every English word has at least one vowel letter: cat, pen, sit, dog, sun.", "hi": "लगभग हर अंग्रेज़ी शब्द में कम से कम एक vowel होता है: cat, pen, sit, dog, sun।" },
+        { "en": "Y sometimes works like a vowel, as in 'my' and 'happy'.", "hi": "Y कभी-कभी vowel की तरह काम करता है, जैसे 'my' और 'happy' में।" }
+      ]
+    },
+    {
+      "heading": "Short vowel sounds",
+      "en": "Each vowel has a short sound. In short words like cat, bed, pin, hot and cup, the vowel usually makes its short sound.",
+      "hi": "हर vowel की एक छोटी (short) आवाज़ होती है। cat, bed, pin, hot, cup जैसे छोटे शब्दों में vowel आमतौर पर अपनी short आवाज़ देता है।",
+      "table": {
+        "columns": ["Vowel", "Short sound (close to)", "Example words"],
+        "rows": [
+          ["a", "ऐ (as in cat — कैट)", "cat, bag, man, hat"],
+          ["e", "ए (as in pen — पेन)", "pen, bed, red, ten"],
+          ["i", "इ (as in sit — सिट)", "sit, pin, big, milk"],
+          ["o", "ऑ (as in hot — हॉट)", "hot, dog, box, top"],
+          ["u", "अ (as in cup — कप)", "cup, sun, bus, run"]
+        ]
+      }
+    },
+    {
+      "heading": "Long vowel sounds",
+      "en": "A long vowel sound is the same as the letter's name: A (ए), E (ई), I (आई), O (ओ), U (यू). A silent 'e' at the end of a word often makes the vowel long.",
+      "hi": "Long vowel की आवाज़ बिल्कुल उस अक्षर के नाम जैसी होती है: A (ए), E (ई), I (आई), O (ओ), U (यू)। शब्द के आख़िर में आने वाला चुप (silent) 'e' अक्सर vowel को लंबा बना देता है।",
+      "table": {
+        "columns": ["Short", "Long (with silent e)", "Long sound"],
+        "rows": [
+          ["cap (कैप)", "cape (केप)", "ए"],
+          ["pet (पेट)", "Pete (पीट)", "ई"],
+          ["kit (किट)", "kite (काइट)", "आई"],
+          ["hop (हॉप)", "hope (होप)", "ओ"],
+          ["cut (कट)", "cute (क्यूट)", "यू"]
+        ]
+      },
+      "examples": [
+        { "en": "I can see a kite.", "hi": "मुझे एक पतंग दिख रही है।", "note": "kite: i says its name (आई)." },
+        { "en": "The cake is on the plate.", "hi": "केक प्लेट पर है।", "note": "cake, plate: a says its name (ए)." }
+      ]
+    },
+    {
+      "heading": "a or an?",
+      "en": "Use 'an' before a word that starts with a vowel SOUND. Use 'a' before a consonant sound. Listen to the sound, not just the letter.",
+      "hi": "जिस शब्द की शुरुआत vowel की आवाज़ से हो, उससे पहले 'an' लगाइए। Consonant की आवाज़ से शुरू होने वाले शब्द से पहले 'a' लगाइए। अक्षर नहीं, आवाज़ पर ध्यान दीजिए।",
+      "rules": [
+        { "en": "an apple, an egg, an ice cream, an orange, an umbrella", "hi": "an apple (एक सेब), an egg (एक अंडा) — ये vowel की आवाज़ से शुरू होते हैं।" },
+        { "en": "a book, a cat, a dog, a pen", "hi": "a book (एक किताब), a cat (एक बिल्ली) — ये consonant की आवाज़ से शुरू होते हैं।" },
+        { "en": "a uniform, a university — 'u' here sounds like 'यू', a consonant sound.", "hi": "a uniform — यहाँ 'u' की आवाज़ 'यू' है, जो consonant जैसी है, इसलिए 'a'।" },
+        { "en": "an hour — the 'h' is silent, so it starts with a vowel sound (आवर).", "hi": "an hour — यहाँ 'h' बोला नहीं जाता, आवाज़ 'आवर' से शुरू होती है, इसलिए 'an'।" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "answer", "prompt": "Write the five vowels in order.", "answer": "a, e, i, o, u", "accept": ["a e i o u", "A, E, I, O, U", "AEIOU", "aeiou", "A E I O U"], "explanation": "The five vowels are a, e, i, o, u." },
+    { "id": "p2", "type": "fill", "prompt": "I eat ___ apple every day. (a / an)", "answer": "an", "accept": [], "explanation": "apple starts with a vowel sound, so 'an apple'." },
+    { "id": "p3", "type": "fill", "prompt": "She has ___ cat. (a / an)", "answer": "a", "accept": [], "explanation": "cat starts with a consonant sound, so 'a cat'." },
+    { "id": "p4", "type": "translate", "prompt": "एक अंडा", "answer": "an egg", "accept": ["An egg."], "explanation": "egg starts with the vowel sound 'e', so 'an egg'." },
+    { "id": "p5", "type": "rewrite", "prompt": "Add a silent e to make the vowel long: kit", "answer": "kite", "accept": [], "explanation": "kit (किट) + e = kite (काइट)." },
+    { "id": "p6", "type": "fill", "prompt": "Wait for ___ hour. (a / an)", "answer": "an", "accept": [], "explanation": "In 'hour' the h is silent; it starts with a vowel sound." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Which letter is a vowel?", "options": ["b", "o", "t", "m"], "answer": 1, "explanation": "o is one of the five vowels: a, e, i, o, u.", "explanationHindi": "o पाँच स्वरों (a, e, i, o, u) में से एक है।" },
+    { "id": "q2", "question": "How many vowel letters are in English?", "options": ["5", "6", "21", "26"], "answer": 0, "explanation": "There are 5 vowel letters: a, e, i, o, u.", "explanationHindi": "अंग्रेज़ी में 5 vowel अक्षर हैं।" },
+    { "id": "q3", "question": "Choose the correct one.", "options": ["a orange", "an orange", "an book", "an dog"], "answer": 1, "explanation": "orange starts with a vowel sound, so 'an orange'.", "explanationHindi": "orange की आवाज़ vowel से शुरू होती है, इसलिए 'an'।" },
+    { "id": "q4", "question": "Choose the correct one.", "options": ["an university", "a university", "an uniform", "an car"], "answer": 1, "explanation": "'university' starts with a 'यू' sound, which is a consonant sound, so 'a university'.", "explanationHindi": "university 'यू' की आवाज़ से शुरू होता है, इसलिए 'a' लगता है।" },
+    { "id": "q5", "question": "In which word does 'a' make the LONG sound (ए)?", "options": ["cat", "hat", "cake", "bag"], "answer": 2, "explanation": "cake has a silent e at the end, so the a says its name: केक.", "explanationHindi": "cake के आख़िर में silent e है, इसलिए a लंबा (ए) बोला जाता है।" },
+    { "id": "q6", "question": "Which word has a SHORT 'i' sound (इ)?", "options": ["kite", "bike", "pin", "time"], "answer": 2, "explanation": "pin (पिन) has a short i. The others have a long i (आई).", "explanationHindi": "pin में छोटा 'इ' है; बाक़ी में लंबा 'आई'।" }
+  ]
+}

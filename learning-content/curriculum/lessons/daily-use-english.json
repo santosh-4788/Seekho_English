@@ -1,0 +1,100 @@
+{
+  "slug": "daily-use-english",
+  "kind": "lesson",
+  "title": "Daily Use English",
+  "hindiTitle": "रोज़मर्रा की अंग्रेज़ी",
+  "minutes": 16,
+  "intro": {
+    "en": "Learn short, natural English sentences for everyday life — at home, at the shop, at the office and while travelling. These are the sentences you can start using today.",
+    "hi": "रोज़ की ज़िंदगी के छोटे और स्वाभाविक अंग्रेज़ी वाक्य सीखिए — घर पर, दुकान पर, ऑफ़िस में और सफ़र के दौरान। ये ऐसे वाक्य हैं जिन्हें आप आज से ही बोलना शुरू कर सकते हैं।"
+  },
+  "sections": [
+    {
+      "heading": "At home",
+      "en": "Family conversations are the easiest place to practise. Use these sentences in the morning, at meals and at night.",
+      "hi": "घर पर परिवार के साथ अभ्यास करना सबसे आसान है। सुबह उठने से लेकर रात सोने तक इन वाक्यों को बोलने की आदत डालिए।",
+      "examples": [
+        { "en": "Good morning! Did you sleep well?", "hi": "सुप्रभात! नींद अच्छी आई?" },
+        { "en": "Breakfast is ready. Come and eat.", "hi": "नाश्ता तैयार है। आओ, खा लो।" },
+        { "en": "Please switch off the fan.", "hi": "ज़रा पंखा बंद कर दो।", "note": "Say 'switch off', not 'close the fan'." },
+        { "en": "Where are my keys?", "hi": "मेरी चाबियाँ कहाँ हैं?" },
+        { "en": "I'm going out. I'll be back in an hour.", "hi": "मैं बाहर जा रहा हूँ। एक घंटे में वापस आ जाऊँगा।" },
+        { "en": "Can you charge my phone, please?", "hi": "मेरा फ़ोन चार्ज पर लगा दोगे?" },
+        { "en": "It's late. Let's go to bed.", "hi": "देर हो गई है। चलो सो जाते हैं।" }
+      ]
+    },
+    {
+      "heading": "At the shop and market",
+      "en": "Shopping needs a few fixed phrases for asking price, quantity and payment.",
+      "hi": "ख़रीदारी में कुछ तय वाक्य काम आते हैं — दाम पूछना, कितना चाहिए बताना और पेमेंट करना।",
+      "examples": [
+        { "en": "How much is this?", "hi": "यह कितने का है?" },
+        { "en": "Give me one kilo of onions, please.", "hi": "एक किलो प्याज़ दे दीजिए।" },
+        { "en": "Do you have a smaller size?", "hi": "क्या इससे छोटा साइज़ है?" },
+        { "en": "It's too expensive. Can you reduce the price?", "hi": "यह बहुत महँगा है। कुछ कम कर दीजिए।" },
+        { "en": "Can I pay by UPI?", "hi": "क्या मैं UPI से पेमेंट कर सकता हूँ?" },
+        { "en": "Please give me a bag.", "hi": "एक थैली दे दीजिए।" }
+      ]
+    },
+    {
+      "heading": "At the office",
+      "en": "At work, polite and short sentences sound professional. Notice how 'please', 'could' and 'sorry' make requests softer.",
+      "hi": "ऑफ़िस में छोटे और विनम्र वाक्य अच्छे लगते हैं। Please, could और sorry जैसे शब्द आपकी बात को नरम और प्रोफ़ेशनल बनाते हैं।",
+      "examples": [
+        { "en": "Sorry, I'm late. The traffic was bad.", "hi": "माफ़ कीजिए, देर हो गई। ट्रैफ़िक बहुत था।" },
+        { "en": "Could you send me the file, please?", "hi": "क्या आप मुझे वह फ़ाइल भेज सकते हैं?" },
+        { "en": "I'll finish it by five o'clock.", "hi": "मैं इसे पाँच बजे तक पूरा कर दूँगा।" },
+        { "en": "The meeting has started.", "hi": "मीटिंग शुरू हो गई है।" },
+        { "en": "I'm on leave tomorrow.", "hi": "मैं कल छुट्टी पर हूँ।" },
+        { "en": "Let me check and get back to you.", "hi": "मैं देखकर आपको बताता हूँ।" }
+      ]
+    },
+    {
+      "heading": "Travelling",
+      "en": "Trains, autos and buses are part of daily life. These sentences help you ask for directions and tickets.",
+      "hi": "ट्रेन, ऑटो और बस हमारी रोज़ की ज़िंदगी का हिस्सा हैं। ये वाक्य रास्ता और टिकट पूछने में मदद करेंगे।",
+      "examples": [
+        { "en": "Which platform does the Pune train leave from?", "hi": "पुणे वाली ट्रेन किस प्लेटफ़ॉर्म से जाती है?" },
+        { "en": "Is this seat free?", "hi": "क्या यह सीट खाली है?" },
+        { "en": "How far is the station from here?", "hi": "यहाँ से स्टेशन कितनी दूर है?" },
+        { "en": "Please stop here.", "hi": "भैया, यहीं रोक दीजिए।" },
+        { "en": "The train is running late.", "hi": "ट्रेन लेट चल रही है।" }
+      ]
+    },
+    {
+      "heading": "Small words that make you sound natural",
+      "en": "Indian learners often translate Hindi directly. Here are natural English choices for common situations.",
+      "hi": "हम अक्सर हिंदी से सीधा अनुवाद कर देते हैं, जिससे अंग्रेज़ी अटपटी लगती है। नीचे दिए गए स्वाभाविक रूप याद कर लीजिए।",
+      "table": {
+        "columns": ["Avoid", "Say instead", "Hindi"],
+        "rows": [
+          ["Close the light.", "Switch off the light.", "लाइट बंद करो।"],
+          ["Open the TV.", "Turn on the TV.", "टीवी चलाओ।"],
+          ["I am having a doubt.", "I have a question.", "मुझे एक सवाल पूछना है।"],
+          ["Do one thing…", "Here's an idea… / Why don't you…", "एक काम करो…"],
+          ["What is your good name?", "May I know your name?", "आपका शुभ नाम?"],
+          ["I will do it and tell you.", "I'll let you know.", "मैं बताता हूँ।"]
+        ]
+      }
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "translate", "prompt": "यह कितने का है?", "answer": "How much is this?", "accept": ["How much is it?", "What is the price of this?", "What's the price of this?", "How much does this cost?"], "explanation": "The common shop question: How much is this?" },
+    { "id": "p2", "type": "translate", "prompt": "पंखा बंद कर दो।", "answer": "Switch off the fan.", "accept": ["Please switch off the fan.", "Turn off the fan.", "Please turn off the fan.", "Switch the fan off."], "explanation": "Machines are switched/turned off, not closed." },
+    { "id": "p3", "type": "translate", "prompt": "ट्रेन लेट चल रही है।", "answer": "The train is running late.", "accept": ["The train is late.", "Train is running late."], "explanation": "'Running late' is the natural phrase." },
+    { "id": "p4", "type": "translate", "prompt": "मैं कल छुट्टी पर हूँ।", "answer": "I am on leave tomorrow.", "accept": ["I'm on leave tomorrow.", "I will be on leave tomorrow.", "I'll be on leave tomorrow."], "explanation": "छुट्टी (office) = leave; 'on leave'." },
+    { "id": "p5", "type": "fill", "prompt": "Could you ___ me the file, please? (भेजना)", "answer": "send", "accept": [], "explanation": "भेजना = send; after 'could you' use the base verb." },
+    { "id": "p6", "type": "rewrite", "prompt": "Make it natural: Open the TV.", "answer": "Turn on the TV.", "accept": ["Switch on the TV.", "Turn the TV on.", "Switch the TV on.", "Please turn on the TV.", "Please switch on the TV."], "explanation": "We turn on / switch on machines." },
+    { "id": "p7", "type": "answer", "prompt": "A shopkeeper asks: 'How will you pay?' Answer that you will pay by UPI.", "answer": "I will pay by UPI.", "accept": ["I'll pay by UPI.", "By UPI.", "UPI, please.", "I'll pay through UPI.", "I will pay through UPI."], "explanation": "Pay by UPI / by card / in cash." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "What do you say to turn off a light?", "options": ["Close the light.", "Switch off the light.", "Shut the light.", "Stop the light."], "answer": 1, "explanation": "Lights and fans are switched off.", "explanationHindi": "लाइट, पंखा आदि के लिए switch off/turn off कहते हैं।" },
+    { "id": "q2", "question": "Which is the polite office request?", "options": ["Send me file.", "You send file now.", "Could you send me the file, please?", "File send kar do."], "answer": 2, "explanation": "'Could you… please?' is polite.", "explanationHindi": "Could you… please? विनम्र तरीका है।" },
+    { "id": "q3", "question": "'क्या यह सीट खाली है?' in English is…", "options": ["Is this seat empty free?", "Is this seat free?", "This seat is free?", "Seat is free?"], "answer": 1, "explanation": "Question form: Is + this seat + free?", "explanationHindi": "सवाल में is पहले आता है: Is this seat free?" },
+    { "id": "q4", "question": "Instead of 'I am having a doubt', say…", "options": ["I have a question.", "I am doubting.", "I doubt you.", "I had doubt."], "answer": 0, "explanation": "When you want to ask something, 'I have a question' is natural.", "explanationHindi": "कुछ पूछना हो तो I have a question कहिए।" },
+    { "id": "q5", "question": "How do you ask the price?", "options": ["How many is this?", "How much is this?", "What much is this?", "How cost this?"], "answer": 1, "explanation": "Price → How much…?", "explanationHindi": "दाम पूछने के लिए How much।" },
+    { "id": "q6", "question": "'मैं एक घंटे में वापस आ जाऊँगा' means…", "options": ["I came back in an hour.", "I'll be back in an hour.", "I am back one hour.", "I back in hour."], "answer": 1, "explanation": "Future promise: I'll be back.", "explanationHindi": "वादा/भविष्य: I'll be back।" },
+    { "id": "q7", "question": "At the office, 'मैं देखकर बताता हूँ' is best said as…", "options": ["I will see and tell.", "Let me check and get back to you.", "I see and tell you.", "Seeing, I tell."], "answer": 1, "explanation": "'Get back to you' = reply later.", "explanationHindi": "Get back to you का मतलब है बाद में जवाब देना।" },
+    { "id": "q8", "question": "Which sentence is natural?", "options": ["Please stop here.", "Please stop it here only.", "Stop here itself please.", "Here stop."], "answer": 0, "explanation": "Simple and clear: Please stop here.", "explanationHindi": "सीधा और सही: Please stop here।" }
+  ]
+}

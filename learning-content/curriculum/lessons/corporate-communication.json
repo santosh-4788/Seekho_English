@@ -1,0 +1,96 @@
+{
+  "slug": "corporate-communication",
+  "kind": "lesson",
+  "title": "Corporate Communication",
+  "hindiTitle": "कॉर्पोरेट संवाद",
+  "minutes": 30,
+  "intro": {
+    "en": "Write and speak for an organisation, not just for yourself: company-wide announcements, change communication, stakeholder updates and sensitive messages such as delays or incidents. Learn to be clear, credible and calm in tone.",
+    "hi": "सिर्फ़ अपनी ओर से नहीं, पूरी संस्था की ओर से लिखना और बोलना सीखिए: कंपनी-भर की घोषणाएँ, बदलाव की सूचना, stakeholders को अपडेट, और देरी या किसी घटना जैसे संवेदनशील संदेश। लहजा साफ़, भरोसेमंद और शांत होना चाहिए।"
+  },
+  "sections": [
+    {
+      "heading": "Principles: audience, purpose, key message",
+      "en": "Before drafting any corporate message, answer three questions: Who is reading? What do I want them to know, feel or do? What is the one sentence they must remember? Put that key message at the top — journalists call this 'not burying the lead'. Then give context, details and the next step.",
+      "hi": "कोई भी कॉर्पोरेट संदेश लिखने से पहले तीन सवालों के जवाब तय कीजिए: पढ़ने वाला कौन है? मैं चाहता हूँ कि वे क्या जानें, क्या महसूस करें, या क्या करें? और वह एक वाक्य कौन सा है जो उन्हें याद रहना ही चाहिए? वही मुख्य संदेश सबसे ऊपर रखिए — अख़बारों में इसे 'lead को दबाना नहीं' कहते हैं। उसके बाद संदर्भ, ब्योरा और अगला क़दम।",
+      "rules": [
+        { "en": "Lead with the key message, not with background history.", "hi": "शुरुआत मुख्य संदेश से कीजिए, पुराने इतिहास से नहीं।" },
+        { "en": "Write for the least-informed reader in the audience: explain acronyms on first use.", "hi": "सबसे कम जानकारी वाले पाठक को ध्यान में रखकर लिखिए — संक्षिप्त रूप (acronym) पहली बार पूरा लिखिए।" },
+        { "en": "Use 'we' for the organisation and 'you' for the reader; it sounds human and direct.", "hi": "संस्था के लिए 'we' और पाठक के लिए 'you' — इससे संदेश मानवीय और सीधा लगता है।" },
+        { "en": "Avoid jargon and empty buzzwords: 'leverage synergies to drive holistic value' says nothing.", "hi": "खोखले buzzwords से बचिए — 'leverage synergies to drive holistic value' का कोई ठोस अर्थ नहीं।" }
+      ],
+      "table": {
+        "columns": ["Buzzword-heavy", "Clear"],
+        "rows": [
+          ["We are leveraging synergies across verticals.", "The sales and service teams will now share one customer database."],
+          ["Going forward, we will action this at the earliest.", "We will fix this by 15 July."],
+          ["A paradigm shift in customer centricity", "Customers will get a reply within four hours instead of two days."]
+        ]
+      }
+    },
+    {
+      "heading": "Announcing change",
+      "en": "People resist change they don't understand. A good change announcement explains what is changing, why, what it means for the reader, what support is available and where to ask questions. Acknowledge the effort the change will need — pretending it is painless damages trust.",
+      "hi": "जो बदलाव समझ में न आए, लोग उसका विरोध करते हैं। अच्छी घोषणा बताती है: क्या बदल रहा है, क्यों, पाठक पर इसका क्या असर होगा, क्या मदद मिलेगी, और सवाल कहाँ पूछें। बदलाव में जो मेहनत लगेगी उसे स्वीकार कीजिए — 'कोई दिक़्क़त नहीं होगी' जैसा दिखावा भरोसा तोड़ता है।",
+      "examples": [
+        { "en": "From 1 October, all motor claims will be registered through the new ClaimEase app instead of email.", "hi": "1 अक्टूबर से सभी मोटर क्लेम ईमेल के बजाय नए ClaimEase ऐप से दर्ज होंगे।", "note": "What changes" },
+        { "en": "We're making this change because email registration currently adds two to three days to every claim.", "hi": "यह बदलाव इसलिए कर रहे हैं क्योंकि ईमेल से रजिस्ट्रेशन में अभी हर क्लेम पर दो-तीन दिन ज़्यादा लगते हैं।", "note": "Why" },
+        { "en": "For branch teams, this means no more manual data entry from scanned forms.", "hi": "ब्रांच टीमों के लिए इसका मतलब है — स्कैन किए फ़ॉर्म से हाथ से डेटा भरने का काम ख़त्म।", "note": "What it means for you" },
+        { "en": "We know the first few weeks will take some getting used to, so trainers will visit every regional office in September.", "hi": "हम जानते हैं कि शुरू के कुछ हफ़्ते आदत डालने में लगेंगे, इसलिए सितंबर में ट्रेनर हर रीजनल ऑफ़िस जाएँगे।", "note": "Acknowledge effort + support" },
+        { "en": "If you have questions, please post them in the #claimease channel or write to your regional lead.", "hi": "सवाल हों तो #claimease चैनल में पूछिए या अपने रीजनल लीड को लिखिए।", "note": "Where to ask" }
+      ]
+    },
+    {
+      "heading": "Sensitive messages: delays, incidents and apologies",
+      "en": "When something goes wrong — a system outage, a data error, a delayed payout — speed and honesty matter more than polish. State what happened, whom it affects, what you are doing, and when you will update next. Apologise sincerely once; don't hide behind passive voice or legal-sounding phrases.",
+      "hi": "जब कुछ ग़लत हो जाए — सिस्टम बंद हो, डेटा में ग़लती हो, भुगतान में देरी हो — तब सुंदर भाषा से ज़्यादा ज़रूरी है जल्दी और ईमानदारी से बताना। क्या हुआ, किस पर असर पड़ा, आप क्या कर रहे हैं, और अगला अपडेट कब देंगे — ये चार बातें ज़रूर हों। एक बार सच्चे मन से माफ़ी माँगिए; 'mistakes were made' जैसे passive वाक्यों के पीछे मत छिपिए।",
+      "table": {
+        "columns": ["Evasive", "Accountable"],
+        "rows": [
+          ["Mistakes were made in the processing of certain payouts.", "We made an error that delayed 1,200 maturity payouts."],
+          ["We regret any inconvenience that may have been caused.", "We're sorry for the delay and the worry it has caused."],
+          ["The matter is under examination.", "Our team is reprocessing the payments now, and we expect all of them to be credited by Friday."],
+          ["Further communication will follow in due course.", "We'll send the next update by 6 p.m. tomorrow."]
+        ]
+      },
+      "rules": [
+        { "en": "Give a time for the next update even if you don't yet have a fix — silence creates rumours.", "hi": "हल न मिला हो, तब भी अगले अपडेट का समय बताइए — चुप्पी अफ़वाहें पैदा करती है।" },
+        { "en": "Don't speculate about causes before you know them; say 'We are still investigating the cause.'", "hi": "कारण पक्का पता न हो तो अंदाज़ा मत लगाइए; कहिए 'We are still investigating the cause.'" }
+      ]
+    },
+    {
+      "heading": "Tailoring one message for different stakeholders",
+      "en": "The same fact must often be communicated to the board, employees, customers and regulators. The facts stay identical; the emphasis, detail and tone change. Inconsistent versions are a serious risk.",
+      "hi": "एक ही बात अक्सर बोर्ड, कर्मचारियों, ग्राहकों और रेगुलेटर — सबको बतानी पड़ती है। तथ्य हर जगह बिल्कुल वही रहते हैं; सिर्फ़ ज़ोर, ब्योरा और लहजा बदलता है। अलग-अलग लोगों को अलग-अलग तथ्य बताना गंभीर जोखिम है।",
+      "table": {
+        "columns": ["Audience", "Focus", "Sample line (branch consolidation)"],
+        "rows": [
+          ["Board", "Numbers, risk, decision needed", "Merging 14 branches will save ₹22 crore a year; we seek approval for phase one."],
+          ["Employees", "Jobs, timelines, support", "No one will lose their job; affected staff will be offered roles at nearby branches."],
+          ["Customers", "What changes for them, reassurance", "Your account number and services stay the same; only your branch address changes."],
+          ["Regulator", "Compliance, formal detail", "Customers will be notified at least 30 days in advance, as per applicable guidelines."]
+        ]
+      }
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "rewrite", "prompt": "Make it accountable: Mistakes were made in the salary credit.", "answer": "We made a mistake in the salary credit.", "accept": ["We made an error in the salary credit.", "We made a mistake with the salary credit.", "We made an error with the salary credit."], "explanation": "Active voice with 'we' shows ownership." },
+    { "id": "p2", "type": "rewrite", "prompt": "Make it clear: Going forward, we will action this at the earliest.", "answer": "We will fix this by Friday.", "accept": ["We will resolve this by Friday.", "We'll fix this by Friday.", "We'll resolve this by Friday.", "We will fix this as soon as possible."], "explanation": "Replace vague jargon with a specific action and date." },
+    { "id": "p3", "type": "fill", "prompt": "We'll send the next ___ by 6 p.m. tomorrow.", "answer": "update", "accept": [], "explanation": "Always commit to a time for the next update." },
+    { "id": "p4", "type": "translate", "prompt": "देरी और उससे हुई परेशानी के लिए हमें खेद है।", "answer": "We're sorry for the delay and the trouble it has caused.", "accept": ["We are sorry for the delay and the trouble it has caused.", "We're sorry for the delay and the inconvenience it has caused.", "We are sorry for the delay and the inconvenience it has caused.", "We apologise for the delay and the trouble it has caused.", "We apologise for the delay and the inconvenience it has caused."], "explanation": "A direct, sincere apology." },
+    { "id": "p5", "type": "answer", "prompt": "In a corporate message, what should come first: background history or the key message?", "answer": "the key message", "accept": ["key message", "The key message comes first."], "explanation": "Don't bury the lead." },
+    { "id": "p6", "type": "rewrite", "prompt": "Rewrite for customers (simple, reassuring): Consequent upon branch rationalisation, your servicing location stands altered.", "answer": "Your branch is moving, but your account and services stay the same.", "accept": ["Your branch address is changing, but your account and services stay the same.", "Your branch is changing, but your account and services will stay the same.", "Your branch is moving, but your account and services will stay the same."], "explanation": "Customers need plain language and reassurance." },
+    { "id": "p7", "type": "fill", "prompt": "We are still ___ the cause of the outage. (जाँच कर रहे हैं)", "answer": "investigating", "accept": [], "explanation": "Don't speculate; say you are investigating." },
+    { "id": "p8", "type": "translate", "prompt": "हम जानते हैं कि शुरू में आदत डालने में समय लगेगा।", "answer": "We know it will take some time to get used to at first.", "accept": ["We know it will take time to get used to at first.", "We know the first few weeks will take some getting used to.", "We know it will take some getting used to at first.", "We know it will take some time to get used to."], "explanation": "Acknowledging the effort of change builds trust." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "What does 'don't bury the lead' mean?", "options": ["Don't hide bad news forever", "Put the most important message first", "Write very long introductions", "Use lots of headings"], "answer": 1, "explanation": "The key point should not be hidden deep in the text.", "explanationHindi": "मुख्य बात को लेख में नीचे मत छिपाइए — सबसे ऊपर रखिए।" },
+    { "id": "q2", "question": "Which sentence is the most accountable?", "options": ["Errors occurred.", "Mistakes were made.", "We made an error that delayed 300 claims.", "It is regretted that delays happened."], "answer": 2, "explanation": "Active voice with 'we' and specific facts.", "explanationHindi": "Active voice, 'we' और ठोस तथ्य — ज़िम्मेदारी लेना यही है।" },
+    { "id": "q3", "question": "During an outage you don't yet know the cause. What should you say?", "options": ["Guess a likely cause.", "Say nothing until it's fixed.", "Say you are investigating and give a time for the next update.", "Blame the vendor."], "answer": 2, "explanation": "Honesty plus a committed update time prevents rumours.", "explanationHindi": "ईमानदारी और अगले अपडेट का तय समय अफ़वाहों को रोकता है।" },
+    { "id": "q4", "question": "When communicating the same news to the board and to customers, what should change?", "options": ["The facts", "The emphasis, detail and tone", "Nothing at all", "The date of the event"], "answer": 1, "explanation": "Facts stay the same; framing changes by audience.", "explanationHindi": "तथ्य वही रहें; सिर्फ़ ज़ोर और लहजा श्रोता के हिसाब से बदले।" },
+    { "id": "q5", "question": "Which is the clearest corporate sentence?", "options": ["We are driving holistic customer-centric synergies.", "Customers will now get a reply within four hours.", "A paradigm shift is being actioned.", "We will leverage our verticals going forward."], "answer": 1, "explanation": "Specific and measurable, no buzzwords.", "explanationHindi": "ठोस और नापने योग्य बात, कोई खोखला buzzword नहीं।" },
+    { "id": "q6", "question": "A good change announcement should NOT…", "options": ["explain why the change is happening", "pretend the change will be completely effortless", "say where to ask questions", "describe support available"], "answer": 1, "explanation": "Denying the effort reduces credibility.", "explanationHindi": "मेहनत को नकारना विश्वसनीयता घटाता है।" },
+    { "id": "q7", "question": "Which apology sounds sincere?", "options": ["We regret any inconvenience that may have been caused.", "We're sorry for the delay and the worry it has caused you.", "Sorry if anyone felt bad.", "Inconvenience is regretted."], "answer": 1, "explanation": "Direct, specific and personal.", "explanationHindi": "सीधी, ठोस और व्यक्तिगत माफ़ी सच्ची लगती है।" },
+    { "id": "q8", "question": "Why should you explain acronyms on first use?", "options": ["To fill space", "So the least-informed reader can follow", "Because acronyms are wrong", "To look formal"], "answer": 1, "explanation": "Corporate audiences are mixed.", "explanationHindi": "कॉर्पोरेट पाठक मिले-जुले होते हैं; सबको समझ आना चाहिए।" }
+  ]
+}

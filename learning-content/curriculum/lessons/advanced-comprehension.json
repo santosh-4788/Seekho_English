@@ -1,0 +1,95 @@
+{
+  "slug": "advanced-comprehension",
+  "kind": "lesson",
+  "title": "Advanced Comprehension",
+  "hindiTitle": "उन्नत पठन-बोध",
+  "minutes": 30,
+  "intro": {
+    "en": "Read two original passages — a narrative feature and an opinion column — and practise the skills that separate expert readers: inferring what is not stated, identifying the writer's tone and stance, and working out the meaning of words from context.",
+    "hi": "दो मौलिक लेख पढ़िए — एक कहानी जैसा फ़ीचर और एक राय वाला कॉलम — और वे कौशल अभ्यास कीजिए जो एक कुशल पाठक को अलग बनाते हैं: जो सीधे नहीं लिखा उसका अनुमान लगाना (inference), लेखक का लहजा और नज़रिया पहचानना, और संदर्भ से शब्दों का अर्थ निकालना।"
+  },
+  "sections": [
+    {
+      "heading": "Passage 1: A slower road",
+      "en": "When the Kesarpur Cooperative Bank announced that its passbook-printing kiosks would be switched off by March, the decision was presented as a routine upgrade. The circular spoke of 'efficiency', 'modernisation' and 'a seamless digital journey'. What it did not mention was Shantabai.\n\nShantabai, seventy-three, has walked to the bank every month for nineteen years to have her passbook updated. She cannot read English, but she can read numbers, and the neat columns of printed figures are, for her, a monthly reassurance that her late husband's pension has arrived and that nobody has taken anything out. When the branch manager, Mr Deshpande, suggested she download the app, she smiled politely and asked who would show her the screen once her grandson moved to Pune.\n\nMr Deshpande did not have an answer, and, to his credit, he did not pretend to. Instead, he wrote to the head office. His letter was not a protest; it was, as he put it, 'a request for a slower road'. He proposed keeping one kiosk running at each rural branch for two more years and training two staff members per branch as 'digital friends' who would sit with older customers and walk them through the app until they felt confident.\n\nHead office was unconvinced at first. A kiosk costs money to maintain, and the numbers on a spreadsheet rarely include the cost of a frightened customer. But Deshpande had attached something the spreadsheet lacked: a list of 412 account holders over sixty-five at his branch alone, more than a third of whom had never used a smartphone.\n\nThe kiosks stayed. The 'digital friends' programme now runs in eleven branches. Shantabai still gets her passbook printed, though last month, she admits, she checked her balance on the app first — 'just to see if it was telling the truth.'",
+      "hi": "सार: एक सहकारी बैंक ने पासबुक प्रिंटिंग मशीनें बंद करने का फ़ैसला किया और इसे सामान्य 'अपग्रेड' बताया। पर 73 साल की शांताबाई जैसे ग्राहकों के लिए छपी हुई पासबुक ही भरोसे का सबूत है कि पति की पेंशन आ गई और कोई पैसा नहीं निकला। ब्रांच मैनेजर देशपांडे ने विरोध नहीं किया, बल्कि मुख्यालय से 'धीमे रास्ते' का अनुरोध किया — ग्रामीण ब्रांचों में मशीनें दो साल और चलें, और 'डिजिटल फ़्रेंड' स्टाफ़ बुज़ुर्गों को ऐप सिखाएँ। उन्होंने 65 से ऊपर के 412 ग्राहकों की सूची भेजी, जिससे मुख्यालय मान गया। अंत में शांताबाई ऐप भी देखने लगी हैं — पर अभी भी पासबुक से मिलाकर। लेख का संदेश: तकनीकी बदलाव में इंसानी डर और भरोसे को भी गिनना चाहिए।",
+      "examples": [
+        { "en": "'What it did not mention was Shantabai.'", "hi": "यह वाक्य दिखाता है कि सरकारी भाषा वाले सर्कुलर में आम इंसान की चिंता छूट गई — लेखक का हल्का सा व्यंग्य।", "note": "Tone: quietly critical of the circular" },
+        { "en": "'the numbers on a spreadsheet rarely include the cost of a frightened customer'", "hi": "यानी आँकड़ों में भावनात्मक या मानवीय क़ीमत नहीं दिखती।", "note": "Inference: data alone can mislead decision-makers" },
+        { "en": "'just to see if it was telling the truth'", "hi": "शांताबाई अब ऐप देखती हैं, पर पूरा भरोसा अभी नहीं — भरोसा धीरे-धीरे बन रहा है।", "note": "Inference: growing but cautious trust" }
+      ]
+    },
+    {
+      "heading": "Passage 2: The cost of a free message",
+      "en": "Somewhere along the way, the office stopped being a place and became a notification. For many professionals in India's cities, the working day no longer ends when they leave the building; it simply moves into their pocket. A message from a manager at 10.40 p.m. — 'Small thing, can you check the deck?' — is rarely an order. It doesn't need to be. Its timing does the work.\n\nDefenders of the always-available culture make a reasonable point. Global clients sit in different time zones, deals do not wait for office hours, and a quick reply at night can save a day of delay. Flexibility, they argue, cuts both ways: the same phone that brings a late message also lets an employee leave early for a child's school function.\n\nYet this argument assumes that the flexibility is evenly shared, and it seldom is. Junior employees, who have the least power to ignore a message, are the ones most likely to receive one. Few would describe a reply sent at midnight as voluntary when the sender writes their appraisal. The result is not a more agile organisation but a quieter, more anxious one, in which people perform responsiveness rather than do their best thinking.\n\nSome companies have begun to experiment. A mid-sized software firm in Bengaluru now holds all internal messages sent after 8 p.m. until the next morning unless they are tagged as urgent. Within three months, the 'urgent' tag was being used on fewer than one message in fifty. That figure is telling. It suggests that most late-night messages were never urgent at all — merely convenient for the person sending them.\n\nThe answer is not to ban evening communication, which would be impractical, but to make its cost visible. A message is free to send. It is not free to receive.",
+      "hi": "सार: लेखक कहता है कि ऑफ़िस अब एक जगह नहीं, फ़ोन की notification बन गया है। रात को मैनेजर का 'छोटा सा काम' वाला मैसेज आदेश नहीं होता, पर उसका समय ही दबाव बना देता है। लेखक मानता है कि विदेशी क्लाइंट और लचीलेपन वाला तर्क कुछ हद तक सही है, पर कहता है कि यह लचीलापन बराबर नहीं बँटता — जूनियर कर्मचारी सबसे ज़्यादा दबाव झेलते हैं, क्योंकि जवाब न देने की ताक़त उनके पास नहीं होती। एक कंपनी ने रात 8 के बाद के मैसेज सुबह तक रोक दिए; 'urgent' टैग पचास में से एक से भी कम मैसेज पर लगा — यानी ज़्यादातर मैसेज ज़रूरी थे ही नहीं। लेखक का निष्कर्ष: शाम के मैसेज पर रोक नहीं, बल्कि उनकी 'क़ीमत' को दिखाना ज़रूरी है — भेजना मुफ़्त है, पाना नहीं।",
+      "examples": [
+        { "en": "'Its timing does the work.'", "hi": "मैसेज के शब्द नरम हैं, पर रात का समय ही उसे दबाव वाला बना देता है।", "note": "Inference: implied pressure" },
+        { "en": "'Defenders of the always-available culture make a reasonable point.'", "hi": "लेखक विरोधी पक्ष को मान्यता देता है — इससे उसका लेख संतुलित और विश्वसनीय लगता है।", "note": "Structure: concession before counter-argument" },
+        { "en": "'people perform responsiveness rather than do their best thinking'", "hi": "लोग अच्छा काम करने के बजाय सिर्फ़ यह दिखाने में लगे रहते हैं कि वे तुरंत जवाब देते हैं।", "note": "Vocabulary in context: perform = act out, display" }
+      ]
+    },
+    {
+      "heading": "Strategies: inference, tone and vocabulary in context",
+      "en": "Expert questions rarely ask for facts you can underline. They ask what the writer implies, how they feel about their subject, and what a word means in this particular sentence. Use these strategies.",
+      "hi": "उन्नत स्तर के सवाल शायद ही कभी ऐसी जानकारी पूछते हैं जिसे सीधे रेखांकित कर सकें। वे पूछते हैं कि लेखक क्या संकेत दे रहा है, विषय के बारे में उसका रवैया क्या है, और इस ख़ास वाक्य में किसी शब्द का क्या अर्थ है। नीचे की रणनीतियाँ अपनाइए — और हर जवाब के लिए लेख में सबूत ढूँढिए, अपनी राय से जवाब मत दीजिए।",
+      "table": {
+        "columns": ["Question type", "Strategy", "Trap to avoid"],
+        "rows": [
+          ["Inference", "Combine two clues in the text to reach a conclusion the writer doesn't state.", "Choosing an option that is true in real life but not supported by the passage."],
+          ["Tone / attitude", "Notice loaded words, irony, concessions and the final sentence.", "Picking an extreme word (furious, ecstatic) for a measured text."],
+          ["Vocabulary in context", "Replace the word with each option and check which keeps the sentence's meaning.", "Choosing the most common dictionary meaning."],
+          ["Main idea", "Ask: what would the writer want me to remember?", "Choosing a detail that is true but too narrow."],
+          ["Purpose of a paragraph", "Ask what the paragraph does: concede, give evidence, conclude?", "Describing its content instead of its function."]
+        ]
+      },
+      "rules": [
+        { "en": "A correct inference is never stated directly — but it is always supported.", "hi": "सही inference सीधे लिखा नहीं होता, पर लेख में उसका सबूत ज़रूर होता है।" },
+        { "en": "In context, 'telling' means 'revealing' and 'credit' means 'praise' — common words often have less common meanings in expert texts.", "hi": "उन्नत लेखों में आम शब्द अक्सर कम-परिचित अर्थ में आते हैं — 'telling' = कुछ ज़ाहिर करने वाला।" }
+      ]
+    },
+    {
+      "heading": "Tone vocabulary",
+      "en": "To answer tone questions precisely, you need words that describe attitude. Most professional writing is measured, so the correct answer is often a moderate word.",
+      "hi": "लहजे वाले सवालों का सटीक जवाब देने के लिए रवैया बताने वाले शब्द चाहिए। ज़्यादातर प्रोफ़ेशनल लेख संतुलित होते हैं, इसलिए सही जवाब अक्सर कोई मध्यम शब्द होता है, अति वाला नहीं।",
+      "table": {
+        "columns": ["Tone word", "Meaning", "Hindi"],
+        "rows": [
+          ["measured", "calm and carefully balanced", "संतुलित, सधा हुआ"],
+          ["sympathetic", "showing understanding of someone's feelings", "सहानुभूतिपूर्ण"],
+          ["sceptical", "doubtful, not easily convinced", "संदेहपूर्ण"],
+          ["wry / ironic", "gently mocking, saying one thing but suggesting another", "हल्का व्यंग्यात्मक"],
+          ["admiring", "approving and respectful", "प्रशंसा भरा"],
+          ["critical", "pointing out faults", "आलोचनात्मक"],
+          ["dismissive", "treating something as unimportant", "उपेक्षापूर्ण"]
+        ]
+      },
+      "examples": [
+        { "en": "Passage 1: sympathetic towards Shantabai, admiring of Mr Deshpande, gently ironic about the circular's language.", "hi": "लेख 1 का लहजा: शांताबाई के लिए सहानुभूति, देशपांडे के लिए प्रशंसा, सर्कुलर की भाषा पर हल्का व्यंग्य।" },
+        { "en": "Passage 2: critical but measured — it concedes a point before arguing against it.", "hi": "लेख 2 का लहजा: आलोचनात्मक पर संतुलित — विरोधी तर्क को मानकर फिर अपनी बात रखता है।" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "answer", "prompt": "Passage 1: How many account holders over sixty-five did Mr Deshpande list?", "answer": "412", "accept": ["four hundred and twelve", "412 account holders"], "explanation": "Stated in paragraph 4." },
+    { "id": "p2", "type": "answer", "prompt": "Passage 1: What phrase did Mr Deshpande use to describe his letter? (3 words)", "answer": "a slower road", "accept": ["slower road", "a request for a slower road"], "explanation": "'A request for a slower road' — a gradual transition." },
+    { "id": "p3", "type": "answer", "prompt": "Passage 1: Find one word in paragraph 2 that means 'something that removes worry'.", "answer": "reassurance", "accept": [], "explanation": "The printed figures are 'a monthly reassurance'." },
+    { "id": "p4", "type": "answer", "prompt": "Passage 2: After what time are internal messages held at the Bengaluru firm?", "answer": "8 p.m.", "accept": ["8 pm", "8pm", "8", "after 8 p.m.", "8 o'clock"], "explanation": "Messages sent after 8 p.m. are held until morning." },
+    { "id": "p5", "type": "answer", "prompt": "Passage 2: Which single word in paragraph 4 means 'revealing / significant'?", "answer": "telling", "accept": [], "explanation": "'That figure is telling' = it reveals something important." },
+    { "id": "p6", "type": "answer", "prompt": "Passage 2: Which group, according to the writer, is most likely to receive late-night messages?", "answer": "junior employees", "accept": ["juniors", "junior staff"], "explanation": "Paragraph 3: those with the least power to ignore messages." },
+    { "id": "p7", "type": "rewrite", "prompt": "Summarise Passage 2's main argument in one sentence (about 15–25 words).", "answer": "Late-night work messages create hidden pressure, especially on juniors, so organisations should make their cost visible rather than ban them.", "accept": ["After-hours messages put hidden pressure on junior staff, so companies should make their cost visible instead of banning them.", "Late-night messages pressure junior employees, and most aren't urgent, so companies should make their cost visible rather than ban them."], "explanation": "A good summary includes the problem (hidden pressure), who is affected, and the writer's solution. Compare your sentence with the model; wording can differ." },
+    { "id": "p8", "type": "answer", "prompt": "Passage 2: The 'urgent' tag was used on fewer than one message in how many?", "answer": "fifty", "accept": ["50", "one in fifty", "1 in 50"], "explanation": "Paragraph 4: fewer than one message in fifty." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Passage 1: Why did Shantabai ask who would show her the screen once her grandson moved to Pune?", "options": ["She wanted to move to Pune.", "She depends on her grandson to use the phone and worries about managing alone.", "She dislikes her grandson.", "She already uses the app daily."], "answer": 1, "explanation": "Her question implies she relies on him for digital help.", "explanationHindi": "उसके सवाल से पता चलता है कि फ़ोन चलाने में वह पोते पर निर्भर है और अकेले कैसे करेगी, यही चिंता है।" },
+    { "id": "q2", "question": "Passage 1: 'to his credit, he did not pretend to' — what does 'to his credit' mean here?", "options": ["on his bank loan", "in a way that deserves praise", "on his salary account", "unfortunately"], "answer": 1, "explanation": "The writer praises his honesty.", "explanationHindi": "'To his credit' = जो तारीफ़ के लायक है — लेखक उसकी ईमानदारी की सराहना कर रहा है।" },
+    { "id": "q3", "question": "Passage 1: What is the writer's attitude towards the bank's circular?", "options": ["Enthusiastic", "Gently ironic", "Furious", "Completely neutral"], "answer": 1, "explanation": "Quoting its buzzwords and then adding 'What it did not mention was Shantabai' is quietly ironic.", "explanationHindi": "सर्कुलर के भारी शब्द दोहराकर 'उसमें शांताबाई का ज़िक्र नहीं था' कहना हल्का व्यंग्य है।" },
+    { "id": "q4", "question": "Passage 1: What can be inferred from the final sentence?", "options": ["Shantabai has stopped using the passbook.", "She is beginning to trust the app but still checks it.", "The app shows wrong balances.", "She has moved to Pune."], "answer": 1, "explanation": "She uses the app but verifies it — cautious, growing trust.", "explanationHindi": "वह ऐप देखती है पर पासबुक से मिलाती है — भरोसा बन रहा है, पर धीरे-धीरे।" },
+    { "id": "q5", "question": "Passage 2: 'Its timing does the work.' The writer means that…", "options": ["the message is sent automatically", "the late hour itself creates pressure to reply", "the manager is very efficient", "the deck is already finished"], "answer": 1, "explanation": "The words are soft, but sending it at night implies urgency.", "explanationHindi": "शब्द नरम हैं, पर रात का समय ही जवाब देने का दबाव बनाता है।" },
+    { "id": "q6", "question": "Passage 2: What is the main purpose of paragraph 2?", "options": ["To give the writer's final solution", "To acknowledge the opposing view before challenging it", "To describe the Bengaluru firm", "To criticise global clients"], "answer": 1, "explanation": "It concedes a 'reasonable point' that paragraph 3 then answers.", "explanationHindi": "यह पैराग्राफ़ विरोधी पक्ष के तर्क को मानता है, जिसका जवाब अगला पैराग्राफ़ देता है।" },
+    { "id": "q7", "question": "Passage 2: What does the 'one message in fifty' figure suggest to the writer?", "options": ["Employees ignore urgent work.", "Most late-night messages were not truly urgent.", "The tag was broken.", "Managers send too few messages."], "answer": 1, "explanation": "If they were urgent, people would have tagged them.", "explanationHindi": "अगर मैसेज सच में ज़रूरी होते तो लोग 'urgent' टैग लगाते — यानी ज़्यादातर ज़रूरी नहीं थे।" },
+    { "id": "q8", "question": "Passage 2: Which word best describes the writer's overall tone?", "options": ["critical but measured", "angry and abusive", "light-hearted and joking", "indifferent"], "answer": 0, "explanation": "The writer criticises the culture but concedes points and rejects an outright ban.", "explanationHindi": "लेखक आलोचना करता है, पर विरोधी तर्क मानता है और पूरी रोक के ख़िलाफ़ है — यानी संतुलित।" },
+    { "id": "q9", "question": "Passage 2: 'people perform responsiveness' — 'perform' here means…", "options": ["complete a task successfully", "act on stage for money", "display something for appearances", "repair"], "answer": 2, "explanation": "They show they are responsive rather than genuinely working well.", "explanationHindi": "यहाँ 'perform' = दिखावा करना — लोग जवाब देते रहने का प्रदर्शन करते हैं।" },
+    { "id": "q10", "question": "Which statement would BOTH writers most likely agree with?", "options": ["Technology should be rejected.", "Decisions about change should consider their human cost, not just efficiency.", "Banks should close rural branches.", "Messages should be banned after 6 p.m."], "answer": 1, "explanation": "Both passages argue that efficiency figures hide human costs.", "explanationHindi": "दोनों लेख कहते हैं कि सिर्फ़ efficiency नहीं, इंसानी असर भी गिनना चाहिए।" }
+  ]
+}

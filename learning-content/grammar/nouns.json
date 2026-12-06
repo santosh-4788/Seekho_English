@@ -1,0 +1,75 @@
+{
+  "slug": "nouns",
+  "title": "Nouns",
+  "hindiTitle": "संज्ञा (Noun)",
+  "category": "parts-of-speech",
+  "level": "A1",
+  "order": 1,
+  "summary": "Words that name people, places, things, animals and ideas.",
+  "hindiExplanation": "Noun यानी संज्ञा — किसी व्यक्ति, जगह, चीज़, जानवर या भाव का नाम। जैसे Ravi (व्यक्ति), Delhi (जगह), book (चीज़), dog (जानवर), happiness (भाव)। वाक्य में noun अक्सर काम करने वाला (subject) या जिस पर काम हो रहा है (object) होता है। किसी ख़ास व्यक्ति या जगह का नाम Proper Noun कहलाता है और हमेशा बड़े अक्षर (capital letter) से शुरू होता है। जो चीज़ें गिनी जा सकती हैं उनका plural बनता है, जैसे book → books।",
+  "definition": "A noun is a word that names a person, place, thing, animal, or idea.",
+  "rules": [
+    { "en": "Proper nouns (names of particular people, places, days, months) always start with a capital letter.", "hi": "ख़ास नाम (व्यक्ति, शहर, दिन, महीने) हमेशा capital letter से शुरू होते हैं — Priya, Mumbai, Monday, July।" },
+    { "en": "Common nouns name general things and start with a small letter unless they begin a sentence.", "hi": "सामान्य चीज़ों के नाम (city, girl, table) small letter से लिखे जाते हैं, जब तक वाक्य की शुरुआत न हो।" },
+    { "en": "Countable nouns have singular and plural forms; uncountable nouns (water, advice, information) usually have no plural.", "hi": "गिनी जा सकने वाली चीज़ों का plural बनता है (pen → pens); पानी, सलाह, जानकारी जैसी चीज़ें गिनी नहीं जातीं, इनका plural नहीं बनता।" },
+    { "en": "A singular countable noun usually needs a word before it: a, an, the, my, this, etc.", "hi": "एकवचन गिनने योग्य noun से पहले a/an/the/my/this जैसा कोई शब्द लगता है — I have a car, न कि I have car।" },
+    { "en": "Add 's to a noun to show possession: Ravi's bag, the teacher's desk.", "hi": "किसी चीज़ का मालिक बताने के लिए 's लगाते हैं — Ravi's bag (रवि का बैग)।" }
+  ],
+  "formulas": [
+    { "formula": "Noun (subject) + verb + noun (object)", "example": "Meera reads books." },
+    { "formula": "a / an / the + (adjective) + noun", "example": "a big house, an old man, the red car" },
+    { "formula": "Owner's noun + 's + noun", "example": "my father's phone" }
+  ],
+  "examples": {
+    "basic": [
+      { "en": "The cat is sleeping.", "hi": "बिल्ली सो रही है।" },
+      { "en": "Ravi lives in Pune.", "hi": "रवि पुणे में रहता है।" },
+      { "en": "I have two brothers.", "hi": "मेरे दो भाई हैं।" },
+      { "en": "This book is new.", "hi": "यह किताब नई है।" }
+    ],
+    "intermediate": [
+      { "en": "My sister's friend works at a hospital in Chennai.", "hi": "मेरी बहन की दोस्त चेन्नई के एक अस्पताल में काम करती है।" },
+      { "en": "Honesty is the best policy.", "hi": "ईमानदारी सबसे अच्छी नीति है।" },
+      { "en": "The team won the match on Sunday.", "hi": "टीम ने रविवार को मैच जीता।" }
+    ],
+    "advanced": [
+      { "en": "The committee's decision surprised the employees.", "hi": "समिति के फ़ैसले ने कर्मचारियों को हैरान कर दिया।" },
+      { "en": "Her knowledge of history impressed the interviewers.", "hi": "इतिहास के उसके ज्ञान ने इंटरव्यू लेने वालों को प्रभावित किया।" },
+      { "en": "Patience and practice are the keys to fluency.", "hi": "धैर्य और अभ्यास ही धाराप्रवाह बोलने की कुंजी हैं।" }
+    ]
+  },
+  "correctIncorrect": [
+    { "incorrect": "I live in mumbai.", "correct": "I live in Mumbai.", "why": "Mumbai is a proper noun, so it needs a capital letter.", "whyHindi": "Mumbai एक ख़ास जगह का नाम है, इसलिए capital M लगेगा।" },
+    { "incorrect": "She gave me many informations.", "correct": "She gave me a lot of information.", "why": "Information is uncountable — no plural -s, and use 'a lot of' or 'much'.", "whyHindi": "Information गिनी नहीं जाती, इसलिए informations गलत है।" },
+    { "incorrect": "I bought new phone.", "correct": "I bought a new phone.", "why": "A singular countable noun needs a/an/the/my etc.", "whyHindi": "एक phone की बात है, इसलिए a लगाना ज़रूरी है।" },
+    { "incorrect": "This is Ravi bag.", "correct": "This is Ravi's bag.", "why": "Use 's to show that the bag belongs to Ravi.", "whyHindi": "'रवि का' बताने के लिए Ravi's लिखते हैं।" },
+    { "incorrect": "The childs are playing.", "correct": "The children are playing.", "why": "Child has an irregular plural: children.", "whyHindi": "Child का plural children होता है, childs नहीं।" }
+  ],
+  "dailyUse": [
+    { "en": "Where is my phone?", "hi": "मेरा फ़ोन कहाँ है?" },
+    { "en": "Please pass the salt.", "hi": "कृपया नमक दीजिए।" },
+    { "en": "The meeting is at ten o'clock.", "hi": "मीटिंग दस बजे है।" },
+    { "en": "My mother's birthday is in March.", "hi": "मेरी माँ का जन्मदिन मार्च में है।" }
+  ],
+  "exercises": {
+    "mcq": [
+      { "id": "m1", "question": "Which word is a noun? 'The happy boy runs quickly.'", "options": ["happy", "boy", "runs", "quickly"], "answer": 1, "explanation": "Boy names a person, so it is a noun. Happy is an adjective, runs a verb, quickly an adverb.", "explanationHindi": "Boy एक व्यक्ति का नाम है, इसलिए noun है।" },
+      { "id": "m2", "question": "Which is a proper noun?", "options": ["city", "river", "Ganga", "teacher"], "answer": 2, "explanation": "Ganga is the name of one particular river, so it is a proper noun.", "explanationHindi": "Ganga एक ख़ास नदी का नाम है — proper noun।" },
+      { "id": "m3", "question": "Choose the correct plural: one knife, two ___", "options": ["knifes", "knives", "knifs", "knive"], "answer": 1, "explanation": "Many nouns ending in -fe change to -ves: knife → knives.", "explanationHindi": "-fe से ख़त्म होने वाले कई शब्द -ves बनते हैं।" },
+      { "id": "m4", "question": "Which noun is uncountable?", "options": ["chair", "apple", "advice", "pen"], "answer": 2, "explanation": "Advice cannot be counted; we say 'a piece of advice', not 'an advice'.", "explanationHindi": "Advice गिनी नहीं जाती — a piece of advice कहते हैं।" },
+      { "id": "m5", "question": "Choose the correct sentence.", "options": ["This is my friend car.", "This is my friend's car.", "This is my friends car.", "This is my car's friend."], "answer": 1, "explanation": "The car belongs to my friend, so we write friend's.", "explanationHindi": "दोस्त की कार — friend's car।" },
+      { "id": "m6", "question": "'Kindness' is a noun that names…", "options": ["a person", "a place", "an idea or quality", "an animal"], "answer": 2, "explanation": "Kindness is a quality you cannot touch — an abstract noun.", "explanationHindi": "दयालुता एक भाव/गुण है — abstract noun।" }
+    ],
+    "fillBlank": [
+      { "id": "f1", "sentence": "I saw three ___ in the garden. (mouse)", "answer": "mice", "accept": [], "hint": "irregular plural", "explanation": "Mouse → mice is an irregular plural." },
+      { "id": "f2", "sentence": "My ___ name is Sunita. (mother)", "answer": "mother's", "accept": ["mothers'"], "hint": "possession", "explanation": "The name belongs to my mother, so we add 's." },
+      { "id": "f3", "sentence": "We visited ___ last summer. (shimla)", "answer": "Shimla", "accept": [], "hint": "proper noun", "explanation": "Names of places start with a capital letter." },
+      { "id": "f4", "sentence": "Can you give me some ___? I'm thirsty. (water)", "answer": "water", "accept": [], "hint": "uncountable", "explanation": "Water is uncountable, so it stays singular after 'some'." }
+    ],
+    "correction": [
+      { "id": "c1", "incorrect": "There are many sheeps on the farm.", "correct": "There are many sheep on the farm.", "accept": [], "explanation": "Sheep has the same form in singular and plural." },
+      { "id": "c2", "incorrect": "He is going to delhi on monday.", "correct": "He is going to Delhi on Monday.", "accept": [], "explanation": "Names of cities and days are proper nouns — capital letters." },
+      { "id": "c3", "incorrect": "I need an advice.", "correct": "I need some advice.", "accept": ["I need a piece of advice.", "I need advice."], "explanation": "Advice is uncountable, so 'an' cannot be used with it." }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "slug": "participles",
+  "title": "Participles",
+  "hindiTitle": "Participle (कृदंत) — -ing और -ed रूप",
+  "category": "verbs",
+  "level": "B2",
+  "order": 25,
+  "summary": "Using present participles (-ing) and past participles (-ed/V3) as adjectives and to build short, elegant participle clauses.",
+  "hindiExplanation": "Participle verb का वह रूप है जो adjective की तरह या छोटे clause बनाने में काम आता है। Present participle (-ing) बताता है कि कोई चीज़ असर डाल रही है — boring film (फ़िल्म उबाऊ है)। Past participle (-ed या V3) बताता है कि किसी पर असर हुआ है — bored students (छात्र ऊब गए)। इसलिए 'I am boring' का मतलब है 'मैं उबाऊ इंसान हूँ', जबकि 'I am bored' का मतलब है 'मैं ऊब गया हूँ'। Participle clause से दो वाक्य जोड़कर छोटा कर सकते हैं — Feeling tired, she went to bed early। Having + V3 (perfect participle) बताता है कि पहला काम पूरा होने के बाद दूसरा हुआ। ध्यान रहे: participle clause का कर्ता वही होना चाहिए जो main clause का subject है, वरना dangling participle की गलती होती है।",
+  "definition": "A participle is a verb form used as an adjective or to form a phrase. The present participle ends in -ing (boring, running); the past participle is the V3 form (bored, broken, written). The perfect participle is having + V3 (having finished).",
+  "rules": [
+    { "en": "-ing adjectives describe the person or thing that causes a feeling: an exciting match, a confusing message.", "hi": "-ing वाला adjective उस चीज़ के बारे में बताता है जो भावना पैदा करती है — exciting match (रोमांचक मैच), confusing message (उलझन भरा मैसेज)।" },
+    { "en": "-ed adjectives describe the person who has the feeling: excited fans, confused customers.", "hi": "-ed वाला adjective उस व्यक्ति के बारे में बताता है जो भावना महसूस करता है — excited fans (उत्साहित दर्शक), confused customers (उलझे हुए ग्राहक)।" },
+    { "en": "A present participle clause (verb-ing ...) can replace an active clause showing time, reason or two actions at the same time: Walking home, I met Sameer.", "hi": "-ing से शुरू होने वाला clause समय, कारण या साथ-साथ होने वाले काम को छोटा करके बताता है — Walking home, I met Sameer (घर जाते हुए मुझे समीर मिला)।" },
+    { "en": "A past participle clause (V3 ...) has a passive meaning: Made in India, these phones are cheaper. (= They are made in India.)", "hi": "V3 से शुरू होने वाले clause का अर्थ passive होता है — Made in India, these phones are cheaper (भारत में बने होने के कारण ये फ़ोन सस्ते हैं)।" },
+    { "en": "A perfect participle (having + V3) shows that one action was completed before the next: Having finished the report, she logged off.", "hi": "Having + V3 बताता है कि पहला काम पूरा हो चुका था, फिर दूसरा हुआ — Having finished the report, she logged off (रिपोर्ट पूरी करने के बाद उसने लॉग ऑफ़ किया)।" },
+    { "en": "The subject of a participle clause must be the same as the subject of the main clause. If not, the participle 'dangles' and the sentence becomes illogical.", "hi": "Participle clause का कर्ता और main clause का subject एक ही होना चाहिए। 'Walking in the park, a dog bit me' गलत है, क्योंकि इसका मतलब बनता है कि कुत्ता पार्क में टहल रहा था; सही है 'Walking in the park, I was bitten by a dog'।" }
+  ],
+  "formulas": [
+    { "formula": "Thing that causes the feeling + is + verb-ing (adjective)", "example": "The lecture was boring." },
+    { "formula": "Person who feels + is + V3/-ed (adjective)", "example": "The students were bored." },
+    { "formula": "Verb-ing ..., + same subject + main verb", "example": "Hearing the news, Meena started crying." },
+    { "formula": "V3 ..., + same subject + main verb (passive meaning)", "example": "Written in simple Hindi, the book is easy to read." },
+    { "formula": "Having + V3 ..., + same subject + main verb", "example": "Having lost his wallet, Arjun borrowed money from a friend." }
+  ],
+  "examples": {
+    "basic": [
+      { "en": "The movie was very boring.", "hi": "फ़िल्म बहुत उबाऊ थी।" },
+      { "en": "I was bored during the movie.", "hi": "फ़िल्म के दौरान मैं ऊब गया था।" },
+      { "en": "Look at that running boy.", "hi": "उस दौड़ते हुए लड़के को देखो।" },
+      { "en": "Don't drink from a broken glass.", "hi": "टूटे हुए गिलास में पानी मत पियो।" },
+      { "en": "The children were excited about Diwali.", "hi": "बच्चे दिवाली को लेकर उत्साहित थे।" }
+    ],
+    "intermediate": [
+      { "en": "The results were disappointing, so the team felt disappointed.", "hi": "नतीजे निराशाजनक थे, इसलिए टीम निराश हो गई।" },
+      { "en": "Feeling hungry, Rohan ordered a plate of pav bhaji.", "hi": "भूख लगने पर रोहन ने एक प्लेट पाव भाजी मँगाई।" },
+      { "en": "The woman sitting near the window is our new manager.", "hi": "खिड़की के पास बैठी महिला हमारी नई मैनेजर हैं।" },
+      { "en": "Most of the cars sold in this showroom are electric.", "hi": "इस शोरूम में बिकने वाली ज़्यादातर कारें इलेक्ट्रिक हैं।" },
+      { "en": "Not knowing the way, we asked a shopkeeper.", "hi": "रास्ता न पता होने के कारण हमने एक दुकानदार से पूछा।" }
+    ],
+    "advanced": [
+      { "en": "Having completed the training, the new employees joined their teams.", "hi": "प्रशिक्षण पूरा करने के बाद नए कर्मचारी अपनी टीमों से जुड़ गए।" },
+      { "en": "Built in the 17th century, the fort still attracts thousands of tourists.", "hi": "सत्रहवीं सदी में बना यह किला आज भी हज़ारों पर्यटकों को आकर्षित करता है।" },
+      { "en": "Having been warned about the traffic, we left two hours early.", "hi": "ट्रैफ़िक के बारे में पहले ही चेतावनी मिल जाने से हम दो घंटे पहले निकल गए।" },
+      { "en": "Asked about the delay, the spokesperson refused to comment.", "hi": "देरी के बारे में पूछे जाने पर प्रवक्ता ने कुछ भी कहने से मना कर दिया।" },
+      { "en": "The weather permitting, the match will start at 2 p.m.", "hi": "अगर मौसम ने साथ दिया, तो मैच दोपहर दो बजे शुरू होगा।" }
+    ]
+  },
+  "correctIncorrect": [
+    { "incorrect": "I am very boring today. Let's go out.", "correct": "I am very bored today. Let's go out.", "why": "The speaker has the feeling, so use the -ed form. 'I am boring' means 'I make other people bored'.", "whyHindi": "भावना आप महसूस कर रहे हैं, इसलिए bored। 'I am boring' का मतलब होगा 'मैं उबाऊ इंसान हूँ'।" },
+    { "incorrect": "The news was very shocked.", "correct": "The news was very shocking.", "why": "The news causes the feeling, so use -ing.", "whyHindi": "ख़बर झटका दे रही है, ख़ुद झटका महसूस नहीं कर रही — इसलिए shocking।" },
+    { "incorrect": "Walking in the park, a dog bit me.", "correct": "Walking in the park, I was bitten by a dog.", "why": "The original says the dog was walking in the park. The subject of the main clause must be the person doing the walking.", "whyHindi": "पहले वाक्य से लगता है कि कुत्ता पार्क में टहल रहा था। टहलने वाला 'मैं' था, इसलिए main clause का subject I होना चाहिए।" },
+    { "incorrect": "Having finish the work, he went home.", "correct": "Having finished the work, he went home.", "why": "The perfect participle is having + V3 (past participle).", "whyHindi": "Perfect participle में having के बाद V3 आता है — having finished।" },
+    { "incorrect": "Being a rainy day, we stayed at home.", "correct": "It being a rainy day, we stayed at home.", "why": "'We' were not a rainy day. Give the participle its own subject ('It being...') or use a clause: 'As it was a rainy day, we stayed at home.'", "whyHindi": "हम बरसात का दिन नहीं थे। इसलिए 'It being a rainy day' या 'As it was a rainy day' लिखें।" },
+    { "incorrect": "I was very interesting in the workshop.", "correct": "I was very interested in the workshop.", "why": "The person who feels the interest is 'interested'; the workshop is 'interesting'.", "whyHindi": "रुचि रखने वाला व्यक्ति interested होता है; जो चीज़ रुचि जगाए वह interesting होती है।" }
+  ],
+  "dailyUse": [
+    { "en": "I'm so tired — it was an exhausting day.", "hi": "मैं बहुत थक गया हूँ — दिन बहुत थकाने वाला था।" },
+    { "en": "Please find the attached file.", "hi": "कृपया संलग्न फ़ाइल देखें।" },
+    { "en": "That was an amazing performance!", "hi": "क्या शानदार प्रदर्शन था!" },
+    { "en": "I'm confused. Can you explain it again?", "hi": "मैं उलझन में हूँ। क्या आप फिर से समझा सकते हैं?" },
+    { "en": "Having checked the details, I've approved the request.", "hi": "विवरण जाँचने के बाद मैंने अनुरोध मंज़ूर कर दिया है।" }
+  ],
+  "exercises": {
+    "mcq": [
+      { "id": "m1", "question": "The second half of the match was really ___.", "options": ["excited", "exciting", "excite", "excitedly"], "answer": 1, "explanation": "The match causes the feeling, so use the -ing adjective.", "explanationHindi": "मैच रोमांच पैदा कर रहा है — exciting।" },
+      { "id": "m2", "question": "After the long flight, the passengers were ___.", "options": ["tiring", "tired", "tire", "tiresome"], "answer": 1, "explanation": "The passengers feel tired, so use the -ed form.", "explanationHindi": "यात्री थकान महसूस कर रहे हैं — tired।" },
+      { "id": "m3", "question": "Choose the correct sentence.", "options": ["Reaching the station, the train had left.", "Reaching the station, I found that the train had left.", "Reached the station, I found that the train had left.", "Reaching the station, it was late."], "answer": 1, "explanation": "The person who reached the station (I) must be the subject of the main clause.", "explanationHindi": "स्टेशन 'मैं' पहुँचा, इसलिए main clause का subject भी I होना चाहिए।" },
+      { "id": "m4", "question": "___ his homework, Aarav went out to play.", "options": ["Having finished", "Having finish", "Finished", "Have finished"], "answer": 0, "explanation": "Having + V3 shows that the homework was completed before he went out.", "explanationHindi": "पहले होमवर्क पूरा हुआ, फिर खेलने गया — Having finished।" },
+      { "id": "m5", "question": "___ in 1911, the building is now a museum.", "options": ["Building", "Built", "Having built", "Build"], "answer": 1, "explanation": "The building was built (passive meaning), so use the past participle.", "explanationHindi": "इमारत बनाई गई थी (passive), इसलिए Built।" },
+      { "id": "m6", "question": "Which word completes the sentence? 'The instructions were so ___ that nobody understood them.'", "options": ["confused", "confusing", "confuse", "confusion"], "answer": 1, "explanation": "The instructions cause confusion, so use -ing.", "explanationHindi": "निर्देश उलझन पैदा कर रहे थे — confusing।" },
+      { "id": "m7", "question": "The man ___ to the guard is my uncle.", "options": ["talked", "talking", "talks", "to talk"], "answer": 1, "explanation": "A present participle (talking) can describe a noun: the man who is talking.", "explanationHindi": "talking = जो बात कर रहा है।" },
+      { "id": "m8", "question": "Which sentence contains a dangling participle?", "options": ["Opening the door, I saw a snake.", "Opening the door, a snake was seen.", "When I opened the door, I saw a snake.", "As I opened the door, I saw a snake."], "answer": 1, "explanation": "In option 2 the snake seems to open the door, because 'a snake' is the subject of the main clause.", "explanationHindi": "दूसरे वाक्य से लगता है कि साँप ने दरवाज़ा खोला — यही dangling participle है।" }
+    ],
+    "fillBlank": [
+      { "id": "f1", "sentence": "We were all ___ by the magician's tricks. (amaze)", "answer": "amazed", "accept": [], "hint": "-ing or -ed?", "explanation": "People who feel amazement are amazed." },
+      { "id": "f2", "sentence": "It was a very ___ experience for the whole family. (frighten)", "answer": "frightening", "accept": [], "hint": "-ing or -ed?", "explanation": "The experience causes fear, so use -ing." },
+      { "id": "f3", "sentence": "___ the interview, she felt much more relaxed. (have + finish)", "answer": "Having finished", "accept": [], "hint": "perfect participle", "explanation": "Having + V3 shows the earlier action." },
+      { "id": "f4", "sentence": "___ by the noise, the baby started crying. (wake, passive meaning)", "answer": "Woken", "accept": ["Awakened", "Woken up"], "hint": "past participle", "explanation": "The baby was woken by the noise, so use the past participle." },
+      { "id": "f5", "sentence": "___ the answer, he kept quiet. (not + know)", "answer": "Not knowing", "accept": [], "hint": "negative present participle", "explanation": "Put 'not' before the participle: Not knowing." },
+      { "id": "f6", "sentence": "The students found the chemistry lecture really ___. (interest)", "answer": "interesting", "accept": [], "hint": "-ing or -ed?", "explanation": "The lecture causes interest, so use -ing." }
+    ],
+    "correction": [
+      { "id": "c1", "incorrect": "She was very exciting about her new job.", "correct": "She was very excited about her new job.", "accept": [], "explanation": "She feels the excitement, so use the -ed form." },
+      { "id": "c2", "incorrect": "Having eat lunch, we went for a walk.", "correct": "Having eaten lunch, we went for a walk.", "accept": [], "explanation": "Having must be followed by the past participle (eaten)." },
+      { "id": "c3", "incorrect": "Driving to Shimla, the mountains looked beautiful.", "correct": "Driving to Shimla, we found the mountains beautiful.", "accept": ["While we were driving to Shimla, the mountains looked beautiful.", "As we drove to Shimla, the mountains looked beautiful.", "While driving to Shimla, we found the mountains beautiful.", "Driving to Shimla, we thought the mountains looked beautiful."], "explanation": "The mountains were not driving. Make the driver (we) the subject, or use a full clause." },
+      { "id": "c4", "incorrect": "The report writing by Neha was excellent.", "correct": "The report written by Neha was excellent.", "accept": [], "explanation": "The report was written (passive), so use the past participle." },
+      { "id": "c5", "incorrect": "This exam is so stressed.", "correct": "This exam is so stressful.", "accept": [], "explanation": "The exam causes the feeling; the usual adjective is 'stressful'. People feel stressed." }
+    ]
+  }
+}

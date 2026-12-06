@@ -1,0 +1,99 @@
+{
+  "slug": "sentence-transformation",
+  "kind": "lesson",
+  "title": "Sentence Transformation",
+  "hindiTitle": "वाक्य रूपांतरण",
+  "minutes": 20,
+  "intro": {
+    "en": "The same idea can be written in more than one way. In this lesson you will rewrite sentences — affirmative to negative, statement to question, and two short sentences into one — without changing the meaning.",
+    "hi": "एक ही बात को कई तरह से लिखा जा सकता है। इस पाठ में आप वाक्यों को बदलना सीखेंगे — सकारात्मक से नकारात्मक, कथन से प्रश्न, और दो छोटे वाक्यों को जोड़कर एक — और ध्यान रखेंगे कि अर्थ न बदले।"
+  },
+  "sections": [
+    {
+      "heading": "Affirmative ↔ negative (same meaning)",
+      "en": "Sometimes we change a positive sentence into a negative one that means the same thing. The trick is to use an opposite word (antonym) or a negative word like 'not', 'never' or 'no one'.",
+      "hi": "कभी-कभी सकारात्मक वाक्य को ऐसे नकारात्मक वाक्य में बदलना होता है जिसका अर्थ वही रहे। इसका तरीका है — विलोम शब्द (opposite) लगाना और साथ में not जोड़ना, या always को never से बदलना। जैसे 'He is honest' = 'He is not dishonest'। परीक्षा में यह सवाल बहुत आता है।",
+      "table": {
+        "columns": ["Affirmative", "Negative (same meaning)"],
+        "rows": [
+          ["He is honest.", "He is not dishonest."],
+          ["She always tells the truth.", "She never tells a lie."],
+          ["I remember your birthday.", "I don't forget your birthday."],
+          ["Everyone liked the film.", "No one disliked the film."],
+          ["Only Ravi passed.", "None but Ravi passed."],
+          ["He was too tired to walk.", "He was so tired that he could not walk."]
+        ]
+      },
+      "rules": [
+        { "en": "Opposite word + not keeps the meaning: present → not absent.", "hi": "विलोम शब्द + not से अर्थ वही रहता है: present → not absent।" },
+        { "en": "always ↔ never; everyone ↔ no one; only ↔ none but.", "hi": "always ↔ never, everyone ↔ no one, only ↔ none but।" }
+      ]
+    },
+    {
+      "heading": "Statement ↔ question",
+      "en": "Change a statement into a question by moving the first helper to the front, or by adding do/does/did. A rhetorical question can also express a strong statement.",
+      "hi": "कथन को प्रश्न बनाने के लिए पहला helper आगे लाइए, या do/does/did लगाइए। एक दिलचस्प बात — कभी-कभी सवाल असल में ज़ोरदार कथन होता है (rhetorical question): 'Who doesn't love mangoes?' का मतलब है 'Everyone loves mangoes.' हिंदी में भी हम कहते हैं — 'आम किसे पसंद नहीं?'",
+      "table": {
+        "columns": ["Statement", "Question"],
+        "rows": [
+          ["The bus has left.", "Has the bus left?"],
+          ["She speaks Bengali.", "Does she speak Bengali?"],
+          ["They won the toss.", "Did they win the toss?"],
+          ["Everyone loves mangoes.", "Who doesn't love mangoes?"],
+          ["Nobody can stop him.", "Who can stop him?"]
+        ]
+      },
+      "rules": [
+        { "en": "A positive statement becomes a negative rhetorical question, and vice versa.", "hi": "सकारात्मक कथन नकारात्मक rhetorical question बनता है, और नकारात्मक कथन सकारात्मक प्रश्न।" }
+      ]
+    },
+    {
+      "heading": "Combining two sentences",
+      "en": "Two short sentences can be joined into one. Choose the joining word according to the relationship: and (adding), but (contrast), because (reason), so (result), who/which (giving more information), when (time).",
+      "hi": "दो छोटे वाक्यों को एक में जोड़ा जा सकता है। जोड़ने वाला शब्द रिश्ते के हिसाब से चुनिए: and (जोड़), but (उल्टी बात), because (कारण), so (नतीजा), who/which (और जानकारी), when (समय)। जोड़ते समय दोहराए गए शब्द हटा दीजिए।",
+      "examples": [
+        { "en": "I met a man. He works at ISRO. → I met a man who works at ISRO.", "hi": "मैं एक आदमी से मिला जो ISRO में काम करता है।", "note": "who for people" },
+        { "en": "This is the phone. I bought it in Dubai. → This is the phone which I bought in Dubai.", "hi": "यह वह फ़ोन है जो मैंने दुबई में ख़रीदा।", "note": "which/that for things" },
+        { "en": "The power went off. We lit candles. → When the power went off, we lit candles.", "hi": "जब बिजली गई, हमने मोमबत्तियाँ जलाईं।" },
+        { "en": "He worked hard. He failed. → Although he worked hard, he failed.", "hi": "उसने मेहनत की, फिर भी वह फ़ेल हो गया।" },
+        { "en": "She finished her work. She went home. → After finishing her work, she went home.", "hi": "काम ख़त्म करने के बाद वह घर चली गई।", "note": "after + -ing" }
+      ]
+    },
+    {
+      "heading": "Too…to and so…that",
+      "en": "'Too + adjective + to' has a negative meaning. It can be rewritten with 'so + adjective + that + subject + cannot/could not'.",
+      "hi": "'too… to' का अर्थ नकारात्मक होता है — 'इतना… कि नहीं कर सकता'। इसे 'so… that… cannot/could not' से बदल सकते हैं। ध्यान दें: too to वाले वाक्य में not नहीं लगता, पर so that वाले वाक्य में not ज़रूर लगता है।",
+      "table": {
+        "columns": ["too … to", "so … that … not"],
+        "rows": [
+          ["The tea is too hot to drink.", "The tea is so hot that I cannot drink it."],
+          ["He is too weak to walk.", "He is so weak that he cannot walk."],
+          ["The box was too heavy for me to lift.", "The box was so heavy that I could not lift it."]
+        ]
+      },
+      "rules": [
+        { "en": "Past sentences use 'could not' after so…that.", "hi": "Past में so… that के बाद could not।" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "rewrite", "prompt": "Make it negative without changing the meaning: She is always punctual.", "answer": "She is never late.", "accept": ["She is never unpunctual."], "explanation": "always punctual = never late." },
+    { "id": "p2", "type": "rewrite", "prompt": "Make it negative without changing the meaning: He is present today.", "answer": "He is not absent today.", "accept": ["He isn't absent today."], "explanation": "present = not absent." },
+    { "id": "p3", "type": "rewrite", "prompt": "Change into a question: The guests have arrived.", "answer": "Have the guests arrived?", "accept": [], "explanation": "Move 'have' to the front." },
+    { "id": "p4", "type": "rewrite", "prompt": "Combine using 'who': I have a friend. He lives in Canada.", "answer": "I have a friend who lives in Canada.", "accept": [], "explanation": "who replaces 'He'." },
+    { "id": "p5", "type": "rewrite", "prompt": "Combine using 'because': We stayed indoors. It was very hot.", "answer": "We stayed indoors because it was very hot.", "accept": ["Because it was very hot, we stayed indoors.", "Because it was very hot we stayed indoors."], "explanation": "Reason → because." },
+    { "id": "p6", "type": "rewrite", "prompt": "Rewrite using 'so … that': The coffee is too hot to drink.", "answer": "The coffee is so hot that I cannot drink it.", "accept": ["The coffee is so hot that I can't drink it.", "The coffee is so hot that one cannot drink it.", "The coffee is so hot that we cannot drink it.", "The coffee is so hot that we can't drink it.", "The coffee is so hot that it cannot be drunk."], "explanation": "too…to → so…that…cannot." },
+    { "id": "p7", "type": "rewrite", "prompt": "Change into a rhetorical question: Everyone loves holidays.", "answer": "Who doesn't love holidays?", "accept": ["Who does not love holidays?"], "explanation": "Positive statement → negative rhetorical question." },
+    { "id": "p8", "type": "rewrite", "prompt": "Combine using 'although': The shop was small. It had everything.", "answer": "Although the shop was small, it had everything.", "accept": ["Although the shop was small it had everything.", "The shop had everything although it was small."], "explanation": "Contrast → although (no 'but')." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "'He is honest' in negative form with the same meaning is…", "options": ["He is not honest.", "He is not dishonest.", "He is dishonest.", "He never honest."], "answer": 1, "explanation": "Antonym + not keeps the meaning.", "explanationHindi": "विलोम शब्द + not से अर्थ वही रहता है।" },
+    { "id": "q2", "question": "Change into a question: She has paid the fees.", "options": ["Did she has paid the fees?", "Has she paid the fees?", "Does she paid the fees?", "She has paid the fees?"], "answer": 1, "explanation": "Move 'has' to the front.", "explanationHindi": "has को आगे लाइए।" },
+    { "id": "q3", "question": "'Who doesn't want success?' means…", "options": ["Nobody wants success.", "Everybody wants success.", "Some people want success.", "Who wants success?"], "answer": 1, "explanation": "A negative rhetorical question = a positive statement.", "explanationHindi": "नकारात्मक rhetorical question का अर्थ सकारात्मक कथन है।" },
+    { "id": "q4", "question": "Combine: This is the house. I was born here.", "options": ["This is the house where I was born.", "This is the house who I was born.", "This is the house I was born here.", "This is where the house I was born."], "answer": 0, "explanation": "Place → where.", "explanationHindi": "जगह के लिए where।" },
+    { "id": "q5", "question": "Rewrite: He is too old to run.", "options": ["He is so old that he can run.", "He is so old that he cannot run.", "He is very old to run.", "He is old so he runs."], "answer": 1, "explanation": "too…to → so…that…cannot.", "explanationHindi": "too… to का अर्थ नकारात्मक है, इसलिए cannot।" },
+    { "id": "q6", "question": "Which is the correct combination?", "options": ["Although it rained, but we played.", "Although it rained, we played.", "Although it rained, so we played.", "It rained although but we played."], "answer": 1, "explanation": "No 'but' after although.", "explanationHindi": "Although के साथ but नहीं।" },
+    { "id": "q7", "question": "'Only Meena knew the answer' = ?", "options": ["None but Meena knew the answer.", "Nobody knew the answer.", "Meena didn't know the answer.", "All knew the answer except none."], "answer": 0, "explanation": "only = none but.", "explanationHindi": "only = none but।" },
+    { "id": "q8", "question": "Combine with 'after': He had dinner. He went for a walk.", "options": ["After having dinner, he went for a walk.", "After he went for a walk, he had dinner.", "After dinner having, he walked.", "He after dinner went walk."], "answer": 0, "explanation": "After + -ing for the first action.", "explanationHindi": "पहले वाले काम के लिए after + -ing।" }
+  ]
+}

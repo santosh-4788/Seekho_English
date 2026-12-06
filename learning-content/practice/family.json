@@ -1,0 +1,167 @@
+{
+  "id": "family-v1",
+  "title": "Family & home",
+  "note": "Sentences families use at home every day — to make English a natural part of the house.",
+  "categories": [
+    {
+      "id": "waking-up",
+      "title": "Waking up & getting ready",
+      "hindiTitle": "उठना और तैयार होना",
+      "icon": "sunrise",
+      "phrases": [
+        { "id": "w1", "en": "Good morning! Did you sleep well?", "hi": "सुप्रभात! अच्छी नींद आई?" },
+        { "id": "w2", "en": "Wake up, it's already seven o'clock.", "hi": "उठो, सात बज चुके हैं।" },
+        { "id": "w3", "en": "Go and wash your face.", "hi": "जाओ, मुँह धो लो।" },
+        { "id": "w4", "en": "Have you packed your school bag?", "hi": "क्या तुमने अपना स्कूल बैग तैयार कर लिया?" },
+        { "id": "w5", "en": "Your uniform is on the bed.", "hi": "तुम्हारी यूनिफ़ॉर्म बिस्तर पर रखी है।" },
+        { "id": "w6", "en": "Don't forget your water bottle.", "hi": "अपनी पानी की बोतल मत भूलना।" },
+        { "id": "w7", "en": "Comb your hair properly.", "hi": "बाल ठीक से कंघी करो।" },
+        { "id": "w8", "en": "The school van will be here in five minutes.", "hi": "स्कूल वैन पाँच मिनट में आ जाएगी।" }
+      ]
+    },
+    {
+      "id": "kitchen",
+      "title": "In the kitchen",
+      "hindiTitle": "रसोई में",
+      "icon": "chef",
+      "phrases": [
+        { "id": "c1", "en": "What should I cook for dinner today?", "hi": "आज रात के खाने में क्या बनाऊँ?" },
+        { "id": "c2", "en": "Please pass me the salt.", "hi": "ज़रा नमक देना।" },
+        { "id": "c3", "en": "The milk is boiling over. Turn off the gas!", "hi": "दूध उबलकर गिर रहा है। गैस बंद करो!" },
+        { "id": "c4", "en": "Can you chop the onions for me?", "hi": "क्या तुम मेरे लिए प्याज़ काट दोगे?" },
+        { "id": "c5", "en": "We have run out of sugar.", "hi": "चीनी ख़त्म हो गई है।" },
+        { "id": "c6", "en": "Keep the leftover food in the fridge.", "hi": "बचा हुआ खाना फ़्रिज में रख दो।" },
+        { "id": "c7", "en": "Don't touch the pan. It's very hot.", "hi": "कढ़ाई को मत छूना। बहुत गरम है।" },
+        { "id": "c8", "en": "The food smells wonderful!", "hi": "खाने की खुशबू बहुत अच्छी आ रही है!" }
+      ]
+    },
+    {
+      "id": "meals",
+      "title": "Meals together",
+      "hindiTitle": "साथ में खाना",
+      "icon": "utensils",
+      "phrases": [
+        { "id": "e1", "en": "Dinner is ready. Come and sit down.", "hi": "खाना तैयार है। आकर बैठ जाओ।" },
+        { "id": "e2", "en": "Wash your hands before eating.", "hi": "खाने से पहले हाथ धो लो।" },
+        { "id": "e3", "en": "Would you like some more rice?", "hi": "थोड़ा और चावल लोगे?" },
+        { "id": "e4", "en": "No more, thank you. I'm full.", "hi": "और नहीं, धन्यवाद। मेरा पेट भर गया।" },
+        { "id": "e5", "en": "Please don't waste food.", "hi": "कृपया खाना बर्बाद मत करो।" },
+        { "id": "e6", "en": "Put your phone away while we're eating.", "hi": "खाना खाते समय फ़ोन दूर रखो।" },
+        { "id": "e7", "en": "How was your day at school?", "hi": "स्कूल में आज का दिन कैसा रहा?" },
+        { "id": "e8", "en": "Thank you, Mummy. The food was delicious.", "hi": "धन्यवाद मम्मी, खाना बहुत स्वादिष्ट था।" }
+      ]
+    },
+    {
+      "id": "chores",
+      "title": "Household chores",
+      "hindiTitle": "घर के काम",
+      "icon": "home",
+      "phrases": [
+        { "id": "h1", "en": "Let's clean the house together this Sunday.", "hi": "इस रविवार हम सब मिलकर घर साफ़ करेंगे।" },
+        { "id": "h2", "en": "Please make your bed.", "hi": "कृपया अपना बिस्तर ठीक करो।" },
+        { "id": "h3", "en": "Put your dirty clothes in the washing machine.", "hi": "गंदे कपड़े वॉशिंग मशीन में डाल दो।" },
+        { "id": "h4", "en": "Can you bring the clothes in from the balcony? It's going to rain.", "hi": "बालकनी से कपड़े अंदर ले आओगे? बारिश होने वाली है।" },
+        { "id": "h5", "en": "Whose turn is it to water the plants?", "hi": "पौधों में पानी डालने की बारी किसकी है?" },
+        { "id": "h6", "en": "Switch off the fan when you leave the room.", "hi": "कमरे से निकलते समय पंखा बंद कर देना।" },
+        { "id": "h7", "en": "Please take out the garbage.", "hi": "कृपया कचरा बाहर रख आओ।" },
+        { "id": "h8", "en": "Thank you for helping me. You did a great job.", "hi": "मदद करने के लिए धन्यवाद। तुमने बहुत अच्छा काम किया।" }
+      ]
+    },
+    {
+      "id": "parents-children",
+      "title": "Parents & children",
+      "hindiTitle": "माता-पिता और बच्चे",
+      "icon": "baby",
+      "phrases": [
+        { "id": "p1", "en": "I'm proud of you.", "hi": "मुझे तुम पर गर्व है।" },
+        { "id": "p2", "en": "Finish your homework first, then you can play.", "hi": "पहले होमवर्क पूरा करो, फिर खेल सकते हो।" },
+        { "id": "p3", "en": "Only thirty minutes of screen time today.", "hi": "आज सिर्फ़ तीस मिनट फ़ोन या टीवी।" },
+        { "id": "p4", "en": "Mummy, can I go and play outside?", "hi": "मम्मी, क्या मैं बाहर खेलने जा सकता हूँ?" },
+        { "id": "p5", "en": "Be back home before it gets dark.", "hi": "अँधेरा होने से पहले घर वापस आ जाना।" },
+        { "id": "p6", "en": "Papa, can you help me with this sum?", "hi": "पापा, क्या आप यह सवाल हल करने में मेरी मदद करेंगे?" },
+        { "id": "p7", "en": "Say sorry to your sister.", "hi": "अपनी बहन से माफ़ी माँगो।" },
+        { "id": "p8", "en": "It's okay to make mistakes. Try again.", "hi": "गलती करना ठीक है। फिर से कोशिश करो।" }
+      ]
+    },
+    {
+      "id": "elders",
+      "title": "With grandparents & elders",
+      "hindiTitle": "दादा-दादी और बड़ों के साथ",
+      "icon": "heart",
+      "phrases": [
+        { "id": "g1", "en": "Grandma, have you taken your medicine?", "hi": "दादी, क्या आपने अपनी दवा ले ली?" },
+        { "id": "g2", "en": "Let me help you with that bag.", "hi": "लाइए, यह थैला मैं उठा लेता हूँ।" },
+        { "id": "g3", "en": "Please sit here. It's more comfortable.", "hi": "कृपया यहाँ बैठिए। यहाँ ज़्यादा आराम रहेगा।" },
+        { "id": "g4", "en": "Grandpa, please tell us a story.", "hi": "दादाजी, हमें एक कहानी सुनाइए।" },
+        { "id": "g5", "en": "Shall I make you a cup of tea?", "hi": "आपके लिए एक कप चाय बना दूँ?" },
+        { "id": "g6", "en": "Walk slowly; the floor is wet.", "hi": "धीरे चलिए; फ़र्श गीला है।" },
+        { "id": "g7", "en": "Shall I video call Uncle for you?", "hi": "क्या मैं आपके लिए चाचाजी को वीडियो कॉल लगा दूँ?" },
+        { "id": "g8", "en": "Please rest. We'll take care of everything.", "hi": "आप आराम कीजिए। हम सब संभाल लेंगे।" }
+      ]
+    },
+    {
+      "id": "guests",
+      "title": "Guests at home",
+      "hindiTitle": "घर पर मेहमान",
+      "icon": "door",
+      "phrases": [
+        { "id": "v1", "en": "Welcome! Please come in.", "hi": "स्वागत है! अंदर आइए।" },
+        { "id": "v2", "en": "Please make yourself comfortable.", "hi": "आराम से बैठिए।" },
+        { "id": "v3", "en": "What would you like to have, tea or coffee?", "hi": "आप क्या लेंगे, चाय या कॉफ़ी?" },
+        { "id": "v4", "en": "Did you find our house easily?", "hi": "आपको हमारा घर आसानी से मिल गया?" },
+        { "id": "v5", "en": "Please stay for dinner.", "hi": "रात का खाना खाकर जाइए।" },
+        { "id": "v6", "en": "It was so nice of you to visit us.", "hi": "आप हमसे मिलने आए, बहुत अच्छा लगा।" },
+        { "id": "v7", "en": "Please come again soon.", "hi": "फिर जल्दी आइएगा।" },
+        { "id": "v8", "en": "Message us when you reach home.", "hi": "घर पहुँचकर हमें मैसेज कर देना।" }
+      ]
+    },
+    {
+      "id": "festivals",
+      "title": "Festivals & celebrations",
+      "hindiTitle": "त्योहार और उत्सव",
+      "icon": "party",
+      "phrases": [
+        { "id": "f1", "en": "Happy Diwali to you and your family!", "hi": "आपको और आपके परिवार को दिवाली की शुभकामनाएँ!" },
+        { "id": "f2", "en": "Let's decorate the house with lights.", "hi": "चलो घर को लाइटों से सजाते हैं।" },
+        { "id": "f3", "en": "Who will make the rangoli this year?", "hi": "इस साल रंगोली कौन बनाएगा?" },
+        { "id": "f4", "en": "Many happy returns of the day!", "hi": "जन्मदिन की बहुत-बहुत शुभकामनाएँ!" },
+        { "id": "f5", "en": "Let's cut the cake now.", "hi": "चलो अब केक काटते हैं।" },
+        { "id": "f6", "en": "The whole family is coming for the wedding.", "hi": "शादी में पूरा परिवार आ रहा है।" },
+        { "id": "f7", "en": "Please burst crackers carefully, away from the house.", "hi": "पटाखे सावधानी से, घर से दूर जलाना।" },
+        { "id": "f8", "en": "Let's take a family photo.", "hi": "चलो एक फ़ैमिली फ़ोटो लेते हैं।" }
+      ]
+    },
+    {
+      "id": "homework",
+      "title": "Studies & homework",
+      "hindiTitle": "पढ़ाई और होमवर्क",
+      "icon": "book",
+      "phrases": [
+        { "id": "s1", "en": "Show me your homework diary.", "hi": "मुझे अपनी होमवर्क डायरी दिखाओ।" },
+        { "id": "s2", "en": "When is your exam?", "hi": "तुम्हारी परीक्षा कब है?" },
+        { "id": "s3", "en": "Read this paragraph aloud.", "hi": "यह पैराग्राफ़ ज़ोर से पढ़ो।" },
+        { "id": "s4", "en": "I don't understand this question.", "hi": "मुझे यह सवाल समझ नहीं आ रहा।" },
+        { "id": "s5", "en": "Let's revise the spellings together.", "hi": "चलो साथ में स्पेलिंग दोहराते हैं।" },
+        { "id": "s6", "en": "Sit straight and write neatly.", "hi": "सीधे बैठो और साफ़-साफ़ लिखो।" },
+        { "id": "s7", "en": "Take a short break and drink some water.", "hi": "थोड़ा आराम कर लो और पानी पी लो।" },
+        { "id": "s8", "en": "Well done! You got full marks.", "hi": "शाबाश! तुम्हें पूरे अंक मिले।" }
+      ]
+    },
+    {
+      "id": "bedtime",
+      "title": "Evening & bedtime",
+      "hindiTitle": "शाम और सोने का समय",
+      "icon": "moon",
+      "phrases": [
+        { "id": "n1", "en": "It's time for bed.", "hi": "सोने का समय हो गया।" },
+        { "id": "n2", "en": "Change into your night clothes.", "hi": "रात के कपड़े पहन लो।" },
+        { "id": "n3", "en": "Did you lock the main door?", "hi": "क्या तुमने मुख्य दरवाज़ा बंद किया?" },
+        { "id": "n4", "en": "Please set an alarm for six o'clock.", "hi": "कृपया छह बजे का अलार्म लगा दो।" },
+        { "id": "n5", "en": "Switch off the lights, please.", "hi": "कृपया लाइट बंद कर दो।" },
+        { "id": "n6", "en": "Which story do you want to hear tonight?", "hi": "आज रात कौन-सी कहानी सुनोगे?" },
+        { "id": "n7", "en": "Sleep tight. Sweet dreams!", "hi": "आराम से सोना। मीठे सपने!" },
+        { "id": "n8", "en": "We have to get up early tomorrow.", "hi": "हमें कल जल्दी उठना है।" }
+      ]
+    }
+  ]
+}

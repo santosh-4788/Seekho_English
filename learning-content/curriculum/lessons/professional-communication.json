@@ -1,0 +1,100 @@
+{
+  "slug": "professional-communication",
+  "kind": "lesson",
+  "title": "Professional Communication",
+  "hindiTitle": "पेशेवर संवाद",
+  "minutes": 25,
+  "intro": {
+    "en": "Communicate smoothly in daily work: run and join meetings, handle phone and video calls, give clear status updates, and escalate problems politely without blaming anyone.",
+    "hi": "रोज़ के काम में सहज संवाद कीजिए: मीटिंग चलाना और उसमें हिस्सा लेना, फ़ोन और वीडियो कॉल संभालना, साफ़ स्टेटस अपडेट देना, और किसी पर दोष डाले बिना विनम्रता से समस्या ऊपर तक (escalate) पहुँचाना।"
+  },
+  "sections": [
+    {
+      "heading": "Meetings",
+      "en": "A well-run meeting has a clear purpose, stays on the agenda and ends with action points: who will do what by when. Whether you chair or attend, these phrases keep things moving.",
+      "hi": "अच्छी मीटिंग का मक़सद साफ़ होता है, वह agenda पर टिकी रहती है, और 'action points' के साथ ख़त्म होती है — कौन, क्या, कब तक करेगा। आप मीटिंग चला रहे हों या उसमें शामिल हों, ये वाक्यांश बातचीत को आगे बढ़ाते रहते हैं।",
+      "table": {
+        "columns": ["Situation", "Phrase"],
+        "rows": [
+          ["Opening", "Shall we get started? The aim of today's call is to…"],
+          ["Keeping on track", "That's a good point, but perhaps we can take it offline."],
+          ["Asking for input", "Sanjay, what's your take on this?"],
+          ["Checking understanding", "Just to make sure we're on the same page…"],
+          ["Assigning actions", "So, Divya will share the revised file by Wednesday."],
+          ["Closing", "Let's wrap up there. I'll circulate the minutes this afternoon."]
+        ]
+      },
+      "rules": [
+        { "en": "'Take it offline' means discuss it separately later, not 'go offline'.", "hi": "'Take it offline' का मतलब है उस मुद्दे पर बाद में अलग से बात करना।" },
+        { "en": "Every action point needs an owner and a date; 'we will look into it' is not an action.", "hi": "हर action point का एक ज़िम्मेदार व्यक्ति और तारीख़ होनी चाहिए; 'we will look into it' कोई action नहीं है।" }
+      ]
+    },
+    {
+      "heading": "Phone and video calls",
+      "en": "Calls have no body language and often poor audio, so you need extra clarity: introduce yourself, confirm you can be heard, spell out names and numbers, and summarise before ending.",
+      "hi": "कॉल पर हाव-भाव नहीं दिखते और आवाज़ भी अक्सर कटती है, इसलिए और ज़्यादा स्पष्टता चाहिए: अपना परिचय दीजिए, पूछिए कि आवाज़ आ रही है या नहीं, नाम और नंबर स्पष्ट बोलिए (ज़रूरत हो तो spell कीजिए), और कॉल ख़त्म करने से पहले सार दोहराइए।",
+      "examples": [
+        { "en": "Hi, this is Rahul from the underwriting team. Is this a good time to talk?", "hi": "नमस्ते, मैं अंडरराइटिंग टीम से राहुल बोल रहा हूँ। क्या अभी बात करने का सही समय है?", "note": "Not 'I am Rahul speaking from…'" },
+        { "en": "Sorry, you broke up for a second. Could you repeat the last part?", "hi": "माफ़ कीजिए, एक पल को आवाज़ कट गई। क्या आप आख़िरी हिस्सा दोहरा सकते हैं?" },
+        { "en": "I think you're on mute.", "hi": "मुझे लगता है आपका माइक म्यूट है।" },
+        { "en": "Let me share my screen. Can everyone see the dashboard?", "hi": "मैं अपनी स्क्रीन शेयर करता हूँ। क्या सबको डैशबोर्ड दिख रहा है?" },
+        { "en": "Just to confirm, that's policy number 4-0-7-2-9, and the claim date is the 12th of August?", "hi": "पक्का करने के लिए — पॉलिसी नंबर 40729 है, और क्लेम की तारीख़ 12 अगस्त है?", "note": "Read numbers digit by digit." },
+        { "en": "Thanks for your time. I'll send a quick summary by email.", "hi": "समय देने के लिए धन्यवाद। मैं ईमेल पर छोटा सा सार भेज दूँगा।" }
+      ]
+    },
+    {
+      "heading": "Giving status updates",
+      "en": "A good update is short and structured. A useful pattern is: done – in progress – blockers – next steps. Lead with the overall status (on track / at risk / delayed) so the listener knows immediately whether to worry.",
+      "hi": "अच्छा अपडेट छोटा और व्यवस्थित होता है। एक उपयोगी ढाँचा: क्या हो गया – क्या चल रहा है – क्या अटका है – आगे क्या। सबसे पहले कुल स्थिति बताइए (on track / at risk / delayed), ताकि सुनने वाला तुरंत समझ जाए कि चिंता की बात है या नहीं। लंबी कहानी से शुरुआत मत कीजिए।",
+      "examples": [
+        { "en": "Overall, the CRM migration is on track for the 30th.", "hi": "कुल मिलाकर, CRM माइग्रेशन 30 तारीख़ के लिए सही राह पर है।", "note": "Status first" },
+        { "en": "We've migrated 80% of customer records and completed user testing in two regions.", "hi": "हमने 80% ग्राहक रिकॉर्ड माइग्रेट कर दिए हैं और दो रीजन में यूज़र टेस्टिंग पूरी कर ली है।", "note": "Done" },
+        { "en": "We're currently fixing a mismatch in nominee data.", "hi": "अभी हम नॉमिनी डेटा में एक गड़बड़ी ठीक कर रहे हैं।", "note": "In progress" },
+        { "en": "The one blocker is that we're still waiting for read access to the legacy server.", "hi": "एक ही रुकावट है — हमें अभी भी पुराने सर्वर का read access नहीं मिला है।", "note": "Blocker" },
+        { "en": "Next, we'll run the final reconciliation on Monday.", "hi": "अगला क़दम — सोमवार को अंतिम reconciliation चलाएँगे।", "note": "Next steps" }
+      ],
+      "rules": [
+        { "en": "Use the present perfect for completed work with current relevance: 'We have completed…'.", "hi": "जो काम पूरा हो चुका और अभी भी मायने रखता है, उसके लिए present perfect: 'We have completed…'" },
+        { "en": "Mention blockers early — bad news delivered late is worse news.", "hi": "रुकावटें जल्दी बताइए — देर से दी गई बुरी ख़बर और बुरी हो जाती है।" }
+      ]
+    },
+    {
+      "heading": "Escalating politely",
+      "en": "Escalation means asking someone with more authority to help when you are stuck. Done well, it is professional, not a complaint. Describe the issue and its impact, show what you have already tried, and make a specific request — without blaming individuals.",
+      "hi": "Escalation का मतलब है अटक जाने पर किसी ज़्यादा अधिकार वाले व्यक्ति से मदद माँगना। सही तरीके से किया जाए तो यह शिकायत नहीं, प्रोफ़ेशनल कदम है। समस्या और उसका असर बताइए, आपने अब तक क्या कोशिश की यह दिखाइए, और ठोस मदद माँगिए — किसी व्यक्ति पर दोष डाले बिना। 'X team is not cooperating' की जगह तथ्य लिखिए।",
+      "table": {
+        "columns": ["Blaming", "Professional escalation"],
+        "rows": [
+          ["The infra team is ignoring us.", "We raised the access request on 3 May and followed up twice, but it is still pending."],
+          ["It's not our fault the release is late.", "If access isn't granted by Thursday, the go-live will move by a week."],
+          ["Please do something!", "Could you help us get this prioritised with the infra lead?"],
+          ["Nobody is responding.", "I'd appreciate your support in getting a response by tomorrow."]
+        ]
+      },
+      "examples": [
+        { "en": "Hi Meenal, I wanted to flag a risk to the go-live date. We've been waiting eight days for server access despite two follow-ups. If it isn't resolved by Thursday, we'll slip by a week. Could you help us get this prioritised?", "hi": "मीनल, मैं go-live तारीख़ पर एक जोखिम की ओर ध्यान दिलाना चाहता था। दो बार follow-up के बावजूद हम आठ दिन से सर्वर एक्सेस का इंतज़ार कर रहे हैं। गुरुवार तक हल नहीं हुआ तो हम एक हफ़्ता पिछड़ जाएँगे। क्या आप इसे प्राथमिकता दिलवाने में मदद कर सकती हैं?", "note": "Issue → effort → impact → request" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "rewrite", "prompt": "Make it natural on the phone: I am Priya speaking from Suraksha General Insurance.", "answer": "Hi, this is Priya from Suraksha General Insurance.", "accept": ["This is Priya from Suraksha General Insurance.", "Hello, this is Priya from Suraksha General Insurance.", "Hi, this is Priya calling from Suraksha General Insurance.", "Hello, this is Priya calling from Suraksha General Insurance."], "explanation": "On the phone, say 'This is…', not 'I am … speaking'." },
+    { "id": "p2", "type": "fill", "prompt": "Just to make sure we're on the same ___, the deadline is Friday.", "answer": "page", "accept": [], "explanation": "On the same page = in agreement / sharing the same understanding." },
+    { "id": "p3", "type": "translate", "prompt": "मुझे लगता है आप म्यूट पर हैं।", "answer": "I think you're on mute.", "accept": ["I think you are on mute.", "I think you're muted.", "I think you are muted."], "explanation": "Common video-call phrase." },
+    { "id": "p4", "type": "rewrite", "prompt": "Make it a professional escalation: The vendor is useless and never replies.", "answer": "We have followed up with the vendor three times but have not received a reply.", "accept": ["We've followed up with the vendor three times but haven't received a reply.", "We have followed up with the vendor several times but have not received a reply.", "We have followed up with the vendor three times without a reply.", "We've followed up with the vendor several times but haven't had a reply."], "explanation": "State facts and effort, not insults." },
+    { "id": "p5", "type": "fill", "prompt": "Let's take this ___ and discuss it after the meeting.", "answer": "offline", "accept": [], "explanation": "Take it offline = discuss separately." },
+    { "id": "p6", "type": "answer", "prompt": "What should come first in a status update: the overall status or the detailed history?", "answer": "the overall status", "accept": ["overall status", "the status", "status"], "explanation": "Lead with on track / at risk / delayed." },
+    { "id": "p7", "type": "translate", "prompt": "चलिए यहीं ख़त्म करते हैं। मैं आज दोपहर मिनट्स भेज दूँगा।", "answer": "Let's wrap up there. I'll send the minutes this afternoon.", "accept": ["Let's wrap up here. I'll send the minutes this afternoon.", "Let's wrap up there. I will send the minutes this afternoon.", "Let's wrap up here. I will send the minutes this afternoon.", "Let's wrap up there. I'll circulate the minutes this afternoon.", "Let's stop there. I'll send the minutes this afternoon."], "explanation": "Wrap up = finish." },
+    { "id": "p8", "type": "fill", "prompt": "Sorry, you ___ up for a second. Could you repeat that?", "answer": "broke", "accept": [], "explanation": "Break up = the audio cut out." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "What must every action point include?", "options": ["A joke", "An owner and a deadline", "The CEO's name", "A long explanation"], "answer": 1, "explanation": "Who does what by when.", "explanationHindi": "कौन, क्या, कब तक — यही action point है।" },
+    { "id": "q2", "question": "Which is the natural phone opening?", "options": ["I am Ankit speaking.", "This is Ankit from Accounts.", "Myself Ankit from Accounts.", "Ankit is speaking here."], "answer": 1, "explanation": "'This is [name] from [team]' is standard.", "explanationHindi": "फ़ोन पर 'This is [नाम] from [टीम]' कहना स्वाभाविक है।" },
+    { "id": "q3", "question": "The best first sentence of a status update is…", "options": ["So, on Monday we started and then…", "Overall, we are on track for the 15th.", "There were many problems.", "I don't know."], "answer": 1, "explanation": "Lead with the overall status.", "explanationHindi": "पहले कुल स्थिति बताइए।" },
+    { "id": "q4", "question": "Which escalation is the most professional?", "options": ["Your team is lazy.", "We've requested access twice since 3 May; without it by Thursday, go-live slips a week. Could you help prioritise?", "Nobody does anything here.", "I'm escalating because I'm angry."], "answer": 1, "explanation": "Facts, effort, impact and a clear request.", "explanationHindi": "तथ्य, कोशिश, असर और साफ़ अनुरोध — सही escalation।" },
+    { "id": "q5", "question": "'Let's take it offline' means…", "options": ["Switch off the internet", "Discuss it separately later", "Cancel the project", "Print the document"], "answer": 1, "explanation": "Move the side topic out of the current meeting.", "explanationHindi": "उस मुद्दे पर बाद में अलग से बात करना।" },
+    { "id": "q6", "question": "How should you read a policy number on the phone?", "options": ["Very fast as one big number", "Digit by digit, and confirm it back", "Only the last digit", "Don't read it; let them guess"], "answer": 1, "explanation": "Digit by digit avoids errors.", "explanationHindi": "एक-एक अंक बोलने से ग़लती नहीं होती।" },
+    { "id": "q7", "question": "When should you mention a blocker?", "options": ["Only after the deadline is missed", "As early as possible", "Never", "Only if asked three times"], "answer": 1, "explanation": "Early warning gives time to fix it.", "explanationHindi": "जल्दी बताने से हल करने का समय मिलता है।" },
+    { "id": "q8", "question": "'Just to make sure we're on the same page…' is used to…", "options": ["change the topic", "check shared understanding", "end the call", "ask for a break"], "answer": 1, "explanation": "It confirms everyone understands the same thing.", "explanationHindi": "यह पक्का करता है कि सबकी समझ एक जैसी है।" },
+    { "id": "q9", "question": "Which tense suits 'We ___ 80% of the records.' in an update?", "options": ["migrate", "have migrated", "had been migrate", "will migrated"], "answer": 1, "explanation": "Completed work with current relevance → present perfect.", "explanationHindi": "पूरा हुआ काम जो अभी मायने रखता है → present perfect।" }
+  ]
+}

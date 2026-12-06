@@ -1,0 +1,93 @@
+{
+  "slug": "presentation-skills",
+  "kind": "lesson",
+  "title": "Presentation Skills",
+  "hindiTitle": "प्रेज़ेंटेशन कौशल",
+  "minutes": 25,
+  "intro": {
+    "en": "Deliver presentations that are easy to follow. Learn signposting language to open, move between points, refer to slides, handle questions and close strongly.",
+    "hi": "ऐसा प्रेज़ेंटेशन दीजिए जिसे सुनने वाले आसानी से समझ सकें। Signposting भाषा सीखिए — शुरुआत करना, एक बिंदु से दूसरे पर जाना, स्लाइड का हवाला देना, सवाल संभालना और असरदार तरीके से ख़त्म करना।"
+  },
+  "sections": [
+    {
+      "heading": "Opening: greet, introduce, outline",
+      "en": "Listeners cannot re-read what you say, so they need a map. A strong opening greets the audience, states the purpose and outlines the structure. It also tells them when you will take questions.",
+      "hi": "सुनने वाले आपकी बात दोबारा पढ़ नहीं सकते, इसलिए उन्हें शुरू में ही एक 'नक़्शा' चाहिए। अच्छी शुरुआत में अभिवादन, प्रेज़ेंटेशन का मक़सद और उसका ढाँचा होता है। यह भी बता दीजिए कि सवाल कब लेंगे — बीच में या आख़िर में।",
+      "examples": [
+        { "en": "Good morning, everyone. Thanks for making the time.", "hi": "सभी को सुप्रभात। समय निकालने के लिए धन्यवाद।", "note": "Greet" },
+        { "en": "Today I'd like to walk you through our plan to cut claim settlement time from 21 days to 10.", "hi": "आज मैं आपको बताना चाहूँगा कि हम क्लेम सेटलमेंट का समय 21 दिन से घटाकर 10 दिन कैसे करेंगे।", "note": "Purpose" },
+        { "en": "I've divided my talk into three parts: first, where the delays happen; second, the changes we're proposing; and finally, the cost and timeline.", "hi": "मैंने अपनी बात तीन हिस्सों में बाँटी है: पहला, देरी कहाँ होती है; दूसरा, हमारे सुझाए बदलाव; और आख़िर में, लागत और समय-सीमा।", "note": "Outline" },
+        { "en": "Please feel free to stop me if anything is unclear, but I'll keep most questions for the end.", "hi": "अगर कुछ समझ न आए तो बेझिझक रोक दीजिए, पर ज़्यादातर सवाल मैं आख़िर में लूँगा।", "note": "Questions policy" }
+      ]
+    },
+    {
+      "heading": "Signposting: moving through your talk",
+      "en": "Signposts are short phrases that tell the audience where you are and where you are going next. Use them at every transition — they feel repetitive to you but are a relief to listeners.",
+      "hi": "Signposts छोटे-छोटे वाक्यांश हैं जो श्रोताओं को बताते हैं कि आप अभी कहाँ हैं और आगे कहाँ जा रहे हैं — जैसे सड़क के साइनबोर्ड। हर बदलाव पर इन्हें इस्तेमाल कीजिए। आपको ये दोहराव लग सकते हैं, पर श्रोताओं के लिए ये बहुत मददगार हैं।",
+      "table": {
+        "columns": ["Function", "Signposting phrases"],
+        "rows": [
+          ["Starting a section", "Let's start with… / To begin with…"],
+          ["Finishing a point", "That's all I wanted to say about… / So that covers…"],
+          ["Moving on", "Moving on to… / Let's now turn to… / This brings me to my second point."],
+          ["Adding", "In addition… / On top of that… / Another key factor is…"],
+          ["Giving an example", "For instance… / To give you an example…"],
+          ["Digressing", "If I could just digress for a moment… / Coming back to…"],
+          ["Emphasising", "What I'd really like to stress is… / The key point here is…"],
+          ["Summarising", "To sum up… / So, to recap the main points…"]
+        ]
+      },
+      "rules": [
+        { "en": "Signpost both the end of one point and the start of the next.", "hi": "एक बिंदु के ख़त्म होने और अगले के शुरू होने — दोनों को साफ़ बताइए।" },
+        { "en": "Number your points aloud: 'My second point is…' helps people who lose focus.", "hi": "बिंदुओं को बोलकर गिनिए — 'My second point is…' — जिससे ध्यान भटकने वाले भी वापस जुड़ जाएँ।" }
+      ]
+    },
+    {
+      "heading": "Talking about slides and data",
+      "en": "Don't read your slides aloud. Point to what matters and interpret it. Tell people what to look at and why it matters.",
+      "hi": "स्लाइड पढ़कर मत सुनाइए — श्रोता ख़ुद पढ़ सकते हैं। ज़रूरी हिस्से की ओर ध्यान दिलाइए और उसका मतलब समझाइए: क्या देखना है और वह क्यों अहम है।",
+      "examples": [
+        { "en": "As you can see from this chart, most delays occur at the document verification stage.", "hi": "जैसा कि आप इस चार्ट में देख सकते हैं, ज़्यादातर देरी दस्तावेज़ जाँच के चरण में होती है।" },
+        { "en": "I'd like to draw your attention to the red bar on the right.", "hi": "मैं आपका ध्यान दाईं ओर वाली लाल पट्टी की ओर दिलाना चाहूँगा।" },
+        { "en": "What this tells us is that the problem isn't staffing — it's the process.", "hi": "इससे पता चलता है कि समस्या स्टाफ़ की कमी नहीं, बल्कि प्रक्रिया है।", "note": "Interpret, don't just describe." },
+        { "en": "I won't go through every number here; the full data is in the appendix.", "hi": "मैं यहाँ हर आँकड़ा नहीं पढ़ूँगा; पूरा डेटा परिशिष्ट में है।" }
+      ],
+      "rules": [
+        { "en": "Use 'This slide shows…' only once; after that, go straight to the message.", "hi": "'This slide shows…' एक बार काफ़ी है; उसके बाद सीधे मुख्य बात पर आइए।" }
+      ]
+    },
+    {
+      "heading": "Handling questions and closing",
+      "en": "End with a summary and a clear call to action, then invite questions. When you get a question, thank the person, repeat or rephrase it if the room is large, and answer briefly. If you don't know, say so honestly and promise to follow up.",
+      "hi": "आख़िर में सार बताइए और साफ़ बताइए कि आप श्रोताओं से क्या चाहते हैं (call to action), फिर सवाल आमंत्रित कीजिए। सवाल आए तो धन्यवाद दीजिए, बड़े हॉल में सवाल दोहरा दीजिए, और छोटा जवाब दीजिए। जवाब न पता हो तो ईमानदारी से कहिए और बाद में बताने का वादा कीजिए — अंदाज़े से जवाब देना भरोसा तोड़ता है।",
+      "examples": [
+        { "en": "To sum up, three changes could halve our settlement time within six months.", "hi": "सार में, तीन बदलाव छह महीने में हमारा सेटलमेंट टाइम आधा कर सकते हैं।", "note": "Summary" },
+        { "en": "What we need from you today is approval to run a pilot in the Pune region.", "hi": "आज हमें आपसे पुणे रीजन में पायलट चलाने की मंज़ूरी चाहिए।", "note": "Call to action" },
+        { "en": "That's a great question. If I've understood correctly, you're asking whether the pilot affects existing claims?", "hi": "बहुत अच्छा सवाल है। अगर मैं सही समझा, तो आप पूछ रहे हैं कि क्या पायलट से मौजूदा क्लेम पर असर पड़ेगा?", "note": "Clarify" },
+        { "en": "I don't have that figure with me, but I'll check and email everyone by tomorrow.", "hi": "वह आँकड़ा अभी मेरे पास नहीं है, पर मैं पता करके कल तक सबको ईमेल कर दूँगा।", "note": "Honest 'I don't know'" },
+        { "en": "Thank you all for your attention.", "hi": "ध्यान से सुनने के लिए आप सभी का धन्यवाद।", "note": "Close" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "fill", "prompt": "___ on to my second point, let's look at the costs.", "answer": "Moving", "accept": [], "explanation": "Moving on to… is a common transition signpost." },
+    { "id": "p2", "type": "fill", "prompt": "As you can ___ from this chart, sales dipped in July.", "answer": "see", "accept": [], "explanation": "As you can see from… refers to visuals." },
+    { "id": "p3", "type": "translate", "prompt": "सार में, हमें दो नए अधिकारियों की ज़रूरत है।", "answer": "To sum up, we need two new officers.", "accept": ["In summary, we need two new officers.", "To summarise, we need two new officers.", "To sum up, we need two more officers.", "In short, we need two new officers."], "explanation": "Summarising signpost + main message." },
+    { "id": "p4", "type": "rewrite", "prompt": "Make it a clear outline: I will talk about problems and then solutions and then costs.", "answer": "I've divided my talk into three parts: the problems, the solutions and the costs.", "accept": ["I have divided my talk into three parts: the problems, the solutions and the costs.", "My talk has three parts: the problems, the solutions and the costs.", "First, I'll cover the problems, then the solutions, and finally the costs.", "First, the problems; second, the solutions; and finally, the costs."], "explanation": "Announce the number of parts and list them." },
+    { "id": "p5", "type": "answer", "prompt": "You don't know the answer to a question. What should you say? (short answer)", "answer": "I'll check and get back to you.", "accept": ["I will check and get back to you.", "I don't know, but I'll find out.", "I'm not sure, but I'll get back to you.", "Let me check and get back to you."], "explanation": "Be honest and promise a follow-up." },
+    { "id": "p6", "type": "fill", "prompt": "I'd like to draw your ___ to the last column.", "answer": "attention", "accept": [], "explanation": "Fixed phrase: draw someone's attention to." },
+    { "id": "p7", "type": "translate", "prompt": "इससे पता चलता है कि समस्या प्रक्रिया में है।", "answer": "What this tells us is that the problem is in the process.", "accept": ["This tells us that the problem is in the process.", "This shows that the problem is in the process.", "This shows that the problem lies in the process.", "This tells us that the problem lies in the process.", "What this shows is that the problem is in the process."], "explanation": "Interpreting data for the audience." },
+    { "id": "p8", "type": "fill", "prompt": "That covers the background. This ___ me to the main proposal.", "answer": "brings", "accept": [], "explanation": "This brings me to… = transition." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "What is the main purpose of signposting?", "options": ["To make the talk longer", "To help the audience follow the structure", "To show off vocabulary", "To avoid eye contact"], "answer": 1, "explanation": "Signposts tell listeners where you are in the talk.", "explanationHindi": "Signposting श्रोताओं को बताता है कि आप प्रेज़ेंटेशन में कहाँ हैं।" },
+    { "id": "q2", "question": "Which phrase introduces a new section?", "options": ["To sum up…", "Let's now turn to…", "Thank you for listening.", "Any questions?"], "answer": 1, "explanation": "'Let's now turn to' moves to the next topic.", "explanationHindi": "'Let's now turn to' अगले विषय पर ले जाता है।" },
+    { "id": "q3", "question": "What should you do with the text on your slides?", "options": ["Read every word aloud", "Highlight and interpret the key message", "Ignore the slides completely", "Turn your back and read silently"], "answer": 1, "explanation": "Interpret data; don't just read it.", "explanationHindi": "स्लाइड पढ़कर नहीं, उसका मतलब समझाकर बताइए।" },
+    { "id": "q4", "question": "Which is the best way to handle a question you can't answer?", "options": ["Make up a number", "Ignore it", "Admit it and promise to follow up", "Say the question is wrong"], "answer": 2, "explanation": "Honesty protects your credibility.", "explanationHindi": "ईमानदारी से आपकी विश्वसनीयता बनी रहती है।" },
+    { "id": "q5", "question": "Which phrase is used for emphasis?", "options": ["Coming back to…", "What I'd really like to stress is…", "For instance…", "Moving on…"], "answer": 1, "explanation": "It highlights the key point.", "explanationHindi": "यह वाक्यांश मुख्य बात पर ज़ोर देता है।" },
+    { "id": "q6", "question": "What is a 'call to action'?", "options": ["A phone call during the talk", "What you want the audience to do next", "The title slide", "A list of references"], "answer": 1, "explanation": "E.g. 'We need your approval for the pilot.'", "explanationHindi": "Call to action = आप श्रोताओं से आगे क्या करवाना चाहते हैं।" },
+    { "id": "q7", "question": "Which opening line best states the purpose?", "options": ["So… um… okay.", "Today I'd like to show you how we can reduce branch wait times by 30%.", "I didn't have time to prepare.", "This is my presentation."], "answer": 1, "explanation": "Specific purpose with a benefit.", "explanationHindi": "साफ़ मक़सद और उसका फ़ायदा — अच्छी शुरुआत।" },
+    { "id": "q8", "question": "'If I could just digress for a moment…' is used to…", "options": ["finish the talk", "go briefly off-topic", "give the outline", "ask for questions"], "answer": 1, "explanation": "Digress = move away from the main topic briefly.", "explanationHindi": "Digress = थोड़ी देर के लिए मुख्य विषय से हटना।" },
+    { "id": "q9", "question": "Which phrase recaps the main points?", "options": ["To begin with…", "So, to recap…", "On top of that…", "Let's start with…"], "answer": 1, "explanation": "'To recap' = to summarise again.", "explanationHindi": "'To recap' यानी मुख्य बातें दोहराना।" }
+  ]
+}

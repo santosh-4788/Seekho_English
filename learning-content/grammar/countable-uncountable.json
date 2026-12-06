@@ -1,0 +1,97 @@
+{
+  "slug": "countable-uncountable",
+  "title": "Countable and Uncountable Nouns",
+  "hindiTitle": "गिनने योग्य और न गिनने योग्य संज्ञा",
+  "category": "usage",
+  "level": "A2",
+  "order": 12,
+  "summary": "Some nouns can be counted (one apple, two apples); others cannot (water, rice, advice) — and they use different words like many/much and few/little.",
+  "hindiExplanation": "Countable nouns वे हैं जिन्हें हम गिन सकते हैं — one chair, two chairs। इनके साथ a/an लगता है और plural बनता है। Uncountable nouns वे हैं जिन्हें गिना नहीं जाता — जैसे water, milk, rice, sugar, money, advice, information, furniture, luggage। इनका plural नहीं बनता और इनके साथ a/an नहीं लगता; verb हमेशा एकवचन रहता है (The information is correct)। गिनने वाली चीज़ों के साथ many और a few, न गिनने वाली के साथ much और a little लगाते हैं। अगर uncountable चीज़ को गिनना हो तो 'a piece of', 'a cup of', 'a bottle of' जैसे शब्द लगाइए — a piece of advice, two cups of tea। हिंदी बोलने वाले अक्सर 'furnitures', 'luggages', 'informations' बोल देते हैं — ये सब गलत हैं।",
+  "definition": "Countable nouns name things that can be counted and have a plural form. Uncountable (mass) nouns name substances, materials or ideas that are not counted; they have no plural and take a singular verb.",
+  "rules": [
+    { "en": "Countable nouns take a/an in the singular and have a plural: a chair, two chairs; an egg, six eggs.", "hi": "Countable noun के साथ a/an लगता है और plural बनता है — a chair, two chairs।" },
+    { "en": "Uncountable nouns never take a/an and have no plural: water, milk, rice, money, advice, information, furniture, luggage, baggage, equipment, news, homework, traffic.", "hi": "Uncountable noun के साथ a/an नहीं लगता और -s नहीं लगता — water, rice, advice, information, furniture, luggage, news, homework। 'an advice', 'furnitures' दोनों गलत हैं।" },
+    { "en": "Uncountable nouns take a singular verb: The news is good. My luggage is heavy.", "hi": "Uncountable noun के साथ verb हमेशा एकवचन — The news is good (news के अंत में s है, फिर भी is)।" },
+    { "en": "Use many / a few / few with plural countable nouns; use much / a little / little with uncountable nouns.", "hi": "गिनने वाली चीज़ों के साथ many, a few; न गिनने वाली के साथ much, a little — many books, much time; a few friends, a little sugar।" },
+    { "en": "'A few' and 'a little' mean 'some — enough'; 'few' and 'little' (without 'a') mean 'almost none — not enough'.", "hi": "'A few / a little' = थोड़ा है (काफ़ी है); 'few / little' = बहुत कम है, लगभग नहीं — I have a little money (कुछ पैसे हैं) vs I have little money (पैसे लगभग नहीं हैं)।" },
+    { "en": "'Some' is used in positive sentences and offers/requests; 'any' in negatives and most questions. Both work with plural countable and uncountable nouns.", "hi": "हाँ वाले वाक्य और कुछ ऑफ़र करते/माँगते समय some; 'नहीं' वाले वाक्य और सामान्य सवाल में any — I have some milk / I don't have any milk / Would you like some tea?" },
+    { "en": "'A lot of' and 'lots of' work with both kinds: a lot of books, a lot of water. 'Much' is mostly used in negatives and questions.", "hi": "'A lot of' दोनों के साथ चलता है। Much ज़्यादातर नकारात्मक और सवाल वाले वाक्यों में आता है — I don't have much time; हाँ वाले वाक्य में 'a lot of time' ज़्यादा स्वाभाविक है।" },
+    { "en": "To count an uncountable noun, use a unit word: a piece of advice/furniture/information, a cup of tea, a glass of water, a bottle of oil, a kilo of rice, a loaf of bread.", "hi": "Uncountable चीज़ को गिनने के लिए इकाई वाला शब्द लगाइए — a piece of advice, a glass of water, two kilos of rice, a packet of biscuits।" },
+    { "en": "Ask 'How many…?' for countable nouns and 'How much…?' for uncountable nouns and prices.", "hi": "गिनने वाली चीज़ के लिए How many, न गिनने वाली और दाम के लिए How much — How many eggs? How much milk? How much is this?" }
+  ],
+  "formulas": [
+    { "formula": "a / an + singular countable noun", "example": "an orange, a laptop" },
+    { "formula": "many / a few / few + plural countable noun", "example": "many students, a few questions" },
+    { "formula": "much / a little / little + uncountable noun", "example": "much traffic, a little salt" },
+    { "formula": "a piece / cup / glass / kilo + of + uncountable noun", "example": "a piece of advice, two cups of coffee" },
+    { "formula": "How many + plural noun …? / How much + uncountable noun …?", "example": "How many chapatis do you want? How much water is left?" },
+    { "formula": "some (+ / offers) — any (– / ?) + plural or uncountable noun", "example": "I need some help. We don't have any bread." }
+  ],
+  "examples": {
+    "basic": [
+      { "en": "I drink a glass of milk every night.", "hi": "मैं हर रात एक गिलास दूध पीता हूँ।" },
+      { "en": "There are many mangoes in the basket.", "hi": "टोकरी में बहुत सारे आम हैं।" },
+      { "en": "Please add a little sugar to my tea.", "hi": "मेरी चाय में थोड़ी चीनी डाल दीजिए।" },
+      { "en": "How much is this shirt?", "hi": "यह शर्ट कितने की है?" },
+      { "en": "We don't have any bread.", "hi": "हमारे पास ब्रेड बिल्कुल नहीं है।" }
+    ],
+    "intermediate": [
+      { "en": "My grandfather gave me a useful piece of advice.", "hi": "दादाजी ने मुझे एक काम की सलाह दी।" },
+      { "en": "How many students passed the exam?", "hi": "कितने छात्र परीक्षा में पास हुए?" },
+      { "en": "There isn't much traffic on Sunday mornings.", "hi": "रविवार सुबह ज़्यादा ट्रैफ़िक नहीं होता।" },
+      { "en": "I have a few friends in Kolkata.", "hi": "कोलकाता में मेरे कुछ दोस्त हैं।" },
+      { "en": "Our luggage is already in the car.", "hi": "हमारा सामान पहले से गाड़ी में है।" }
+    ],
+    "advanced": [
+      { "en": "Very few people know that he started his business with little money.", "hi": "बहुत कम लोग जानते हैं कि उसने लगभग बिना पैसों के अपना व्यापार शुरू किया था।" },
+      { "en": "The information on this website is not reliable.", "hi": "इस वेबसाइट पर दी गई जानकारी भरोसेमंद नहीं है।" },
+      { "en": "We need some new furniture for the office — at least four chairs and a table.", "hi": "हमें ऑफ़िस के लिए कुछ नया फ़र्नीचर चाहिए — कम से कम चार कुर्सियाँ और एक मेज़।" },
+      { "en": "Would you like some more rice, or a couple of chapatis?", "hi": "थोड़ा और चावल लेंगे, या दो-एक चपाती?" },
+      { "en": "There has been little progress on the new metro line this year.", "hi": "इस साल नई मेट्रो लाइन पर बहुत कम काम हुआ है।" }
+    ]
+  },
+  "correctIncorrect": [
+    { "incorrect": "We bought new furnitures for the house.", "correct": "We bought new furniture for the house.", "why": "Furniture is uncountable — no -s. To count, say 'pieces of furniture'.", "whyHindi": "Furniture uncountable है, इसका plural नहीं बनता — furnitures गलत है।" },
+    { "incorrect": "Please keep your luggages here.", "correct": "Please keep your luggage here.", "why": "Luggage is uncountable. Say 'bags' if you want to count: two bags.", "whyHindi": "Luggage गिना नहीं जाता — गिनना हो तो 'two bags' कहिए।" },
+    { "incorrect": "Thanks for all the informations.", "correct": "Thanks for all the information.", "why": "Information is uncountable and has no plural.", "whyHindi": "Information का plural नहीं होता — informations गलत है।" },
+    { "incorrect": "Can you give me an advice?", "correct": "Can you give me some advice?", "why": "Advice is uncountable, so 'an' is wrong. Use 'some advice' or 'a piece of advice'.", "whyHindi": "Advice के साथ an नहीं लगता — some advice या a piece of advice कहिए।" },
+    { "incorrect": "How much people came to the wedding?", "correct": "How many people came to the wedding?", "why": "People is plural and countable, so use 'many'.", "whyHindi": "People गिने जाते हैं — How many।" },
+    { "incorrect": "The news are very good.", "correct": "The news is very good.", "why": "News looks plural but is uncountable, so it takes 'is'.", "whyHindi": "News के अंत में s है, पर यह uncountable है — is लगेगा।" },
+    { "incorrect": "I have done many homeworks today.", "correct": "I have done a lot of homework today.", "why": "Homework is uncountable: a lot of homework, not homeworks.", "whyHindi": "Homework uncountable है — a lot of homework कहिए।" }
+  ],
+  "dailyUse": [
+    { "en": "How much does it cost?", "hi": "इसकी क़ीमत कितनी है?" },
+    { "en": "Can I have a glass of water, please?", "hi": "क्या मुझे एक गिलास पानी मिलेगा?" },
+    { "en": "I don't have much time right now.", "hi": "अभी मेरे पास ज़्यादा समय नहीं है।" },
+    { "en": "Just a few minutes, please.", "hi": "बस कुछ मिनट दीजिए।" },
+    { "en": "Is there any milk in the fridge?", "hi": "फ्रिज में दूध है क्या?" }
+  ],
+  "exercises": {
+    "mcq": [
+      { "id": "m1", "question": "Which noun is uncountable?", "options": ["bag", "luggage", "suitcase", "box"], "answer": 1, "explanation": "Luggage cannot be counted; bag, suitcase and box can.", "explanationHindi": "Luggage गिना नहीं जाता, बाक़ी सब गिने जा सकते हैं।" },
+      { "id": "m2", "question": "How ___ sugar do you take in your tea?", "options": ["many", "much", "few", "a few"], "answer": 1, "explanation": "Sugar is uncountable, so 'How much'.", "explanationHindi": "Sugar uncountable है — How much।" },
+      { "id": "m3", "question": "There are only ___ biscuits left. Let's buy more.", "options": ["a little", "much", "a few", "little"], "answer": 2, "explanation": "Biscuits are countable and plural, so 'a few'.", "explanationHindi": "Biscuits गिने जाते हैं — a few।" },
+      { "id": "m4", "question": "Choose the correct sentence.", "options": ["She gave me an useful information.", "She gave me useful informations.", "She gave me some useful information.", "She gave me a useful informations."], "answer": 2, "explanation": "Information is uncountable: no a/an and no -s.", "explanationHindi": "Information के साथ न a/an, न -s।" },
+      { "id": "m5", "question": "We don't have ___ eggs. Can you get some?", "options": ["some", "any", "much", "a little"], "answer": 1, "explanation": "In negative sentences we use 'any'.", "explanationHindi": "'नहीं' वाले वाक्य में any लगता है।" },
+      { "id": "m6", "question": "He is sad because he has ___ friends in the new city. (almost none)", "options": ["a few", "few", "a little", "little"], "answer": 1, "explanation": "'Few' (without 'a') means almost none, and friends are countable.", "explanationHindi": "'Few' = लगभग नहीं; friends गिने जाते हैं।" },
+      { "id": "m7", "question": "I'd like ___ of cake, please.", "options": ["a piece", "a pieces", "an", "many"], "answer": 0, "explanation": "A piece of cake — a unit word before the noun.", "explanationHindi": "A piece of cake — इकाई वाला शब्द।" },
+      { "id": "m8", "question": "The furniture in this room ___ very old.", "options": ["are", "were", "is", "have"], "answer": 2, "explanation": "Furniture is uncountable, so it takes a singular verb: is.", "explanationHindi": "Uncountable noun के साथ singular verb — is।" }
+    ],
+    "fillBlank": [
+      { "id": "f1", "sentence": "How ___ chapatis do you want? (much / many)", "answer": "many", "accept": [], "hint": "countable", "explanation": "Chapatis can be counted, so 'many'." },
+      { "id": "f2", "sentence": "Add ___ salt to the dal; it is tasteless. (a little / a few)", "answer": "a little", "accept": [], "hint": "uncountable", "explanation": "Salt is uncountable, so 'a little'." },
+      { "id": "f3", "sentence": "Would you like ___ tea? (some / any)", "answer": "some", "accept": [], "hint": "offer", "explanation": "In offers we use 'some', even in questions." },
+      { "id": "f4", "sentence": "My father gave me a ___ of good advice. (piece)", "answer": "piece", "accept": [], "hint": "unit word", "explanation": "Advice is counted with 'a piece of'." },
+      { "id": "f5", "sentence": "There isn't ___ water in the tank. (much / many)", "answer": "much", "accept": [], "hint": "uncountable, negative", "explanation": "Water is uncountable: not much water." },
+      { "id": "f6", "sentence": "Your luggage ___ too heavy for this flight. (be)", "answer": "is", "accept": [], "hint": "uncountable = singular verb", "explanation": "Luggage is uncountable, so the verb is singular." }
+    ],
+    "correction": [
+      { "id": "c1", "incorrect": "All the furnitures are new.", "correct": "All the furniture is new.", "accept": [], "explanation": "Furniture is uncountable: no -s and a singular verb." },
+      { "id": "c2", "incorrect": "I have many works today.", "correct": "I have a lot of work today.", "accept": ["I have much work today.", "I have lots of work today."], "explanation": "Work (meaning tasks/job) is uncountable." },
+      { "id": "c3", "incorrect": "How many money do you need?", "correct": "How much money do you need?", "accept": [], "explanation": "Money is uncountable, so 'How much'." },
+      { "id": "c4", "incorrect": "He gave me an important informations.", "correct": "He gave me some important information.", "accept": ["He gave me important information.", "He gave me a piece of important information.", "He gave me an important piece of information."], "explanation": "Information is uncountable: no 'an', no -s." },
+      { "id": "c5", "incorrect": "There is a few milk in the jug.", "correct": "There is a little milk in the jug.", "accept": [], "explanation": "Milk is uncountable, so 'a little', not 'a few'." },
+      { "id": "c6", "incorrect": "I need two breads for breakfast.", "correct": "I need two loaves of bread for breakfast.", "accept": ["I need two slices of bread for breakfast.", "I need two packets of bread for breakfast."], "explanation": "Bread is uncountable; count it with loaves, slices or packets." }
+    ]
+  }
+}

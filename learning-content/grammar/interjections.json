@@ -1,0 +1,85 @@
+{
+  "slug": "interjections",
+  "title": "Interjections",
+  "hindiTitle": "विस्मयादिबोधक (Interjection)",
+  "category": "parts-of-speech",
+  "level": "A2",
+  "order": 9,
+  "summary": "Short words or sounds like wow, oh, ouch, and hurray that show sudden feelings.",
+  "hindiExplanation": "Interjection यानी विस्मयादिबोधक — ऐसा छोटा शब्द जो अचानक आई भावना दिखाता है: ख़ुशी (Hurray!), हैरानी (Wow!), दर्द (Ouch!), दुख (Alas!), अफ़सोस (Oops!)। Hindi में भी हम 'अरे!', 'वाह!', 'हाय!', 'उफ़!' बोलते हैं — English में यही काम interjection करते हैं। ये वाक्य के व्याकरण का हिस्सा नहीं होते, इसलिए इन्हें हटाने पर भी वाक्य पूरा रहता है। तेज़ भावना हो तो इनके बाद exclamation mark (!) लगता है, हल्की भावना हो तो comma (,)। ये ज़्यादातर बोलचाल और informal लेखन में आते हैं — ऑफ़िस के ईमेल या परीक्षा के निबंध में Wow, Yay, Oops जैसे शब्दों से बचना चाहिए।",
+  "definition": "An interjection is a word or short phrase that expresses a sudden feeling or reaction, such as wow, oh, ouch, alas, or hurray; it is not grammatically connected to the rest of the sentence.",
+  "rules": [
+    { "en": "An interjection shows emotion: joy (hurray, yay), surprise (wow, oh), pain (ouch, ow), sorrow (alas), disgust (yuck, ugh), relief (phew), a small mistake (oops).", "hi": "हर interjection कोई भावना दिखाता है — ख़ुशी (hurray), हैरानी (wow), दर्द (ouch), दुख (alas), घिन (yuck), राहत (phew), छोटी गलती (oops)।" },
+    { "en": "Use an exclamation mark (!) for a strong feeling: Ouch! That hurts. Use a comma for a mild feeling inside a sentence: Oh, I forgot your book.", "hi": "तेज़ भावना हो तो ! लगाइए — Wow! हल्की भावना हो तो comma — Oh, I see।" },
+    { "en": "After an interjection with '!', the next sentence starts with a capital letter. After a comma, the sentence continues in small letters: Oh, that's nice.", "hi": "! के बाद नया वाक्य capital letter से शुरू होता है; comma के बाद वाक्य small letter से आगे चलता है।" },
+    { "en": "An interjection is not grammatically part of the sentence; removing it leaves a complete sentence: (Wow,) you look great.", "hi": "Interjection हटा दें तो भी वाक्य पूरा और सही रहता है — यह सिर्फ़ भावना जोड़ता है।" },
+    { "en": "Interjections belong to spoken and informal English. Avoid them in formal letters, office e-mails, and exam essays; 'alas' sounds old-fashioned or literary today.", "hi": "Interjection बोलचाल और दोस्तों के मैसेज के लिए ठीक हैं; formal चिट्ठी, ऑफ़िस ईमेल या परीक्षा के निबंध में इनसे बचिए। 'Alas' आजकल किताबी लगता है।" },
+    { "en": "Some interjections have special uses: 'Hello/Hi' to greet, 'Hey' to get attention (informal), 'Well' or 'Um' to pause, 'Oh dear' for mild worry, 'Bravo' or 'Well done' to praise.", "hi": "कुछ interjection ख़ास काम के लिए — Hello (अभिवादन), Hey (ध्यान खींचना, informal), Well/Um (सोचते हुए रुकना), Bravo/Well done (शाबाशी)।" }
+  ],
+  "formulas": [
+    { "formula": "Interjection + ! + Sentence.", "example": "Hurray! We won the match." },
+    { "formula": "Interjection + , + sentence", "example": "Oh, I didn't know that." },
+    { "formula": "Interjection + ! (alone)", "example": "Ouch!" },
+    { "formula": "Interjection + , + what/how exclamation + !", "example": "Wow, what a beautiful rangoli!" }
+  ],
+  "examples": {
+    "basic": [
+      { "en": "Wow! What a big cake!", "hi": "वाह! कितना बड़ा केक है!" },
+      { "en": "Ouch! I hit my toe.", "hi": "आह! मेरे पैर की उँगली टकरा गई।" },
+      { "en": "Hurray! It's a holiday tomorrow.", "hi": "हुर्रे! कल छुट्टी है।" },
+      { "en": "Oh, it's you!", "hi": "अरे, तुम हो!" },
+      { "en": "Yuck! This milk is sour.", "hi": "छी! यह दूध खट्टा हो गया है।" }
+    ],
+    "intermediate": [
+      { "en": "Oops, I dropped the plate. Sorry!", "hi": "उफ़, मुझसे प्लेट गिर गई। माफ़ करना!" },
+      { "en": "Phew! We caught the last metro.", "hi": "शुक्र है! हमें आख़िरी मेट्रो मिल गई।" },
+      { "en": "Well, I think we should leave now.", "hi": "ख़ैर, मुझे लगता है अब हमें चलना चाहिए।" },
+      { "en": "Hey, wait for me!", "hi": "अरे, मेरे लिए रुको!" }
+    ],
+    "advanced": [
+      { "en": "Alas, the old banyan tree was cut down to widen the road.", "hi": "हाय, सड़क चौड़ी करने के लिए पुराना बरगद का पेड़ काट दिया गया।" },
+      { "en": "Oh dear, the guests are arriving and the food isn't ready yet.", "hi": "अरे बाप रे, मेहमान आ रहे हैं और खाना अभी तक तैयार नहीं है।" },
+      { "en": "Bravo! That was the finest performance of the evening.", "hi": "शाबाश! वह शाम की सबसे बढ़िया प्रस्तुति थी।" },
+      { "en": "Ah, so that's why the shop was closed — it was a bank holiday.", "hi": "अच्छा, तो इसीलिए दुकान बंद थी — बैंक की छुट्टी थी।" }
+    ]
+  },
+  "correctIncorrect": [
+    { "incorrect": "Wow what a lovely garden.", "correct": "Wow, what a lovely garden!", "why": "Separate the interjection with a comma and end an exclamation with '!'.", "whyHindi": "Interjection के बाद comma और भावना वाले वाक्य के अंत में ! लगाइए।" },
+    { "incorrect": "Ouch! the tea is too hot.", "correct": "Ouch! The tea is too hot.", "why": "After an exclamation mark, the next sentence begins with a capital letter.", "whyHindi": "! के बाद नया वाक्य शुरू होता है, इसलिए capital T।" },
+    { "incorrect": "Hurray! We lost the final.", "correct": "Alas! We lost the final.", "why": "'Hurray' shows joy; losing is sad, so use a word of sorrow such as 'alas' or 'oh no'.", "whyHindi": "हारने पर दुख होता है — hurray (ख़ुशी) नहीं, alas या oh no।" },
+    { "incorrect": "Dear Sir, Wow! I am happy to accept your job offer.", "correct": "Dear Sir, I am happy to accept your job offer.", "why": "Interjections like 'Wow' are too informal for a formal letter.", "whyHindi": "Formal चिट्ठी में Wow जैसे शब्द नहीं लिखते।" },
+    { "incorrect": "Oh! no, I missed the bus.", "correct": "Oh no! I missed the bus.", "why": "'Oh no' is one interjection; keep it together and put the '!' after it.", "whyHindi": "Oh no एक साथ बोला जाता है — ! उसके बाद लगेगा।" }
+  ],
+  "dailyUse": [
+    { "en": "Oh no! I left my phone in the auto.", "hi": "अरे नहीं! मेरा फ़ोन ऑटो में रह गया।" },
+    { "en": "Wow, your English has improved a lot!", "hi": "वाह, तुम्हारी अंग्रेज़ी बहुत सुधर गई है!" },
+    { "en": "Oops, wrong number. Sorry!", "hi": "ओह, गलत नंबर लग गया। माफ़ कीजिए!" },
+    { "en": "Hey, how are you?", "hi": "अरे, कैसे हो?" },
+    { "en": "Well done! You got full marks.", "hi": "शाबाश! तुम्हें पूरे नंबर मिले।" }
+  ],
+  "exercises": {
+    "mcq": [
+      { "id": "m1", "question": "Which word is an interjection? 'Wow, the fireworks are amazing!'", "options": ["Wow", "fireworks", "are", "amazing"], "answer": 0, "explanation": "'Wow' shows sudden surprise and joy.", "explanationHindi": "Wow अचानक हैरानी/ख़ुशी दिखाता है।" },
+      { "id": "m2", "question": "Which interjection shows pain?", "options": ["Hurray", "Ouch", "Bravo", "Hello"], "answer": 1, "explanation": "'Ouch' is said when something hurts.", "explanationHindi": "चोट लगने पर Ouch बोलते हैं।" },
+      { "id": "m3", "question": "'___! India won the World Cup!'", "options": ["Alas", "Ouch", "Hurray", "Yuck"], "answer": 2, "explanation": "Winning brings joy, so 'Hurray'.", "explanationHindi": "जीत की ख़ुशी — Hurray।" },
+      { "id": "m4", "question": "'___! The milk has gone bad.'", "options": ["Bravo", "Yuck", "Hurray", "Phew"], "answer": 1, "explanation": "'Yuck' shows disgust at something unpleasant.", "explanationHindi": "घिन दिखाने के लिए Yuck।" },
+      { "id": "m5", "question": "Which is punctuated correctly?", "options": ["Oh I see.", "Oh, I see.", "Oh I, see.", "Oh. i see."], "answer": 1, "explanation": "A mild interjection is followed by a comma.", "explanationHindi": "हल्की भावना — Oh के बाद comma।" },
+      { "id": "m6", "question": "Which interjection shows relief?", "options": ["Phew", "Oops", "Ouch", "Alas"], "answer": 0, "explanation": "'Phew' is said when a worry or danger has passed.", "explanationHindi": "राहत की साँस — Phew।" },
+      { "id": "m7", "question": "Where is an interjection LEAST suitable?", "options": ["A WhatsApp chat with a friend", "A cricket commentary", "A leave application to the principal", "A comic strip"], "answer": 2, "explanation": "A leave application is formal writing, where interjections are avoided.", "explanationHindi": "छुट्टी की अर्ज़ी formal होती है — उसमें interjection नहीं लिखते।" },
+      { "id": "m8", "question": "'___, I spilled the juice on the sofa.'", "options": ["Hurray", "Oops", "Bravo", "Wow"], "answer": 1, "explanation": "'Oops' is used for a small accident or mistake.", "explanationHindi": "छोटी-सी गलती या दुर्घटना पर Oops।" }
+    ],
+    "fillBlank": [
+      { "id": "f1", "sentence": "___! A bee stung me. (pain)", "answer": "Ouch", "accept": ["Ow"], "hint": "pain", "explanation": "'Ouch' or 'Ow' express sudden pain." },
+      { "id": "f2", "sentence": "___! We are going to Goa for the holidays! (joy)", "answer": "Hurray", "accept": ["Hooray", "Yay", "Hurrah"], "hint": "joy", "explanation": "'Hurray' (also spelled 'hooray') expresses great joy." },
+      { "id": "f3", "sentence": "___, the poor bird could not fly again. (sorrow, literary)", "answer": "Alas", "accept": [], "hint": "sorrow, old-fashioned", "explanation": "'Alas' is a literary word for sadness." },
+      { "id": "f4", "sentence": "___! The exam was postponed, so I have more time. (relief)", "answer": "Phew", "accept": [], "hint": "relief", "explanation": "'Phew' shows relief." },
+      { "id": "f5", "sentence": "___! You scored a century in your first match! (praise)", "answer": "Bravo", "accept": ["Well done", "Wow"], "hint": "praise", "explanation": "'Bravo' or 'Well done' praises someone's achievement." }
+    ],
+    "correction": [
+      { "id": "c1", "incorrect": "Hurray we won.", "correct": "Hurray! We won.", "accept": ["Hurray! We won!", "Hurray, we won!"], "explanation": "A strong feeling needs '!' after the interjection, and the next sentence starts with a capital letter." },
+      { "id": "c2", "incorrect": "Wow! that is a tall building.", "correct": "Wow! That is a tall building.", "accept": ["Wow, that is a tall building!"], "explanation": "After '!', start the next sentence with a capital letter." },
+      { "id": "c3", "incorrect": "Alas! I passed the exam with distinction.", "correct": "Hurray! I passed the exam with distinction.", "accept": ["Wow! I passed the exam with distinction.", "Yay! I passed the exam with distinction."], "explanation": "Passing with distinction is good news, so use a word of joy, not 'alas'." },
+      { "id": "c4", "incorrect": "Oops I forgot to bring your book.", "correct": "Oops, I forgot to bring your book.", "accept": ["Oops! I forgot to bring your book."], "explanation": "Separate the interjection with a comma or an exclamation mark." }
+    ]
+  }
+}

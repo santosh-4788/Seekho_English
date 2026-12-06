@@ -1,0 +1,71 @@
+{
+  "slug": "colours",
+  "kind": "lesson",
+  "title": "Colours",
+  "hindiTitle": "रंग",
+  "minutes": 10,
+  "intro": {
+    "en": "Learn the names of common colours and how to use them in simple sentences.",
+    "hi": "आम रंगों के नाम सीखिए और उन्हें आसान वाक्यों में इस्तेमाल करना सीखिए।"
+  },
+  "sections": [
+    {
+      "heading": "Common colours",
+      "en": "Here are the colours we use every day. Listen to each word and say it aloud.",
+      "hi": "ये वो रंग हैं जिन्हें हम रोज़ इस्तेमाल करते हैं। हर शब्द सुनिए और ज़ोर से बोलिए।",
+      "words": [
+        { "en": "red", "hi": "लाल", "emoji": "🔴", "example": "The tomato is red." },
+        { "en": "blue", "hi": "नीला", "emoji": "🔵", "example": "The sky is blue." },
+        { "en": "green", "hi": "हरा", "emoji": "🟢", "example": "The leaves are green." },
+        { "en": "yellow", "hi": "पीला", "emoji": "🟡", "example": "The banana is yellow." },
+        { "en": "orange", "hi": "नारंगी", "emoji": "🟠", "example": "My T-shirt is orange." },
+        { "en": "black", "hi": "काला", "emoji": "⚫", "example": "My hair is black." },
+        { "en": "white", "hi": "सफ़ेद", "emoji": "⚪", "example": "Milk is white." },
+        { "en": "brown", "hi": "भूरा", "emoji": "🟤", "example": "The table is brown." },
+        { "en": "pink", "hi": "गुलाबी", "emoji": "🩷", "example": "She has a pink bag." },
+        { "en": "purple", "hi": "बैंगनी", "emoji": "🟣", "example": "Brinjals are purple." },
+        { "en": "grey", "hi": "स्लेटी / धूसर", "emoji": "🩶", "example": "The clouds are grey." }
+      ]
+    },
+    {
+      "heading": "Using colours in sentences",
+      "en": "A colour word describes a noun. It comes before the noun, or after 'is/are'.",
+      "hi": "रंग वाला शब्द किसी चीज़ (noun) के बारे में बताता है। यह noun से पहले आता है, या is/are के बाद।",
+      "rules": [
+        { "en": "Put the colour before the noun: a red car, a blue pen.", "hi": "रंग noun से पहले लगाइए: a red car (लाल कार)।" },
+        { "en": "Or use it after is/are: The car is red. The pens are blue.", "hi": "या is/are के बाद: The car is red (कार लाल है)।" },
+        { "en": "Colour words do not change for plural: red cars, not reds cars.", "hi": "Plural में रंग नहीं बदलता: red cars, reds cars नहीं।" }
+      ],
+      "examples": [
+        { "en": "I have a black phone.", "hi": "मेरे पास काला फ़ोन है।" },
+        { "en": "Her saree is green.", "hi": "उसकी साड़ी हरी है।" },
+        { "en": "These flowers are yellow.", "hi": "ये फूल पीले हैं।" },
+        { "en": "What colour is your bag?", "hi": "तुम्हारा बैग किस रंग का है?", "note": "Use 'What colour…?' to ask about colour." }
+      ]
+    },
+    {
+      "heading": "Light and dark",
+      "en": "Add 'light' or 'dark' before a colour to describe its shade.",
+      "hi": "रंग का हल्का या गहरा होना बताने के लिए light या dark लगाइए।",
+      "table": {
+        "columns": ["English", "Hindi"],
+        "rows": [["light blue", "हल्का नीला"], ["dark blue", "गहरा नीला"], ["light green", "हल्का हरा"], ["dark brown", "गहरा भूरा"]]
+      }
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "translate", "prompt": "आसमान नीला है।", "answer": "The sky is blue.", "accept": ["Sky is blue."], "explanation": "आसमान = the sky, नीला = blue, है = is." },
+    { "id": "p2", "type": "translate", "prompt": "मेरे पास लाल पेन है।", "answer": "I have a red pen.", "accept": [], "explanation": "Colour comes before the noun: a red pen." },
+    { "id": "p3", "type": "answer", "prompt": "What colour is milk?", "answer": "Milk is white.", "accept": ["It is white.", "White.", "It's white."], "explanation": "Milk is white — सफ़ेद." },
+    { "id": "p4", "type": "fill", "prompt": "Bananas are ___. (पीले)", "answer": "yellow", "accept": [], "explanation": "पीला = yellow." },
+    { "id": "p5", "type": "rewrite", "prompt": "Make it plural: The car is red.", "answer": "The cars are red.", "accept": [], "explanation": "car → cars, is → are; red stays the same." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "What is 'हरा' in English?", "options": ["green", "grey", "brown", "blue"], "answer": 0, "explanation": "हरा = green.", "explanationHindi": "हरा रंग = green।" },
+    { "id": "q2", "question": "Choose the correct sentence.", "options": ["I have a car red.", "I have a red car.", "I have red a car.", "I a red car have."], "answer": 1, "explanation": "The colour comes before the noun: a red car.", "explanationHindi": "रंग noun से पहले आता है।" },
+    { "id": "q3", "question": "Which colour is a tomato?", "options": ["blue", "purple", "red", "white"], "answer": 2, "explanation": "A ripe tomato is red.", "explanationHindi": "पका टमाटर लाल होता है।" },
+    { "id": "q4", "question": "How do you ask about colour?", "options": ["How colour is it?", "What colour is it?", "Which is colour?", "Colour what is?"], "answer": 1, "explanation": "We ask: What colour is it?", "explanationHindi": "रंग पूछने के लिए: What colour is it?" },
+    { "id": "q5", "question": "'गहरा नीला' in English is…", "options": ["light blue", "blue dark", "dark blue", "deep blues"], "answer": 2, "explanation": "Dark + colour: dark blue.", "explanationHindi": "गहरा = dark, और यह रंग से पहले आता है।" },
+    { "id": "q6", "question": "Which is correct?", "options": ["The shoes are blacks.", "The shoes are black.", "The shoes is black.", "The shoe are black."], "answer": 1, "explanation": "Colours don't take -s, and 'shoes' (plural) takes 'are'.", "explanationHindi": "रंग के साथ -s नहीं लगता; shoes के साथ are।" }
+  ]
+}

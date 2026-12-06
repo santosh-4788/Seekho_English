@@ -1,0 +1,758 @@
+{
+  "set": "writing-academy",
+  "questions": [
+    {
+      "key": "wa-sentence-1",
+      "type": "writing",
+      "topic": "writing",
+      "level": "A1",
+      "difficulty": "easy",
+      "prompt": "Write 4 sentences about your family using the pattern 'My ___ is ___.' or 'My ___ likes ___.' (20–40 words).",
+      "promptHindi": "अपने परिवार के बारे में 4 वाक्य लिखिए। 'My ___ is ___.' या 'My ___ likes ___.' पैटर्न का प्रयोग कीजिए (20–40 शब्द)।",
+      "answer": "My father is a bank clerk. My mother likes cooking and gardening. My brother is twelve years old, and he likes cricket. My grandmother is very kind, and she tells us stories every night.",
+      "checklist": [
+        "Each sentence starts with a capital letter and ends with a full stop",
+        "Use 'is' for one person and 'likes' (with -s) after he/she",
+        "Write about at least three family members",
+        "Add one small detail to each sentence"
+      ],
+      "minWords": 20,
+      "explanation": "After 'my father', 'my mother' or 'he/she', the verb takes -s: 'likes', not 'like'. Join two short ideas with 'and' to make your sentences flow."
+    },
+    {
+      "key": "wa-sentence-2",
+      "type": "writing",
+      "topic": "writing",
+      "level": "A2",
+      "difficulty": "easy",
+      "prompt": "Write 4 sentences about your daily routine. Use these words at least once each: usually, always, never, after.",
+      "promptHindi": "अपनी दिनचर्या के बारे में 4 वाक्य लिखिए। इन शब्दों का कम से कम एक बार प्रयोग कीजिए: usually, always, never, after (20–40 शब्द)।",
+      "answer": "I usually wake up at six o'clock and drink a cup of tea. I always take the metro to my office in Noida. After lunch, I check my emails and attend meetings. I never watch television after eleven at night.",
+      "checklist": [
+        "Use the present simple for habits (I wake up, I take)",
+        "Put 'always', 'usually' and 'never' before the main verb",
+        "Use 'after' with a time or an activity (after lunch)",
+        "Write at least four complete sentences"
+      ],
+      "minWords": 20,
+      "explanation": "Frequency words go before the main verb (I always take) but after 'am/is/are' (I am always late). Do not use 'not' with 'never' — 'never' is already negative."
+    },
+    {
+      "key": "wa-sentence-3",
+      "type": "writing",
+      "topic": "writing",
+      "level": "B1",
+      "difficulty": "medium",
+      "prompt": "Write 4 sentences about your plans for next year using 'I am going to…', 'I hope to…' and 'If…, I will…'.",
+      "promptHindi": "अगले साल की अपनी योजनाओं के बारे में 4 वाक्य लिखिए। 'I am going to…', 'I hope to…' और 'If…, I will…' का प्रयोग कीजिए (20–40 शब्द)।",
+      "answer": "Next year, I am going to join an evening course in data analysis. I hope to get a better job in Pune by December. If I save enough money, I will take my parents to Kerala. I am also going to read one English book every month.",
+      "checklist": [
+        "'Going to' for plans you have already decided",
+        "'Hope to' followed by the base verb (hope to get)",
+        "In 'If' sentences, use the present simple in the if-part and 'will' in the result",
+        "Use a comma after the 'If…' clause when it comes first"
+      ],
+      "minWords": 25,
+      "explanation": "Never use 'will' inside the if-clause: say 'If I save money', not 'If I will save money'. Specific details such as places and months make plans sound real."
+    },
+    {
+      "key": "wa-sentence-4",
+      "type": "writing",
+      "topic": "writing",
+      "level": "B2",
+      "difficulty": "hard",
+      "prompt": "Write 4 sentences about city traffic. Use each of these linkers once: although, as a result, unless, not only… but also.",
+      "promptHindi": "शहर के ट्रैफ़िक के बारे में 4 वाक्य लिखिए। इन जोड़ने वाले शब्दों का एक-एक बार प्रयोग कीजिए: although, as a result, unless, not only… but also (25–40 शब्द)।",
+      "answer": "Although the new flyover opened last year, traffic in our area is still heavy. Many people leave home very early; as a result, the roads are crowded by seven. Traffic will not improve unless public transport becomes cheaper. Jams waste not only time but also fuel.",
+      "checklist": [
+        "'Although' joins two clauses in one sentence",
+        "'As a result' shows a consequence and is followed by a comma",
+        "'Unless' means 'if not' — do not add another 'not' after it",
+        "'Not only… but also' links two parallel words or phrases",
+        "The four sentences stay on one topic"
+      ],
+      "minWords": 30,
+      "explanation": "Do not write 'Although… but…' — use only one linker. Keep both parts of 'not only… but also' in the same form: 'not only time but also fuel' (noun + noun)."
+    },
+    {
+      "key": "wa-paragraph-1",
+      "type": "writing",
+      "topic": "writing",
+      "level": "A1",
+      "difficulty": "easy",
+      "prompt": "Write a short paragraph about your best friend: name, age, where he/she lives, and what you do together (50–70 words).",
+      "promptHindi": "अपने सबसे अच्छे दोस्त के बारे में एक छोटा अनुच्छेद लिखिए: नाम, उम्र, वह कहाँ रहता/रहती है, और आप दोनों साथ में क्या करते हैं (50–70 शब्द)।",
+      "answer": "My best friend is Ravi. He is twenty-two years old, and he lives in Jaipur with his parents. He is tall and funny. Ravi works in a mobile shop near my house. Every Sunday, we play badminton in the park. In the evening, we eat pani puri and talk about films. He is a very good friend, and I trust him.",
+      "checklist": [
+        "Start with a topic sentence (My best friend is…)",
+        "Use he/she correctly and keep it the same throughout",
+        "Include age, place and at least two activities",
+        "End with a closing sentence about your feelings"
+      ],
+      "minWords": 50,
+      "explanation": "A paragraph is one block of sentences about one idea. Begin by naming the topic and finish with a sentence that sums up how you feel."
+    },
+    {
+      "key": "wa-paragraph-2",
+      "type": "writing",
+      "topic": "writing",
+      "level": "A2",
+      "difficulty": "medium",
+      "prompt": "Write a paragraph about your last weekend. Say where you went, who you were with and what you enjoyed most (60–80 words).",
+      "promptHindi": "अपने पिछले सप्ताहांत के बारे में एक अनुच्छेद लिखिए। आप कहाँ गए, किसके साथ थे और आपको सबसे अच्छा क्या लगा (60–80 शब्द)।",
+      "answer": "Last weekend, I went to Lonavala with my cousins. We left Mumbai early on Saturday morning and reached there by ten. First, we visited a waterfall and took lots of photos. Then we had hot vada pav and tea at a small stall. In the afternoon, it started raining, so we stayed in our hotel and played cards. I enjoyed the waterfall most because the view was beautiful. It was a short but happy trip.",
+      "checklist": [
+        "Use the past simple (went, visited, had, stayed)",
+        "Use sequence words: first, then, in the afternoon",
+        "Say who, where and what you enjoyed most",
+        "Give a reason with 'because'"
+      ],
+      "minWords": 60,
+      "explanation": "Irregular past forms are common in stories: go → went, have → had, take → took. Sequence words help the reader follow the order of events."
+    },
+    {
+      "key": "wa-paragraph-3",
+      "type": "writing",
+      "topic": "writing",
+      "level": "B1",
+      "difficulty": "medium",
+      "prompt": "Write a paragraph describing a festival you celebrate. Explain how you prepare, what happens on the day and why it is special to you (70–90 words).",
+      "promptHindi": "आप जो त्योहार मनाते हैं, उसका वर्णन करते हुए एक अनुच्छेद लिखिए। आप तैयारी कैसे करते हैं, उस दिन क्या होता है और यह आपके लिए ख़ास क्यों है (70–90 शब्द)।",
+      "answer": "Diwali is the festival I love most. About two weeks before it, my family cleans the whole house and buys new clothes. My mother and aunts prepare sweets such as laddoos and shakarpara. On the evening of Diwali, we perform Lakshmi puja, light diyas on every balcony and share sweets with our neighbours. Later, my cousins and I watch the colourful lights across the city. Diwali is special to me because the whole family comes together, and the house feels warm and full of laughter.",
+      "checklist": [
+        "Clear topic sentence naming the festival",
+        "Logical order: preparation → the day → why it matters",
+        "Use the present simple for things you do every year",
+        "Include specific details (food, customs, people)",
+        "Concluding sentence explaining why it is special"
+      ],
+      "minWords": 70,
+      "explanation": "Organise a descriptive paragraph in time order and use specific nouns (laddoos, diyas) instead of general words like 'things'. Finish with your personal reason."
+    },
+    {
+      "key": "wa-paragraph-4",
+      "type": "writing",
+      "topic": "writing",
+      "level": "B2",
+      "difficulty": "hard",
+      "prompt": "Write a paragraph giving your opinion: 'Should students be allowed to use mobile phones in college classrooms?' Give two reasons and one example (70–90 words).",
+      "promptHindi": "इस विषय पर अपनी राय देते हुए एक अनुच्छेद लिखिए: 'क्या छात्रों को कॉलेज की कक्षाओं में मोबाइल फ़ोन इस्तेमाल करने की अनुमति होनी चाहिए?' दो कारण और एक उदाहरण दीजिए (70–90 शब्द)।",
+      "answer": "In my view, students should be allowed to use mobile phones in class, but only for learning. Firstly, phones give instant access to dictionaries, online notes and educational videos, which can make lessons more interactive. Secondly, learning to use technology responsibly is an important skill for the modern workplace. For example, my economics teacher asks us to answer quick online polls during lectures, and even shy students take part. However, colleges need clear rules so that phones do not become a distraction. Used sensibly, they are a powerful learning tool.",
+      "checklist": [
+        "State your opinion clearly in the first sentence",
+        "Use 'Firstly', 'Secondly' and 'For example' to organise ideas",
+        "Acknowledge the other side briefly (However, …)",
+        "End with a sentence that restates your opinion",
+        "Keep a formal, balanced tone — no slang"
+      ],
+      "minWords": 70,
+      "explanation": "An opinion paragraph is stronger when you mention the opposite view and answer it. A concrete example from real life is more convincing than a general statement."
+    },
+    {
+      "key": "wa-essay-1",
+      "type": "writing",
+      "topic": "writing",
+      "level": "B1",
+      "difficulty": "easy",
+      "prompt": "Write a short essay (150–180 words) titled 'The Importance of Learning English in India'. Include an introduction, two body paragraphs and a conclusion.",
+      "promptHindi": "'भारत में अंग्रेज़ी सीखने का महत्व' शीर्षक पर एक छोटा निबंध लिखिए (150–180 शब्द)। इसमें भूमिका, मुख्य भाग के दो अनुच्छेद और निष्कर्ष शामिल कीजिए।",
+      "answer": "The Importance of Learning English in India\n\nIndia is a country of many languages, but English connects people from different states and regions. Today, knowing English is not a luxury; it is a practical need.\n\nFirstly, English opens doors to better jobs. Most multinational companies, banks and IT firms use English for meetings, emails and reports. A candidate who speaks confidently in an interview often has a clear advantage, even if others have similar qualifications.\n\nSecondly, English helps with education and travel. Many textbooks, research papers and online courses are available mainly in English. When people travel to another state or abroad, English helps them ask for directions, book tickets and make friends.\n\nHowever, learning English does not mean forgetting our mother tongue. We can be proud of Hindi, Tamil or Bengali and still use English as a bridge.\n\nIn conclusion, English is a valuable skill that improves careers, education and communication. With regular practice, anyone can learn it.",
+      "checklist": [
+        "Title, introduction, two body paragraphs and a conclusion",
+        "Each body paragraph begins with a topic sentence (Firstly…, Secondly…)",
+        "Support each point with an example",
+        "Conclusion sums up the main ideas without adding new ones",
+        "150–180 words"
+      ],
+      "minWords": 150,
+      "explanation": "Plan before you write: note one main idea per body paragraph. Begin the conclusion with 'In conclusion' or 'To sum up' and repeat your main point in new words."
+    },
+    {
+      "key": "wa-essay-2",
+      "type": "writing",
+      "topic": "writing",
+      "level": "B2",
+      "difficulty": "medium",
+      "prompt": "Write an essay (180–220 words): 'Work from home: advantages and disadvantages'. Discuss both sides and give your own opinion at the end.",
+      "promptHindi": "'घर से काम करना: फ़ायदे और नुकसान' विषय पर एक निबंध लिखिए (180–220 शब्द)। दोनों पक्षों पर चर्चा कीजिए और अंत में अपनी राय दीजिए।",
+      "answer": "Work from Home: Advantages and Disadvantages\n\nSince 2020, many Indian companies have allowed employees to work from home. While this arrangement offers real benefits, it also creates new challenges.\n\nOn the positive side, working from home saves time and money. In cities like Bengaluru or Gurugram, employees can spend two or three hours a day travelling. Without this commute, they have more energy for work and family. Companies also save on office rent and electricity. In addition, people from smaller towns can now work for big firms without moving away from their parents.\n\nOn the other hand, remote work can be isolating. Many employees miss casual conversations with colleagues, which often lead to new ideas and friendships. It can also be difficult to separate office hours from personal time, so people end up answering emails late at night. Furthermore, not every home has a quiet room or a reliable internet connection.\n\nIn my opinion, a hybrid model is the best solution. Working from the office two or three days a week keeps teams connected, while home days give people flexibility. If companies set clear working hours, employees can enjoy the benefits of both systems.",
+      "checklist": [
+        "Introduction presents the topic and hints that there are two sides",
+        "One paragraph for advantages, one for disadvantages",
+        "Use contrast linkers: on the other hand, while, however",
+        "Use addition linkers: in addition, furthermore",
+        "Clear personal opinion in the conclusion"
+      ],
+      "minWords": 180,
+      "explanation": "In a 'discuss both sides' essay, keep your opinion for the conclusion. Use the present perfect (have allowed) for changes that started in the past and continue now."
+    },
+    {
+      "key": "wa-essay-3",
+      "type": "writing",
+      "topic": "writing",
+      "level": "B2",
+      "difficulty": "hard",
+      "prompt": "Write an argumentative essay (180–230 words): 'Plastic bags should be completely banned in Indian cities.' Agree or disagree, with reasons and a counter-argument.",
+      "promptHindi": "एक तर्कपूर्ण निबंध लिखिए (180–230 शब्द): 'भारतीय शहरों में प्लास्टिक की थैलियों पर पूरी तरह प्रतिबंध लगना चाहिए।' कारणों और विरोधी तर्क के साथ सहमति या असहमति लिखिए।",
+      "answer": "Should Plastic Bags Be Banned?\n\nEvery day, Indian cities produce thousands of tonnes of plastic waste, and a large part of it consists of thin carry bags. I strongly believe that these bags should be completely banned.\n\nThe first reason is the damage they cause to the environment. Plastic bags take hundreds of years to break down. They block drains, which leads to flooding during the monsoon, and they are often swallowed by cows and stray animals searching for food in garbage.\n\nThe second reason is that good alternatives already exist. Cloth, jute and paper bags are cheap, strong and can be produced by local workers, creating jobs in small towns. Many shoppers have already started carrying their own bags, which shows that change is possible.\n\nSome people argue that a ban hurts small shopkeepers and street vendors, who depend on cheap plastic. This concern is valid, but it can be solved. The government could supply low-cost cloth bags through self-help groups and give vendors time to adjust.\n\nIn conclusion, the harm caused by plastic bags is far greater than their convenience. A complete ban, supported by affordable alternatives and public awareness, would make our cities cleaner and healthier.",
+      "checklist": [
+        "Clear thesis statement in the introduction (I strongly believe…)",
+        "Two body paragraphs, each with one reason and supporting detail",
+        "A counter-argument paragraph that answers the opposing view",
+        "Formal vocabulary; avoid 'I think' in every sentence",
+        "Conclusion restates the position and adds a final thought"
+      ],
+      "minWords": 180,
+      "explanation": "Including a counter-argument and then answering it ('This concern is valid, but…') makes your essay more persuasive. Use cause-and-effect language such as 'which leads to'."
+    },
+    {
+      "key": "wa-essay-4",
+      "type": "writing",
+      "topic": "writing",
+      "level": "C1",
+      "difficulty": "hard",
+      "prompt": "Write a discursive essay (200–250 words): 'Artificial intelligence will create more jobs than it destroys.' Evaluate the statement with nuanced arguments and reach a reasoned conclusion.",
+      "promptHindi": "एक विचारात्मक निबंध लिखिए (200–250 शब्द): 'कृत्रिम बुद्धिमत्ता (AI) जितनी नौकरियाँ ख़त्म करेगी, उससे ज़्यादा पैदा करेगी।' इस कथन का संतुलित मूल्यांकन कीजिए और तर्कसंगत निष्कर्ष तक पहुँचिए।",
+      "answer": "Will Artificial Intelligence Create More Jobs Than It Destroys?\n\nFew technologies have provoked as much anxiety as artificial intelligence. While some predict mass unemployment, others claim that AI will generate more opportunities than it eliminates. The truth, I would argue, lies somewhere in between.\n\nHistory offers some reassurance. The arrival of computers in Indian offices in the 1990s was expected to wipe out clerical work, yet it gave rise to an entire IT services industry employing millions. Similarly, AI is already creating roles that did not exist a decade ago, such as data annotators, prompt designers and AI ethics specialists.\n\nNevertheless, this optimism should not blind us to the scale of disruption. Unlike earlier machines, AI can perform cognitive tasks, including drafting documents, answering customer queries and analysing medical scans. Workers in call centres and back offices, many of whom are the first in their families to hold salaried jobs, are particularly vulnerable. Moreover, new jobs tend to demand advanced skills, so those who lose their positions may not be able to step into them.\n\nUltimately, whether AI becomes a net creator of employment depends less on the technology itself than on the choices we make. If governments and companies invest seriously in reskilling, especially in smaller cities, the transition could be broadly positive. Without such efforts, the benefits will be concentrated among a highly skilled few. The statement, therefore, is plausible but far from guaranteed.",
+      "checklist": [
+        "Introduction frames the debate and signals a nuanced position",
+        "Body paragraphs balance evidence for and against",
+        "Sophisticated linkers: nevertheless, moreover, ultimately, therefore",
+        "Hedging language (I would argue, tend to, could be) to avoid overgeneralising",
+        "Conclusion gives a reasoned judgement rather than a simple yes/no"
+      ],
+      "minWords": 200,
+      "explanation": "At C1, show nuance: use hedging (may, tend to, is likely to) and conditional reasoning (If…, Without…). Concrete historical examples make abstract arguments credible."
+    },
+    {
+      "key": "wa-story-1",
+      "type": "writing",
+      "topic": "writing",
+      "level": "A2",
+      "difficulty": "easy",
+      "prompt": "Write a short story (70–100 words) that begins: 'One morning, Meena found a small puppy outside her gate.'",
+      "promptHindi": "एक छोटी कहानी लिखिए (70–100 शब्द) जो इस वाक्य से शुरू हो: 'One morning, Meena found a small puppy outside her gate.'",
+      "answer": "One morning, Meena found a small puppy outside her gate. It was wet and hungry, and it was crying softly. Meena picked it up and took it inside. She gave it some warm milk and dried it with an old towel. Her mother was not happy at first, but the puppy licked her hand and she smiled. In the evening, Meena and her father put up notices in the colony, but nobody came for the puppy. So the family kept it and named it Lucky. Now Lucky waits at the gate every afternoon for Meena to return from school.",
+      "checklist": [
+        "Begin with the given sentence",
+        "Use the past simple to tell the events",
+        "Include a small problem and how it is solved",
+        "Give the story a clear ending",
+        "Use time words: in the evening, now"
+      ],
+      "minWords": 70,
+      "explanation": "Even a short story needs a beginning, a problem and an ending. Words like 'at first', 'so' and 'now' show how the situation changes."
+    },
+    {
+      "key": "wa-story-2",
+      "type": "writing",
+      "topic": "writing",
+      "level": "B1",
+      "difficulty": "medium",
+      "prompt": "Write a story (100–140 words) titled 'The Missed Train'. Include at least one line of dialogue and the feelings of the main character.",
+      "promptHindi": "'The Missed Train' (छूटी हुई ट्रेन) शीर्षक से एक कहानी लिखिए (100–140 शब्द)। इसमें कम से कम एक संवाद और मुख्य पात्र की भावनाएँ शामिल कीजिए।",
+      "answer": "The Missed Train\n\nArjun had an important interview in Hyderabad, and his train was leaving Vijayawada at 6:15 a.m. Unfortunately, his alarm did not ring. When he finally woke up, it was already 5:50. He grabbed his bag and rushed to the station in an auto, but as he ran onto the platform, the train was slowly pulling away.\n\nArjun felt his heart sink. He sat on a bench, almost in tears. An elderly porter noticed him and asked, \"What happened, beta?\"\n\n\"I've missed my train, and my interview is at eleven,\" Arjun replied.\n\nThe porter smiled. \"There is an express bus leaving in ten minutes. It's faster than the next train.\"\n\nArjun thanked him and caught the bus. He reached the office just in time, and a week later, he got the job.",
+      "checklist": [
+        "Title and clear beginning, middle and end",
+        "Use the past simple and past continuous (was leaving, was pulling away)",
+        "At least one line of dialogue with correct quotation marks",
+        "Describe the character's feelings (felt his heart sink)",
+        "A satisfying ending"
+      ],
+      "minWords": 100,
+      "explanation": "Start a new line each time a different person speaks, and put the punctuation inside the quotation marks. The past continuous sets the scene for a sudden action."
+    },
+    {
+      "key": "wa-story-3",
+      "type": "writing",
+      "topic": "writing",
+      "level": "B2",
+      "difficulty": "medium",
+      "prompt": "Write a story (130–170 words) that ends with the sentence: 'From that day on, she never judged anyone by their appearance.'",
+      "promptHindi": "एक कहानी लिखिए (130–170 शब्द) जिसका अंत इस वाक्य से हो: 'From that day on, she never judged anyone by their appearance.'",
+      "answer": "Priya had just joined a busy software company in Chennai as a team lead. On her first day, she noticed a quiet man in a faded shirt sitting near the pantry, sipping tea from a steel tumbler. Assuming he was from the housekeeping staff, she asked him to clear the cups from the meeting room before her presentation.\n\nThe man nodded politely, collected the cups and left without a word. Priya thought nothing more of it.\n\nAn hour later, as she was nervously setting up her laptop, the CEO walked in to introduce the chief guest. To Priya's horror, it was the same man. He was Mr Raghavan, the founder of the company, who had built it from a single rented room.\n\nAfter the presentation, Priya apologised, her face burning with embarrassment. Mr Raghavan simply laughed. \"Clearing cups never hurt anyone,\" he said kindly. \"But assumptions sometimes do.\"\n\nFrom that day on, she never judged anyone by their appearance.",
+      "checklist": [
+        "The story ends with the exact given sentence",
+        "Use narrative tenses: past simple, past continuous, past perfect (had built)",
+        "Build up to a surprise or turning point",
+        "Use descriptive details to set the scene",
+        "Dialogue is punctuated correctly"
+      ],
+      "minWords": 130,
+      "explanation": "When the last line is given, plan backwards: decide what event teaches the lesson. Use the past perfect (had built) for something that happened before the main story."
+    },
+    {
+      "key": "wa-story-4",
+      "type": "writing",
+      "topic": "writing",
+      "level": "C1",
+      "difficulty": "hard",
+      "prompt": "Write a story (160–200 words) about an old letter discovered in a family home. Use vivid description, a shift in mood and an open or reflective ending.",
+      "promptHindi": "पुश्तैनी घर में मिली एक पुरानी चिट्ठी के बारे में एक कहानी लिखिए (160–200 शब्द)। जीवंत वर्णन, मनोदशा में बदलाव और एक खुला या चिंतनशील अंत रखिए।",
+      "answer": "The house in Allahabad had been locked for eleven years, and it smelt of dust and old rain. Kavya had come only to sign the sale papers, but her mother insisted that she check the attic one last time.\n\nBeneath a pile of yellowed newspapers lay a tin box, its lid rusted shut. Inside, wrapped in a faded silk handkerchief, was a letter addressed to her grandmother in careful, slanting handwriting. It was dated 1962.\n\nKavya expected a list of household accounts. Instead, she found the words of a young man who had been posted to the border. He wrote about cold nights, a borrowed radio and the mango tree he hoped to sit under again. The final line read: 'If I do not return, tell the child she was loved before she was born.'\n\nKavya sat very still. Her grandmother had never spoken of a first husband. The mother Kavya knew had always believed her father was the gentle schoolteacher who had raised her.\n\nOutside, a koel began to call. Kavya folded the letter slowly, wondering whether some truths should be returned to the box, or finally carried downstairs.",
+      "checklist": [
+        "Vivid sensory details (smell, sound, texture)",
+        "A clear shift in mood from ordinary to emotional",
+        "Varied sentence length for effect",
+        "Accurate use of past perfect for earlier events",
+        "A reflective or open ending rather than a neat solution"
+      ],
+      "minWords": 160,
+      "explanation": "Show, don't tell: instead of 'she was shocked', write 'Kavya sat very still'. A short sentence after longer ones creates a powerful pause."
+    },
+    {
+      "key": "wa-formal-letter-1",
+      "type": "writing",
+      "topic": "writing",
+      "level": "A2",
+      "difficulty": "easy",
+      "prompt": "Write a letter to your school principal asking for two days' leave because you have a fever (60–90 words). Your name is Rohan Verma, Class 9B.",
+      "promptHindi": "बुखार होने के कारण दो दिन की छुट्टी माँगते हुए अपने स्कूल के प्रधानाचार्य को एक पत्र लिखिए (60–90 शब्द)। आपका नाम रोहन वर्मा है, कक्षा 9B।",
+      "answer": "To\nThe Principal\nSunrise Public School\nLucknow\n\n12 July 2026\n\nSubject: Application for two days' leave\n\nRespected Sir,\n\nI am a student of Class 9B. I have had a high fever since last night, and the doctor has advised me to rest at home. Therefore, I will not be able to attend school on 13 and 14 July.\n\nKindly grant me leave for these two days. I will complete all the missed work after I return.\n\nThanking you.\n\nYours obediently,\nRohan Verma\nClass 9B",
+      "checklist": [
+        "Receiver's address, date and subject line",
+        "Formal greeting (Respected Sir/Madam)",
+        "Reason for leave and exact dates",
+        "Polite request and promise to cover missed work",
+        "Formal closing with name and class"
+      ],
+      "minWords": 60,
+      "explanation": "A subject line tells the reader the purpose immediately. Use polite words like 'kindly' and 'grant', and always give exact dates."
+    },
+    {
+      "key": "wa-formal-letter-2",
+      "type": "writing",
+      "topic": "writing",
+      "level": "B1",
+      "difficulty": "medium",
+      "prompt": "Write a letter to the Municipal Commissioner complaining about broken streetlights in your area, Sector 14, Rohini, Delhi (90–130 words). Sign as Anita Sharma.",
+      "promptHindi": "अपने क्षेत्र सेक्टर 14, रोहिणी, दिल्ली में टूटी स्ट्रीटलाइटों की शिकायत करते हुए नगर आयुक्त को एक पत्र लिखिए (90–130 शब्द)। अनीता शर्मा के नाम से हस्ताक्षर कीजिए।",
+      "answer": "To\nThe Municipal Commissioner\nNorth Zone Municipal Office\nDelhi\n\n5 August 2026\n\nSubject: Broken streetlights in Sector 14, Rohini\n\nDear Sir/Madam,\n\nI am writing to draw your attention to the poor condition of the streetlights in Sector 14, Rohini. For the past three weeks, almost all the lights on the main road near Block C have not been working.\n\nAs a result, the road is completely dark after seven in the evening. Women and elderly residents feel unsafe walking home, and there have already been two minor accidents involving scooters.\n\nI request you to send a repair team at the earliest and to arrange regular checks in future. The residents of our area would be grateful for your prompt action.\n\nYours faithfully,\nAnita Sharma\nC-42, Sector 14, Rohini, Delhi",
+      "checklist": [
+        "Correct formal layout: address, date, subject, greeting",
+        "Opening sentence states the purpose (I am writing to…)",
+        "Describe the problem and its effects with facts",
+        "Make a clear, polite request for action",
+        "End with 'Yours faithfully' when you do not know the reader's name"
+      ],
+      "minWords": 90,
+      "explanation": "A complaint letter should be firm but polite. Explain the problem, its consequences and the action you want — in that order."
+    },
+    {
+      "key": "wa-formal-letter-3",
+      "type": "writing",
+      "topic": "writing",
+      "level": "B2",
+      "difficulty": "medium",
+      "prompt": "Write a letter to the customer care manager of 'BrightHome Appliances' about a washing machine that stopped working within a month of purchase. Ask for a replacement (110–150 words). Sign as Suresh Nair.",
+      "promptHindi": "'BrightHome Appliances' के ग्राहक सेवा प्रबंधक को एक पत्र लिखिए कि ख़रीदने के एक महीने के अंदर ही वॉशिंग मशीन ख़राब हो गई। बदलकर नई मशीन की माँग कीजिए (110–150 शब्द)। सुरेश नायर के नाम से हस्ताक्षर कीजिए।",
+      "answer": "The Customer Care Manager\nBrightHome Appliances\nMG Road, Kochi\n\n18 September 2026\n\nSubject: Request for replacement of faulty washing machine (Invoice No. BH-48213)\n\nDear Sir/Madam,\n\nI am writing to complain about a fully automatic washing machine (Model BH-7) that I purchased from your Kochi showroom on 20 August 2026.\n\nOn 15 September, the machine suddenly stopped in the middle of a wash cycle and has not started since. Your technician visited on 17 September but was unable to repair it and suggested that the motor might be defective.\n\nSince the product failed within a month and is fully covered by warranty, I would like a replacement rather than a repair. I have attached copies of the invoice and the service report for your reference.\n\nI look forward to your early response.\n\nYours faithfully,\nSuresh Nair\nMobile: 98470 00000",
+      "checklist": [
+        "Subject line includes a reference such as an invoice number",
+        "Give facts in order: purchase, problem, action already taken",
+        "State clearly what you want (a replacement)",
+        "Mention attached documents",
+        "Formal, calm tone with a standard closing"
+      ],
+      "minWords": 110,
+      "explanation": "Dates, model numbers and invoice numbers make your complaint easy to act on. 'I would like…' is a polite yet firm way to state your demand."
+    },
+    {
+      "key": "wa-formal-letter-4",
+      "type": "writing",
+      "topic": "writing",
+      "level": "C1",
+      "difficulty": "hard",
+      "prompt": "Write a letter to the editor of a newspaper, 'The Daily Courier', expressing your views on the cutting of 300 trees for a road-widening project in your city, Bhopal. Suggest alternatives (120–150 words). Sign as Dr Farhan Qureshi.",
+      "promptHindi": "शहर (भोपाल) में सड़क चौड़ी करने के लिए 300 पेड़ काटे जाने पर अपनी राय व्यक्त करते हुए 'The Daily Courier' अख़बार के संपादक को एक पत्र लिखिए। विकल्प भी सुझाइए (120–150 शब्द)। डॉ. फ़रहान क़ुरैशी के नाम से हस्ताक्षर कीजिए।",
+      "answer": "The Editor\nThe Daily Courier\nBhopal\n\n2 October 2026\n\nSubject: Felling of trees for road widening\n\nSir,\n\nThrough the columns of your esteemed newspaper, I wish to express my deep concern over the proposed felling of nearly 300 mature trees along Link Road No. 2 to widen the carriageway.\n\nThese trees, many of them over fifty years old, moderate summer temperatures, absorb pollution and shelter countless birds. Replanting saplings elsewhere cannot replace this canopy for decades.\n\nWhile I appreciate the need to ease congestion, alternatives deserve serious consideration. The authorities could improve signal timings, add dedicated bus lanes, or redesign the road around the existing trees, as several cities have successfully done. Where removal is unavoidable, transplanting should be attempted.\n\nI urge the civic body to hold a public consultation before any irreversible decision is taken.\n\nYours truly,\nDr Farhan Qureshi\nArera Colony, Bhopal",
+      "checklist": [
+        "Formal opening referring to the newspaper (Through the columns of…)",
+        "Clear statement of the issue and your position",
+        "Evidence or reasons supporting your view",
+        "Constructive alternatives, not only criticism",
+        "Persuasive closing call to action"
+      ],
+      "minWords": 120,
+      "explanation": "A letter to the editor is read by the public, so balance emotion with reason. Acknowledging the other side ('While I appreciate…') makes you sound fair and credible."
+    },
+    {
+      "key": "wa-informal-letter-1",
+      "type": "writing",
+      "topic": "writing",
+      "level": "A1",
+      "difficulty": "easy",
+      "prompt": "Write a short letter to your friend Neha inviting her to your birthday party. Say the date, time and place (60–80 words).",
+      "promptHindi": "अपनी दोस्त नेहा को अपनी जन्मदिन पार्टी में बुलाते हुए एक छोटा पत्र लिखिए। तारीख़, समय और जगह बताइए (60–80 शब्द)।",
+      "answer": "Dear Neha,\n\nHow are you? I hope you and your family are well.\n\nMy birthday is next Saturday, 15 March, and I am having a small party at my house. It starts at six o'clock in the evening. My address is 24 Rose Lane, Indore. There will be cake, music and games. My cousins and some school friends are also coming.\n\nPlease come! It will be more fun with you. Call me if you need directions.\n\nLove,\nSimran",
+      "checklist": [
+        "Friendly greeting (Dear Neha)",
+        "Date, time and place of the party",
+        "Say what will happen at the party",
+        "Friendly closing (Love, / Best wishes,)"
+      ],
+      "minWords": 60,
+      "explanation": "Informal letters can use short, friendly sentences and exclamation marks. Always include the key facts — when and where."
+    },
+    {
+      "key": "wa-informal-letter-2",
+      "type": "writing",
+      "topic": "writing",
+      "level": "A2",
+      "difficulty": "medium",
+      "prompt": "Write a letter to your cousin Aman telling him about your new school or college. Describe the place, your teachers and one new friend (70–100 words).",
+      "promptHindi": "अपने चचेरे भाई अमन को अपने नए स्कूल या कॉलेज के बारे में बताते हुए पत्र लिखिए। जगह, शिक्षकों और एक नए दोस्त का वर्णन कीजिए (70–100 शब्द)।",
+      "answer": "Dear Aman,\n\nI hope you are doing well. I'm writing to tell you about my new college in Nagpur.\n\nThe campus is big and green, with a huge library and a canteen that serves delicious samosas. My teachers are friendly and helpful. My favourite is Mrs Joshi, our English teacher, because she makes every class interesting.\n\nI have also made a new friend called Vikram. He is from Amravati and loves football, just like you! We sit together in class and practise in the evenings.\n\nWrite back soon and tell me about your studies.\n\nYour loving cousin,\nKaran",
+      "checklist": [
+        "Friendly greeting and opening line",
+        "Separate short paragraphs for the place, teachers and friend",
+        "Use adjectives to describe (big, green, friendly)",
+        "Ask the reader a question or request a reply",
+        "Informal closing with your name"
+      ],
+      "minWords": 70,
+      "explanation": "Contractions such as I'm and it's are fine in informal letters. Ending with 'Write back soon' keeps the conversation going."
+    },
+    {
+      "key": "wa-informal-letter-3",
+      "type": "writing",
+      "topic": "writing",
+      "level": "B1",
+      "difficulty": "medium",
+      "prompt": "Your friend Deepa has just failed her driving test and feels upset. Write a letter to encourage her and give her some advice (90–120 words).",
+      "promptHindi": "आपकी दोस्त दीपा अपना ड्राइविंग टेस्ट पास नहीं कर पाई और बहुत दुखी है। उसे हिम्मत देते हुए और कुछ सलाह देते हुए एक पत्र लिखिए (90–120 शब्द)।",
+      "answer": "Dear Deepa,\n\nI was sorry to hear about your driving test, but please don't be too hard on yourself. Lots of people fail the first time — I did too, remember?\n\nThe good news is that you now know exactly what the examiner looks for. Why don't you book a few extra lessons and focus on the parts that went wrong? If parking was the problem, practise it in an empty ground on Sunday mornings. I'd be happy to come along and help.\n\nAlso, try to stay calm on the day. Take a few deep breaths before you start and drive slowly.\n\nI'm sure you'll pass next time. Let's celebrate with ice cream when you do!\n\nLots of love,\nPooja",
+      "checklist": [
+        "Show sympathy at the start",
+        "Give at least two pieces of practical advice",
+        "Use advice phrases: Why don't you…?, try to…, If… practise…",
+        "Warm, encouraging tone throughout",
+        "Positive ending"
+      ],
+      "minWords": 90,
+      "explanation": "Advice sounds friendlier with 'Why don't you…?' or 'You could…' than with 'You must…'. Sharing your own experience makes encouragement more believable."
+    },
+    {
+      "key": "wa-informal-letter-4",
+      "type": "writing",
+      "topic": "writing",
+      "level": "B2",
+      "difficulty": "hard",
+      "prompt": "Write a letter to an old school friend, Tanvi, whom you have not contacted for five years. Apologise for losing touch, share your news and suggest meeting up (110–150 words).",
+      "promptHindi": "अपनी पुरानी स्कूल की दोस्त तन्वी को पत्र लिखिए जिससे आपने पाँच साल से संपर्क नहीं किया है। संपर्क टूटने के लिए माफ़ी माँगिए, अपनी ख़बरें बताइए और मिलने का सुझाव दीजिए (110–150 शब्द)।",
+      "answer": "Dear Tanvi,\n\nI can't believe it's been five years since we last spoke! I came across our Class 12 farewell photo last week, and it brought back so many memories that I simply had to write.\n\nI'm really sorry for losing touch. After college, I moved to Bengaluru for work, changed my number and somehow let everything slide. That's no excuse, I know.\n\nAnyway, a lot has happened since then. I've been working as a graphic designer at a small advertising agency for three years, and I've just started learning Kathak in the evenings — you'll laugh, given how clumsy I was at school!\n\nI'll be in Pune for Diwali from 28 October to 3 November. Would you be free to meet for coffee at our old haunt near Fergusson College? I'd love to hear everything you've been up to.\n\nWarmly,\nIsha",
+      "checklist": [
+        "Natural, warm opening that explains why you are writing",
+        "Sincere apology with a brief reason",
+        "Use the present perfect for news (I've been working, I've just started)",
+        "Concrete suggestion with dates and place",
+        "Friendly, conversational tone with contractions"
+      ],
+      "minWords": 110,
+      "explanation": "Use the present perfect to talk about recent news and changes since you last spoke. A specific plan ('28 October… coffee at…') is more likely to lead to a real meeting."
+    },
+    {
+      "key": "wa-email-1",
+      "type": "writing",
+      "topic": "writing",
+      "level": "A2",
+      "difficulty": "easy",
+      "prompt": "Write an email to your manager, Mr Kapoor, asking for leave tomorrow because of a family function (60–80 words). Include a subject line.",
+      "promptHindi": "अपने मैनेजर श्री कपूर को एक ईमेल लिखिए जिसमें पारिवारिक समारोह के कारण कल की छुट्टी माँगी गई हो (60–80 शब्द)। विषय पंक्ति (subject line) भी लिखिए।",
+      "answer": "Subject: Leave request for 10 June\n\nDear Mr Kapoor,\n\nI would like to request one day's leave tomorrow, Wednesday 10 June, as I have to attend my sister's engagement ceremony in Agra.\n\nI have completed today's reports and shared them with the team. Sneha has kindly agreed to handle any urgent customer calls in my absence.\n\nI will be back in the office on Thursday. Please let me know if this is all right.\n\nThank you.\n\nBest regards,\nNikhil",
+      "checklist": [
+        "Clear subject line with the date",
+        "Polite request with a reason",
+        "Explain how your work will be covered",
+        "Say when you will return",
+        "Professional closing (Best regards / Regards)"
+      ],
+      "minWords": 60,
+      "explanation": "'I would like to request…' is more polite than 'I want leave'. Mentioning who will cover your work shows responsibility and makes approval easier."
+    },
+    {
+      "key": "wa-email-2",
+      "type": "writing",
+      "topic": "writing",
+      "level": "B1",
+      "difficulty": "medium",
+      "prompt": "Write an email to an online store, 'ShopKart', saying you received the wrong size of shoes (ordered size 9, received size 7). Ask for an exchange (80–110 words). Order ID: SK-77124.",
+      "promptHindi": "ऑनलाइन स्टोर 'ShopKart' को ईमेल लिखिए कि आपको जूतों का ग़लत साइज़ मिला है (साइज़ 9 मँगाया था, साइज़ 7 मिला)। बदलने का अनुरोध कीजिए (80–110 शब्द)। ऑर्डर आईडी: SK-77124।",
+      "answer": "Subject: Wrong size received – Order ID SK-77124\n\nDear ShopKart Customer Support,\n\nI am writing about my recent order (ID SK-77124) for a pair of black running shoes, which was delivered on 3 November.\n\nUnfortunately, I ordered size 9, but the box contains size 7. The shoes are unused, and I still have the original packaging and invoice.\n\nCould you please arrange an exchange for the correct size? I would also appreciate it if your courier could collect the wrong pair from my address at the same time.\n\nI have attached a photo of the label for your reference. I look forward to hearing from you soon.\n\nKind regards,\nMohit Agarwal\n+91 98100 00000",
+      "checklist": [
+        "Subject line with the order ID",
+        "Explain the problem clearly with details",
+        "Mention the condition of the item and packaging",
+        "Polite request using 'Could you please…?'",
+        "Mention the attachment and add contact details"
+      ],
+      "minWords": 80,
+      "explanation": "Put the order number in the subject so it reaches the right team quickly. 'Could you please…?' and 'I would appreciate it if…' are polite request structures."
+    },
+    {
+      "key": "wa-email-3",
+      "type": "writing",
+      "topic": "writing",
+      "level": "B2",
+      "difficulty": "medium",
+      "prompt": "Write a follow-up email to Ms Leena D'Souza, HR Manager at 'Orbit Solutions', one week after your interview for a Business Analyst role, asking about the status (90–120 words).",
+      "promptHindi": "'Orbit Solutions' की एचआर मैनेजर सुश्री लीना डिसूज़ा को बिज़नेस एनालिस्ट पद के इंटरव्यू के एक सप्ताह बाद, परिणाम की स्थिति पूछते हुए एक फ़ॉलो-अप ईमेल लिखिए (90–120 शब्द)।",
+      "answer": "Subject: Follow-up on Business Analyst interview – 14 November\n\nDear Ms D'Souza,\n\nI hope you are well. I am writing to follow up on my interview for the Business Analyst position on 14 November with you and Mr Banerjee.\n\nI really enjoyed learning about Orbit Solutions' plans to expand its analytics team, and our conversation has made me even more enthusiastic about the role. I believe my experience in requirement gathering and dashboard reporting would allow me to contribute from the very first month.\n\nI would be grateful if you could let me know whether there is any update on the selection process, or if you need any further information from me.\n\nThank you once again for your time and consideration.\n\nWarm regards,\nAditya Rao\n+91 99000 00000",
+      "checklist": [
+        "Subject line mentions the role and interview date",
+        "Polite opening that reminds the reader who you are",
+        "Briefly restate your interest and one strength",
+        "Indirect, polite question about the status",
+        "Thank the reader and include contact details"
+      ],
+      "minWords": 90,
+      "explanation": "Indirect questions ('I would be grateful if you could let me know whether…') sound more polite than direct ones ('What is the result?'). Keep follow-ups short and positive."
+    },
+    {
+      "key": "wa-email-4",
+      "type": "writing",
+      "topic": "writing",
+      "level": "C1",
+      "difficulty": "hard",
+      "prompt": "You are a project lead at 'Nimbus Tech'. Write an email to a client, Mr Harish Menon, explaining that the delivery of their mobile app will be delayed by two weeks due to a security issue found in testing. Reassure him and propose next steps (120–150 words).",
+      "promptHindi": "आप 'Nimbus Tech' में प्रोजेक्ट लीड हैं। क्लाइंट श्री हरीश मेनन को ईमेल लिखिए कि टेस्टिंग में सुरक्षा से जुड़ी समस्या मिलने के कारण उनके मोबाइल ऐप की डिलीवरी दो सप्ताह देर से होगी। उन्हें आश्वस्त कीजिए और आगे के कदम बताइए (120–150 शब्द)।",
+      "answer": "Subject: Revised delivery date for the FreshCart mobile app\n\nDear Mr Menon,\n\nI am writing to update you on the delivery of the FreshCart mobile app, originally scheduled for 30 November.\n\nDuring final testing, our quality team identified a vulnerability in the payment module that could, in rare cases, expose transaction data. Although the risk is low, we are not willing to release an app that does not meet the highest security standards.\n\nWe have already begun fixing the issue and will run an independent security audit once it is resolved. As a result, we now expect to deliver the app on 14 December.\n\nI fully understand that this affects your launch plans, and I sincerely apologise for the inconvenience. To minimise the impact, we will share a working beta version by 5 December so that your marketing team can continue preparations.\n\nI would welcome a short call this week to discuss the revised timeline.\n\nBest regards,\nShalini Iyer\nProject Lead, Nimbus Tech",
+      "checklist": [
+        "Deliver the bad news early and clearly",
+        "Explain the reason honestly without too much technical detail",
+        "Give the new date and concrete steps being taken",
+        "Apologise and show understanding of the client's position",
+        "Offer something positive (beta version, call) and a professional close"
+      ],
+      "minWords": 120,
+      "explanation": "When giving bad news, follow this order: context, reason, solution, apology, next step. Phrases like 'we are not willing to release…' turn the delay into a sign of quality."
+    },
+    {
+      "key": "wa-office-1",
+      "type": "writing",
+      "topic": "writing",
+      "level": "A2",
+      "difficulty": "easy",
+      "prompt": "Write a short status update for your team's chat group: you have finished the sales report, you are working on the client presentation, and you need help with one slide (30–60 words).",
+      "promptHindi": "अपनी टीम के चैट ग्रुप के लिए एक छोटा स्टेटस अपडेट लिखिए: आपने सेल्स रिपोर्ट पूरी कर ली है, क्लाइंट प्रेज़ेंटेशन पर काम कर रहे हैं, और एक स्लाइड में मदद चाहिए (30–60 शब्द)।",
+      "answer": "Good morning, team! Quick update from my side:\n- Done: The monthly sales report is finished and uploaded to the shared folder.\n- In progress: I'm working on the client presentation for Friday.\n- Need help: Can someone help me with the regional sales chart on slide 6? Thanks!",
+      "checklist": [
+        "Short greeting suitable for a team chat",
+        "Separate what is done, in progress and needed",
+        "Use the present perfect or past for finished work and present continuous for ongoing work",
+        "Specific, polite request for help"
+      ],
+      "minWords": 30,
+      "explanation": "Chat updates should be short and easy to scan, so bullet points work well. Be specific about what you need (slide 6) so colleagues can help quickly."
+    },
+    {
+      "key": "wa-office-2",
+      "type": "writing",
+      "topic": "writing",
+      "level": "B1",
+      "difficulty": "medium",
+      "prompt": "Write an office notice informing all staff that the lifts in the building will not work on Saturday, 12 December, from 9 a.m. to 1 p.m. because of maintenance (60–90 words). You are the Admin Manager, Kavita Joshi.",
+      "promptHindi": "सभी कर्मचारियों को सूचित करते हुए एक ऑफ़िस नोटिस लिखिए कि रखरखाव के कारण शनिवार, 12 दिसंबर को सुबह 9 बजे से दोपहर 1 बजे तक इमारत की लिफ़्टें बंद रहेंगी (60–90 शब्द)। आप एडमिन मैनेजर कविता जोशी हैं।",
+      "answer": "NOTICE\n\n8 December 2026\n\nLift Maintenance on Saturday\n\nAll staff are informed that both lifts in the building will be closed for routine maintenance on Saturday, 12 December 2026, from 9 a.m. to 1 p.m.\n\nDuring this time, please use the staircase near the main reception. Employees who need assistance, especially those with medical conditions, may contact the admin desk in advance so that suitable arrangements can be made.\n\nWe regret the inconvenience and thank you for your cooperation.\n\nKavita Joshi\nAdmin Manager",
+      "checklist": [
+        "Heading 'NOTICE', date and a clear title",
+        "What, when and for how long",
+        "Alternative arrangement or instruction",
+        "Formal tone; passive voice is acceptable (All staff are informed)",
+        "Name and designation of the issuer"
+      ],
+      "minWords": 60,
+      "explanation": "Notices answer what, when, where and what to do. The passive voice ('will be closed') keeps the focus on the information rather than the person."
+    },
+    {
+      "key": "wa-office-3",
+      "type": "writing",
+      "topic": "writing",
+      "level": "B2",
+      "difficulty": "medium",
+      "prompt": "Write an internal memo from the HR Head, Rajiv Malhotra, to all employees of 'Pinnacle Finserv' announcing a new flexible working-hours policy from 1 January (90–130 words).",
+      "promptHindi": "'Pinnacle Finserv' के एचआर प्रमुख राजीव मल्होत्रा की ओर से सभी कर्मचारियों के लिए एक आंतरिक मेमो लिखिए, जिसमें 1 जनवरी से लागू होने वाली नई लचीले कार्य-समय नीति की घोषणा हो (90–130 शब्द)।",
+      "answer": "MEMO\n\nTo: All Employees\nFrom: Rajiv Malhotra, Head – Human Resources\nDate: 15 December 2026\nSubject: Flexible working hours from 1 January 2027\n\nI am pleased to announce that Pinnacle Finserv will introduce flexible working hours from 1 January 2027.\n\nUnder the new policy, employees may start work at any time between 8 a.m. and 10:30 a.m., provided they complete eight and a half hours each day. Core hours, when everyone must be available for meetings, will be 11 a.m. to 4 p.m.\n\nTeam managers will approve individual schedules to ensure that customer-facing desks remain fully staffed. Please submit your preferred timings to your manager by 24 December.\n\nThe detailed policy is available on the HR portal. For any queries, contact hr@pinnaclefinserv.example.",
+      "checklist": [
+        "Memo header: To, From, Date, Subject",
+        "First sentence states the main announcement",
+        "Explain the key rules clearly (start window, core hours)",
+        "Give an action and deadline for employees",
+        "Concise, professional tone; no greeting or signature needed"
+      ],
+      "minWords": 90,
+      "explanation": "Memos are internal and direct: put the main point in the first line. 'Provided (that)' is a useful formal word for conditions."
+    },
+    {
+      "key": "wa-office-4",
+      "type": "writing",
+      "topic": "writing",
+      "level": "C1",
+      "difficulty": "hard",
+      "prompt": "Write the minutes of a project meeting at 'Vertex Retail' held on 4 December to discuss the launch of a new loyalty app. Include attendees, key decisions and action items with owners and deadlines (120–160 words).",
+      "promptHindi": "'Vertex Retail' में 4 दिसंबर को नए लॉयल्टी ऐप के लॉन्च पर हुई प्रोजेक्ट मीटिंग का कार्यवृत्त (minutes) लिखिए। उपस्थित लोग, मुख्य निर्णय और ज़िम्मेदार व्यक्तियों व समय-सीमा के साथ कार्य-बिंदु शामिल कीजिए (120–160 शब्द)।",
+      "answer": "Minutes of Meeting – Loyalty App Launch\n\nDate: 4 December 2026, 3:00–4:00 p.m.\nVenue: Conference Room 2, Vertex Retail, Mumbai\nChair: Ananya Bose (Product Head)\nAttendees: Rahul Desai (Marketing), Fatima Sheikh (IT), Gaurav Pillai (Store Operations), Meera Rao (Finance)\nApologies: Sanjay Kulkarni (Legal)\n\n1. Launch date\nAfter discussion, the team agreed to move the launch from 1 January to 15 January 2027 to allow additional testing in five pilot stores.\n\n2. Rewards structure\nIt was decided that customers will earn one point for every ₹100 spent, with double points during the launch month. Finance confirmed that this is within budget.\n\n3. Staff training\nStore Operations raised concerns about staff readiness. Two training sessions per store will be held before launch.\n\nAction items\n- Fatima Sheikh: complete pilot testing and share bug report – 22 December\n- Rahul Desai: finalise launch campaign – 30 December\n- Gaurav Pillai: schedule store training – 5 January\n\nNext meeting: 18 December 2026, 3:00 p.m.",
+      "checklist": [
+        "Header with date, time, venue, chair, attendees and apologies",
+        "Numbered agenda points with outcomes",
+        "Impersonal reporting language (It was decided that…, The team agreed…)",
+        "Action items with owner and deadline",
+        "Date of the next meeting"
+      ],
+      "minWords": 120,
+      "explanation": "Minutes record decisions, not every word spoken. Use past tense and impersonal phrases like 'It was agreed that…', and make every action item specific: who, what, by when."
+    },
+    {
+      "key": "wa-report-1",
+      "type": "writing",
+      "topic": "writing",
+      "level": "B1",
+      "difficulty": "easy",
+      "prompt": "Write an incident report (120–150 words) about a minor fire in the pantry of your office on 20 November caused by a microwave. No one was hurt. You are the floor safety officer, Prakash Yadav.",
+      "promptHindi": "20 नवंबर को आपके ऑफ़िस की पैंट्री में माइक्रोवेव के कारण लगी छोटी-सी आग के बारे में एक घटना रिपोर्ट लिखिए (120–150 शब्द)। कोई घायल नहीं हुआ। आप फ़्लोर सेफ़्टी ऑफ़िसर प्रकाश यादव हैं।",
+      "answer": "Incident Report: Minor Fire in Third-Floor Pantry\n\nDate of incident: 20 November 2026\nTime: approximately 1:15 p.m.\nLocation: Pantry, Third Floor\nReported by: Prakash Yadav, Floor Safety Officer\n\nWhat happened\nAt around 1:15 p.m., an employee heated a lunch box with a metal lid in the pantry microwave. Sparks caused a small fire inside the microwave, and smoke spread into the corridor.\n\nAction taken\nI switched off the main power supply to the pantry and used a CO2 fire extinguisher to put out the fire within two minutes. As a precaution, staff on the third floor were asked to move to the assembly area until the smoke cleared. No one was injured.\n\nDamage\nThe microwave was badly damaged and has been removed. There was no damage to the walls or wiring.\n\nRecommendations\n1. Replace the microwave.\n2. Put up a sign: 'No metal containers in the microwave'.\n3. Remind staff about fire safety during the next team meeting.",
+      "checklist": [
+        "Title and basic facts: date, time, place, reporter",
+        "Clear headings (What happened, Action taken, Damage, Recommendations)",
+        "Past simple and passive voice for events (staff were asked)",
+        "Objective, factual tone without blame",
+        "Practical recommendations"
+      ],
+      "minWords": 120,
+      "explanation": "Reports use headings so readers can find information quickly. Stick to facts and avoid emotional words; the passive voice helps when the person is not important."
+    },
+    {
+      "key": "wa-report-2",
+      "type": "writing",
+      "topic": "writing",
+      "level": "B2",
+      "difficulty": "medium",
+      "prompt": "Write a weekly progress report (130–170 words) to your manager on the 'Customer Portal Redesign' project. Mention work completed, work in progress, a risk and the plan for next week.",
+      "promptHindi": "'Customer Portal Redesign' प्रोजेक्ट पर अपने मैनेजर के लिए एक साप्ताहिक प्रगति रिपोर्ट लिखिए (130–170 शब्द)। पूरा हुआ काम, चल रहा काम, एक जोखिम और अगले सप्ताह की योजना बताइए।",
+      "answer": "Weekly Progress Report – Customer Portal Redesign\n\nWeek ending: 27 November 2026\nPrepared by: Swati Mishra, UI Lead\nOverall status: On track (minor risk)\n\nCompleted this week\n- Final designs for the login, dashboard and profile pages were approved by the client.\n- The front-end team built and tested the new login page, which is now 40% faster to load.\n- Accessibility checks were carried out on all approved screens.\n\nIn progress\n- Development of the dashboard page is about 60% complete.\n- Content for the help section is being reviewed by the support team.\n\nRisks and issues\nThe payment gateway provider has not yet shared the updated API documentation. If it is not received by 2 December, integration may be delayed by up to a week. I have escalated this to their account manager.\n\nPlan for next week\n- Complete the dashboard and begin the payments page.\n- Hold a demo for the client on Thursday, 3 December.\n- Start user testing with ten internal volunteers.",
+      "checklist": [
+        "Header with project name, period, author and overall status",
+        "Sections for completed work, ongoing work, risks and next steps",
+        "Bullet points for easy reading",
+        "Risks include impact and mitigation (escalated to…)",
+        "Measurable details (40% faster, 60% complete)"
+      ],
+      "minWords": 130,
+      "explanation": "Managers read the status line first, so put it at the top. When you report a risk, always add what you are doing about it."
+    },
+    {
+      "key": "wa-report-3",
+      "type": "writing",
+      "topic": "writing",
+      "level": "B2",
+      "difficulty": "hard",
+      "prompt": "Write a visit report (140–180 words) about your visit to a supplier's factory, 'Shakti Packaging', in Ahmedabad on 1 December. Comment on production capacity, quality control and working conditions, and give a recommendation.",
+      "promptHindi": "1 दिसंबर को अहमदाबाद में सप्लायर की फ़ैक्टरी 'Shakti Packaging' के दौरे के बारे में एक विज़िट रिपोर्ट लिखिए (140–180 शब्द)। उत्पादन क्षमता, गुणवत्ता नियंत्रण और काम करने की परिस्थितियों पर टिप्पणी कीजिए और एक सिफ़ारिश दीजिए।",
+      "answer": "Supplier Visit Report: Shakti Packaging, Ahmedabad\n\nDate of visit: 1 December 2026\nVisited by: Neeraj Bhatt, Procurement Executive\nPurpose: To assess Shakti Packaging as a potential supplier of corrugated boxes\n\nProduction capacity\nThe factory runs two shifts and produces around 50,000 boxes a day. The plant manager stated that a third shift could be added within a month if demand increases, which would comfortably meet our seasonal requirements.\n\nQuality control\nEach batch is checked for strength and print quality, and records are maintained digitally. However, I noticed that moisture testing is done only once a day, which may not be sufficient during the monsoon.\n\nWorking conditions\nThe shop floor was clean and well ventilated. Workers wore safety gloves and shoes, and fire exits were clearly marked. A first-aid room was available on site.\n\nRecommendation\nShakti Packaging appears to be a reliable supplier. I recommend placing a three-month trial order, on the condition that moisture testing is increased to every shift. A follow-up audit should be carried out before a long-term contract is signed.",
+      "checklist": [
+        "Header with date, visitor and purpose of the visit",
+        "One heading for each area assessed",
+        "Balance strengths with concerns (However, …)",
+        "Formal reporting verbs (stated, noticed, appears)",
+        "A clear, conditional recommendation"
+      ],
+      "minWords": 140,
+      "explanation": "A visit report should end with a recommendation linked to your findings. Conditions such as 'on the condition that…' show careful judgement."
+    },
+    {
+      "key": "wa-report-4",
+      "type": "writing",
+      "topic": "writing",
+      "level": "C1",
+      "difficulty": "hard",
+      "prompt": "Write a short analytical report (160–200 words) for the management of 'GreenLeaf Cafés' on why customer footfall at their Koramangala branch fell by 25% over the last quarter, based on a customer survey. Include findings and recommendations.",
+      "promptHindi": "'GreenLeaf Cafés' के प्रबंधन के लिए एक छोटी विश्लेषणात्मक रिपोर्ट लिखिए (160–200 शब्द) कि ग्राहक सर्वेक्षण के आधार पर उनकी कोरमंगला शाखा में पिछली तिमाही में ग्राहकों की संख्या 25% क्यों घटी। निष्कर्ष और सिफ़ारिशें शामिल कीजिए।",
+      "answer": "Report on Declining Footfall at the Koramangala Branch\n\nIntroduction\nThis report examines the 25% fall in customer footfall at the Koramangala branch between July and September 2026. It is based on a survey of 220 regular and former customers, together with sales data.\n\nFindings\nThe most significant factor appears to be competition. Two new cafés opened within 500 metres in July, and 41% of respondents said they now visit them more often, mainly because of lower prices and faster service.\n\nSecondly, service speed has deteriorated. Average waiting time during the lunch hour rose from eight to fifteen minutes after two experienced staff members left in June.\n\nFinally, around a third of respondents felt that the menu had become repetitive, with no new items introduced in over a year.\n\nConclusion\nThe decline is largely attributable to slower service and increased competition rather than food quality, which continues to receive positive ratings.\n\nRecommendations\n1. Recruit and train two additional staff for peak hours.\n2. Introduce a quick-service lunch combo priced competitively.\n3. Refresh the menu each season, featuring at least three new items.\n4. Repeat the survey in three months to measure the impact.",
+      "checklist": [
+        "Introduction stating purpose and data source",
+        "Findings ordered by importance and supported by figures",
+        "Cautious, analytical language (appears to be, largely attributable to)",
+        "Conclusion that interprets the findings",
+        "Numbered, actionable recommendations linked to the findings"
+      ],
+      "minWords": 160,
+      "explanation": "Analytical reports move from evidence to interpretation to action. Present figures precisely and use hedging language so your conclusions do not overclaim."
+    },
+    {
+      "key": "wa-professional-1",
+      "type": "writing",
+      "topic": "writing",
+      "level": "B1",
+      "difficulty": "medium",
+      "prompt": "Write a short LinkedIn 'About' summary (80–110 words) for Pooja Reddy, a customer support executive with three years' experience who wants to move into a team lead role.",
+      "promptHindi": "पूजा रेड्डी के लिए एक छोटा LinkedIn 'About' सारांश लिखिए (80–110 शब्द)। वह तीन साल के अनुभव वाली कस्टमर सपोर्ट एग्ज़ीक्यूटिव हैं और टीम लीड की भूमिका में जाना चाहती हैं।",
+      "answer": "Customer support professional with three years' experience helping customers of a leading e-commerce platform resolve orders, payments and delivery issues quickly and politely.\n\nIn my current role at Swift Basket, I handle around 60 chats and calls a day and consistently maintain a customer satisfaction score above 92%. I have also trained six new team members and created a simple guide for handling refund queries, which reduced escalations by 15%.\n\nI enjoy solving problems, coaching colleagues and finding ways to make processes smoother. I am now looking for opportunities to grow into a team lead role where I can support both customers and my team.\n\nFluent in English, Telugu and Hindi.",
+      "checklist": [
+        "Strong opening line that says who you are",
+        "Specific achievements with numbers",
+        "Mention skills relevant to the next role (training, coaching)",
+        "State your career goal clearly",
+        "First person, positive and professional tone"
+      ],
+      "minWords": 80,
+      "explanation": "Numbers make achievements believable (92%, six team members). A LinkedIn summary should be written in the first person and end with what you are looking for next."
+    },
+    {
+      "key": "wa-professional-2",
+      "type": "writing",
+      "topic": "writing",
+      "level": "B2",
+      "difficulty": "medium",
+      "prompt": "Write a cover letter (130–160 words) from Karthik Subramanian applying for the post of Junior Accountant at 'Meridian Exports Pvt Ltd', Coimbatore. He is a B.Com graduate with one year of experience in GST filing and Tally.",
+      "promptHindi": "कार्तिक सुब्रमण्यम की ओर से 'Meridian Exports Pvt Ltd', कोयंबटूर में जूनियर अकाउंटेंट पद के लिए एक कवर लेटर लिखिए (130–160 शब्द)। वह बी.कॉम स्नातक हैं और उन्हें GST फ़ाइलिंग और Tally में एक साल का अनुभव है।",
+      "answer": "Dear Hiring Manager,\n\nI am writing to apply for the position of Junior Accountant at Meridian Exports Pvt Ltd, as advertised on your company website.\n\nI hold a B.Com degree from a Coimbatore college and have one year of experience as an accounts assistant at a mid-sized textile trading firm. In this role, I prepare monthly GST returns, maintain ledgers in Tally ERP and reconcile bank statements for over 40 accounts. Last quarter, I identified billing errors that saved the company nearly ₹1.2 lakh.\n\nI am particularly interested in Meridian Exports because of its strong presence in international markets. I am keen to learn about export documentation and foreign currency transactions, and I am confident that my accuracy and willingness to learn would make me a valuable member of your finance team.\n\nI have attached my CV and would welcome the opportunity to discuss my application in an interview.\n\nYours sincerely,\nKarthik Subramanian",
+      "checklist": [
+        "Opening states the job and where you saw it",
+        "Middle paragraph matches your experience to the job",
+        "Include at least one measurable achievement",
+        "Explain why you want to join this company",
+        "Formal closing with a call to action (interview) and 'Yours sincerely'"
+      ],
+      "minWords": 130,
+      "explanation": "A cover letter is not a copy of your CV: choose two or three strengths that match the job. Use 'Yours sincerely' after 'Dear Hiring Manager' or a named person in formal applications."
+    },
+    {
+      "key": "wa-professional-3",
+      "type": "writing",
+      "topic": "writing",
+      "level": "C1",
+      "difficulty": "hard",
+      "prompt": "Write an apology email (130–160 words) to a client, Ms Ritu Bhandari of 'Aster Hospitals', after your company, 'CleanSure Facility Services', missed two scheduled deep-cleaning visits last week. Take responsibility and offer a remedy.",
+      "promptHindi": "आपकी कंपनी 'CleanSure Facility Services' पिछले सप्ताह दो निर्धारित डीप-क्लीनिंग विज़िट पर नहीं पहुँची। 'Aster Hospitals' की क्लाइंट सुश्री रितु भंडारी को माफ़ी का ईमेल लिखिए (130–160 शब्द)। ज़िम्मेदारी लीजिए और समाधान पेश कीजिए।",
+      "answer": "Subject: Our apology for the missed cleaning visits\n\nDear Ms Bhandari,\n\nPlease accept my sincere apologies for the two deep-cleaning visits that our team failed to carry out at Aster Hospitals on 24 and 26 November.\n\nHaving looked into the matter, I found that a scheduling error occurred when our rosters were moved to a new system, and your visits were wrongly marked as completed. This was entirely our fault, and I understand how serious such a lapse is for a hospital, where hygiene cannot be compromised.\n\nTo put things right, our senior team carried out both visits on 29 November at no charge. In addition, we will credit 15% of this month's invoice to your account. We have also introduced a manual double-check for all healthcare clients so that this does not happen again.\n\nI value our partnership greatly and would welcome the chance to discuss this with you personally.\n\nYours sincerely,\nVivek Chandra\nOperations Director, CleanSure Facility Services",
+      "checklist": [
+        "Sincere apology in the first sentence",
+        "Honest explanation without making excuses",
+        "Clear acceptance of responsibility (This was entirely our fault)",
+        "Concrete remedy and prevention steps",
+        "Relationship-focused, professional closing"
+      ],
+      "minWords": 130,
+      "explanation": "An effective apology follows four steps: apologise, explain, fix, prevent. Avoid 'We are sorry if you were inconvenienced' — it sounds as if you doubt the problem was real."
+    },
+    {
+      "key": "wa-professional-4",
+      "type": "writing",
+      "topic": "writing",
+      "level": "C1",
+      "difficulty": "hard",
+      "prompt": "Write a short business proposal (150–200 words) from 'Lingua Bridge Training' to the HR Director of 'Crestline Software' offering a 12-week business English programme for their 40 new graduate hires. Include the problem, the solution, benefits and cost.",
+      "promptHindi": "'Lingua Bridge Training' की ओर से 'Crestline Software' के एचआर डायरेक्टर को एक छोटा बिज़नेस प्रस्ताव लिखिए (150–200 शब्द), जिसमें उनके 40 नए ग्रेजुएट कर्मचारियों के लिए 12 सप्ताह के बिज़नेस इंग्लिश कार्यक्रम की पेशकश हो। समस्या, समाधान, लाभ और लागत शामिल कीजिए।",
+      "answer": "Proposal: Business English Programme for Graduate Hires\n\nPrepared for: Ms Sunita Ghosh, HR Director, Crestline Software\nPrepared by: Lingua Bridge Training\nDate: 6 December 2026\n\nBackground\nCrestline Software recruits technically strong graduates, many of whom have studied in regional-language schools. As your team mentioned, some new hires hesitate to speak in client calls and struggle to write clear status emails, which can affect client confidence.\n\nProposed solution\nWe propose a 12-week blended programme for your 40 graduate hires, consisting of two 90-minute classroom sessions per week at your Hyderabad office and short weekly online assignments. The course will focus on client calls, email writing, presentations and meeting participation, using scenarios drawn from your projects.\n\nBenefits\n- Greater confidence in client-facing communication\n- Clearer, more professional emails and reports\n- Individual progress reports for managers at weeks 6 and 12\n\nInvestment\nThe total cost is ₹4,80,000 (₹12,000 per participant), including materials and assessments. Taxes are additional.\n\nNext steps\nWe would be pleased to run a free 60-minute demonstration session for a sample group. We look forward to discussing how we can support your graduate team.",
+      "checklist": [
+        "Title and header with client, provider and date",
+        "Background that shows understanding of the client's problem",
+        "Clear description of the solution (duration, format, content)",
+        "Benefits presented as bullet points and cost stated transparently",
+        "Persuasive next step that is easy for the client to accept"
+      ],
+      "minWords": 150,
+      "explanation": "A proposal sells a solution to the client's problem, so start with their needs, not your company history. Ending with a low-risk offer (a free demo) encourages a positive reply."
+    }
+  ]
+}

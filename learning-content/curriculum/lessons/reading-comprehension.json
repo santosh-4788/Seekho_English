@@ -1,0 +1,80 @@
+{
+  "slug": "reading-comprehension",
+  "kind": "lesson",
+  "title": "Reading Comprehension",
+  "hindiTitle": "पढ़कर समझना (Reading Comprehension)",
+  "minutes": 22,
+  "intro": {
+    "en": "Good readers don't translate every word. They read for the main idea, look for key details and guess new words from context. In this lesson you will learn these skills and practise them on two short passages.",
+    "hi": "अच्छे पाठक हर शब्द का अनुवाद नहीं करते। वे पहले मुख्य बात पकड़ते हैं, फिर ज़रूरी जानकारी ढूँढते हैं और नए शब्दों का मतलब आसपास के वाक्यों से अंदाज़ा लगाते हैं। इस पाठ में ये तरीके सीखिए और दो छोटे गद्यांशों पर अभ्यास कीजिए।"
+  },
+  "sections": [
+    {
+      "heading": "How to read a passage",
+      "en": "Follow these steps every time you read a passage with questions. Reading the questions first tells you what to look for.",
+      "hi": "जब भी कोई गद्यांश सवालों के साथ मिले, ये कदम अपनाइए। पहले सवाल पढ़ लेने से पता रहता है कि गद्यांश में क्या ढूँढना है। हर अनजान शब्द पर रुकिए मत — पहले पूरा पढ़िए, फिर अटके हुए हिस्से पर लौटिए।",
+      "rules": [
+        { "en": "Skim first: read quickly for the main idea (what is it about?).", "hi": "पहले जल्दी से पढ़िए (skim) — यह किस बारे में है?" },
+        { "en": "Read the questions, then scan the passage for names, numbers and key words.", "hi": "फिर सवाल पढ़िए और गद्यांश में नाम, संख्या और ख़ास शब्द ढूँढिए (scan)।" },
+        { "en": "Guess new words from context — the sentences around them give clues.", "hi": "नए शब्दों का मतलब आसपास के वाक्यों से अंदाज़ा लगाइए।" },
+        { "en": "Answer from the passage, not from your own opinion.", "hi": "जवाब गद्यांश के आधार पर दीजिए, अपनी राय से नहीं।" }
+      ]
+    },
+    {
+      "heading": "Passage 1: The early train",
+      "en": "Every weekday, Sunita Patil wakes up at five o'clock. She lives in Kalyan, and her office is in Churchgate, almost two hours away by local train. Before she leaves, she packs lunch for her two children and makes tea for her mother-in-law, who has a bad knee.\n\nSunita catches the 6:10 fast train. At that hour the ladies' compartment is not very crowded, so she usually gets a window seat. She uses the journey well. On Mondays and Wednesdays she reads novels in Marathi. On other days she listens to English podcasts on her phone, because she wants to improve her spoken English for a promotion at work.\n\nOver the years, Sunita has made friends with four women who travel on the same train. They share snacks, celebrate birthdays in the compartment and sometimes even help one another with problems at home. Last Diwali, they all brought sweets and decorated their corner of the coach with small paper lanterns.\n\nSunita says the long journey tires her body but refreshes her mind. 'The train is the only place where nobody asks me for anything,' she laughs. 'For two hours, the time belongs to me.'",
+      "hi": "सारांश: सुनीता पाटिल कल्याण में रहती हैं और रोज़ लोकल ट्रेन से लगभग दो घंटे का सफ़र करके चर्चगेट ऑफ़िस जाती हैं। सुबह पाँच बजे उठकर बच्चों का टिफ़िन और सास के लिए चाय बनाती हैं। 6:10 की फ़ास्ट ट्रेन में उन्हें अक्सर खिड़की वाली सीट मिल जाती है। सोमवार और बुधवार को वे मराठी उपन्यास पढ़ती हैं, बाकी दिन प्रमोशन के लिए अंग्रेज़ी पॉडकास्ट सुनती हैं। ट्रेन में उनकी चार सहेलियाँ बन गई हैं जो जन्मदिन और दिवाली साथ मनाती हैं। उनके लिए यह सफ़र शरीर को थकाता है, पर मन को ताज़ा करता है — क्योंकि ये दो घंटे सिर्फ़ उनके अपने होते हैं।",
+      "words": [
+        { "en": "compartment", "hi": "डिब्बा", "example": "The ladies' compartment was full." },
+        { "en": "promotion", "hi": "पदोन्नति / तरक्की", "example": "She got a promotion last year." },
+        { "en": "refresh", "hi": "ताज़ा करना", "example": "A short walk refreshes my mind." },
+        { "en": "belong to", "hi": "का होना / किसी का अपना होना", "example": "This bag belongs to Ravi." }
+      ]
+    },
+    {
+      "heading": "Passage 2: The village library",
+      "en": "Three years ago, the village of Ramgarh had no library. The nearest one was in the district town, forty kilometres away. Then a retired schoolteacher named Mr Iqbal Khan had an idea. He cleaned out a small room behind the panchayat office and placed his own collection of two hundred books on wooden shelves.\n\nAt first, only a few children came, mostly to escape the afternoon heat. Mr Khan did not force them to read. Instead, he read stories aloud every evening at six. Slowly, the children began to borrow books and take them home. Their parents noticed, and some of them started visiting too.\n\nToday, the library has more than one thousand books, many of them donated by people who heard about it on social media. Young people use it to prepare for government exams, and a group of women meets there every Sunday to learn computer basics on two second-hand laptops.\n\nMr Khan still opens the door every morning at nine. When people thank him, he simply says, 'A book is a window. I only opened the room.'",
+      "hi": "सारांश: तीन साल पहले रामगढ़ गाँव में कोई पुस्तकालय नहीं था; सबसे पास वाला चालीस किलोमीटर दूर था। सेवानिवृत्त शिक्षक इक़बाल ख़ान ने पंचायत दफ़्तर के पीछे एक छोटा कमरा साफ़ करके अपनी दो सौ किताबें रख दीं। शुरू में बच्चे गर्मी से बचने आते थे; ख़ान साहब ने उन पर पढ़ने का दबाव नहीं डाला, बल्कि रोज़ शाम छह बजे कहानियाँ पढ़कर सुनाईं। धीरे-धीरे बच्चे और फिर माता-पिता भी आने लगे। आज वहाँ हज़ार से ज़्यादा किताबें हैं, जिनमें बहुत-सी दान में मिलीं। युवा सरकारी परीक्षाओं की तैयारी करते हैं और महिलाएँ रविवार को कंप्यूटर सीखती हैं।",
+      "words": [
+        { "en": "retired", "hi": "सेवानिवृत्त / रिटायर", "example": "My uncle is a retired bank manager." },
+        { "en": "borrow", "hi": "उधार लेना", "example": "Can I borrow your pen?" },
+        { "en": "donate", "hi": "दान करना", "example": "They donated old clothes to the school." },
+        { "en": "second-hand", "hi": "पुराना / इस्तेमाल किया हुआ", "example": "He bought a second-hand scooter." }
+      ]
+    },
+    {
+      "heading": "Types of comprehension questions",
+      "en": "Most comprehension questions fall into four types. Knowing the type helps you know where to look.",
+      "hi": "ज़्यादातर सवाल चार तरह के होते हैं। सवाल का प्रकार पहचान लेंगे तो पता रहेगा कि जवाब कहाँ ढूँढना है।",
+      "table": {
+        "columns": ["Type", "What it asks", "Example (Passage 2)"],
+        "rows": [
+          ["Main idea", "What is the whole passage about?", "What is the passage mainly about?"],
+          ["Detail", "A fact written directly in the text", "How many books did Mr Khan start with?"],
+          ["Inference", "Something you understand but is not said directly", "Why did the children first come?"],
+          ["Vocabulary", "Meaning of a word in context", "What does 'donated' mean here?"]
+        ]
+      }
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "answer", "prompt": "Passage 1: Where does Sunita live?", "answer": "She lives in Kalyan.", "accept": ["Kalyan", "In Kalyan.", "Sunita lives in Kalyan."], "explanation": "First paragraph: 'She lives in Kalyan.'" },
+    { "id": "p2", "type": "answer", "prompt": "Passage 1: Which train does Sunita catch?", "answer": "The 6:10 fast train.", "accept": ["She catches the 6:10 fast train.", "6:10 fast train", "The 6:10 fast.", "She catches the 6.10 fast train.", "The 6.10 fast train."], "explanation": "Second paragraph." },
+    { "id": "p3", "type": "answer", "prompt": "Passage 1: Why does she listen to English podcasts?", "answer": "To improve her spoken English for a promotion.", "accept": ["Because she wants to improve her spoken English for a promotion at work.", "She wants to improve her spoken English for a promotion.", "To improve her spoken English.", "Because she wants a promotion.", "For a promotion at work."], "explanation": "'…because she wants to improve her spoken English for a promotion at work.'" },
+    { "id": "p4", "type": "answer", "prompt": "Passage 2: Who started the library?", "answer": "Mr Iqbal Khan.", "accept": ["Iqbal Khan", "A retired schoolteacher, Mr Iqbal Khan.", "Mr Khan", "Mr. Iqbal Khan", "A retired schoolteacher."], "explanation": "A retired schoolteacher named Mr Iqbal Khan." },
+    { "id": "p5", "type": "answer", "prompt": "Passage 2: How many books did the library start with?", "answer": "Two hundred.", "accept": ["200", "200 books", "Two hundred books.", "It started with two hundred books.", "It started with 200 books."], "explanation": "'his own collection of two hundred books'." },
+    { "id": "p6", "type": "fill", "prompt": "Passage 2: Mr Khan read stories aloud every evening at ___.", "answer": "six", "accept": ["6", "six o'clock", "6 pm", "6 p.m."], "explanation": "'…every evening at six.'" },
+    { "id": "p7", "type": "translate", "prompt": "Translate from Passage 1: 'For two hours, the time belongs to me.'", "answer": "दो घंटे के लिए समय मेरा होता है।", "accept": ["दो घंटे तक समय मेरा अपना होता है।", "दो घंटे के लिए यह समय मेरा है।", "दो घंटों के लिए समय मेरा होता है।", "दो घंटे तक समय सिर्फ़ मेरा होता है।"], "explanation": "belongs to me = मेरा (अपना) होता है।" }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Passage 1 is mainly about…", "options": ["the problems of Mumbai trains", "how a working woman uses her long daily journey", "Sunita's children", "how to get a promotion"], "answer": 1, "explanation": "The whole passage describes Sunita's commute and how she uses it.", "explanationHindi": "पूरा गद्यांश सुनीता के रोज़ के सफ़र और उसके इस्तेमाल के बारे में है।" },
+    { "id": "q2", "question": "Why does Sunita usually get a window seat?", "options": ["She pays extra.", "The compartment is not crowded at that hour.", "Her friends keep it for her.", "She boards at Churchgate."], "answer": 1, "explanation": "'At that hour the ladies' compartment is not very crowded.'", "explanationHindi": "उस समय डिब्बे में भीड़ कम होती है।" },
+    { "id": "q3", "question": "What does Sunita read on Mondays and Wednesdays?", "options": ["English newspapers", "Marathi novels", "Office files", "Cookbooks"], "answer": 1, "explanation": "She reads novels in Marathi.", "explanationHindi": "सोमवार और बुधवार को वह मराठी उपन्यास पढ़ती है।" },
+    { "id": "q4", "question": "'The journey tires her body but refreshes her mind' means…", "options": ["She hates the train.", "She is physically tired but mentally happy.", "She sleeps on the train.", "She wants to change her job."], "answer": 1, "explanation": "Tired body, fresh mind.", "explanationHindi": "शरीर थकता है, पर मन ताज़ा होता है।" },
+    { "id": "q5", "question": "Passage 2: How far was the nearest library before?", "options": ["Four kilometres", "Fourteen kilometres", "Forty kilometres", "Four hundred kilometres"], "answer": 2, "explanation": "'forty kilometres away'.", "explanationHindi": "सबसे पास वाला पुस्तकालय चालीस किलोमीटर दूर था।" },
+    { "id": "q6", "question": "Why did the children come to the library at first?", "options": ["To prepare for exams", "To use laptops", "To escape the afternoon heat", "Because their parents forced them"], "answer": 2, "explanation": "'mostly to escape the afternoon heat'.", "explanationHindi": "शुरू में बच्चे दोपहर की गर्मी से बचने आते थे।" },
+    { "id": "q7", "question": "In Passage 2, 'donated' is closest in meaning to…", "options": ["sold", "given free", "borrowed", "stolen"], "answer": 1, "explanation": "Donate = give without payment.", "explanationHindi": "Donate का मतलब बिना पैसे लिए देना (दान)।" },
+    { "id": "q8", "question": "What can we infer about Mr Khan?", "options": ["He is strict and impatient.", "He is modest and patient.", "He wants money for the library.", "He dislikes children."], "answer": 1, "explanation": "He never forced anyone and gives the credit to books.", "explanationHindi": "उसने किसी पर दबाव नहीं डाला और श्रेय ख़ुद नहीं लेता — यानी धैर्यवान और विनम्र।" },
+    { "id": "q9", "question": "What do women learn at the library on Sundays?", "options": ["Sewing", "Computer basics", "English grammar", "Cooking"], "answer": 1, "explanation": "'to learn computer basics on two second-hand laptops'.", "explanationHindi": "रविवार को महिलाएँ कंप्यूटर की बुनियादी बातें सीखती हैं।" }
+  ]
+}

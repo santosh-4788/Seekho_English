@@ -1,0 +1,89 @@
+{
+  "slug": "adverbs",
+  "title": "Adverbs",
+  "hindiTitle": "क्रिया-विशेषण (Adverb)",
+  "category": "parts-of-speech",
+  "level": "A2",
+  "order": 5,
+  "summary": "Words that tell how, when, where, or how often something happens.",
+  "hindiExplanation": "Adverb यानी क्रिया-विशेषण — वह शब्द जो verb, adjective या किसी दूसरे adverb के बारे में और जानकारी देता है। यह बताता है कि काम कैसे हुआ (slowly, carefully), कब हुआ (today, yesterday), कहाँ हुआ (here, outside) या कितनी बार होता है (always, often, never)। बहुत-से adverb adjective में -ly लगाकर बनते हैं: quick → quickly, careful → carefully। ध्यान रहे — good adjective है और well उसका adverb: She is a good singer, पर She sings well। Always, usually, never जैसे शब्द आम तौर पर main verb से पहले, लेकिन am/is/are के बाद आते हैं।",
+  "definition": "An adverb is a word that modifies a verb, an adjective, another adverb, or a whole sentence, usually telling how, when, where, how often, or to what degree.",
+  "rules": [
+    { "en": "Adverbs of manner tell how something is done and often end in -ly: slowly, carefully, happily. Most come after the verb or after the object: She speaks English fluently.", "hi": "'कैसे' बताने वाले adverb अक्सर -ly वाले होते हैं और verb या object के बाद आते हैं — She speaks English fluently।" },
+    { "en": "Forming -ly: add -ly (quick → quickly); y → ily (easy → easily); -le → -ly (gentle → gently); -ic → -ically (basic → basically).", "hi": "-ly बनाने के नियम: quick → quickly, easy → easily (y को i), gentle → gently, basic → basically।" },
+    { "en": "Some words are both adjective and adverb with no -ly: fast, hard, late, early, high. 'Hardly' (almost not) and 'lately' (recently) have different meanings.", "hi": "fast, hard, late, early — ये बिना -ly के ही adverb हैं। hardly का मतलब 'मुश्किल से/लगभग नहीं' और lately का मतलब 'हाल में' है।" },
+    { "en": "'Good' is an adjective; 'well' is its adverb. Use 'well' after action verbs: He plays well. (Exception: 'I am well' = I am healthy.)", "hi": "good noun के साथ (a good player), well verb के साथ (plays well)। 'He plays good' गलत है।" },
+    { "en": "Adverbs of frequency (always, usually, often, sometimes, rarely, never) go before the main verb but after am/is/are/was/were: I always walk. She is always late.", "hi": "always, often, never आदि main verb से पहले, पर am/is/are के बाद आते हैं — I often cook, He is never late।" },
+    { "en": "With helping verbs, the frequency adverb goes after the first helping verb: I have never seen snow. You can always call me.", "hi": "Helping verb हो तो adverb उसके बाद आता है — I have never been to Goa।" },
+    { "en": "When several adverbs come at the end, the usual order is manner – place – time: She sang beautifully at the function last night.", "hi": "अंत में कई adverb हों तो क्रम: कैसे – कहाँ – कब — He worked hard in the field yesterday।" }
+  ],
+  "formulas": [
+    { "formula": "Subject + verb (+ object) + adverb of manner", "example": "Ravi drives carefully." },
+    { "formula": "Subject + frequency adverb + main verb", "example": "We usually eat dinner at nine." },
+    { "formula": "Subject + am/is/are + frequency adverb + ...", "example": "Priya is always cheerful." },
+    { "formula": "Subject + helping verb + frequency adverb + main verb", "example": "I have never flown in a plane." },
+    { "formula": "verb + manner + place + time", "example": "The kids played happily in the park yesterday." }
+  ],
+  "examples": {
+    "basic": [
+      { "en": "The tortoise walks slowly.", "hi": "कछुआ धीरे-धीरे चलता है।" },
+      { "en": "Come here.", "hi": "यहाँ आओ।" },
+      { "en": "I will call you tomorrow.", "hi": "मैं तुम्हें कल फ़ोन करूँगा।" },
+      { "en": "She always drinks tea in the morning.", "hi": "वह हमेशा सुबह चाय पीती है।" },
+      { "en": "Please speak loudly.", "hi": "कृपया ज़ोर से बोलिए।" }
+    ],
+    "intermediate": [
+      { "en": "Rahul is never late for school.", "hi": "राहुल स्कूल के लिए कभी देर नहीं करता।" },
+      { "en": "My grandmother cooks very well.", "hi": "मेरी दादी बहुत अच्छा खाना बनाती हैं।" },
+      { "en": "The bus was extremely crowded today.", "hi": "आज बस बहुत ज़्यादा भरी हुई थी।" },
+      { "en": "We sometimes go to Lonavala on weekends.", "hi": "हम कभी-कभी वीकेंड पर लोनावला जाते हैं।" }
+    ],
+    "advanced": [
+      { "en": "She has hardly slept since the results came out.", "hi": "रिज़ल्ट आने के बाद से वह मुश्किल से सोई है।" },
+      { "en": "Fortunately, the flight landed safely in Chennai despite the storm.", "hi": "ख़ुशक़िस्मती से तूफ़ान के बावजूद फ़्लाइट चेन्नई में सुरक्षित उतर गई।" },
+      { "en": "The team played brilliantly at Eden Gardens last night.", "hi": "कल रात ईडन गार्डन्स में टीम ने शानदार खेल दिखाया।" },
+      { "en": "Have you been feeling well lately?", "hi": "क्या हाल में तुम्हारी तबीयत ठीक रह रही है?" }
+    ]
+  },
+  "correctIncorrect": [
+    { "incorrect": "He plays cricket very good.", "correct": "He plays cricket very well.", "why": "To describe how he plays (a verb), use the adverb 'well', not the adjective 'good'.", "whyHindi": "Verb (plays) कैसे — इसके लिए adverb well चाहिए, good नहीं।" },
+    { "incorrect": "I go always to the temple on Tuesday.", "correct": "I always go to the temple on Tuesday.", "why": "Frequency adverbs go before the main verb.", "whyHindi": "always main verb (go) से पहले आता है।" },
+    { "incorrect": "She always is busy.", "correct": "She is always busy.", "why": "With 'be' (am/is/are), the frequency adverb comes after it.", "whyHindi": "is के साथ always उसके बाद आता है — is always।" },
+    { "incorrect": "He speaks English fluent.", "correct": "He speaks English fluently.", "why": "To describe the verb 'speaks', use the adverb 'fluently'.", "whyHindi": "Verb के लिए adverb चाहिए — fluent नहीं, fluently।" },
+    { "incorrect": "I work very hardly.", "correct": "I work very hard.", "why": "'Hard' is already an adverb; 'hardly' means 'almost not'.", "whyHindi": "hard ही adverb है; hardly का मतलब 'लगभग नहीं' होता है — उल्टा अर्थ!" },
+    { "incorrect": "She speaks very well English.", "correct": "She speaks English very well.", "why": "Do not put an adverb between the verb and its object.", "whyHindi": "Verb और object के बीच adverb नहीं आता — पहले English, फिर very well।" }
+  ],
+  "dailyUse": [
+    { "en": "Please drive slowly.", "hi": "कृपया धीरे गाड़ी चलाइए।" },
+    { "en": "I usually reach the office by ten.", "hi": "मैं आम तौर पर दस बजे तक ऑफ़िस पहुँच जाता हूँ।" },
+    { "en": "See you soon!", "hi": "जल्दी मिलते हैं!" },
+    { "en": "I am almost ready.", "hi": "मैं लगभग तैयार हूँ।" },
+    { "en": "She is doing well in her new job.", "hi": "वह अपनी नई नौकरी में अच्छा कर रही है।" }
+  ],
+  "exercises": {
+    "mcq": [
+      { "id": "m1", "question": "Which word is an adverb? 'The child smiled sweetly.'", "options": ["The", "child", "smiled", "sweetly"], "answer": 3, "explanation": "'Sweetly' tells how the child smiled.", "explanationHindi": "Sweetly बताता है कि बच्चा कैसे मुस्कुराया — adverb।" },
+      { "id": "m2", "question": "'Anil sings ___.'", "options": ["good", "well", "goodly", "best good"], "answer": 1, "explanation": "After the action verb 'sings', use the adverb 'well'.", "explanationHindi": "sings (verb) के बाद well आता है।" },
+      { "id": "m3", "question": "Where should 'often' go? Choose the correct sentence.", "options": ["She forgets often her keys.", "She often forgets her keys.", "Often she forgets her often keys.", "She forgets her often keys."], "answer": 1, "explanation": "Frequency adverbs go before the main verb.", "explanationHindi": "often main verb (forgets) से पहले आता है।" },
+      { "id": "m4", "question": "Choose the correct sentence.", "options": ["He is usually on time.", "He usually is on time.", "Usually he on time is.", "He is on usually time."], "answer": 0, "explanation": "With 'is', the frequency adverb comes after it.", "explanationHindi": "is के बाद usually — He is usually on time।" },
+      { "id": "m5", "question": "What is the adverb form of 'happy'?", "options": ["happyly", "happily", "happly", "happiely"], "answer": 1, "explanation": "y becomes i before -ly: happy → happily.", "explanationHindi": "y को i करके -ly — happily।" },
+      { "id": "m6", "question": "'I have ___ eaten sushi.' (not ever)", "options": ["never", "ever", "always", "hardly ever not"], "answer": 0, "explanation": "'Never' means 'not ever' and goes after 'have'.", "explanationHindi": "never = कभी नहीं, have के बाद आता है।" },
+      { "id": "m7", "question": "Which sentence means 'He did very little work'?", "options": ["He worked hard.", "He hardly worked.", "He worked hardly.", "He worked harder."], "answer": 1, "explanation": "'Hardly worked' means he almost did not work. 'Worked hard' means the opposite.", "explanationHindi": "hardly worked = मुश्किल से काम किया (लगभग नहीं)।" },
+      { "id": "m8", "question": "Choose the best order.", "options": ["She danced at the wedding gracefully yesterday.", "She danced gracefully at the wedding yesterday.", "She danced yesterday gracefully at the wedding.", "She yesterday danced at the wedding gracefully."], "answer": 1, "explanation": "Normal order: manner (gracefully) – place (at the wedding) – time (yesterday).", "explanationHindi": "क्रम: कैसे – कहाँ – कब।" }
+    ],
+    "fillBlank": [
+      { "id": "f1", "sentence": "Please write ___. (neat)", "answer": "neatly", "accept": [], "hint": "-ly adverb", "explanation": "Add -ly to the adjective to describe how you write: neatly." },
+      { "id": "f2", "sentence": "The exam was easy, so I finished it ___. (easy)", "answer": "easily", "accept": [], "hint": "y → ily", "explanation": "Easy → easily." },
+      { "id": "f3", "sentence": "Usha runs very ___. (fast)", "answer": "fast", "accept": [], "hint": "same form as adjective", "explanation": "'Fast' is both an adjective and an adverb; 'fastly' is not a word." },
+      { "id": "f4", "sentence": "Our teacher explains everything ___. (good)", "answer": "well", "accept": [], "hint": "adverb of good", "explanation": "The adverb of 'good' is 'well'." },
+      { "id": "f5", "sentence": "Please handle the glass ___. (gentle)", "answer": "gently", "accept": [], "hint": "-le → -ly", "explanation": "Adjectives ending in -le drop the e and add -y: gently." }
+    ],
+    "correction": [
+      { "id": "c1", "incorrect": "She dances very beautiful.", "correct": "She dances very beautifully.", "accept": [], "explanation": "Use the adverb 'beautifully' to describe the verb 'dances'." },
+      { "id": "c2", "incorrect": "We go sometimes to the cinema.", "correct": "We sometimes go to the cinema.", "accept": ["Sometimes we go to the cinema.", "We go to the cinema sometimes."], "explanation": "Frequency adverbs normally go before the main verb; 'sometimes' can also start or end the sentence." },
+      { "id": "c3", "incorrect": "My father never is angry.", "correct": "My father is never angry.", "accept": [], "explanation": "With 'is', the frequency adverb comes after the verb." },
+      { "id": "c4", "incorrect": "The students did good in the test.", "correct": "The students did well in the test.", "accept": ["The students did well on the test."], "explanation": "'Did' is an action verb, so use the adverb 'well'." },
+      { "id": "c5", "incorrect": "He came lately to the meeting.", "correct": "He came late to the meeting.", "accept": [], "explanation": "'Late' is the adverb meaning 'after the right time'; 'lately' means 'recently'." }
+    ]
+  }
+}

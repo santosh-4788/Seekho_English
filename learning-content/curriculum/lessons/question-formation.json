@@ -1,0 +1,107 @@
+{
+  "slug": "question-formation",
+  "kind": "lesson",
+  "title": "Question Formation in All Tenses",
+  "hindiTitle": "सभी काल में प्रश्न बनाना",
+  "minutes": 20,
+  "intro": {
+    "en": "You already know simple questions. Now learn one rule that works in every tense — 'move the first helper to the front' — plus how to use do/does/did, and how to ask polite indirect questions like 'Could you tell me where the bank is?'",
+    "hi": "आसान सवाल आप सीख चुके हैं। अब एक ऐसा नियम सीखिए जो हर tense में काम करता है — 'पहले helper को आगे ले आओ'। साथ ही do/does/did का सही इस्तेमाल और विनम्र अप्रत्यक्ष सवाल जैसे 'Could you tell me where the bank is?' भी सीखेंगे।"
+  },
+  "sections": [
+    {
+      "heading": "The golden rule: first helper to the front",
+      "en": "In any tense, find the first helping verb and move it before the subject. Everything else stays in its place. If there is no helper, use do/does/did.",
+      "hi": "किसी भी tense में सवाल बनाने का सुनहरा नियम: वाक्य का पहला helping verb ढूँढिए और उसे subject से पहले रख दीजिए — बाकी सब अपनी जगह रहेगा। अगर कोई helper नहीं है (simple present/past), तो do/does/did लाइए।",
+      "table": {
+        "columns": ["Tense", "Statement", "Question"],
+        "rows": [
+          ["Simple present", "She teaches maths.", "Does she teach maths?"],
+          ["Present continuous", "She is teaching maths.", "Is she teaching maths?"],
+          ["Present perfect", "She has taught maths.", "Has she taught maths?"],
+          ["Present perfect continuous", "She has been teaching for years.", "Has she been teaching for years?"],
+          ["Simple past", "She taught maths.", "Did she teach maths?"],
+          ["Past continuous", "She was teaching maths.", "Was she teaching maths?"],
+          ["Past perfect", "She had taught maths.", "Had she taught maths?"],
+          ["Simple future", "She will teach maths.", "Will she teach maths?"],
+          ["Future continuous", "She will be teaching maths.", "Will she be teaching maths?"],
+          ["Future perfect", "She will have taught maths.", "Will she have taught maths?"]
+        ]
+      },
+      "rules": [
+        { "en": "Only the FIRST helper moves: Will she be teaching? (not 'Will be she teaching?')", "hi": "सिर्फ़ पहला helper आगे जाता है: Will she be teaching? — 'Will be she…' ग़लत है।" }
+      ]
+    },
+    {
+      "heading": "Do, does, did — the most common errors",
+      "en": "Do/does/did carry the tense and the -s. So the main verb after them is always the base form (V1).",
+      "hi": "Do/does/did ख़ुद tense और -s का बोझ उठाते हैं, इसलिए इनके बाद main verb हमेशा V1 रहता है। हिंदी बोलने वाले अक्सर 'Did you went?' या 'Does he plays?' बोल देते हैं — यह आदत तोड़नी है। Have (रखना) भी main verb की तरह do के साथ सवाल बनाता है: Do you have a pen?",
+      "table": {
+        "columns": ["Wrong", "Right"],
+        "rows": [
+          ["Did you went to the wedding?", "Did you go to the wedding?"],
+          ["Does he plays the guitar?", "Does he play the guitar?"],
+          ["Do she know you?", "Does she know you?"],
+          ["Where you went yesterday?", "Where did you go yesterday?"],
+          ["Have you a pen?", "Do you have a pen?"]
+        ]
+      },
+      "examples": [
+        { "en": "What time does the bank open?", "hi": "बैंक कितने बजे खुलता है?" },
+        { "en": "Why did you leave the job?", "hi": "तुमने वह नौकरी क्यों छोड़ी?" },
+        { "en": "How long have you been waiting?", "hi": "तुम कब से इंतज़ार कर रहे हो?" },
+        { "en": "Where will the reception be held?", "hi": "रिसेप्शन कहाँ होगा?" }
+      ]
+    },
+    {
+      "heading": "Subject questions vs object questions",
+      "en": "When who/what asks about the SUBJECT, there is no do/does/did and the word order stays like a statement. When it asks about the OBJECT, use the normal question order.",
+      "hi": "जब who/what से subject (करने वाले) के बारे में पूछा जाए, तब do/does/did नहीं लगता और क्रम सामान्य वाक्य जैसा रहता है: Who called you? (तुम्हें किसने फ़ोन किया?)। पर जब object के बारे में पूछें, तब सामान्य सवाल वाला क्रम: Whom/Who did you call? (तुमने किसे फ़ोन किया?)।",
+      "examples": [
+        { "en": "Who won the match? — India won.", "hi": "मैच किसने जीता? — भारत ने।", "note": "Subject question" },
+        { "en": "Who did India beat? — India beat Sri Lanka.", "hi": "भारत ने किसे हराया? — श्रीलंका को।", "note": "Object question" },
+        { "en": "What happened at the office?", "hi": "ऑफ़िस में क्या हुआ?", "note": "Not 'What did happen?'" },
+        { "en": "What did the manager say?", "hi": "मैनेजर ने क्या कहा?" }
+      ]
+    },
+    {
+      "heading": "Polite indirect questions",
+      "en": "To sound polite, especially with strangers or at work, begin with 'Could you tell me…', 'Do you know…' or 'May I ask…'. After these openers, the second part uses STATEMENT order — no do/does/did, and the verb comes after the subject. For yes/no questions, use 'if' or 'whether'.",
+      "hi": "अनजान लोगों से या ऑफ़िस में विनम्रता से पूछने के लिए 'Could you tell me…', 'Do you know…' या 'May I ask…' से शुरू कीजिए। ध्यान दें: इनके बाद वाला हिस्सा सामान्य वाक्य के क्रम में चलता है — do/does/did नहीं लगता और verb subject के बाद आता है। हाँ/ना वाले सवाल के लिए if या whether जोड़िए।",
+      "table": {
+        "columns": ["Direct question", "Polite indirect question"],
+        "rows": [
+          ["Where is the ATM?", "Could you tell me where the ATM is?"],
+          ["What time does the train leave?", "Do you know what time the train leaves?"],
+          ["When will the results come?", "Could you tell me when the results will come?"],
+          ["Is the doctor available?", "Do you know if the doctor is available?"],
+          ["How much does this cost?", "Could you tell me how much this costs?"]
+        ]
+      },
+      "rules": [
+        { "en": "Not 'Could you tell me where is the ATM?' — say 'where the ATM is'.", "hi": "'Could you tell me where is the ATM?' ग़लत है — सही है 'where the ATM is'।" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "rewrite", "prompt": "Make a question: He has finished the project.", "answer": "Has he finished the project?", "accept": [], "explanation": "Move 'has' to the front." },
+    { "id": "p2", "type": "rewrite", "prompt": "Make a question: They were watching TV.", "answer": "Were they watching TV?", "accept": ["Were they watching the TV?"], "explanation": "Move 'were' to the front." },
+    { "id": "p3", "type": "rewrite", "prompt": "Make a question: Your brother works in Hyderabad.", "answer": "Does your brother work in Hyderabad?", "accept": [], "explanation": "Does + subject + V1." },
+    { "id": "p4", "type": "translate", "prompt": "तुमने कल क्या ख़रीदा?", "answer": "What did you buy yesterday?", "accept": [], "explanation": "What + did + you + buy (V1)." },
+    { "id": "p5", "type": "translate", "prompt": "तुम कब से इंतज़ार कर रहे हो?", "answer": "How long have you been waiting?", "accept": ["Since when have you been waiting?"], "explanation": "Present perfect continuous question." },
+    { "id": "p6", "type": "rewrite", "prompt": "Make it polite (start with 'Could you tell me'): Where is the post office?", "answer": "Could you tell me where the post office is?", "accept": ["Could you tell me where the post office is, please?", "Could you please tell me where the post office is?"], "explanation": "Statement order after the opener: the post office is." },
+    { "id": "p7", "type": "rewrite", "prompt": "Make it polite (start with 'Do you know'): Does this bus go to Thane?", "answer": "Do you know if this bus goes to Thane?", "accept": ["Do you know whether this bus goes to Thane?"], "explanation": "Yes/no → if/whether; statement order: this bus goes." },
+    { "id": "p8", "type": "fill", "prompt": "Who ___ (break) the window? (past)", "answer": "broke", "accept": [], "explanation": "Subject question — no did, use the past form." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Make a question: She will be travelling tomorrow.", "options": ["Will be she travelling tomorrow?", "Will she be travelling tomorrow?", "Does she will be travelling tomorrow?", "She will be travelling tomorrow?"], "answer": 1, "explanation": "Only the first helper moves.", "explanationHindi": "सिर्फ़ पहला helper (will) आगे जाता है।" },
+    { "id": "q2", "question": "Which is correct?", "options": ["Where you went?", "Where did you went?", "Where did you go?", "Where you did go?"], "answer": 2, "explanation": "Where + did + you + go.", "explanationHindi": "Did के बाद V1 आता है।" },
+    { "id": "q3", "question": "Which is a subject question?", "options": ["Who did you meet?", "Who told you?", "Whom did you call?", "What did you eat?"], "answer": 1, "explanation": "'Who told you?' asks about the subject — no did.", "explanationHindi": "Who told you? में who subject है, इसलिए did नहीं।" },
+    { "id": "q4", "question": "Choose the polite question.", "options": ["Could you tell me where is the lift?", "Could you tell me where the lift is?", "Could you tell me where does the lift?", "Tell me where lift is?"], "answer": 1, "explanation": "Statement order after 'Could you tell me'.", "explanationHindi": "Could you tell me के बाद सामान्य वाक्य वाला क्रम।" },
+    { "id": "q5", "question": "___ you have a charger?", "options": ["Have", "Do", "Are", "Has"], "answer": 1, "explanation": "'have' as a main verb → Do you have…?", "explanationHindi": "Main verb have के साथ Do you have…? सही है।" },
+    { "id": "q6", "question": "Make a question: They had left before noon.", "options": ["Did they had left before noon?", "Had they left before noon?", "Have they left before noon?", "Had left they before noon?"], "answer": 1, "explanation": "Move 'had' to the front.", "explanationHindi": "had को आगे ले आइए।" },
+    { "id": "q7", "question": "Do you know ___ the shop is open?", "options": ["if", "does", "is", "what"], "answer": 0, "explanation": "Yes/no indirect question → if/whether.", "explanationHindi": "हाँ/ना वाले अप्रत्यक्ष सवाल में if लगता है।" },
+    { "id": "q8", "question": "Which is correct?", "options": ["What did happen?", "What happened?", "What did happened?", "What happen?"], "answer": 1, "explanation": "'What' is the subject, so no did.", "explanationHindi": "यहाँ what subject है, इसलिए did नहीं लगता।" },
+    { "id": "q9", "question": "How long ___ you been living in Indore?", "options": ["are", "did", "have", "do"], "answer": 2, "explanation": "Present perfect continuous: have + been + -ing.", "explanationHindi": "have been living वाला काल, इसलिए have आगे आता है।" }
+  ]
+}

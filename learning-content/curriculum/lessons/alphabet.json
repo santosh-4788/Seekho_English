@@ -1,0 +1,103 @@
+{
+  "slug": "alphabet",
+  "kind": "lesson",
+  "title": "The English Alphabet",
+  "hindiTitle": "अंग्रेज़ी वर्णमाला",
+  "minutes": 12,
+  "intro": {
+    "en": "English has 26 letters. Each letter has a capital form and a small form. Let us learn their names.",
+    "hi": "अंग्रेज़ी में 26 अक्षर होते हैं। हर अक्षर का एक बड़ा (capital) रूप और एक छोटा (small) रूप होता है। आइए इनके नाम सीखें।"
+  },
+  "sections": [
+    {
+      "heading": "A to Z: all 26 letters",
+      "en": "Read each letter, look at its capital and small form, and say its name aloud. The Hindi column shows how to say the letter's name.",
+      "hi": "हर अक्षर पढ़िए, उसका बड़ा और छोटा रूप देखिए, और उसका नाम ज़ोर से बोलिए। हिंदी वाला कॉलम बताता है कि अक्षर का नाम कैसे बोलते हैं।",
+      "table": {
+        "columns": ["Capital", "Small", "Name (say it like)", "Example word"],
+        "rows": [
+          ["A", "a", "ए", "apple"],
+          ["B", "b", "बी", "ball"],
+          ["C", "c", "सी", "cat"],
+          ["D", "d", "डी", "dog"],
+          ["E", "e", "ई", "egg"],
+          ["F", "f", "एफ़", "fish"],
+          ["G", "g", "जी", "goat"],
+          ["H", "h", "एच", "hat"],
+          ["I", "i", "आई", "ink"],
+          ["J", "j", "जे", "jug"],
+          ["K", "k", "के", "kite"],
+          ["L", "l", "एल", "lion"],
+          ["M", "m", "एम", "mango"],
+          ["N", "n", "एन", "nest"],
+          ["O", "o", "ओ", "orange"],
+          ["P", "p", "पी", "pen"],
+          ["Q", "q", "क्यू", "queen"],
+          ["R", "r", "आर", "rat"],
+          ["S", "s", "एस", "sun"],
+          ["T", "t", "टी", "tree"],
+          ["U", "u", "यू", "umbrella"],
+          ["V", "v", "वी", "van"],
+          ["W", "w", "डबल्यू", "water"],
+          ["X", "x", "एक्स", "box"],
+          ["Y", "y", "वाई", "yellow"],
+          ["Z", "z", "ज़ेड", "zoo"]
+        ]
+      }
+    },
+    {
+      "heading": "Capital letters and small letters",
+      "en": "Capital letters are big letters (A, B, C). Small letters are also called lowercase letters (a, b, c). We use small letters most of the time.",
+      "hi": "Capital letters बड़े अक्षर होते हैं (A, B, C)। Small letters को lowercase भी कहते हैं (a, b, c)। ज़्यादातर हम छोटे अक्षर ही लिखते हैं।",
+      "rules": [
+        { "en": "Start every sentence with a capital letter: My name is Ravi.", "hi": "हर वाक्य बड़े अक्षर से शुरू करें: My name is Ravi." },
+        { "en": "Names of people and places start with a capital letter: Priya, Delhi, India.", "hi": "लोगों और जगहों के नाम बड़े अक्षर से शुरू होते हैं: Priya, Delhi, India." },
+        { "en": "The word 'I' (मैं) is always a capital letter.", "hi": "'I' (मैं) हमेशा बड़ा लिखा जाता है।" },
+        { "en": "Days and months also start with a capital: Monday, January.", "hi": "दिनों और महीनों के नाम भी बड़े अक्षर से शुरू होते हैं: Monday, January." }
+      ],
+      "examples": [
+        { "en": "I live in Jaipur.", "hi": "मैं जयपुर में रहता हूँ।", "note": "'I' and 'Jaipur' have capital letters." },
+        { "en": "Today is Sunday.", "hi": "आज रविवार है।" }
+      ]
+    },
+    {
+      "heading": "Letters that look or sound alike",
+      "en": "Some letters are easy to mix up. Look and listen carefully.",
+      "hi": "कुछ अक्षर आपस में मिल जाते हैं। ध्यान से देखिए और सुनिए।",
+      "rules": [
+        { "en": "b and d look like mirror images: b-all, d-og.", "hi": "b और d एक-दूसरे के उल्टे दिखते हैं: b से ball, d से dog।" },
+        { "en": "p and q also look alike: p-en, q-ueen.", "hi": "p और q भी मिलते-जुलते दिखते हैं: p से pen, q से queen।" },
+        { "en": "Say Z as 'zed' (ज़ेड). In American English it is 'zee'.", "hi": "Z को 'ज़ेड' बोलें। अमेरिकी अंग्रेज़ी में इसे 'ज़ी' कहते हैं।" },
+        { "en": "Say W as 'double-u' (डबल्यू) — it means two u's.", "hi": "W को 'डबल्यू' बोलें — इसका मतलब है 'दो u'।" },
+        { "en": "Say H as 'aitch' (एच), not 'haich'.", "hi": "H को 'एच' बोलें, 'हेच' नहीं।" }
+      ]
+    },
+    {
+      "heading": "Spelling your name",
+      "en": "People often ask you to spell your name. Say each letter one by one.",
+      "hi": "लोग अक्सर आपसे अपना नाम spell करने को कहते हैं। हर अक्षर एक-एक करके बोलिए।",
+      "examples": [
+        { "en": "How do you spell your name?", "hi": "आप अपना नाम कैसे लिखते हैं (spell करते हैं)?" },
+        { "en": "R-A-V-I. Ravi.", "hi": "आर-ए-वी-आई। रवि।" },
+        { "en": "M-E-E-N-A. Meena.", "hi": "एम-ई-ई-एन-ए। मीना।", "note": "For two same letters you can also say 'double E'." }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "answer", "prompt": "How many letters are there in the English alphabet? (Write the number in words.)", "answer": "twenty-six", "accept": ["26", "twenty six", "There are 26 letters.", "There are twenty-six letters."], "explanation": "English has 26 letters, from A to Z." },
+    { "id": "p2", "type": "fill", "prompt": "A, B, C, ___, E", "answer": "D", "accept": ["d"], "explanation": "After C comes D." },
+    { "id": "p3", "type": "rewrite", "prompt": "Write in small letters: CAT", "answer": "cat", "accept": [], "explanation": "C → c, A → a, T → t." },
+    { "id": "p4", "type": "rewrite", "prompt": "Write in capital letters: dog", "answer": "DOG", "accept": [], "explanation": "d → D, o → O, g → G." },
+    { "id": "p5", "type": "rewrite", "prompt": "Correct the capital letters: my name is anil.", "answer": "My name is Anil.", "accept": [], "explanation": "A sentence starts with a capital, and a name starts with a capital." },
+    { "id": "p6", "type": "fill", "prompt": "W, X, Y, ___", "answer": "Z", "accept": ["z"], "explanation": "Z is the last letter of the alphabet." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Which is the first letter of the English alphabet?", "options": ["B", "A", "Z", "E"], "answer": 1, "explanation": "The alphabet starts with A.", "explanationHindi": "वर्णमाला A से शुरू होती है।" },
+    { "id": "q2", "question": "What is the small form of 'G'?", "options": ["q", "j", "g", "y"], "answer": 2, "explanation": "Capital G, small g.", "explanationHindi": "G का छोटा रूप g है।" },
+    { "id": "q3", "question": "How do we say the letter 'W'?", "options": ["व", "डबल्यू", "वाई", "डबल वी"], "answer": 1, "explanation": "W is called 'double-u'.", "explanationHindi": "W को 'डबल्यू' कहते हैं, यानी दो u।" },
+    { "id": "q4", "question": "Which letter comes after 'M'?", "options": ["L", "O", "N", "P"], "answer": 2, "explanation": "...L, M, N, O...", "explanationHindi": "M के बाद N आता है।" },
+    { "id": "q5", "question": "Which sentence is written correctly?", "options": ["i live in pune.", "I live in pune.", "I live in Pune.", "i Live in Pune."], "answer": 2, "explanation": "'I' is always capital, and the city name Pune starts with a capital.", "explanationHindi": "'I' हमेशा बड़ा लिखा जाता है और शहर का नाम भी बड़े अक्षर से शुरू होता है।" },
+    { "id": "q6", "question": "Which letter is the last letter of the alphabet?", "options": ["Y", "X", "W", "Z"], "answer": 3, "explanation": "Z is the 26th and last letter.", "explanationHindi": "Z छब्बीसवाँ और आख़िरी अक्षर है।" },
+    { "id": "q7", "question": "Which word starts with 'b'?", "options": ["dog", "ball", "pen", "queen"], "answer": 1, "explanation": "ball starts with b. dog starts with d — don't mix them up.", "explanationHindi": "ball, b से शुरू होता है। b और d को मत मिलाइए।" }
+  ]
+}

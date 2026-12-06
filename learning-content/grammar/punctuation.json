@@ -1,0 +1,93 @@
+{
+  "slug": "punctuation",
+  "title": "Punctuation",
+  "hindiTitle": "विराम चिह्न (Punctuation)",
+  "category": "usage",
+  "level": "B1",
+  "order": 26,
+  "summary": "Using full stops, commas, question and exclamation marks, apostrophes, quotation marks, colons, semicolons and capital letters correctly.",
+  "hindiExplanation": "Punctuation यानी विराम चिह्न — वे छोटे निशान जो लिखी हुई बात को साफ़ और सही अर्थ देते हैं, जैसे बोलते समय हम रुकते हैं या आवाज़ ऊपर-नीचे करते हैं। हिंदी में वाक्य पूर्ण विराम (।) से ख़त्म होता है, अंग्रेज़ी में full stop (.) से। Comma (,) छोटा ठहराव है, सूची और clauses को अलग करता है। Apostrophe (') दो काम करता है — छोटा रूप बनाना (it's = it is) और मालिकाना बताना (Ravi's bike)। याद रखें: its (उसका) में apostrophe नहीं लगता। Colon (:) किसी सूची या व्याख्या से पहले आता है, और semicolon (;) दो जुड़े हुए पूरे वाक्यों को जोड़ता है। सही punctuation से आपका ईमेल और मैसेज ज़्यादा प्रोफ़ेशनल लगता है।",
+  "definition": "Punctuation is the set of marks (. , ? ! ' \" : ;) and capital letters that divide writing into sentences and parts of sentences and make its meaning clear.",
+  "rules": [
+    { "en": "Begin every sentence with a capital letter and end a statement with a full stop. Also capitalise 'I', names, places, days, months, languages and nationalities.", "hi": "हर वाक्य capital letter से शुरू करें और full stop (.) से ख़त्म करें। I, नाम, शहर, दिन, महीने, भाषाएँ (Hindi, English) और राष्ट्रीयता (Indian) हमेशा capital से लिखें।" },
+    { "en": "Use a question mark after a direct question and an exclamation mark for strong feeling. Do not use a question mark after an indirect question: She asked where I lived.", "hi": "सीधे प्रश्न के बाद ? और तेज़ भावना के लिए ! लगाएँ। लेकिन indirect question (She asked where I lived.) के बाद full stop ही लगेगा।" },
+    { "en": "Use commas to separate items in a list, after an introductory word or clause (However, ... / When I reached, ...), before 'but/so/and' joining two full sentences, and around extra information (My brother, who lives in Pune, is a doctor).", "hi": "Comma सूची की चीज़ों को अलग करता है, शुरुआती शब्द या clause के बाद आता है (However, ...), दो पूरे वाक्यों को but/so से जोड़ते समय लगता है, और अतिरिक्त जानकारी को घेरता है।" },
+    { "en": "An apostrophe shows a missing letter (don't, it's, I'm) or possession (Neha's phone, the students' hall). 'Its' (possessive) has no apostrophe; 'it's' always means 'it is' or 'it has'.", "hi": "Apostrophe छूटे अक्षर (don't = do not) या मालिकाना (Neha's phone) दिखाता है। its = उसका (बिना apostrophe), it's = it is / it has। Plural बनाने में apostrophe नहीं लगता — two laptops, न कि two laptop's।" },
+    { "en": "Put a speaker's exact words inside quotation marks, and start the quotation with a capital letter: Ravi said, \"I'm ready.\"", "hi": "किसी के बोले गए असली शब्द quotation marks (\" \") के अंदर लिखें, और उद्धरण capital letter से शुरू करें।" },
+    { "en": "A colon (:) introduces a list, an explanation or a time (10:30). A semicolon (;) joins two closely related complete sentences without 'and/but', and comes before words like however or therefore when they join two sentences.", "hi": "Colon (:) सूची या व्याख्या से पहले आता है। Semicolon (;) दो जुड़े हुए पूरे वाक्यों को बिना and/but के जोड़ता है — It was late; we took a cab।" }
+  ],
+  "formulas": [
+    { "formula": "Capital letter + sentence + . / ? / !", "example": "Where is the meeting room?" },
+    { "formula": "Item, item, item and item", "example": "Please bring rice, dal, oil and sugar." },
+    { "formula": "Complete sentence + , + but/so/and + complete sentence", "example": "I called him twice, but he didn't answer." },
+    { "formula": "Complete sentence + ; + however, + complete sentence", "example": "The train was late; however, we reached on time." },
+    { "formula": "Complete sentence + : + list / explanation", "example": "You need three documents: Aadhaar, PAN and a photo." },
+    { "formula": "Speaker + said, + \"Exact words.\"", "example": "Mom said, \"Dinner is ready.\"" }
+  ],
+  "examples": {
+    "basic": [
+      { "en": "My name is Kavya. I live in Bhopal.", "hi": "मेरा नाम काव्या है। मैं भोपाल में रहती हूँ।" },
+      { "en": "Are you coming to the party?", "hi": "क्या तुम पार्टी में आ रहे हो?" },
+      { "en": "What a beautiful rangoli!", "hi": "कितनी सुंदर रंगोली है!" },
+      { "en": "I'm busy, so I can't talk now.", "hi": "मैं व्यस्त हूँ, इसलिए अभी बात नहीं कर सकता।" },
+      { "en": "This is Aman's bicycle.", "hi": "यह अमन की साइकिल है।" }
+    ],
+    "intermediate": [
+      { "en": "We bought sweets, diyas, flowers and new clothes for Diwali.", "hi": "हमने दिवाली के लिए मिठाई, दीये, फूल और नए कपड़े ख़रीदे।" },
+      { "en": "The dog wagged its tail when it saw me.", "hi": "मुझे देखकर कुत्ते ने अपनी पूँछ हिलाई।" },
+      { "en": "It's been raining since morning.", "hi": "सुबह से बारिश हो रही है।" },
+      { "en": "The teacher said, \"Submit your projects by Friday.\"", "hi": "टीचर ने कहा, \"अपने प्रोजेक्ट शुक्रवार तक जमा करो।\"" },
+      { "en": "However, the shop was closed when we got there.", "hi": "लेकिन जब हम वहाँ पहुँचे, तब दुकान बंद थी।" }
+    ],
+    "advanced": [
+      { "en": "My cousin, who works at an IT company in Hyderabad, is visiting us next week.", "hi": "मेरा चचेरा भाई, जो हैदराबाद की एक आईटी कंपनी में काम करता है, अगले हफ़्ते हमारे यहाँ आ रहा है।" },
+      { "en": "The flight was delayed by three hours; therefore, we missed the connecting flight.", "hi": "उड़ान तीन घंटे लेट थी; इसलिए हमारी कनेक्टिंग फ़्लाइट छूट गई।" },
+      { "en": "Please carry the following: your admit card, a photo ID and two pencils.", "hi": "कृपया ये चीज़ें साथ लाएँ: अपना एडमिट कार्ड, एक फ़ोटो पहचान पत्र और दो पेंसिल।" },
+      { "en": "The children's library and the teachers' lounge are on the first floor.", "hi": "बच्चों की लाइब्रेरी और शिक्षकों का लाउंज पहली मंज़िल पर हैं।" },
+      { "en": "\"If you need any help,\" the receptionist said, \"just call extension 204.\"", "hi": "\"अगर आपको कोई मदद चाहिए,\" रिसेप्शनिस्ट ने कहा, \"बस एक्सटेंशन 204 पर फ़ोन कीजिए।\"" }
+    ]
+  },
+  "correctIncorrect": [
+    { "incorrect": "The company changed it's logo.", "correct": "The company changed its logo.", "why": "'Its' (belonging to it) has no apostrophe. 'It's' means 'it is' or 'it has'.", "whyHindi": "its = उसका (बिना apostrophe)। it's = it is / it has।" },
+    { "incorrect": "i went to delhi on monday.", "correct": "I went to Delhi on Monday.", "why": "'I', city names and days of the week always take capital letters.", "whyHindi": "I, शहर का नाम और दिन का नाम हमेशा capital से लिखे जाते हैं।" },
+    { "incorrect": "Fresh mango's for sale.", "correct": "Fresh mangoes for sale.", "why": "Plurals never take an apostrophe.", "whyHindi": "Plural बनाने के लिए apostrophe नहीं लगता — mangoes।" },
+    { "incorrect": "She asked me where do I live?", "correct": "She asked me where I lived.", "why": "An indirect question uses statement word order and ends with a full stop.", "whyHindi": "Indirect question में सवाल वाला क्रम नहीं होता और अंत में full stop लगता है।" },
+    { "incorrect": "I was tired, I went to bed early.", "correct": "I was tired, so I went to bed early.", "why": "A comma alone cannot join two complete sentences (comma splice). Add 'so', or use a full stop or semicolon.", "whyHindi": "दो पूरे वाक्यों को सिर्फ़ comma से नहीं जोड़ सकते — so लगाएँ या full stop/semicolon लगाएँ।" },
+    { "incorrect": "Your welcome, sir.", "correct": "You're welcome, sir.", "why": "You're = you are. 'Your' means 'belonging to you'.", "whyHindi": "You're = You are। your का मतलब 'आपका' है।" },
+    { "incorrect": "We speak hindi and english at home.", "correct": "We speak Hindi and English at home.", "why": "Names of languages are proper nouns and need capital letters.", "whyHindi": "भाषाओं के नाम capital letter से लिखे जाते हैं।" }
+  ],
+  "dailyUse": [
+    { "en": "Hi Priya, are you free this evening?", "hi": "हाय प्रिया, क्या तुम आज शाम फ़्री हो?" },
+    { "en": "Thanks, I'll call you back.", "hi": "धन्यवाद, मैं आपको वापस फ़ोन करूँगा।" },
+    { "en": "Dear Sir, please find my resume attached.", "hi": "आदरणीय महोदय, कृपया संलग्न मेरा रिज़्यूमे देखें।" },
+    { "en": "Meeting moved to 4:30 p.m. today.", "hi": "आज की मीटिंग शाम 4:30 बजे कर दी गई है।" },
+    { "en": "Happy birthday, Ananya!", "hi": "जन्मदिन मुबारक हो, अनन्या!" }
+  ],
+  "exercises": {
+    "mcq": [
+      { "id": "m1", "question": "Choose the correctly punctuated sentence.", "options": ["The cat licked it's paw.", "The cat licked its paw.", "The cat licked its' paw.", "The cat licked it is paw."], "answer": 1, "explanation": "Possessive 'its' has no apostrophe.", "explanationHindi": "उसका = its, बिना apostrophe।" },
+      { "id": "m2", "question": "Which sentence is correct?", "options": ["He asked me what time it was?", "He asked me what time it was.", "He asked me, what time was it.", "He asked me what time was it."], "answer": 1, "explanation": "This is an indirect question: statement word order and a full stop.", "explanationHindi": "Indirect question है — सामान्य क्रम और अंत में full stop।" },
+      { "id": "m3", "question": "Which of these should end with a question mark?", "options": ["Please help me with this form", "Can you help me with this form", "She asked if I could help her with the form", "I wonder who filled in this form"], "answer": 1, "explanation": "Only 'Can you help me...' is a direct question. The others are a request, an indirect question and a statement.", "explanationHindi": "सिर्फ़ 'Can you help me...' सीधा प्रश्न है। बाकी अनुरोध, indirect question और सामान्य वाक्य हैं, इसलिए full stop लगेगा।" },
+      { "id": "m4", "question": "Which sentence uses the semicolon correctly?", "options": ["I love tea; but my wife prefers coffee.", "I love tea; my wife prefers coffee.", "I love; tea and coffee.", "I love tea and; coffee."], "answer": 1, "explanation": "A semicolon joins two complete, related sentences without a conjunction.", "explanationHindi": "Semicolon दो पूरे वाक्यों को बिना and/but के जोड़ता है।" },
+      { "id": "m5", "question": "'The ___ hostel is near the main gate.' (hostel for many girls)", "options": ["girls", "girl's", "girls'", "girles"], "answer": 2, "explanation": "For a plural noun ending in -s, put the apostrophe after the s: girls'.", "explanationHindi": "बहुत सारी लड़कियों का हॉस्टल — girls' (s के बाद apostrophe)।" },
+      { "id": "m6", "question": "Where should the colon go? 'We need three things ___ patience, practice and time.'", "options": ["after 'need'", "after 'things'", "after 'patience'", "after 'three'"], "answer": 1, "explanation": "A colon comes after a complete sentence and before the list it introduces.", "explanationHindi": "पूरे वाक्य के बाद और सूची से पहले colon — things: patience, ..." },
+      { "id": "m7", "question": "Which sentence is punctuated correctly?", "options": ["Rahul said, \"I will be late today.\"", "Rahul said \"i will be late today\".", "Rahul said, I will be late today.", "Rahul, said \"I will be late today.\""], "answer": 0, "explanation": "Put a comma after 'said', open the quotation with a capital letter, and keep the full stop inside the quotation marks.", "explanationHindi": "said के बाद comma, उद्धरण capital से शुरू, और full stop quotation marks के अंदर।" },
+      { "id": "m8", "question": "Which sentence is a comma splice (a mistake)?", "options": ["It was raining, so we stayed in.", "It was raining. We stayed in.", "It was raining, we stayed in.", "Because it was raining, we stayed in."], "answer": 2, "explanation": "Two complete sentences joined only by a comma is a comma splice.", "explanationHindi": "दो पूरे वाक्य सिर्फ़ comma से जोड़ना गलत है (comma splice)।" }
+    ],
+    "fillBlank": [
+      { "id": "f1", "sentence": "___ going to rain this afternoon. (it is — short form)", "answer": "It's", "accept": [], "hint": "contraction", "explanation": "It's = it is." },
+      { "id": "f2", "sentence": "The bird built ___ nest on our balcony. (belonging to it)", "answer": "its", "accept": [], "hint": "possessive", "explanation": "Possessive its has no apostrophe." },
+      { "id": "f3", "sentence": "My ___ wedding is in February. (the wedding of my sister — one sister)", "answer": "sister's", "accept": [], "hint": "singular possessive", "explanation": "One sister: add 's." },
+      { "id": "f4", "sentence": "The ___ parking area is behind the building. (parking for many employees)", "answer": "employees'", "accept": [], "hint": "plural possessive", "explanation": "Plural noun ending in -s: apostrophe after the s." },
+      { "id": "f5", "sentence": "I ___ find my keys anywhere. (cannot — short form)", "answer": "can't", "accept": [], "hint": "contraction", "explanation": "Can't = cannot." },
+      { "id": "f6", "sentence": "We are going to ___ next month. (city: ooty — write it correctly)", "answer": "Ooty", "accept": [], "hint": "capital letter", "explanation": "Place names start with a capital letter." }
+    ],
+    "correction": [
+      { "id": "c1", "incorrect": "Its a holiday on friday.", "correct": "It's a holiday on Friday.", "accept": ["It is a holiday on Friday."], "explanation": "It's = it is; days of the week need a capital letter." },
+      { "id": "c2", "incorrect": "The students' are waiting outside.", "correct": "The students are waiting outside.", "accept": [], "explanation": "This is a simple plural, not possession, so no apostrophe." },
+      { "id": "c3", "incorrect": "My phone died, I couldn't call you.", "correct": "My phone died, so I couldn't call you.", "accept": ["My phone died. I couldn't call you.", "My phone died; I couldn't call you.", "My phone died, so I could not call you.", "My phone died and I couldn't call you.", "My phone died, and I couldn't call you."], "explanation": "A comma alone cannot join two sentences. Add a conjunction, or use a full stop or semicolon." },
+      { "id": "c4", "incorrect": "the manager said \"the report is due tomorrow.\"", "correct": "The manager said, \"The report is due tomorrow.\"", "accept": [], "explanation": "Capitalise the first word and the start of the quotation; put a comma after 'said'." },
+      { "id": "c5", "incorrect": "Please bring your pen pencil eraser and ruler.", "correct": "Please bring your pen, pencil, eraser and ruler.", "accept": ["Please bring your pen, pencil, eraser, and ruler."], "explanation": "Separate items in a list with commas (the comma before 'and' is optional)." }
+    ]
+  }
+}

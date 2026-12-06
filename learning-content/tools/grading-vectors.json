@@ -1,0 +1,19 @@
+{
+  "note": "Shared answer-checking cases. Run by both the backend (GradingTests) and the frontend (learn.test.ts) so the device and the server always agree.",
+  "cases": [
+    { "answer": "The sky is blue.", "accept": [], "input": "  the SKY is   blue ", "expected": true },
+    { "answer": "I'm fine, thank you.", "accept": [], "input": "I’m fine, thank you!", "expected": true },
+    { "answer": "I'm fine", "accept": [], "input": "Im fine", "expected": false },
+    { "answer": "Milk is white.", "accept": ["It is white."], "input": "It is white", "expected": true },
+    { "answer": "x", "accept": [], "input": "", "expected": false },
+    { "answer": "Hello, world.", "accept": [], "input": "Hello ,world .", "expected": true },
+    { "answer": "The cars are red.", "accept": [], "input": "The cars is red", "expected": false },
+    { "answer": "\"Yes,\" she said.", "accept": [], "input": "yes, she said", "expected": false },
+    { "answer": "She said yes.", "accept": [], "input": "'She said yes.'", "expected": true },
+    { "answer": "Where do you live?", "accept": [], "input": "where do you live", "expected": true },
+    { "answer": "The train leaves at six.", "accept": ["The train leaves at 6."], "input": "the train leaves at 6", "expected": true },
+    { "answer": "goes", "accept": [], "input": "Goes.", "expected": true },
+    { "answer": "doesn't", "accept": [], "input": "does not", "expected": false },
+    { "answer": "मैं ठीक हूँ।", "accept": [], "input": "मैं ठीक हूँ", "expected": true }
+  ]
+}

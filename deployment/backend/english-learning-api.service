@@ -1,0 +1,31 @@
+# systemd unit for the API on Linux.
+# Install:  sudo cp english-learning-api.service /etc/systemd/system/
+#           sudo systemctl daemon-reload && sudo systemctl enable --now english-learning-api
+[Unit]
+Description=English Learning Portal API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=notify
+WorkingDirectory=/opt/english-learning/api
+ExecStart=/usr/bin/dotnet /opt/english-learning/api/EnglishLearning.API.dll
+User=english-learning
+Group=english-learning
+Restart=always
+RestartSec=5
+# Secrets live in a root-owned file outside the repository (chmod 600):
+#   ASPNETCORE_ENVIRONMENT=Production
+#   ASPNETCORE_URLS=http://127.0.0.1:5080
+#   Jwt__SigningKey=<64 random characters>
+#   Cors__AllowedOrigins__0=https://<your-github-user>.github.io
+EnvironmentFile=/etc/english-learning/api.env
+# Hardening
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/opt/english-learning/api/App_Data /var/backups/english-learning
+
+[Install]
+WantedBy=multi-user.target

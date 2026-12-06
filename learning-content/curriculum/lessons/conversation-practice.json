@@ -1,0 +1,104 @@
+{
+  "slug": "conversation-practice",
+  "kind": "lesson",
+  "title": "Conversation Practice",
+  "hindiTitle": "बातचीत का अभ्यास",
+  "minutes": 22,
+  "intro": {
+    "en": "Knowing grammar is not enough; you also need to start a conversation, keep it going and end it politely. This lesson gives you ready phrases, follow-up questions and three model dialogues from Indian everyday life.",
+    "hi": "सिर्फ़ व्याकरण जानना काफ़ी नहीं — बातचीत शुरू करना, उसे आगे बढ़ाना और विनम्रता से ख़त्म करना भी आना चाहिए। इस पाठ में तैयार वाक्य, आगे के सवाल (follow-up questions) और रोज़ की ज़िंदगी से तीन नमूना बातचीत दी गई हैं।"
+  },
+  "sections": [
+    {
+      "heading": "Starting a conversation",
+      "en": "Begin with something you both share: the place, the weather, the event or a simple greeting. Small talk is normal and friendly.",
+      "hi": "बातचीत किसी साझा चीज़ से शुरू कीजिए — जगह, मौसम, कोई कार्यक्रम या सीधा-सा अभिवादन। अंग्रेज़ी में इसे small talk कहते हैं; यह बिल्कुल सामान्य और दोस्ताना माना जाता है। सीधे निजी सवाल (जैसे तनख़्वाह या शादी कब करोगे) से शुरुआत मत कीजिए।",
+      "examples": [
+        { "en": "Hi, I don't think we've met. I'm Arjun.", "hi": "नमस्ते, शायद हम पहले नहीं मिले। मैं अर्जुन हूँ।" },
+        { "en": "Lovely weather today, isn't it?", "hi": "आज मौसम बहुत अच्छा है, है ना?" },
+        { "en": "How do you know the bride?", "hi": "आप दुल्हन को कैसे जानते हैं?", "note": "At a wedding" },
+        { "en": "Is this your first time in Pune?", "hi": "क्या आप पहली बार पुणे आए हैं?" },
+        { "en": "Excuse me, is anyone sitting here?", "hi": "माफ़ कीजिए, क्या यहाँ कोई बैठा है?" }
+      ]
+    },
+    {
+      "heading": "Keeping it going: follow-up questions",
+      "en": "Answer, then add a detail, then ask back. Follow-up questions show that you are listening. Use 'What about you?', 'How was it?', 'Really? Why?' and open questions that start with how, what or why.",
+      "hi": "बातचीत चलाने का फ़ॉर्मूला है: जवाब दो + एक जानकारी जोड़ो + वापस सवाल पूछो। Follow-up सवाल दिखाते हैं कि आप ध्यान से सुन रहे हैं। सिर्फ़ 'Yes' या 'No' कहकर चुप मत होइए — 'What about you?' या 'How was it?' जैसे सवाल पूछिए। How, what, why से शुरू होने वाले खुले सवाल बातचीत को लंबा चलाते हैं।",
+      "table": {
+        "columns": ["They say", "You can follow up with", "Hindi"],
+        "rows": [
+          ["I just came back from Manali.", "Oh nice! How was the weather there?", "अरे वाह! वहाँ मौसम कैसा था?"],
+          ["I've started learning the guitar.", "That's great. What made you start?", "बढ़िया। शुरू करने का ख़याल कैसे आया?"],
+          ["I work in a hospital.", "Really? What do you do there?", "अच्छा? वहाँ आप क्या काम करते हैं?"],
+          ["I'm from Indore.", "I've heard the street food there is amazing. Is that true?", "सुना है वहाँ का स्ट्रीट फ़ूड कमाल का है। सच में?"],
+          ["I had a busy week.", "Oh no. What kept you so busy?", "अरे! किस चीज़ में इतने व्यस्त रहे?"]
+        ]
+      },
+      "rules": [
+        { "en": "Show interest with short reactions: Really? / That's interesting! / Oh, I see.", "hi": "छोटी प्रतिक्रियाओं से दिलचस्पी दिखाइए: Really? / That's interesting! / Oh, I see।" },
+        { "en": "Ask open questions (how, what, why) rather than only yes/no questions.", "hi": "सिर्फ़ हाँ/ना वाले सवाल नहीं, बल्कि how, what, why वाले खुले सवाल पूछिए।" }
+      ]
+    },
+    {
+      "heading": "Ending a conversation politely",
+      "en": "Give a reason, show you enjoyed the talk and say a warm goodbye. Don't just walk away.",
+      "hi": "बातचीत ख़त्म करते समय कोई कारण बताइए, यह जताइए कि बात करके अच्छा लगा, और गर्मजोशी से विदा लीजिए। बिना कुछ कहे चल देना अशिष्ट लगता है।",
+      "examples": [
+        { "en": "It was really nice talking to you.", "hi": "आपसे बात करके बहुत अच्छा लगा।" },
+        { "en": "I'm sorry, I have to catch my train. Let's catch up soon.", "hi": "माफ़ कीजिए, मुझे ट्रेन पकड़नी है। जल्दी फिर मिलते हैं।" },
+        { "en": "I should get back to work, but let's talk at lunch.", "hi": "मुझे काम पर लौटना चाहिए, पर लंच में बात करते हैं।" },
+        { "en": "Take care, and say hello to your parents.", "hi": "अपना ध्यान रखना, और मम्मी-पापा को मेरा नमस्ते कहना।" }
+      ]
+    },
+    {
+      "heading": "Model dialogue 1: New colleague",
+      "en": "Read this dialogue between two colleagues on the first day. Notice how each person answers AND asks something back.",
+      "hi": "ऑफ़िस के पहले दिन दो सहकर्मियों की यह बातचीत पढ़िए। ध्यान दीजिए कि हर व्यक्ति जवाब देने के साथ-साथ वापस कुछ पूछता भी है।",
+      "examples": [
+        { "en": "Kavya: Hi, are you the new designer? I'm Kavya from the marketing team.", "hi": "काव्या: नमस्ते, क्या आप नए डिज़ाइनर हैं? मैं मार्केटिंग टीम से काव्या हूँ।" },
+        { "en": "Rahul: Yes, I'm Rahul. I joined today. Nice to meet you!", "hi": "राहुल: हाँ, मैं राहुल हूँ। आज ही जॉइन किया है। आपसे मिलकर अच्छा लगा!" },
+        { "en": "Kavya: Welcome! Where were you working before?", "hi": "काव्या: स्वागत है! पहले आप कहाँ काम करते थे?" },
+        { "en": "Rahul: At a small start-up in Kochi. This is my first time in Bengaluru. Have you been here long?", "hi": "राहुल: कोच्चि के एक छोटे स्टार्ट-अप में। बेंगलुरु मैं पहली बार आया हूँ। आप यहाँ कब से हैं?" },
+        { "en": "Kavya: About three years. If you need help finding a PG or good dosa places, just ask!", "hi": "काव्या: लगभग तीन साल से। PG ढूँढना हो या अच्छे डोसे की जगह, बेझिझक पूछिए!" },
+        { "en": "Rahul: Thanks, that's really kind. I'll definitely take you up on that.", "hi": "राहुल: धन्यवाद, आप बहुत अच्छी हैं। मैं ज़रूर आपसे पूछूँगा।" }
+      ]
+    },
+    {
+      "heading": "Model dialogues 2 and 3: Train journey and phone call",
+      "en": "Dialogue 2 shows small talk with a stranger on a train. Dialogue 3 shows a friendly phone call that ends politely.",
+      "hi": "दूसरी बातचीत ट्रेन में एक अनजान यात्री से small talk है। तीसरी बातचीत दोस्त से फ़ोन पर हुई, जो विनम्रता से ख़त्म होती है।",
+      "examples": [
+        { "en": "Passenger: Excuse me, is this the Shatabdi to Chandigarh?", "hi": "यात्री: माफ़ कीजिए, क्या यह चंडीगढ़ वाली शताब्दी है?", "note": "Dialogue 2" },
+        { "en": "Anita: Yes, it is. Are you going for work?", "hi": "अनीता: जी हाँ। आप काम के सिलसिले में जा रहे हैं?" },
+        { "en": "Passenger: No, my nephew is getting married. What about you?", "hi": "यात्री: नहीं, मेरे भतीजे की शादी है। और आप?" },
+        { "en": "Anita: I teach at a college there. Congratulations to your family!", "hi": "अनीता: मैं वहाँ एक कॉलेज में पढ़ाती हूँ। आपके परिवार को बधाई!" },
+        { "en": "Imran: Hey Sameer! Long time! How have you been?", "hi": "इमरान: अरे समीर! बहुत दिन हो गए! कैसे हो?", "note": "Dialogue 3" },
+        { "en": "Sameer: I've been good, just busy with my sister's admission. How's the new flat?", "hi": "समीर: ठीक हूँ, बस बहन के एडमिशन में व्यस्त था। नया फ़्लैट कैसा है?" },
+        { "en": "Imran: It's great, but the shifting was tiring. Listen, I have to go — my mother is calling. Let's meet this weekend?", "hi": "इमरान: बढ़िया है, पर शिफ़्टिंग में थक गया। सुनो, अब रखता हूँ — अम्मी बुला रही हैं। इस वीकेंड मिलें?" },
+        { "en": "Sameer: Sure, Saturday works. Take care!", "hi": "समीर: हाँ, शनिवार ठीक है। अपना ध्यान रखना!" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "translate", "prompt": "आपसे मिलकर अच्छा लगा।", "answer": "Nice to meet you.", "accept": ["It was nice to meet you.", "Pleased to meet you.", "Nice meeting you.", "It's nice to meet you.", "Glad to meet you."], "explanation": "Standard phrase when meeting someone." },
+    { "id": "p2", "type": "answer", "prompt": "Someone says: 'I'm from Mysore.' Ask a follow-up question about the city (start with 'What').", "answer": "What is Mysore famous for?", "accept": ["What's Mysore famous for?", "What is it famous for?", "What's it famous for?", "What do you like about Mysore?", "What is Mysore like?", "What's Mysore like?", "What is it like there?", "What's it like there?"], "explanation": "Open questions keep the conversation going." },
+    { "id": "p3", "type": "fill", "prompt": "I'm from Lucknow. What ___ you?", "answer": "about", "accept": [], "explanation": "'What about you?' returns the question." },
+    { "id": "p4", "type": "translate", "prompt": "आपसे बात करके बहुत अच्छा लगा।", "answer": "It was really nice talking to you.", "accept": ["It was nice talking to you.", "It was very nice talking to you.", "It was great talking to you.", "Nice talking to you.", "It was nice talking with you."], "explanation": "A polite way to close." },
+    { "id": "p5", "type": "rewrite", "prompt": "Make it a polite way to leave: I'm going now.", "answer": "Sorry, I have to go now.", "accept": ["I'm sorry, I have to go now.", "Sorry, I need to go now.", "I'm afraid I have to go now.", "I'm sorry, I need to go now."], "explanation": "Apologise and give a softer reason-like phrase." },
+    { "id": "p6", "type": "translate", "prompt": "क्या यहाँ कोई बैठा है?", "answer": "Is anyone sitting here?", "accept": ["Is someone sitting here?", "Is this seat taken?", "Is this seat free?", "Excuse me, is anyone sitting here?"], "explanation": "Common question on trains and buses." },
+    { "id": "p7", "type": "answer", "prompt": "Dialogue 1: Where did Rahul work before?", "answer": "At a small start-up in Kochi.", "accept": ["In Kochi.", "Kochi", "At a start-up in Kochi.", "At a small startup in Kochi.", "He worked at a small start-up in Kochi."], "explanation": "Rahul says: 'At a small start-up in Kochi.'" },
+    { "id": "p8", "type": "translate", "prompt": "बहुत दिन हो गए! कैसे हो?", "answer": "Long time! How have you been?", "accept": ["Long time no see! How have you been?", "It's been a long time! How are you?", "Long time! How are you?", "It's been a long time! How have you been?"], "explanation": "Friendly greeting after a long gap." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Which is the best way to keep a conversation going?", "options": ["Answer only 'yes'.", "Answer, add a detail and ask back.", "Change the topic every time.", "Stay silent."], "answer": 1, "explanation": "Answer + detail + question.", "explanationHindi": "जवाब + जानकारी + वापस सवाल।" },
+    { "id": "q2", "question": "Which is an open question?", "options": ["Do you like tea?", "Are you tired?", "What do you enjoy about your job?", "Is it raining?"], "answer": 2, "explanation": "Open questions start with what/how/why and need a longer answer.", "explanationHindi": "खुले सवाल what/how/why से शुरू होते हैं और लंबा जवाब माँगते हैं।" },
+    { "id": "q3", "question": "A good small-talk opener with a stranger is…", "options": ["How much is your salary?", "Lovely weather today, isn't it?", "Why aren't you married?", "Give me your number."], "answer": 1, "explanation": "Weather is a safe, shared topic.", "explanationHindi": "मौसम एक सुरक्षित और साझा विषय है।" },
+    { "id": "q4", "question": "How do you politely end a chat?", "options": ["Just walk away.", "It was nice talking to you. I have to catch my bus.", "Stop talking now.", "Bye, go."], "answer": 1, "explanation": "Give a reason and a kind closing.", "explanationHindi": "कारण बताइए और विनम्रता से विदा लीजिए।" },
+    { "id": "q5", "question": "Someone says, 'I've started yoga.' The best follow-up is…", "options": ["OK.", "That's great! How do you feel after it?", "Yoga is boring.", "No."], "answer": 1, "explanation": "Positive reaction + open question.", "explanationHindi": "अच्छी प्रतिक्रिया और खुला सवाल।" },
+    { "id": "q6", "question": "'Let's catch up soon' means…", "options": ["Let's run fast.", "Let's meet and talk again soon.", "Let's catch a ball.", "Let's stop talking."], "answer": 1, "explanation": "catch up = meet and share news.", "explanationHindi": "catch up = मिलकर हालचाल लेना।" },
+    { "id": "q7", "question": "In Dialogue 2, why is the passenger travelling?", "options": ["For work", "For his nephew's wedding", "To teach at a college", "For a holiday in Manali"], "answer": 1, "explanation": "'My nephew is getting married.'", "explanationHindi": "उसके भतीजे की शादी है।" },
+    { "id": "q8", "question": "'How have you been?' is used…", "options": ["with someone you met a minute ago", "with someone you haven't seen for a while", "only in formal letters", "to ask about health at a hospital only"], "answer": 1, "explanation": "It asks about the time since you last met.", "explanationHindi": "जिससे काफ़ी समय बाद मिल रहे हों, उससे पूछते हैं।" },
+    { "id": "q9", "question": "Which reaction shows interest?", "options": ["Hmm.", "Really? That's interesting!", "Whatever.", "So?"], "answer": 1, "explanation": "It shows you're listening and interested.", "explanationHindi": "इससे पता चलता है कि आप ध्यान से और रुचि से सुन रहे हैं।" }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "slug": "past-tenses",
+  "title": "Past tenses",
+  "hindiTitle": "भूतकाल (Past Tenses)",
+  "category": "tenses",
+  "level": "A2",
+  "order": 15,
+  "summary": "The four past tenses: simple past (finished actions), past continuous (in progress at a past moment), past perfect (earlier past) and past perfect continuous (ongoing up to a past moment).",
+  "hindiExplanation": "भूतकाल के चार रूप हैं। (1) Simple Past — बीते समय में पूरा हुआ काम; 'या / ई / ए' (खाया, गई, गए) या 'या था' — मैंने खाना खाया = I ate food; इसमें V2 लगता है, पर negative और सवाल में did + V1 — I did not eat, Did you eat? (2) Past Continuous — बीते समय में किसी पल पर चल रहा काम; 'रहा था / रही थी / रहे थे' — I was eating when he called। (3) Past Perfect — दो बीते कामों में जो पहले हुआ; 'चुका था' — The train had left before we reached (हमारे पहुँचने से पहले ट्रेन जा चुकी थी)। (4) Past Perfect Continuous — बीते समय में कोई काम कुछ समय से चल रहा था; 'से … रहा था' — She had been waiting for an hour when the bus came। सबसे आम गलती — 'Did he went?' — did के बाद हमेशा V1 आता है।",
+  "definition": "Past tenses describe actions and states in the past: simple past for completed actions at a definite time; past continuous for actions in progress at a moment in the past; past perfect for an action completed before another past action or time; past perfect continuous for an action that had been continuing up to a point in the past.",
+  "rules": [
+    { "en": "Simple past (+): Subject + V2 for all subjects (no -s, no was): I went, she went, they went. Regular verbs add -ed: play → played, stop → stopped, study → studied.", "hi": "Simple Past में सभी subjects के साथ V2 — I went, she went। Regular verbs में -ed लगता है (played, studied)। 'मैं गया था' के लिए भी आमतौर पर 'I went' ही कहते हैं, 'I was went' कभी नहीं।" },
+    { "en": "Simple past (– / ?): did not + V1; Did + subject + V1? Did already shows the past, so the main verb stays in V1: Did he go? He didn't go.", "hi": "Simple Past के negative और सवाल में did + V1 — He didn't go. Did he go? Did ख़ुद past बता देता है, इसलिए verb V1 रहता है — 'Did he went' गलत।" },
+    { "en": "With 'be', the simple past is was/were: I was tired. Were you at home? (no 'did' with be).", "hi": "Be के साथ did नहीं लगता — I was tired, Were you at home? ('Did you were' गलत)।" },
+    { "en": "Past continuous: was/were + V-ing, for an action in progress at a past moment, often interrupted by a simple past action: I was bathing when the doorbell rang.", "hi": "Past Continuous: was/were + V-ing — 'रहा था'। लंबा चलता काम (was bathing) बीच में किसी छोटे काम (rang) से टूटता है — I was bathing when the doorbell rang।" },
+    { "en": "Use 'while' with the longer action and 'when' with the shorter action: While I was cooking, the power went off.", "hi": "लंबे चलते काम के साथ while, अचानक हुए छोटे काम के साथ when — While I was cooking, the power went off।" },
+    { "en": "Past perfect: had + V3, for the earlier of two past actions: When we reached the station, the train had already left.", "hi": "Past Perfect: had + V3 — 'चुका था'। दो बीते कामों में जो पहले हुआ उसके लिए — हम पहुँचे (बाद में), ट्रेन जा चुकी थी (पहले) = had left।" },
+    { "en": "Past perfect continuous: had been + V-ing, for an action that continued for some time before another past action or time, often with for/since.", "hi": "Past Perfect Continuous: had been + V-ing — 'से … रहा था'। She had been working there for five years when she got the promotion (प्रमोशन मिलने तक वह पाँच साल से वहाँ काम कर रही थी)।" },
+    { "en": "Use the simple past (not the present perfect) with finished times: yesterday, last week, ago, in 2010, when I was a child.", "hi": "Yesterday, last week, ago, in 2010 जैसे शब्दों के साथ simple past लगाइए — 'I have seen him yesterday' गलत, 'I saw him yesterday' सही।" },
+    { "en": "Stative verbs (know, want, like, believe, own) are not normally used in past continuous: I knew him, not I was knowing him.", "hi": "Know, want, like, believe जैसे verbs के साथ past continuous नहीं लगता — I knew the answer, 'I was knowing' नहीं।" },
+    { "en": "Hindi clues: 'खाया / गया / गई' or 'या था' → simple past; 'रहा था / रही थी' → past continuous; 'चुका था / ले चुका था' → past perfect; '… से … रहा था' → past perfect continuous.", "hi": "पहचान: 'खाया / गया' → Simple Past; 'रहा था' → Past Continuous; 'चुका था' → Past Perfect; 'से … रहा था' (समय के साथ) → Past Perfect Continuous।" }
+  ],
+  "formulas": [
+    { "formula": "Simple past (+): Subject + V2 + object", "example": "We visited Agra last month." },
+    { "formula": "Simple past (–): Subject + did not + V1", "example": "Sunil did not attend the class." },
+    { "formula": "Simple past (?): Did + subject + V1 …?", "example": "Did you lock the door?" },
+    { "formula": "Past continuous (+): Subject + was/were + V-ing", "example": "The kids were flying kites on the roof." },
+    { "formula": "Past continuous (–): Subject + was/were + not + V-ing", "example": "I was not listening to the teacher." },
+    { "formula": "Past continuous (?): Was/Were + subject + V-ing …?", "example": "Were you sleeping when I called?" },
+    { "formula": "Past perfect (+): Subject + had + V3", "example": "The film had started before we arrived." },
+    { "formula": "Past perfect (–): Subject + had + not + V3", "example": "I had not seen snow before that trip." },
+    { "formula": "Past perfect (?): Had + subject + V3 …?", "example": "Had they eaten before the guests came?" },
+    { "formula": "Past perfect continuous (+): Subject + had been + V-ing + for/since", "example": "It had been raining for three days." },
+    { "formula": "Past perfect continuous (–): Subject + had not been + V-ing", "example": "He had not been sleeping well before the exam." },
+    { "formula": "Past perfect continuous (?): Had + subject + been + V-ing …?", "example": "How long had you been living there?" },
+    { "formula": "Past continuous (long) + when + simple past (short)", "example": "I was crossing the road when my phone rang." }
+  ],
+  "examples": {
+    "basic": [
+      { "en": "I went to the market yesterday.", "hi": "मैं कल बाज़ार गया। (Simple Past)" },
+      { "en": "She did not come to school on Monday.", "hi": "वह सोमवार को स्कूल नहीं आई। (Simple Past, negative)" },
+      { "en": "Did you see the rainbow?", "hi": "क्या तुमने इंद्रधनुष देखा? (Simple Past, question)" },
+      { "en": "We were playing when it started to rain.", "hi": "जब बारिश शुरू हुई तब हम खेल रहे थे। (Past Continuous)" },
+      { "en": "The movie had already started.", "hi": "फ़िल्म पहले ही शुरू हो चुकी थी। (Past Perfect)" }
+    ],
+    "intermediate": [
+      { "en": "My grandfather worked in the railways for thirty years.", "hi": "मेरे दादाजी ने तीस साल रेलवे में काम किया। (अब काम नहीं करते — Simple Past)" },
+      { "en": "What were you doing at 8 o'clock last night?", "hi": "कल रात 8 बजे तुम क्या कर रहे थे? (Past Continuous)" },
+      { "en": "While Mom was cooking, Dad was setting the table.", "hi": "जब माँ खाना बना रही थीं, पापा मेज़ लगा रहे थे। (दो काम साथ-साथ)" },
+      { "en": "When I reached the bank, it had closed.", "hi": "जब मैं बैंक पहुँचा, वह बंद हो चुका था। (Past Perfect — पहले बंद हुआ)" },
+      { "en": "I didn't know her name, so I asked her.", "hi": "मुझे उसका नाम नहीं पता था, इसलिए मैंने पूछ लिया। (know — stative)" },
+      { "en": "They had been waiting for an hour when the doctor arrived.", "hi": "डॉक्टर के आने तक वे एक घंटे से इंतज़ार कर रहे थे। (Past Perfect Continuous)" }
+    ],
+    "advanced": [
+      { "en": "By the time the fire brigade arrived, the neighbours had put out the fire.", "hi": "दमकल के आने तक पड़ोसी आग बुझा चुके थे।" },
+      { "en": "She was tired because she had been working on the report all night.", "hi": "वह थकी हुई थी क्योंकि वह पूरी रात रिपोर्ट पर काम करती रही थी। (थकान का कारण — Past Perfect Continuous)" },
+      { "en": "I had never travelled by plane until I joined this company.", "hi": "इस कंपनी में आने से पहले मैंने कभी हवाई जहाज़ से यात्रा नहीं की थी।" },
+      { "en": "As we were driving through the ghats, a thick fog came down.", "hi": "जब हम घाट से गाड़ी चला रहे थे, तभी घना कोहरा छा गया।" },
+      { "en": "He admitted that he had not read the instructions carefully.", "hi": "उसने माना कि उसने निर्देश ध्यान से नहीं पढ़े थे।" },
+      { "en": "The ground was wet; it had been raining all morning.", "hi": "ज़मीन गीली थी; सुबह भर बारिश होती रही थी।" }
+    ]
+  },
+  "correctIncorrect": [
+    { "incorrect": "Did he went to the office?", "correct": "Did he go to the office?", "why": "After 'did', always use V1.", "whyHindi": "Did पहले से past बताता है — उसके बाद V1 (go) आएगा।" },
+    { "incorrect": "I didn't saw him.", "correct": "I didn't see him.", "why": "didn't + V1, not V2.", "whyHindi": "Didn't के बाद V1 — see।" },
+    { "incorrect": "I have seen him yesterday.", "correct": "I saw him yesterday.", "why": "'Yesterday' needs the simple past.", "whyHindi": "Yesterday के साथ simple past — saw।" },
+    { "incorrect": "I was went to Pune last week.", "correct": "I went to Pune last week.", "why": "The simple past is just V2. Do not add was.", "whyHindi": "'मैं पुणे गया था' = I went to Pune — was + V2 कभी नहीं।" },
+    { "incorrect": "When I reached, the class already started.", "correct": "When I reached, the class had already started.", "why": "The class started before I reached, so the earlier action needs the past perfect.", "whyHindi": "क्लास मेरे पहुँचने से पहले शुरू हो चुकी थी — had started।" },
+    { "incorrect": "I was knowing the answer.", "correct": "I knew the answer.", "why": "'Know' is a stative verb and is not used in the continuous form.", "whyHindi": "Know के साथ -ing नहीं लगता — I knew।" },
+    { "incorrect": "Did you were at home?", "correct": "Were you at home?", "why": "With be, make the question with was/were — no 'did'.", "whyHindi": "Be वाले वाक्य में did नहीं लगता — Were you at home?" },
+    { "incorrect": "While I watched TV, the light was going off.", "correct": "While I was watching TV, the light went off.", "why": "The long background action is past continuous; the short sudden action is simple past.", "whyHindi": "लंबा चलता काम (TV देखना) = was watching; अचानक हुआ काम (बत्ती जाना) = went off।" }
+  ],
+  "dailyUse": [
+    { "en": "Did you have breakfast?", "hi": "नाश्ता किया?" },
+    { "en": "I was just thinking about you.", "hi": "मैं अभी तुम्हारे बारे में ही सोच रहा था।" },
+    { "en": "Sorry, I didn't hear you.", "hi": "माफ़ कीजिए, मैंने सुना नहीं।" },
+    { "en": "The bus had already left when I reached the stop.", "hi": "मैं स्टॉप पर पहुँचा तब तक बस जा चुकी थी।" },
+    { "en": "Where were you last night?", "hi": "कल रात तुम कहाँ थे?" }
+  ],
+  "exercises": {
+    "mcq": [
+      { "id": "m1", "question": "We ___ a new TV last Diwali.", "options": ["buy", "bought", "have bought", "had been buying"], "answer": 1, "explanation": "'Last Diwali' is a finished past time → simple past: bought.", "explanationHindi": "Last Diwali = बीता समय → bought।" },
+      { "id": "m2", "question": "___ she call you yesterday?", "options": ["Does", "Did", "Was", "Had"], "answer": 1, "explanation": "Simple past question: Did + subject + V1.", "explanationHindi": "Simple Past का सवाल → Did + V1।" },
+      { "id": "m3", "question": "Choose the correct sentence.", "options": ["He didn't came.", "He didn't come.", "He not came.", "He don't came."], "answer": 1, "explanation": "didn't + V1: He didn't come.", "explanationHindi": "Didn't + V1 → come।" },
+      { "id": "m4", "question": "I ___ dinner when the guests arrived.", "options": ["cooked", "was cooking", "am cooking", "have cooked"], "answer": 1, "explanation": "A longer action in progress interrupted by a short action → past continuous.", "explanationHindi": "चलता काम (खाना बना रहा था) + अचानक आए मेहमान → was cooking।" },
+      { "id": "m5", "question": "The patient ___ before the doctor came.", "options": ["died", "had died", "has died", "was died"], "answer": 1, "explanation": "The earlier of two past actions → past perfect: had died.", "explanationHindi": "डॉक्टर के आने से पहले हो चुका था → had died।" },
+      { "id": "m6", "question": "'वे दो घंटे से खेल रहे थे जब बारिश शुरू हुई।' = ?", "options": ["They played for two hours when it started raining.", "They were playing since two hours when it started raining.", "They had been playing for two hours when it started raining.", "They have been playing for two hours when it started raining."], "answer": 2, "explanation": "'से … रहे थे' up to a past moment → past perfect continuous with 'for'.", "explanationHindi": "'से … रहे थे' → had been playing + for।" },
+      { "id": "m7", "question": "___ you at the wedding last Sunday?", "options": ["Did", "Was", "Were", "Had"], "answer": 2, "explanation": "With 'be', the past question uses Were for 'you'.", "explanationHindi": "Be वाले सवाल में you के साथ Were।" },
+      { "id": "m8", "question": "While she ___ to the station, she met an old friend.", "options": ["walked", "was walking", "has walked", "walks"], "answer": 1, "explanation": "'While' + the longer action in progress → past continuous.", "explanationHindi": "While के साथ लंबा चलता काम → was walking।" },
+      { "id": "m9", "question": "I ___ him for years before we became business partners.", "options": ["was knowing", "had known", "have known", "know"], "answer": 1, "explanation": "'Know' is stative, so use past perfect (not continuous) for a state up to a past time.", "explanationHindi": "Know stative है — had known, 'was knowing' नहीं।" },
+      { "id": "m10", "question": "Which sentence is correct?", "options": ["I have visited Goa in 2022.", "I visited Goa in 2022.", "I had visit Goa in 2022.", "I was visited Goa in 2022."], "answer": 1, "explanation": "'In 2022' is a finished time → simple past.", "explanationHindi": "In 2022 = बीता समय → visited।" }
+    ],
+    "fillBlank": [
+      { "id": "f1", "sentence": "My father ___ me a watch on my birthday. (give)", "answer": "gave", "accept": [], "hint": "simple past, V2", "explanation": "Give → gave (irregular V2)." },
+      { "id": "f2", "sentence": "Rina ___ her homework last night. (not / finish)", "answer": "didn't finish", "accept": ["did not finish"], "hint": "simple past negative", "explanation": "did not + V1." },
+      { "id": "f3", "sentence": "At 10 p.m. yesterday, we ___ a movie. (watch)", "answer": "were watching", "accept": [], "hint": "in progress at a past time", "explanation": "An action in progress at a specific past moment → past continuous." },
+      { "id": "f4", "sentence": "When we got home, someone ___ the window. (break)", "answer": "had broken", "accept": [], "hint": "earlier past", "explanation": "The window was broken before we got home → past perfect." },
+      { "id": "f5", "sentence": "Her eyes were red because she ___ . (cry)", "answer": "had been crying", "accept": ["had cried"], "hint": "continuing before a past time", "explanation": "An activity that went on before a past moment and caused a visible result → past perfect continuous." },
+      { "id": "f6", "sentence": "Did the train ___ on time? (arrive)", "answer": "arrive", "accept": [], "hint": "after did", "explanation": "After did, use V1." },
+      { "id": "f7", "sentence": "The phone rang while I ___ a bath. (take)", "answer": "was taking", "accept": [], "hint": "while + longer action", "explanation": "'While' + action in progress → past continuous." }
+    ],
+    "correction": [
+      { "id": "c1", "incorrect": "Did you went to the party?", "correct": "Did you go to the party?", "accept": [], "explanation": "After 'did', use V1: go." },
+      { "id": "c2", "incorrect": "She has bought this saree last month.", "correct": "She bought this saree last month.", "accept": [], "explanation": "'Last month' needs the simple past." },
+      { "id": "c3", "incorrect": "I was reached the office late.", "correct": "I reached the office late.", "accept": [], "explanation": "Simple past is just V2 — no 'was'." },
+      { "id": "c4", "incorrect": "When the police came, the thief already ran away.", "correct": "When the police came, the thief had already run away.", "accept": [], "explanation": "The earlier action needs the past perfect: had run." },
+      { "id": "c5", "incorrect": "They was sleeping when I knocked.", "correct": "They were sleeping when I knocked.", "accept": [], "explanation": "With they, use were." },
+      { "id": "c6", "incorrect": "He had been worked there for ten years.", "correct": "He had been working there for ten years.", "accept": [], "explanation": "Past perfect continuous is had been + V-ing." }
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "slug": "interview-preparation",
+  "kind": "lesson",
+  "title": "Interview Preparation",
+  "hindiTitle": "इंटरव्यू की तैयारी",
+  "minutes": 30,
+  "intro": {
+    "en": "Prepare strong, natural English answers for job interviews: introducing yourself, answering behavioural questions with the STAR method, handling tricky questions about weaknesses and salary, and asking smart questions at the end.",
+    "hi": "जॉब इंटरव्यू के लिए दमदार और स्वाभाविक अंग्रेज़ी जवाब तैयार कीजिए: अपना परिचय, STAR तरीके से behavioural सवालों के जवाब, कमज़ोरी और सैलरी जैसे मुश्किल सवाल, और आख़िर में समझदारी भरे सवाल पूछना।"
+  },
+  "sections": [
+    {
+      "heading": "'Tell me about yourself'",
+      "en": "This is not a request for your life story. Use a 60–90 second structure: present (current role and key strength), past (relevant experience and one achievement), future (why this role). Don't repeat your CV line by line, and don't start with your father's occupation or your hometown.",
+      "hi": "यह सवाल आपकी पूरी जीवनी नहीं माँगता। 60–90 सेकंड का ढाँचा अपनाइए: वर्तमान (अभी क्या करते हैं और आपकी ख़ास ताक़त), अतीत (प्रासंगिक अनुभव और एक उपलब्धि), भविष्य (यह नौकरी क्यों)। CV को लाइन-दर-लाइन मत दोहराइए, और 'My father is a…' या 'I am from…' से शुरुआत मत कीजिए — यह भारत में बहुत आम है पर इंटरव्यू में कमज़ोर लगता है।",
+      "examples": [
+        { "en": "I'm currently a senior analyst at a private bank, where I manage reconciliation for about 40 branches.", "hi": "मैं अभी एक प्राइवेट बैंक में सीनियर एनालिस्ट हूँ, जहाँ मैं लगभग 40 ब्रांचों का reconciliation संभालता हूँ।", "note": "Present" },
+        { "en": "Before that, I spent three years in an insurance back office, where I automated a manual report and cut processing time by half.", "hi": "उससे पहले मैंने तीन साल एक इंश्योरेंस बैक ऑफ़िस में काम किया, जहाँ मैंने एक मैन्युअल रिपोर्ट को automate करके प्रोसेसिंग टाइम आधा कर दिया।", "note": "Past + achievement with a number" },
+        { "en": "I'm now looking for a role where I can work more closely with data and business teams, which is why this position really appeals to me.", "hi": "अब मैं ऐसा रोल ढूँढ रहा हूँ जहाँ डेटा और बिज़नेस टीमों के साथ ज़्यादा क़रीब से काम कर सकूँ, इसीलिए यह पोज़िशन मुझे बहुत आकर्षित करती है।", "note": "Future" }
+      ],
+      "rules": [
+        { "en": "Use the present perfect for experience up to now: 'I have worked in banking for five years' (not 'I am working since five years').", "hi": "अब तक के अनुभव के लिए present perfect: 'I have worked … for five years' — 'I am working since five years' ग़लत है।" },
+        { "en": "Quantify achievements: numbers make claims believable.", "hi": "उपलब्धियाँ आँकड़ों में बताइए — नंबर आपकी बात को भरोसेमंद बनाते हैं।" }
+      ]
+    },
+    {
+      "heading": "Behavioural questions and the STAR method",
+      "en": "Questions such as 'Tell me about a time you handled a difficult customer' need a story. STAR keeps it focused: Situation (brief context), Task (your responsibility), Action (what YOU did — the longest part), Result (outcome, ideally measurable, plus what you learnt). Use past tenses and 'I', not 'we', for your actions.",
+      "hi": "'Tell me about a time…' वाले सवालों में एक छोटी कहानी चाहिए। STAR ढाँचा कहानी को भटकने नहीं देता: Situation (थोड़ा संदर्भ), Task (आपकी ज़िम्मेदारी), Action (आपने ख़ुद क्या किया — यही सबसे लंबा हिस्सा हो), Result (नतीजा, हो सके तो आँकड़ों में, और आपने क्या सीखा)। Past tense इस्तेमाल कीजिए, और अपने काम के लिए 'we' नहीं 'I' कहिए — इंटरव्यूअर आपको जानना चाहता है, टीम को नहीं।",
+      "table": {
+        "columns": ["Step", "Model answer (handling an angry customer)"],
+        "rows": [
+          ["Situation", "A policyholder's claim had been pending for six weeks and he called our branch very upset."],
+          ["Task", "As the customer service lead, I had to resolve it and keep him from cancelling his other policies."],
+          ["Action", "I listened without interrupting, apologised for the delay, traced the file to a missing discharge summary, and called the hospital myself to get it."],
+          ["Result", "The claim was settled within four days, he renewed all three policies, and we later added a document checklist that reduced similar delays by 30%."]
+        ]
+      },
+      "rules": [
+        { "en": "Keep Situation and Task short — two sentences together.", "hi": "Situation और Task छोटे रखिए — कुल मिलाकर दो वाक्य।" },
+        { "en": "Choose real examples; interviewers ask follow-up questions that expose invented stories.", "hi": "असली उदाहरण चुनिए — इंटरव्यूअर follow-up सवाल पूछकर बनावटी कहानी पकड़ लेते हैं।" }
+      ]
+    },
+    {
+      "heading": "Tricky questions",
+      "en": "Weakness, salary, gaps and reasons for leaving are where candidates lose marks. Answer honestly, briefly and positively; never criticise a former employer.",
+      "hi": "कमज़ोरी, सैलरी, करियर गैप और नौकरी छोड़ने का कारण — यहीं ज़्यादातर उम्मीदवार अंक गँवाते हैं। ईमानदारी से, छोटा और सकारात्मक जवाब दीजिए; पुरानी कंपनी या बॉस की बुराई कभी मत कीजिए।",
+      "examples": [
+        { "en": "Weakness: 'I used to find it hard to delegate, so I'd end up doing too much myself. Over the last year I've started assigning clear tasks with check-in dates, and it's made the whole team faster.'", "hi": "कमज़ोरी: असली कमज़ोरी बताइए और साथ में दिखाइए कि आप उस पर क्या काम कर रहे हैं।", "note": "Real weakness + improvement. Avoid 'I'm a perfectionist'." },
+        { "en": "Reason for leaving: 'I've learnt a lot in my current role, but I'm looking for bigger challenges in analytics, which my current team doesn't offer.'", "hi": "नौकरी छोड़ने का कारण: आगे बढ़ने की चाह बताइए, पुरानी जगह की शिकायत नहीं।" },
+        { "en": "Salary: 'Based on my experience and the market for this role, I'm looking for something in the range of 14 to 16 lakh, but I'm open to discussing the full package.'", "hi": "सैलरी: एक रेंज बताइए और लचीलापन दिखाइए।" },
+        { "en": "Career gap: 'I took a year off to care for a family member. During that time I completed a certification in data analytics, so I'm ready to get back to work.'", "hi": "करियर गैप: सीधा कारण बताइए और उस दौरान सीखी गई चीज़ों पर ज़ोर दीजिए।" }
+      ]
+    },
+    {
+      "heading": "Questions to ask and phrases to avoid",
+      "en": "At the end you will hear 'Do you have any questions for us?' Always ask one or two. Also replace common Indian-English interview habits with natural alternatives.",
+      "hi": "आख़िर में 'Do you have any questions for us?' ज़रूर पूछा जाता है। 'No, sir' कहने के बजाय एक-दो अच्छे सवाल पूछिए — इससे आपकी रुचि दिखती है। साथ ही इंटरव्यू की कुछ आम Indian-English आदतों को स्वाभाविक वाक्यों से बदलिए।",
+      "examples": [
+        { "en": "What would success look like in this role after six months?", "hi": "छह महीने बाद इस रोल में सफलता किसे माना जाएगा?" },
+        { "en": "How is the team structured, and who would I be working with most closely?", "hi": "टीम का ढाँचा कैसा है, और मैं सबसे ज़्यादा किसके साथ काम करूँगा?" },
+        { "en": "What are the next steps in the process?", "hi": "प्रक्रिया में अगला चरण क्या है?" }
+      ],
+      "table": {
+        "columns": ["Avoid", "Say instead"],
+        "rows": [
+          ["Myself Rahul.", "I'm Rahul. / My name is Rahul."],
+          ["I am having 5 years experience.", "I have five years of experience."],
+          ["I am working here since 2021.", "I have been working here since 2021."],
+          ["I am a hard worker and team player.", "Give a short example that shows it."],
+          ["Sir/Ma'am in every sentence", "Use their name once or twice, or nothing."]
+        ]
+      }
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "rewrite", "prompt": "Correct the error: Myself Anjali and I am from Lucknow.", "answer": "I'm Anjali, and I'm from Lucknow.", "accept": ["I am Anjali, and I am from Lucknow.", "My name is Anjali, and I'm from Lucknow.", "My name is Anjali and I am from Lucknow.", "I'm Anjali and I'm from Lucknow.", "I am Anjali and I am from Lucknow.", "My name is Anjali, and I am from Lucknow."], "explanation": "'Myself' cannot be the subject; say 'I'm…' or 'My name is…'." },
+    { "id": "p2", "type": "rewrite", "prompt": "Correct the error: I am having six years experience in banking.", "answer": "I have six years of experience in banking.", "accept": ["I have six years' experience in banking.", "I've got six years of experience in banking."], "explanation": "'Have' (possession) is not used in the continuous; add 'of' or the apostrophe." },
+    { "id": "p3", "type": "rewrite", "prompt": "Correct the error: I am working in Nexa Infotech since 2020.", "answer": "I have been working at Nexa Infotech since 2020.", "accept": ["I've been working at Nexa Infotech since 2020.", "I have worked at Nexa Infotech since 2020.", "I have been working with Nexa Infotech since 2020.", "I have been working for Nexa Infotech since 2020.", "I've worked at Nexa Infotech since 2020."], "explanation": "Action from past to now with 'since' → present perfect (continuous). Use 'at/for/with' a company." },
+    { "id": "p4", "type": "answer", "prompt": "In the STAR method, what does the 'A' stand for?", "answer": "Action", "accept": ["action"], "explanation": "Situation, Task, Action, Result." },
+    { "id": "p5", "type": "answer", "prompt": "Which STAR step should be the longest?", "answer": "Action", "accept": ["The action", "The action step"], "explanation": "Interviewers want to know what you personally did." },
+    { "id": "p6", "type": "translate", "prompt": "इस प्रक्रिया में अगला चरण क्या है?", "answer": "What are the next steps in the process?", "accept": ["What is the next step in the process?", "What's the next step in the process?", "What are the next steps?", "What is the next step?"], "explanation": "A natural closing question." },
+    { "id": "p7", "type": "fill", "prompt": "I ___ the claim process by introducing a document checklist. (past of 'improve')", "answer": "improved", "accept": [], "explanation": "Use the past simple for the Action and Result steps." },
+    { "id": "p8", "type": "rewrite", "prompt": "Make it positive: I'm leaving because my manager is terrible.", "answer": "I'm looking for new challenges and more growth.", "accept": ["I'm looking for new challenges.", "I'm looking for more growth and new challenges.", "I am looking for new challenges and more growth.", "I'm looking for a role with more growth."], "explanation": "Focus on what you are moving towards, not what you are escaping." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "What is the best opening for 'Tell me about yourself'?", "options": ["My father is a government officer and my mother is a housewife.", "I'm a senior analyst at a private bank, where I lead reconciliation for 40 branches.", "Myself Vikram, from Patna.", "As you can see in my CV…"], "answer": 1, "explanation": "Start with your current professional role and strength.", "explanationHindi": "अपने मौजूदा प्रोफ़ेशनल रोल और ख़ूबी से शुरू कीजिए, परिवार से नहीं।" },
+    { "id": "q2", "question": "In STAR answers, which pronoun should you mostly use for the action?", "options": ["we", "they", "I", "you"], "answer": 2, "explanation": "The interviewer is assessing you, so describe your actions with 'I'.", "explanationHindi": "इंटरव्यूअर आपको परख रहा है, इसलिए अपने काम के लिए 'I' कहिए।" },
+    { "id": "q3", "question": "Which is the best answer about a weakness?", "options": ["I don't have any weaknesses.", "I'm a perfectionist.", "I used to struggle with public speaking, so I joined a Toastmasters club and now present monthly reviews.", "I get angry quickly and can't change."], "answer": 2, "explanation": "A real weakness with clear improvement is honest and convincing.", "explanationHindi": "असली कमज़ोरी और उस पर किया गया सुधार — ईमानदार और भरोसेमंद जवाब।" },
+    { "id": "q4", "question": "Choose the correct sentence.", "options": ["I am working here since 2019.", "I have been working here since 2019.", "I work here since 2019.", "I am work here from 2019."], "answer": 1, "explanation": "Since + starting point → present perfect continuous.", "explanationHindi": "Since के साथ present perfect continuous: have been working।" },
+    { "id": "q5", "question": "When asked 'Why are you leaving your current job?', you should…", "options": ["criticise your manager", "talk about growth and new challenges", "say 'no reason'", "talk about office politics"], "answer": 1, "explanation": "Keep it forward-looking and positive.", "explanationHindi": "आगे बढ़ने की बात कीजिए, शिकायत नहीं।" },
+    { "id": "q6", "question": "'Do you have any questions for us?' The best reply is…", "options": ["No, sir, everything is clear.", "What would success look like in this role after six months?", "How many leaves do I get?", "When can I join?"], "answer": 1, "explanation": "It shows interest in performing well.", "explanationHindi": "इस सवाल से पता चलता है कि आप अच्छा काम करने में रुचि रखते हैं।" },
+    { "id": "q7", "question": "How should you handle a salary question?", "options": ["Refuse to answer.", "Give a researched range and show flexibility.", "Ask for double your current pay.", "Say 'whatever you give'."], "answer": 1, "explanation": "A range shows you know your value while leaving room to negotiate.", "explanationHindi": "रेंज बताने से पता चलता है कि आप अपनी क़ीमत जानते हैं, और बातचीत की गुंजाइश भी रहती है।" },
+    { "id": "q8", "question": "Why should you add numbers to achievements?", "options": ["They make answers longer.", "They make claims specific and believable.", "Interviewers like maths.", "It hides weaknesses."], "answer": 1, "explanation": "'Cut processing time by 50%' is more convincing than 'improved the process'.", "explanationHindi": "आँकड़े दावे को ठोस और भरोसेमंद बनाते हैं।" },
+    { "id": "q9", "question": "Which is the natural way to state experience?", "options": ["I am having 4 years experience.", "I have 4 years of experience.", "I have experience of 4 years having.", "My experience is having 4 years."], "answer": 1, "explanation": "'Have' for possession, not 'am having'; add 'of'.", "explanationHindi": "Possession के लिए 'have', 'am having' नहीं।" }
+  ]
+}

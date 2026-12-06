@@ -1,0 +1,90 @@
+{
+  "slug": "greetings",
+  "kind": "lesson",
+  "title": "Greetings and Polite Words",
+  "hindiTitle": "अभिवादन और विनम्र शब्द",
+  "minutes": 12,
+  "intro": {
+    "en": "Learn how to say hello and goodbye, ask 'How are you?', and use the magic words: please, thank you and sorry.",
+    "hi": "नमस्ते और अलविदा कहना, 'How are you?' पूछना, और जादुई शब्द — please, thank you और sorry — इस्तेमाल करना सीखिए।"
+  },
+  "sections": [
+    {
+      "heading": "Saying hello",
+      "en": "'Hello' works everywhere. 'Hi' is friendly and informal — use it with friends and family.",
+      "hi": "'Hello' हर जगह चलता है। 'Hi' दोस्ताना और अनौपचारिक है — इसे दोस्तों और घरवालों के साथ इस्तेमाल कीजिए।",
+      "table": {
+        "columns": ["Greeting", "When", "Hindi"],
+        "rows": [
+          ["Good morning", "from early morning until 12 noon", "सुप्रभात / नमस्ते (सुबह)"],
+          ["Good afternoon", "from 12 noon until about 5 pm", "नमस्ते (दोपहर)"],
+          ["Good evening", "from about 5 pm, when you meet someone", "नमस्ते (शाम)"],
+          ["Good night", "only when leaving or going to sleep", "शुभ रात्रि"]
+        ]
+      },
+      "rules": [
+        { "en": "'Good night' is NOT a hello. It means goodbye at night. When you meet someone at night, say 'Good evening'.", "hi": "'Good night' मिलते समय नहीं बोलते। यह रात को विदा होते या सोने जाते समय बोला जाता है। रात को किसी से मिलें तो 'Good evening' कहिए।" },
+        { "en": "Add the person's name or 'sir' / 'ma'am' to be polite: Good morning, ma'am.", "hi": "विनम्र होने के लिए नाम या sir / ma'am जोड़िए: Good morning, ma'am।" }
+      ]
+    },
+    {
+      "heading": "How are you?",
+      "en": "After hello, people often ask 'How are you?'. Answer, then ask back.",
+      "hi": "Hello के बाद लोग अक्सर पूछते हैं 'How are you?' (आप कैसे हैं?)। जवाब दीजिए, और फिर वापस पूछिए।",
+      "examples": [
+        { "en": "How are you? — I'm fine, thank you. And you?", "hi": "आप कैसे हैं? — मैं ठीक हूँ, धन्यवाद। और आप?" },
+        { "en": "I'm very well, thanks.", "hi": "मैं बहुत अच्छा हूँ, धन्यवाद।" },
+        { "en": "I'm good. How about you?", "hi": "मैं अच्छा हूँ। आप बताइए?" },
+        { "en": "Not bad.", "hi": "ठीक-ठाक।" },
+        { "en": "Not so good. I have a cold.", "hi": "ज़्यादा अच्छा नहीं। मुझे ज़ुकाम है।" },
+        { "en": "Nice to meet you. — Nice to meet you too.", "hi": "आपसे मिलकर अच्छा लगा। — मुझे भी आपसे मिलकर अच्छा लगा।", "note": "Say this when you meet someone for the first time." }
+      ]
+    },
+    {
+      "heading": "Saying goodbye",
+      "en": "Use these words when you leave.",
+      "hi": "जाते समय ये शब्द बोलिए।",
+      "words": [
+        { "en": "Goodbye", "hi": "अलविदा / फिर मिलेंगे", "emoji": "👋", "example": "Goodbye, see you tomorrow." },
+        { "en": "Bye", "hi": "बाय", "emoji": "👋", "example": "Bye, Mummy!" },
+        { "en": "See you later", "hi": "बाद में मिलते हैं", "example": "I'm going to the market. See you later." },
+        { "en": "See you tomorrow", "hi": "कल मिलते हैं", "example": "Bye, Ravi. See you tomorrow." },
+        { "en": "Take care", "hi": "अपना ध्यान रखना", "example": "Bye, take care!" },
+        { "en": "Good night", "hi": "शुभ रात्रि", "emoji": "🌙", "example": "Good night, sleep well." }
+      ]
+    },
+    {
+      "heading": "Magic words: please, thank you, sorry",
+      "en": "Polite words make people happy to help you. Use them often.",
+      "hi": "विनम्र शब्दों से लोग ख़ुशी से आपकी मदद करते हैं। इन्हें ख़ूब इस्तेमाल कीजिए। अंग्रेज़ी में please और thank you बहुत ज़्यादा बोले जाते हैं — हिंदी से भी ज़्यादा।",
+      "words": [
+        { "en": "please", "hi": "कृपया", "emoji": "🙏", "example": "Please give me some water." },
+        { "en": "thank you / thanks", "hi": "धन्यवाद / शुक्रिया", "emoji": "😊", "example": "Thank you for your help." },
+        { "en": "You're welcome.", "hi": "कोई बात नहीं / आपका स्वागत है", "example": "Thank you! — You're welcome." },
+        { "en": "sorry", "hi": "माफ़ कीजिए / सॉरी", "emoji": "😔", "example": "Sorry, I am late." },
+        { "en": "excuse me", "hi": "सुनिए / माफ़ कीजिए (ध्यान खींचने के लिए)", "example": "Excuse me, where is the bus stop?" },
+        { "en": "That's OK. / No problem.", "hi": "कोई बात नहीं।", "example": "Sorry! — That's OK." }
+      ],
+      "rules": [
+        { "en": "Use 'Excuse me' before you ask a stranger something or pass by someone. Use 'Sorry' after you make a mistake.", "hi": "किसी अजनबी से कुछ पूछने या रास्ता माँगने से पहले 'Excuse me' कहिए। ग़लती हो जाने के बाद 'Sorry' कहिए।" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "answer", "prompt": "It is 8 o'clock in the morning. How do you greet your teacher?", "answer": "Good morning.", "accept": ["Good morning, ma'am.", "Good morning, sir.", "Good morning, teacher.", "Good morning ma'am", "Good morning sir"], "explanation": "Before 12 noon we say 'Good morning'." },
+    { "id": "p2", "type": "answer", "prompt": "Someone asks: How are you?", "answer": "I'm fine, thank you.", "accept": ["I am fine, thank you.", "I'm fine, thanks.", "I'm good, thank you.", "I'm fine.", "I am fine.", "I'm fine, thank you. And you?", "Very well, thank you.", "I'm good."], "explanation": "A common reply: I'm fine, thank you. And you?" },
+    { "id": "p3", "type": "translate", "prompt": "धन्यवाद।", "answer": "Thank you.", "accept": ["Thanks.", "Thank you very much."], "explanation": "धन्यवाद = thank you / thanks." },
+    { "id": "p4", "type": "fill", "prompt": "Thank you! — You're ___.", "answer": "welcome", "accept": [], "explanation": "The reply to 'thank you' is 'You're welcome'." },
+    { "id": "p5", "type": "translate", "prompt": "माफ़ कीजिए, मुझे देर हो गई।", "answer": "Sorry, I am late.", "accept": ["Sorry, I'm late.", "I'm sorry I'm late.", "I am sorry, I am late.", "Sorry for being late."], "explanation": "After a mistake (being late), say 'Sorry'." },
+    { "id": "p6", "type": "rewrite", "prompt": "Make it polite: Give me the salt.", "answer": "Please give me the salt.", "accept": ["Give me the salt, please.", "Could you please give me the salt?", "Can you give me the salt, please?"], "explanation": "Add 'please' to make a request polite." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "You meet a friend at 7 pm. What do you say?", "options": ["Good night", "Good morning", "Good evening", "Good afternoon"], "answer": 2, "explanation": "When we meet someone in the evening, we say 'Good evening'. 'Good night' is only for leaving.", "explanationHindi": "शाम को मिलने पर 'Good evening' कहते हैं; 'Good night' सिर्फ़ विदा होते समय।" },
+    { "id": "q2", "question": "What is a good reply to 'How are you?'", "options": ["I am Ravi.", "I'm fine, thank you.", "I am twenty.", "Yes, please."], "answer": 1, "explanation": "'How are you?' asks how you feel: I'm fine, thank you.", "explanationHindi": "'How are you?' हाल पूछता है, इसलिए जवाब: I'm fine, thank you।" },
+    { "id": "q3", "question": "Someone says 'Thank you'. You reply…", "options": ["Sorry.", "Please.", "You're welcome.", "Excuse me."], "answer": 2, "explanation": "The usual reply to thank you is 'You're welcome'.", "explanationHindi": "Thank you का जवाब 'You're welcome' होता है।" },
+    { "id": "q4", "question": "You want to ask a stranger the way. You start with…", "options": ["Excuse me,", "Sorry,", "Good night,", "Bye,"], "answer": 0, "explanation": "Use 'Excuse me' to get a stranger's attention politely.", "explanationHindi": "अजनबी का ध्यान खींचने के लिए 'Excuse me' कहते हैं।" },
+    { "id": "q5", "question": "When do you say 'Good night'?", "options": ["When you meet someone at 9 am", "When you go to sleep or leave at night", "At lunch time", "When you meet someone at night"], "answer": 1, "explanation": "'Good night' is said when leaving or going to bed at night.", "explanationHindi": "'Good night' रात को विदा होते या सोने जाते समय कहते हैं।" },
+    { "id": "q6", "question": "Which is the most polite?", "options": ["Water.", "Give water.", "Please give me some water.", "I want water now."], "answer": 2, "explanation": "'Please' makes a request polite.", "explanationHindi": "'Please' लगाने से बात विनम्र बनती है।" },
+    { "id": "q7", "question": "You meet someone for the first time. You say…", "options": ["Nice to meet you.", "See you later.", "Take care.", "Good night."], "answer": 0, "explanation": "On meeting someone new: Nice to meet you.", "explanationHindi": "पहली बार मिलने पर: Nice to meet you।" }
+  ]
+}

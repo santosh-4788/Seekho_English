@@ -1,0 +1,6951 @@
+{
+ "source": "seekho-core",
+ "entries": [
+  {
+   "word": "achieve",
+   "pos": "verb",
+   "ipa": "/əˈtʃiːv/",
+   "respelling": "uh-CHEEV",
+   "hindi": "हासिल करना",
+   "hindiAlt": [
+    "प्राप्त करना",
+    "पूरा करना"
+   ],
+   "definition": "to succeed in getting or reaching something after working hard for it",
+   "hindiExplanation": "मेहनत के बाद कोई लक्ष्य या नतीजा पाने को achieve कहते हैं। आम तौर पर achieve a goal, achieve a target जैसे शब्दों के साथ आता है; छोटी-मोटी चीज़ें 'मिलने' के लिए इसका प्रयोग नहीं होता।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Our team achieved its sales target two weeks early.",
+     "hi": "हमारी टीम ने अपना सेल्स टारगेट दो हफ़्ते पहले ही हासिल कर लिया।"
+    },
+    {
+     "en": "Priya worked every evening to achieve a high score in the exam.",
+     "hi": "परीक्षा में अच्छे अंक पाने के लिए प्रिया ने हर शाम मेहनत की।"
+    }
+   ],
+   "synonyms": [
+    "accomplish",
+    "attain",
+    "reach"
+   ],
+   "antonyms": [
+    "fail"
+   ],
+   "related": [
+    "achievement",
+    "achievable",
+    "achiever"
+   ],
+   "forms": [
+    {
+     "label": "past",
+     "form": "achieved"
+    },
+    {
+     "label": "past participle",
+     "form": "achieved"
+    },
+    {
+     "label": "-ing",
+     "form": "achieving"
+    },
+    {
+     "label": "3rd person",
+     "form": "achieves"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "achieve a goal",
+     "hi": "लक्ष्य हासिल करना"
+    },
+    {
+     "en": "achieve a target",
+     "hi": "टारगेट पूरा करना"
+    },
+    {
+     "en": "achieve success",
+     "hi": "सफलता पाना"
+    }
+   ],
+   "formal": "attain",
+   "informal": "pull off"
+  },
+  {
+   "word": "improve",
+   "pos": "verb",
+   "ipa": "/ɪmˈpruːv/",
+   "respelling": "im-PROOV",
+   "hindi": "सुधारना",
+   "hindiAlt": [
+    "बेहतर बनाना",
+    "सुधरना"
+   ],
+   "definition": "to make something better, or to become better",
+   "hindiExplanation": "किसी चीज़ को पहले से अच्छा बनाना या खुद अच्छा होना improve है। यह दोनों तरह से चलता है: I improved my English (मैंने सुधारा) और My English has improved (खुद सुधरी)।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "I want to improve my spoken English before the interview.",
+     "hi": "इंटरव्यू से पहले मैं अपनी बोलचाल की अंग्रेज़ी सुधारना चाहता हूँ।"
+    },
+    {
+     "en": "Customer service has improved a lot since the new manager joined.",
+     "hi": "नए मैनेजर के आने के बाद से ग्राहक सेवा काफ़ी बेहतर हो गई है।"
+    }
+   ],
+   "synonyms": [
+    "enhance",
+    "upgrade",
+    "better"
+   ],
+   "antonyms": [
+    "worsen",
+    "deteriorate"
+   ],
+   "related": [
+    "improvement",
+    "improved"
+   ],
+   "forms": [
+    {
+     "label": "past",
+     "form": "improved"
+    },
+    {
+     "label": "past participle",
+     "form": "improved"
+    },
+    {
+     "label": "-ing",
+     "form": "improving"
+    },
+    {
+     "label": "3rd person",
+     "form": "improves"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "improve your skills",
+     "hi": "अपने कौशल सुधारना"
+    },
+    {
+     "en": "improve performance",
+     "hi": "प्रदर्शन बेहतर करना"
+    },
+    {
+     "en": "room to improve",
+     "hi": "सुधार की गुंजाइश"
+    }
+   ],
+   "formal": "enhance"
+  },
+  {
+   "word": "manage",
+   "pos": "verb",
+   "ipa": "/ˈmæn.ɪdʒ/",
+   "respelling": "MAN-ij",
+   "hindi": "संभालना",
+   "hindiAlt": [
+    "प्रबंध करना",
+    "कर पाना"
+   ],
+   "definition": "to be in charge of people or work; also, to succeed in doing something difficult",
+   "hindiExplanation": "Manage के दो मुख्य अर्थ हैं: टीम या काम को संभालना (manage a team) और मुश्किल के बावजूद कुछ कर पाना (I managed to catch the train)। दूसरे अर्थ में इसके बाद to + verb आता है।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Ravi manages a team of twelve people in Pune.",
+     "hi": "रवि पुणे में बारह लोगों की टीम संभालता है।"
+    },
+    {
+     "en": "Despite the traffic, we managed to reach the office on time.",
+     "hi": "ट्रैफ़िक के बावजूद हम समय पर ऑफ़िस पहुँच पाए।"
+    },
+    {
+     "en": "She manages her time well between work and study.",
+     "hi": "वह काम और पढ़ाई के बीच अपना समय अच्छे से संभालती है।"
+    }
+   ],
+   "synonyms": [
+    "run",
+    "handle",
+    "supervise",
+    "cope"
+   ],
+   "antonyms": [
+    "mismanage",
+    "fail"
+   ],
+   "related": [
+    "management",
+    "manager",
+    "manageable"
+   ],
+   "forms": [
+    {
+     "label": "past",
+     "form": "managed"
+    },
+    {
+     "label": "past participle",
+     "form": "managed"
+    },
+    {
+     "label": "-ing",
+     "form": "managing"
+    },
+    {
+     "label": "3rd person",
+     "form": "manages"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "manage a team",
+     "hi": "टीम संभालना"
+    },
+    {
+     "en": "manage your time",
+     "hi": "अपना समय संभालना"
+    },
+    {
+     "en": "manage to do something",
+     "hi": "कुछ कर पाना"
+    }
+   ],
+   "formal": "administer, oversee",
+   "informal": "get by"
+  },
+  {
+   "word": "develop",
+   "pos": "verb",
+   "ipa": "/dɪˈvel.əp/",
+   "respelling": "di-VEL-uhp",
+   "hindi": "विकसित करना",
+   "hindiAlt": [
+    "बढ़ाना",
+    "बनाना",
+    "विकसित होना"
+   ],
+   "definition": "to grow or change into something bigger or better, or to create something new over time",
+   "hindiExplanation": "धीरे-धीरे बढ़ने, बेहतर होने या कोई नई चीज़ बनाने को develop कहते हैं, जैसे develop a skill, develop an app। ध्यान दें: इसकी spelling में आख़िर में e नहीं है और past में भी p दोहराया नहीं जाता: developed।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Our company is developing a new mobile app for farmers.",
+     "hi": "हमारी कंपनी किसानों के लिए एक नया मोबाइल ऐप बना रही है।"
+    },
+    {
+     "en": "Reading every day helps you develop a strong vocabulary.",
+     "hi": "रोज़ पढ़ने से आपकी शब्दावली मज़बूत होती है।"
+    }
+   ],
+   "synonyms": [
+    "grow",
+    "build",
+    "create",
+    "expand"
+   ],
+   "antonyms": [
+    "decline",
+    "shrink"
+   ],
+   "related": [
+    "development",
+    "developer",
+    "developing"
+   ],
+   "forms": [
+    {
+     "label": "past",
+     "form": "developed"
+    },
+    {
+     "label": "past participle",
+     "form": "developed"
+    },
+    {
+     "label": "-ing",
+     "form": "developing"
+    },
+    {
+     "label": "3rd person",
+     "form": "develops"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "develop a skill",
+     "hi": "कौशल विकसित करना"
+    },
+    {
+     "en": "develop a product",
+     "hi": "प्रोडक्ट बनाना"
+    },
+    {
+     "en": "develop a habit",
+     "hi": "आदत डालना"
+    }
+   ]
+  },
+  {
+   "word": "discuss",
+   "pos": "verb",
+   "ipa": "/dɪˈskʌs/",
+   "respelling": "di-SKUS",
+   "hindi": "चर्चा करना",
+   "hindiAlt": [
+    "बातचीत करना",
+    "विचार-विमर्श करना"
+   ],
+   "definition": "to talk about a subject with other people, sharing ideas and opinions",
+   "hindiExplanation": "किसी विषय पर दूसरों से बात करना discuss है। आम गलती: 'discuss about' कहना। Discuss के बाद सीधे object आता है: We discussed the budget, न कि discussed about the budget। लेकिन noun में 'a discussion about' सही है।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Let's discuss the project plan in tomorrow's meeting.",
+     "hi": "चलो कल की मीटिंग में प्रोजेक्ट प्लान पर चर्चा करते हैं।"
+    },
+    {
+     "en": "The students discussed the poem in small groups.",
+     "hi": "छात्रों ने छोटे समूहों में कविता पर चर्चा की।"
+    }
+   ],
+   "synonyms": [
+    "talk about",
+    "debate",
+    "consider"
+   ],
+   "related": [
+    "discussion"
+   ],
+   "forms": [
+    {
+     "label": "past",
+     "form": "discussed"
+    },
+    {
+     "label": "past participle",
+     "form": "discussed"
+    },
+    {
+     "label": "-ing",
+     "form": "discussing"
+    },
+    {
+     "label": "3rd person",
+     "form": "discusses"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "discuss an issue",
+     "hi": "किसी मुद्दे पर चर्चा करना"
+    },
+    {
+     "en": "discuss something with someone",
+     "hi": "किसी से किसी बात पर चर्चा करना"
+    },
+    {
+     "en": "discuss in detail",
+     "hi": "विस्तार से चर्चा करना"
+    }
+   ],
+   "formal": "deliberate",
+   "informal": "talk over"
+  },
+  {
+   "word": "explain",
+   "pos": "verb",
+   "ipa": "/ɪkˈspleɪn/",
+   "respelling": "ik-SPLAYN",
+   "hindi": "समझाना",
+   "hindiAlt": [
+    "स्पष्ट करना",
+    "बताना"
+   ],
+   "definition": "to make something clear or easy to understand by giving details or reasons",
+   "hindiExplanation": "किसी बात को साफ़-साफ़ समझाना explain है। आम गलती: 'Please explain me this.' सही है: Please explain this to me। Explain के बाद सीधे व्यक्ति नहीं आता, 'to + व्यक्ति' लगता है।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Could you explain the new leave policy to me?",
+     "hi": "क्या आप मुझे नई छुट्टी नीति समझा सकते हैं?"
+    },
+    {
+     "en": "The teacher explained why the answer was wrong.",
+     "hi": "टीचर ने समझाया कि जवाब गलत क्यों था।"
+    }
+   ],
+   "synonyms": [
+    "clarify",
+    "describe",
+    "make clear"
+   ],
+   "antonyms": [
+    "confuse"
+   ],
+   "related": [
+    "explanation",
+    "explanatory"
+   ],
+   "forms": [
+    {
+     "label": "past",
+     "form": "explained"
+    },
+    {
+     "label": "past participle",
+     "form": "explained"
+    },
+    {
+     "label": "-ing",
+     "form": "explaining"
+    },
+    {
+     "label": "3rd person",
+     "form": "explains"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "explain something to someone",
+     "hi": "किसी को कुछ समझाना"
+    },
+    {
+     "en": "explain the reason",
+     "hi": "कारण बताना"
+    },
+    {
+     "en": "explain in detail",
+     "hi": "विस्तार से समझाना"
+    }
+   ],
+   "formal": "clarify"
+  },
+  {
+   "word": "suggest",
+   "pos": "verb",
+   "ipa": "/səˈdʒest/",
+   "respelling": "suh-JEST",
+   "hindi": "सुझाव देना",
+   "hindiAlt": [
+    "सुझाना",
+    "इशारा करना"
+   ],
+   "definition": "to offer an idea or plan for someone to think about",
+   "hindiExplanation": "कोई विचार या तरीका सामने रखना suggest है। आम गलती: 'Can you suggest me a book?' सही है: Can you suggest a book (to me)? या Can you suggest a good book for me? साथ ही 'suggest to go' नहीं, 'suggest going' या 'suggest that we go' कहें।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "I suggest that we start the meeting at ten.",
+     "hi": "मेरा सुझाव है कि हम मीटिंग दस बजे शुरू करें।"
+    },
+    {
+     "en": "My manager suggested taking an online course in Excel.",
+     "hi": "मेरे मैनेजर ने Excel का ऑनलाइन कोर्स करने का सुझाव दिया।"
+    }
+   ],
+   "synonyms": [
+    "propose",
+    "recommend",
+    "advise"
+   ],
+   "related": [
+    "suggestion"
+   ],
+   "forms": [
+    {
+     "label": "past",
+     "form": "suggested"
+    },
+    {
+     "label": "past participle",
+     "form": "suggested"
+    },
+    {
+     "label": "-ing",
+     "form": "suggesting"
+    },
+    {
+     "label": "3rd person",
+     "form": "suggests"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "suggest an idea",
+     "hi": "कोई विचार सुझाना"
+    },
+    {
+     "en": "suggest a solution",
+     "hi": "समाधान सुझाना"
+    },
+    {
+     "en": "suggest doing something",
+     "hi": "कुछ करने का सुझाव देना"
+    }
+   ],
+   "formal": "propose"
+  },
+  {
+   "word": "recommend",
+   "pos": "verb",
+   "ipa": "/ˌrek.əˈmend/",
+   "respelling": "rek-uh-MEND",
+   "hindi": "सिफ़ारिश करना",
+   "hindiAlt": [
+    "सलाह देना",
+    "सुझाना"
+   ],
+   "definition": "to say that someone or something is good or suitable, or to advise someone to do something",
+   "hindiExplanation": "किसी चीज़ या व्यक्ति को अच्छा बताकर सिफ़ारिश करना recommend है। Spelling में एक c और दो m होते हैं। 'recommend me a hotel' की जगह 'recommend a hotel to me' कहना बेहतर है।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Can you recommend a good hotel near the airport?",
+     "hi": "क्या आप एयरपोर्ट के पास कोई अच्छा होटल बता सकते हैं?"
+    },
+    {
+     "en": "The doctor recommended rest for a week.",
+     "hi": "डॉक्टर ने एक हफ़्ते आराम करने की सलाह दी।"
+    },
+    {
+     "en": "I recommended Neha for the team lead role.",
+     "hi": "मैंने टीम लीड के पद के लिए नेहा की सिफ़ारिश की।"
+    }
+   ],
+   "synonyms": [
+    "suggest",
+    "advise",
+    "endorse"
+   ],
+   "related": [
+    "recommendation"
+   ],
+   "forms": [
+    {
+     "label": "past",
+     "form": "recommended"
+    },
+    {
+     "label": "past participle",
+     "form": "recommended"
+    },
+    {
+     "label": "-ing",
+     "form": "recommending"
+    },
+    {
+     "label": "3rd person",
+     "form": "recommends"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "highly recommend",
+     "hi": "पूरे दिल से सिफ़ारिश करना"
+    },
+    {
+     "en": "recommend someone for a job",
+     "hi": "किसी को नौकरी के लिए सिफ़ारिश करना"
+    }
+   ],
+   "formal": "endorse"
+  },
+  {
+   "word": "decide",
+   "pos": "verb",
+   "ipa": "/dɪˈsaɪd/",
+   "respelling": "di-SIDE",
+   "hindi": "तय करना",
+   "hindiAlt": [
+    "फ़ैसला करना",
+    "निर्णय लेना"
+   ],
+   "definition": "to choose what to do after thinking about the options",
+   "hindiExplanation": "सोच-विचार के बाद कोई विकल्प चुनना decide है। इसके बाद अक्सर to + verb आता है: I decided to resign। Decide on something का मतलब है किसी चीज़ को चुनना।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "We decided to hold the training session online.",
+     "hi": "हमने ट्रेनिंग सेशन ऑनलाइन करने का फ़ैसला किया।"
+    },
+    {
+     "en": "Arjun hasn't decided which college to join yet.",
+     "hi": "अर्जुन ने अभी तय नहीं किया है कि किस कॉलेज में दाख़िला लेना है।"
+    }
+   ],
+   "synonyms": [
+    "choose",
+    "determine",
+    "make up your mind"
+   ],
+   "antonyms": [
+    "hesitate"
+   ],
+   "related": [
+    "decision",
+    "decisive"
+   ],
+   "forms": [
+    {
+     "label": "past",
+     "form": "decided"
+    },
+    {
+     "label": "past participle",
+     "form": "decided"
+    },
+    {
+     "label": "-ing",
+     "form": "deciding"
+    },
+    {
+     "label": "3rd person",
+     "form": "decides"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "decide to do something",
+     "hi": "कुछ करने का फ़ैसला करना"
+    },
+    {
+     "en": "decide on a date",
+     "hi": "तारीख़ तय करना"
+    },
+    {
+     "en": "decide against something",
+     "hi": "कुछ न करने का फ़ैसला करना"
+    }
+   ],
+   "informal": "make up your mind"
+  },
+  {
+   "word": "agree",
+   "pos": "verb",
+   "ipa": "/əˈɡriː/",
+   "respelling": "uh-GREE",
+   "hindi": "सहमत होना",
+   "hindiAlt": [
+    "मान जाना",
+    "राज़ी होना"
+   ],
+   "definition": "to have the same opinion as someone, or to say yes to a plan or request",
+   "hindiExplanation": "Agree खुद एक verb है, इसलिए 'I am agree' गलत है। सही है: I agree। व्यक्ति के साथ agree with, प्रस्ताव पर agree to, और किसी बात पर agree on लगता है।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "I agree with you about the new timings.",
+     "hi": "नए समय को लेकर मैं आपसे सहमत हूँ।"
+    },
+    {
+     "en": "The client agreed to pay half the amount in advance.",
+     "hi": "क्लाइंट आधी रक़म पहले देने के लिए राज़ी हो गया।"
+    }
+   ],
+   "synonyms": [
+    "accept",
+    "consent",
+    "concur"
+   ],
+   "antonyms": [
+    "disagree",
+    "refuse"
+   ],
+   "related": [
+    "agreement",
+    "agreeable"
+   ],
+   "forms": [
+    {
+     "label": "past",
+     "form": "agreed"
+    },
+    {
+     "label": "past participle",
+     "form": "agreed"
+    },
+    {
+     "label": "-ing",
+     "form": "agreeing"
+    },
+    {
+     "label": "3rd person",
+     "form": "agrees"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "agree with someone",
+     "hi": "किसी से सहमत होना"
+    },
+    {
+     "en": "agree to a proposal",
+     "hi": "प्रस्ताव मान लेना"
+    },
+    {
+     "en": "agree on a price",
+     "hi": "कीमत पर सहमति बनाना"
+    }
+   ],
+   "idioms": [
+    {
+     "en": "agree to disagree",
+     "meaning": "accept that two people have different opinions and stop arguing",
+     "hi": "मतभेद को स्वीकार कर बहस ख़त्म करना"
+    }
+   ],
+   "formal": "concur"
+  },
+  {
+   "word": "disagree",
+   "pos": "verb",
+   "ipa": "/ˌdɪs.əˈɡriː/",
+   "respelling": "dis-uh-GREE",
+   "hindi": "असहमत होना",
+   "hindiAlt": [
+    "सहमत न होना",
+    "मतभेद होना"
+   ],
+   "definition": "to have a different opinion from someone else",
+   "hindiExplanation": "किसी की राय से अलग राय रखना disagree है। 'I am disagree' गलत है; सही है I disagree। Office में विनम्रता से कहने के लिए: I'm afraid I disagree या I see your point, but…",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "I disagree with the decision to cut the training budget.",
+     "hi": "मैं ट्रेनिंग बजट घटाने के फ़ैसले से सहमत नहीं हूँ।"
+    },
+    {
+     "en": "The two engineers disagreed about the best design.",
+     "hi": "दोनों इंजीनियरों में सबसे अच्छे डिज़ाइन को लेकर मतभेद था।"
+    }
+   ],
+   "synonyms": [
+    "differ",
+    "object",
+    "dispute"
+   ],
+   "antonyms": [
+    "agree"
+   ],
+   "related": [
+    "disagreement",
+    "disagreeable"
+   ],
+   "forms": [
+    {
+     "label": "past",
+     "form": "disagreed"
+    },
+    {
+     "label": "past participle",
+     "form": "disagreed"
+    },
+    {
+     "label": "-ing",
+     "form": "disagreeing"
+    },
+    {
+     "label": "3rd person",
+     "form": "disagrees"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "disagree with someone",
+     "hi": "किसी से असहमत होना"
+    },
+    {
+     "en": "strongly disagree",
+     "hi": "पूरी तरह असहमत होना"
+    },
+    {
+     "en": "respectfully disagree",
+     "hi": "सम्मान के साथ असहमति जताना"
+    }
+   ]
+  },
+  {
+   "word": "complain",
+   "pos": "verb",
+   "ipa": "/kəmˈpleɪn/",
+   "respelling": "kuhm-PLAYN",
+   "hindi": "शिकायत करना",
+   "hindiAlt": [
+    "गिला करना"
+   ],
+   "definition": "to say that you are unhappy or not satisfied with something",
+   "hindiExplanation": "किसी चीज़ से नाख़ुश होकर बताना complain है। किसी व्यक्ति से complain to, और विषय के बारे में complain about लगता है: She complained to the manager about the delay। Noun है complaint।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Several customers complained about the slow delivery.",
+     "hi": "कई ग्राहकों ने धीमी डिलीवरी की शिकायत की।"
+    },
+    {
+     "en": "He complained to HR about the broken air conditioner.",
+     "hi": "उसने ख़राब एसी के बारे में HR से शिकायत की।"
+    }
+   ],
+   "synonyms": [
+    "grumble",
+    "protest",
+    "object"
+   ],
+   "antonyms": [
+    "praise"
+   ],
+   "related": [
+    "complaint"
+   ],
+   "forms": [
+    {
+     "label": "past",
+     "form": "complained"
+    },
+    {
+     "label": "past participle",
+     "form": "complained"
+    },
+    {
+     "label": "-ing",
+     "form": "complaining"
+    },
+    {
+     "label": "3rd person",
+     "form": "complains"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "complain about something",
+     "hi": "किसी बात की शिकायत करना"
+    },
+    {
+     "en": "complain to someone",
+     "hi": "किसी से शिकायत करना"
+    }
+   ],
+   "informal": "moan, grumble"
+  },
+  {
+   "word": "apologise",
+   "pos": "verb",
+   "ipa": "/əˈpɒl.ə.dʒaɪz/",
+   "respelling": "uh-POL-uh-jize",
+   "hindi": "माफ़ी माँगना",
+   "hindiAlt": [
+    "क्षमा माँगना",
+    "खेद जताना"
+   ],
+   "definition": "to say that you are sorry for doing something wrong or causing a problem",
+   "hindiExplanation": "अपनी गलती के लिए sorry कहना apologise है। ढाँचा: apologise to someone for something, जैसे I apologise to you for the delay। 'apologise me' गलत है। British spelling apologise है, American में apologize।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "I apologise for the late reply to your email.",
+     "hi": "आपके ईमेल का देर से जवाब देने के लिए मैं माफ़ी चाहता हूँ।"
+    },
+    {
+     "en": "The airline apologised to passengers for the delay.",
+     "hi": "एयरलाइन ने देरी के लिए यात्रियों से माफ़ी माँगी।"
+    }
+   ],
+   "synonyms": [
+    "say sorry",
+    "express regret"
+   ],
+   "related": [
+    "apology",
+    "apologetic"
+   ],
+   "forms": [
+    {
+     "label": "past",
+     "form": "apologised"
+    },
+    {
+     "label": "past participle",
+     "form": "apologised"
+    },
+    {
+     "label": "-ing",
+     "form": "apologising"
+    },
+    {
+     "label": "3rd person",
+     "form": "apologises"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "apologise for the inconvenience",
+     "hi": "असुविधा के लिए माफ़ी माँगना"
+    },
+    {
+     "en": "sincerely apologise",
+     "hi": "दिल से माफ़ी माँगना"
+    }
+   ],
+   "formal": "express regret",
+   "informal": "say sorry"
+  },
+  {
+   "word": "appreciate",
+   "pos": "verb",
+   "ipa": "/əˈpriː.ʃi.eɪt/",
+   "respelling": "uh-PREE-shee-ayt",
+   "hindi": "सराहना करना",
+   "hindiAlt": [
+    "कद्र करना",
+    "आभारी होना",
+    "समझना"
+   ],
+   "definition": "to be thankful for something, or to understand how good or important something is",
+   "hindiExplanation": "Appreciate का मतलब है किसी चीज़ की कद्र करना या उसके लिए आभारी होना। Email में 'I appreciate your help' या 'I would appreciate it if you could…' बहुत आम और विनम्र है। इसका तीसरा अर्थ 'समझना' भी है: I appreciate that you are busy।",
+   "level": "B2",
+   "examples": [
+    {
+     "en": "I really appreciate your help with the report.",
+     "hi": "रिपोर्ट में आपकी मदद के लिए मैं सच में आभारी हूँ।"
+    },
+    {
+     "en": "I would appreciate it if you could send the file today.",
+     "hi": "अगर आप आज फ़ाइल भेज सकें तो बहुत अच्छा होगा।"
+    },
+    {
+     "en": "Our manager appreciates hard work.",
+     "hi": "हमारे मैनेजर मेहनत की क़द्र करते हैं।"
+    }
+   ],
+   "synonyms": [
+    "value",
+    "be grateful for",
+    "recognise"
+   ],
+   "antonyms": [
+    "ignore",
+    "undervalue"
+   ],
+   "related": [
+    "appreciation",
+    "appreciative"
+   ],
+   "forms": [
+    {
+     "label": "past",
+     "form": "appreciated"
+    },
+    {
+     "label": "past participle",
+     "form": "appreciated"
+    },
+    {
+     "label": "-ing",
+     "form": "appreciating"
+    },
+    {
+     "label": "3rd person",
+     "form": "appreciates"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "really appreciate",
+     "hi": "सच में आभारी होना"
+    },
+    {
+     "en": "I'd appreciate it if…",
+     "hi": "अगर… तो मैं आभारी रहूँगा"
+    }
+   ],
+   "formal": "I would be grateful"
+  },
+  {
+   "word": "encourage",
+   "pos": "verb",
+   "ipa": "/ɪnˈkʌr.ɪdʒ/",
+   "respelling": "in-KUR-ij",
+   "hindi": "प्रोत्साहित करना",
+   "hindiAlt": [
+    "हौसला बढ़ाना",
+    "बढ़ावा देना"
+   ],
+   "definition": "to give someone support, confidence or hope so that they do something",
+   "hindiExplanation": "किसी का हौसला बढ़ाना ताकि वह कुछ करे, encourage है। ढाँचा: encourage someone to do something, जैसे She encouraged me to apply। इसका उल्टा discourage है।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "My teacher encouraged me to take part in the debate.",
+     "hi": "मेरे टीचर ने मुझे वाद-विवाद में हिस्सा लेने के लिए प्रोत्साहित किया।"
+    },
+    {
+     "en": "The company encourages employees to share new ideas.",
+     "hi": "कंपनी कर्मचारियों को नए विचार साझा करने के लिए बढ़ावा देती है।"
+    }
+   ],
+   "synonyms": [
+    "motivate",
+    "inspire",
+    "support"
+   ],
+   "antonyms": [
+    "discourage"
+   ],
+   "related": [
+    "encouragement",
+    "encouraging"
+   ],
+   "forms": [
+    {
+     "label": "past",
+     "form": "encouraged"
+    },
+    {
+     "label": "past participle",
+     "form": "encouraged"
+    },
+    {
+     "label": "-ing",
+     "form": "encouraging"
+    },
+    {
+     "label": "3rd person",
+     "form": "encourages"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "encourage someone to do something",
+     "hi": "किसी को कुछ करने के लिए प्रोत्साहित करना"
+    },
+    {
+     "en": "strongly encourage",
+     "hi": "ज़ोर देकर प्रोत्साहित करना"
+    }
+   ]
+  },
+  {
+   "word": "support",
+   "pos": "verb",
+   "ipa": "/səˈpɔːt/",
+   "respelling": "suh-PORT",
+   "hindi": "समर्थन करना",
+   "hindiAlt": [
+    "सहारा देना",
+    "मदद करना"
+   ],
+   "definition": "to help someone or agree with an idea; also, to provide money or care for someone",
+   "hindiExplanation": "किसी व्यक्ति या विचार का साथ देना support है। घर चलाने के अर्थ में भी: He supports his family। ध्यान दें: support के बाद 'to' नहीं लगता; 'support to the team' नहीं, 'support the team' कहें।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "My family has always supported my decision to study abroad.",
+     "hi": "विदेश में पढ़ने के मेरे फ़ैसले का मेरे परिवार ने हमेशा साथ दिया है।"
+    },
+    {
+     "en": "The IT team supports more than two hundred users.",
+     "hi": "IT टीम दो सौ से ज़्यादा यूज़र्स की मदद करती है।"
+    }
+   ],
+   "synonyms": [
+    "back",
+    "help",
+    "assist"
+   ],
+   "antonyms": [
+    "oppose"
+   ],
+   "related": [
+    "supportive",
+    "supporter"
+   ],
+   "forms": [
+    {
+     "label": "past",
+     "form": "supported"
+    },
+    {
+     "label": "past participle",
+     "form": "supported"
+    },
+    {
+     "label": "-ing",
+     "form": "supporting"
+    },
+    {
+     "label": "3rd person",
+     "form": "supports"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "support a family",
+     "hi": "परिवार का पालन-पोषण करना"
+    },
+    {
+     "en": "support an idea",
+     "hi": "किसी विचार का समर्थन करना"
+    },
+    {
+     "en": "fully support",
+     "hi": "पूरा समर्थन करना"
+    }
+   ],
+   "informal": "back up"
+  },
+  {
+   "word": "avoid",
+   "pos": "verb",
+   "ipa": "/əˈvɔɪd/",
+   "respelling": "uh-VOYD",
+   "hindi": "बचना",
+   "hindiAlt": [
+    "टालना",
+    "दूर रहना"
+   ],
+   "definition": "to stay away from something, or to try not to do something",
+   "hindiExplanation": "किसी चीज़ से दूर रहना या कुछ न करने की कोशिश करना avoid है। इसके बाद verb का -ing रूप आता है: avoid making mistakes, न कि avoid to make।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Try to avoid using your phone during meetings.",
+     "hi": "मीटिंग के दौरान फ़ोन इस्तेमाल करने से बचने की कोशिश करें।"
+    },
+    {
+     "en": "We left early to avoid the morning traffic.",
+     "hi": "सुबह के ट्रैफ़िक से बचने के लिए हम जल्दी निकले।"
+    }
+   ],
+   "synonyms": [
+    "keep away from",
+    "escape",
+    "dodge"
+   ],
+   "antonyms": [
+    "face",
+    "confront"
+   ],
+   "related": [
+    "avoidable",
+    "avoidance",
+    "unavoidable"
+   ],
+   "forms": [
+    {
+     "label": "past",
+     "form": "avoided"
+    },
+    {
+     "label": "past participle",
+     "form": "avoided"
+    },
+    {
+     "label": "-ing",
+     "form": "avoiding"
+    },
+    {
+     "label": "3rd person",
+     "form": "avoids"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "avoid mistakes",
+     "hi": "गलतियों से बचना"
+    },
+    {
+     "en": "avoid delays",
+     "hi": "देरी से बचना"
+    },
+    {
+     "en": "avoid doing something",
+     "hi": "कुछ करने से बचना"
+    }
+   ],
+   "idioms": [
+    {
+     "en": "avoid something like the plague",
+     "meaning": "try very hard to stay away from something",
+     "hi": "किसी चीज़ से कोसों दूर रहना"
+    }
+   ]
+  },
+  {
+   "word": "prevent",
+   "pos": "verb",
+   "ipa": "/prɪˈvent/",
+   "respelling": "pri-VENT",
+   "hindi": "रोकना",
+   "hindiAlt": [
+    "बचाव करना",
+    "होने न देना"
+   ],
+   "definition": "to stop something from happening, or to stop someone from doing something",
+   "hindiExplanation": "किसी बुरी चीज़ को होने से पहले रोकना prevent है। ढाँचा: prevent something या prevent someone from doing something। Avoid में आप ख़ुद दूर रहते हैं, prevent में आप चीज़ को होने ही नहीं देते।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Regular backups prevent data loss.",
+     "hi": "नियमित बैकअप डेटा खोने से बचाते हैं।"
+    },
+    {
+     "en": "The rain prevented us from finishing the site visit.",
+     "hi": "बारिश की वजह से हम साइट विज़िट पूरी नहीं कर पाए।"
+    }
+   ],
+   "synonyms": [
+    "stop",
+    "avoid",
+    "block"
+   ],
+   "antonyms": [
+    "allow",
+    "permit",
+    "cause"
+   ],
+   "related": [
+    "prevention",
+    "preventive"
+   ],
+   "forms": [
+    {
+     "label": "past",
+     "form": "prevented"
+    },
+    {
+     "label": "past participle",
+     "form": "prevented"
+    },
+    {
+     "label": "-ing",
+     "form": "preventing"
+    },
+    {
+     "label": "3rd person",
+     "form": "prevents"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "prevent accidents",
+     "hi": "दुर्घटनाएँ रोकना"
+    },
+    {
+     "en": "prevent someone from doing something",
+     "hi": "किसी को कुछ करने से रोकना"
+    }
+   ],
+   "idioms": [
+    {
+     "en": "prevention is better than cure",
+     "meaning": "it is easier to stop a problem than to fix it later",
+     "hi": "इलाज से परहेज़ बेहतर है"
+    }
+   ]
+  },
+  {
+   "word": "require",
+   "pos": "verb",
+   "ipa": "/rɪˈkwaɪə/",
+   "respelling": "ri-KWIRE",
+   "hindi": "आवश्यकता होना",
+   "hindiAlt": [
+    "ज़रूरत होना",
+    "माँगना"
+   ],
+   "definition": "to need something, or to say officially that something must be done",
+   "hindiExplanation": "Require, need का औपचारिक रूप है और नियमों, नोटिस व job ads में बहुत आता है: Two years of experience is required। रोज़मर्रा की बातचीत में need ज़्यादा स्वाभाविक लगता है।",
+   "level": "B2",
+   "examples": [
+    {
+     "en": "This job requires good communication skills.",
+     "hi": "इस नौकरी के लिए अच्छे संवाद कौशल की ज़रूरत है।"
+    },
+    {
+     "en": "All visitors are required to show an ID card.",
+     "hi": "सभी आगंतुकों को पहचान पत्र दिखाना ज़रूरी है।"
+    }
+   ],
+   "synonyms": [
+    "need",
+    "demand",
+    "call for"
+   ],
+   "related": [
+    "requirement",
+    "required"
+   ],
+   "forms": [
+    {
+     "label": "past",
+     "form": "required"
+    },
+    {
+     "label": "past participle",
+     "form": "required"
+    },
+    {
+     "label": "-ing",
+     "form": "requiring"
+    },
+    {
+     "label": "3rd person",
+     "form": "requires"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "be required to do something",
+     "hi": "कुछ करना ज़रूरी होना"
+    },
+    {
+     "en": "require approval",
+     "hi": "मंज़ूरी की ज़रूरत होना"
+    },
+    {
+     "en": "if required",
+     "hi": "ज़रूरत पड़ने पर"
+    }
+   ],
+   "formal": "require",
+   "informal": "need"
+  },
+  {
+   "word": "consider",
+   "pos": "verb",
+   "ipa": "/kənˈsɪd.ə/",
+   "respelling": "kuhn-SID-uh",
+   "hindi": "विचार करना",
+   "hindiAlt": [
+    "सोचना",
+    "मानना"
+   ],
+   "definition": "to think carefully about something before deciding; also, to believe someone or something is a certain way",
+   "hindiExplanation": "किसी बात पर ध्यान से सोचना consider है। इसके बाद -ing आता है: I am considering changing my job। दूसरा अर्थ 'मानना' है: We consider him an expert।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Please consider my application for the post of accountant.",
+     "hi": "कृपया अकाउंटेंट के पद के लिए मेरे आवेदन पर विचार करें।"
+    },
+    {
+     "en": "Sneha is considering doing an MBA next year.",
+     "hi": "स्नेहा अगले साल MBA करने के बारे में सोच रही है।"
+    },
+    {
+     "en": "Everyone considers Mr Iyer a fair boss.",
+     "hi": "सब मिस्टर अय्यर को एक न्यायप्रिय बॉस मानते हैं।"
+    }
+   ],
+   "synonyms": [
+    "think about",
+    "weigh",
+    "regard"
+   ],
+   "antonyms": [
+    "ignore",
+    "disregard"
+   ],
+   "related": [
+    "consideration",
+    "considerate",
+    "considerable"
+   ],
+   "forms": [
+    {
+     "label": "past",
+     "form": "considered"
+    },
+    {
+     "label": "past participle",
+     "form": "considered"
+    },
+    {
+     "label": "-ing",
+     "form": "considering"
+    },
+    {
+     "label": "3rd person",
+     "form": "considers"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "consider an option",
+     "hi": "किसी विकल्प पर विचार करना"
+    },
+    {
+     "en": "seriously consider",
+     "hi": "गंभीरता से सोचना"
+    },
+    {
+     "en": "all things considered",
+     "hi": "सब बातों को ध्यान में रखते हुए"
+    }
+   ],
+   "informal": "think over"
+  },
+  {
+   "word": "deliver",
+   "pos": "verb",
+   "ipa": "/dɪˈlɪv.ə/",
+   "respelling": "di-LIV-uh",
+   "hindi": "पहुँचाना",
+   "hindiAlt": [
+    "सौंपना",
+    "पूरा करके देना",
+    "देना"
+   ],
+   "definition": "to take goods or letters to a place; also, to produce the results that were promised",
+   "hindiExplanation": "सामान पहुँचाना deliver है, पर office में इसका मतलब वादा किया काम पूरा करके देना भी है: deliver a project, deliver results। भाषण देने के लिए भी: deliver a speech।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "The courier will deliver the documents by evening.",
+     "hi": "कूरियर शाम तक दस्तावेज़ पहुँचा देगा।"
+    },
+    {
+     "en": "Our team delivered the project before the deadline.",
+     "hi": "हमारी टीम ने प्रोजेक्ट डेडलाइन से पहले पूरा करके दे दिया।"
+    },
+    {
+     "en": "The CEO delivered a short speech at the annual meeting.",
+     "hi": "CEO ने सालाना बैठक में एक छोटा भाषण दिया।"
+    }
+   ],
+   "synonyms": [
+    "bring",
+    "supply",
+    "hand over",
+    "provide"
+   ],
+   "related": [
+    "delivery"
+   ],
+   "forms": [
+    {
+     "label": "past",
+     "form": "delivered"
+    },
+    {
+     "label": "past participle",
+     "form": "delivered"
+    },
+    {
+     "label": "-ing",
+     "form": "delivering"
+    },
+    {
+     "label": "3rd person",
+     "form": "delivers"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "deliver results",
+     "hi": "नतीजे देना"
+    },
+    {
+     "en": "deliver on a promise",
+     "hi": "वादा निभाना"
+    },
+    {
+     "en": "deliver a speech",
+     "hi": "भाषण देना"
+    }
+   ],
+   "idioms": [
+    {
+     "en": "deliver the goods",
+     "meaning": "do what people expect or promised",
+     "hi": "उम्मीद पर खरा उतरना"
+    }
+   ]
+  },
+  {
+   "word": "organise",
+   "pos": "verb",
+   "ipa": "/ˈɔː.ɡə.naɪz/",
+   "respelling": "OR-guh-nize",
+   "hindi": "आयोजित करना",
+   "hindiAlt": [
+    "व्यवस्थित करना",
+    "इंतज़ाम करना"
+   ],
+   "definition": "to plan and arrange an event or activity; also, to put things in a sensible order",
+   "hindiExplanation": "किसी कार्यक्रम की तैयारी करना या चीज़ों को ढंग से लगाना organise है। British spelling organise है, American में organize; दोनों सही हैं पर एक ही दस्तावेज़ में एक ही रखें।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "HR is organising a Diwali party for all staff.",
+     "hi": "HR सभी कर्मचारियों के लिए दिवाली पार्टी आयोजित कर रहा है।"
+    },
+    {
+     "en": "Please organise these files by date.",
+     "hi": "कृपया इन फ़ाइलों को तारीख़ के हिसाब से लगा दीजिए।"
+    }
+   ],
+   "synonyms": [
+    "arrange",
+    "plan",
+    "sort out"
+   ],
+   "antonyms": [
+    "disorganise"
+   ],
+   "related": [
+    "organisation",
+    "organised",
+    "organiser"
+   ],
+   "forms": [
+    {
+     "label": "past",
+     "form": "organised"
+    },
+    {
+     "label": "past participle",
+     "form": "organised"
+    },
+    {
+     "label": "-ing",
+     "form": "organising"
+    },
+    {
+     "label": "3rd person",
+     "form": "organises"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "organise an event",
+     "hi": "कार्यक्रम आयोजित करना"
+    },
+    {
+     "en": "organise a meeting",
+     "hi": "मीटिंग का इंतज़ाम करना"
+    },
+    {
+     "en": "well organised",
+     "hi": "अच्छी तरह व्यवस्थित"
+    }
+   ],
+   "informal": "sort out"
+  },
+  {
+   "word": "prepare",
+   "pos": "verb",
+   "ipa": "/prɪˈpeə/",
+   "respelling": "pri-PAIR",
+   "hindi": "तैयार करना",
+   "hindiAlt": [
+    "तैयारी करना",
+    "बनाना"
+   ],
+   "definition": "to make something ready, or to make yourself ready for something",
+   "hindiExplanation": "कुछ तैयार करना या किसी चीज़ के लिए ख़ुद को तैयार करना prepare है। तैयारी के अर्थ में prepare for लगता है: prepare for an exam। 'prepare the exam' का मतलब होगा पेपर बनाना, जो टीचर करते हैं।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "I need two days to prepare the presentation.",
+     "hi": "प्रेज़ेंटेशन तैयार करने के लिए मुझे दो दिन चाहिए।"
+    },
+    {
+     "en": "Kabir is preparing for his bank exam.",
+     "hi": "कबीर अपनी बैंक परीक्षा की तैयारी कर रहा है।"
+    }
+   ],
+   "synonyms": [
+    "get ready",
+    "arrange",
+    "plan"
+   ],
+   "related": [
+    "preparation",
+    "prepared"
+   ],
+   "forms": [
+    {
+     "label": "past",
+     "form": "prepared"
+    },
+    {
+     "label": "past participle",
+     "form": "prepared"
+    },
+    {
+     "label": "-ing",
+     "form": "preparing"
+    },
+    {
+     "label": "3rd person",
+     "form": "prepares"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "prepare for an exam",
+     "hi": "परीक्षा की तैयारी करना"
+    },
+    {
+     "en": "prepare a report",
+     "hi": "रिपोर्ट तैयार करना"
+    },
+    {
+     "en": "be prepared to do something",
+     "hi": "कुछ करने को तैयार होना"
+    }
+   ],
+   "informal": "get ready"
+  },
+  {
+   "word": "negotiate",
+   "pos": "verb",
+   "ipa": "/nɪˈɡəʊ.ʃi.eɪt/",
+   "respelling": "ni-GOH-shee-ayt",
+   "hindi": "बातचीत से तय करना",
+   "hindiAlt": [
+    "मोल-भाव करना",
+    "समझौता वार्ता करना"
+   ],
+   "definition": "to discuss something formally in order to reach an agreement that both sides accept",
+   "hindiExplanation": "दोनों पक्षों के बीच बात करके किसी सौदे या शर्त पर सहमति बनाना negotiate है, जैसे salary या price तय करना। ढाँचा: negotiate with someone, negotiate a deal।",
+   "level": "B2",
+   "examples": [
+    {
+     "en": "She negotiated a better salary before accepting the offer.",
+     "hi": "ऑफ़र स्वीकार करने से पहले उसने बातचीत करके बेहतर सैलरी तय की।"
+    },
+    {
+     "en": "We are negotiating with the supplier for a lower price.",
+     "hi": "हम कम कीमत के लिए सप्लायर से मोल-भाव कर रहे हैं।"
+    }
+   ],
+   "synonyms": [
+    "bargain",
+    "discuss terms",
+    "work out"
+   ],
+   "related": [
+    "negotiation",
+    "negotiable",
+    "negotiator"
+   ],
+   "forms": [
+    {
+     "label": "past",
+     "form": "negotiated"
+    },
+    {
+     "label": "past participle",
+     "form": "negotiated"
+    },
+    {
+     "label": "-ing",
+     "form": "negotiating"
+    },
+    {
+     "label": "3rd person",
+     "form": "negotiates"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "negotiate a deal",
+     "hi": "सौदा तय करना"
+    },
+    {
+     "en": "negotiate a salary",
+     "hi": "सैलरी पर बात करके तय करना"
+    },
+    {
+     "en": "negotiate with someone",
+     "hi": "किसी से बातचीत करना"
+    }
+   ],
+   "informal": "haggle, bargain"
+  },
+  {
+   "word": "persuade",
+   "pos": "verb",
+   "ipa": "/pəˈsweɪd/",
+   "respelling": "puh-SWAYD",
+   "hindi": "मनाना",
+   "hindiAlt": [
+    "राज़ी करना",
+    "समझा-बुझाकर तैयार करना"
+   ],
+   "definition": "to make someone agree to do something by giving them good reasons",
+   "hindiExplanation": "तर्क देकर किसी को कुछ करने के लिए मना लेना persuade है। ढाँचा: persuade someone to do something। Persuade काम करवाने पर ज़ोर देता है, जबकि convince किसी बात पर यक़ीन दिलाने पर।",
+   "level": "B2",
+   "examples": [
+    {
+     "en": "I persuaded my father to let me take the job in Bengaluru.",
+     "hi": "मैंने पापा को मना लिया कि वे मुझे बेंगलुरु की नौकरी करने दें।"
+    },
+    {
+     "en": "The sales team persuaded the client to sign a two-year contract.",
+     "hi": "सेल्स टीम ने क्लाइंट को दो साल के कॉन्ट्रैक्ट पर साइन करने के लिए राज़ी कर लिया।"
+    }
+   ],
+   "synonyms": [
+    "convince",
+    "talk into",
+    "influence"
+   ],
+   "antonyms": [
+    "discourage",
+    "dissuade"
+   ],
+   "related": [
+    "persuasion",
+    "persuasive"
+   ],
+   "forms": [
+    {
+     "label": "past",
+     "form": "persuaded"
+    },
+    {
+     "label": "past participle",
+     "form": "persuaded"
+    },
+    {
+     "label": "-ing",
+     "form": "persuading"
+    },
+    {
+     "label": "3rd person",
+     "form": "persuades"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "persuade someone to do something",
+     "hi": "किसी को कुछ करने के लिए मनाना"
+    },
+    {
+     "en": "try to persuade",
+     "hi": "मनाने की कोशिश करना"
+    }
+   ],
+   "informal": "talk someone into"
+  },
+  {
+   "word": "convince",
+   "pos": "verb",
+   "ipa": "/kənˈvɪns/",
+   "respelling": "kuhn-VINS",
+   "hindi": "यक़ीन दिलाना",
+   "hindiAlt": [
+    "विश्वास दिलाना",
+    "मनाना"
+   ],
+   "definition": "to make someone believe that something is true",
+   "hindiExplanation": "किसी को किसी बात पर पक्का भरोसा दिलाना convince है: He convinced me that the plan would work। Adjective convinced (पक्का यक़ीन होना) और convincing (भरोसा दिलाने वाला) भी आम हैं।",
+   "level": "B2",
+   "examples": [
+    {
+     "en": "The data convinced the board that the plan would work.",
+     "hi": "आँकड़ों से बोर्ड को यक़ीन हो गया कि योजना काम करेगी।"
+    },
+    {
+     "en": "I'm not convinced that this vendor is reliable.",
+     "hi": "मुझे पक्का यक़ीन नहीं है कि यह वेंडर भरोसेमंद है।"
+    }
+   ],
+   "synonyms": [
+    "persuade",
+    "satisfy",
+    "assure"
+   ],
+   "related": [
+    "convinced",
+    "convincing",
+    "conviction"
+   ],
+   "forms": [
+    {
+     "label": "past",
+     "form": "convinced"
+    },
+    {
+     "label": "past participle",
+     "form": "convinced"
+    },
+    {
+     "label": "-ing",
+     "form": "convincing"
+    },
+    {
+     "label": "3rd person",
+     "form": "convinces"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "convince someone of something",
+     "hi": "किसी को किसी बात का यक़ीन दिलाना"
+    },
+    {
+     "en": "fully convinced",
+     "hi": "पूरी तरह आश्वस्त"
+    }
+   ]
+  },
+  {
+   "word": "postpone",
+   "pos": "verb",
+   "ipa": "/pəʊstˈpəʊn/",
+   "respelling": "pohst-POHN",
+   "hindi": "टालना",
+   "hindiAlt": [
+    "स्थगित करना",
+    "आगे बढ़ाना"
+   ],
+   "definition": "to move an event or activity to a later time",
+   "hindiExplanation": "किसी कार्यक्रम को बाद के समय पर टाल देना postpone है। उल्टे अर्थ के लिए Indian English का 'prepone' विदेशों में आम नहीं है; बेहतर है bring forward या move up कहें। Postpone के बाद -ing आता है: postpone going।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "The meeting has been postponed to Friday.",
+     "hi": "मीटिंग शुक्रवार तक के लिए टाल दी गई है।"
+    },
+    {
+     "en": "We postponed the product launch because of the floods.",
+     "hi": "बाढ़ की वजह से हमने प्रोडक्ट लॉन्च स्थगित कर दिया।"
+    }
+   ],
+   "synonyms": [
+    "delay",
+    "put off",
+    "reschedule",
+    "defer"
+   ],
+   "antonyms": [
+    "bring forward",
+    "advance"
+   ],
+   "related": [
+    "postponement"
+   ],
+   "forms": [
+    {
+     "label": "past",
+     "form": "postponed"
+    },
+    {
+     "label": "past participle",
+     "form": "postponed"
+    },
+    {
+     "label": "-ing",
+     "form": "postponing"
+    },
+    {
+     "label": "3rd person",
+     "form": "postpones"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "postpone a meeting",
+     "hi": "मीटिंग टालना"
+    },
+    {
+     "en": "postpone until next week",
+     "hi": "अगले हफ़्ते तक टालना"
+    }
+   ],
+   "formal": "defer",
+   "informal": "put off"
+  },
+  {
+   "word": "cancel",
+   "pos": "verb",
+   "ipa": "/ˈkæn.səl/",
+   "respelling": "KAN-suhl",
+   "hindi": "रद्द करना",
+   "hindiAlt": [
+    "कैंसिल करना",
+    "निरस्त करना"
+   ],
+   "definition": "to decide that something planned will not happen, or to stop an order or service",
+   "hindiExplanation": "पहले से तय चीज़ को रद्द करना cancel है। British English में past और -ing में l दोहराया जाता है: cancelled, cancelling (American: canceled)। Postpone में बाद में होगा, cancel में होगा ही नहीं।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "The flight to Delhi was cancelled because of fog.",
+     "hi": "कोहरे की वजह से दिल्ली की फ़्लाइट रद्द कर दी गई।"
+    },
+    {
+     "en": "I want to cancel my order and get a refund.",
+     "hi": "मैं अपना ऑर्डर कैंसिल करके रिफ़ंड लेना चाहता हूँ।"
+    }
+   ],
+   "synonyms": [
+    "call off",
+    "scrap",
+    "withdraw"
+   ],
+   "antonyms": [
+    "confirm",
+    "book"
+   ],
+   "related": [
+    "cancellation"
+   ],
+   "forms": [
+    {
+     "label": "past",
+     "form": "cancelled"
+    },
+    {
+     "label": "past participle",
+     "form": "cancelled"
+    },
+    {
+     "label": "-ing",
+     "form": "cancelling"
+    },
+    {
+     "label": "3rd person",
+     "form": "cancels"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "cancel a booking",
+     "hi": "बुकिंग रद्द करना"
+    },
+    {
+     "en": "cancel an order",
+     "hi": "ऑर्डर कैंसिल करना"
+    },
+    {
+     "en": "cancel a policy",
+     "hi": "पॉलिसी रद्द करना"
+    }
+   ],
+   "informal": "call off"
+  },
+  {
+   "word": "confirm",
+   "pos": "verb",
+   "ipa": "/kənˈfɜːm/",
+   "respelling": "kuhn-FURM",
+   "hindi": "पुष्टि करना",
+   "hindiAlt": [
+    "पक्का करना",
+    "कन्फ़र्म करना"
+   ],
+   "definition": "to say or show that something is true or definitely arranged",
+   "hindiExplanation": "किसी बात को पक्का करना या उसके सच होने की पुष्टि करना confirm है। Email में 'Kindly confirm the same' की जगह 'Please confirm' या 'Could you confirm this?' ज़्यादा स्वाभाविक है।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Please confirm your attendance by Monday.",
+     "hi": "कृपया सोमवार तक अपनी उपस्थिति की पुष्टि करें।"
+    },
+    {
+     "en": "The hotel confirmed our booking by SMS.",
+     "hi": "होटल ने SMS से हमारी बुकिंग पक्की कर दी।"
+    }
+   ],
+   "synonyms": [
+    "verify",
+    "check",
+    "validate"
+   ],
+   "antonyms": [
+    "deny",
+    "cancel"
+   ],
+   "related": [
+    "confirmation",
+    "confirmed"
+   ],
+   "forms": [
+    {
+     "label": "past",
+     "form": "confirmed"
+    },
+    {
+     "label": "past participle",
+     "form": "confirmed"
+    },
+    {
+     "label": "-ing",
+     "form": "confirming"
+    },
+    {
+     "label": "3rd person",
+     "form": "confirms"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "confirm a booking",
+     "hi": "बुकिंग पक्की करना"
+    },
+    {
+     "en": "confirm receipt",
+     "hi": "मिलने की पुष्टि करना"
+    },
+    {
+     "en": "confirm in writing",
+     "hi": "लिखित में पुष्टि करना"
+    }
+   ],
+   "formal": "verify"
+  },
+  {
+   "word": "attend",
+   "pos": "verb",
+   "ipa": "/əˈtend/",
+   "respelling": "uh-TEND",
+   "hindi": "उपस्थित होना",
+   "hindiAlt": [
+    "हिस्सा लेना",
+    "जाना",
+    "ध्यान देना"
+   ],
+   "definition": "to be present at an event or to go regularly to a place such as a school",
+   "hindiExplanation": "किसी मीटिंग, क्लास या कार्यक्रम में मौजूद रहना attend है। आम गलती: 'attend to the meeting'। सही है attend the meeting। 'Attend to' का अर्थ अलग है: किसी काम या ग्राहक पर ध्यान देना।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "All managers must attend the training on Friday.",
+     "hi": "सभी मैनेजरों को शुक्रवार की ट्रेनिंग में उपस्थित होना ज़रूरी है।"
+    },
+    {
+     "en": "Meera attends evening classes after work.",
+     "hi": "मीरा काम के बाद शाम की क्लास में जाती है।"
+    },
+    {
+     "en": "A nurse will attend to you shortly.",
+     "hi": "एक नर्स जल्द ही आपको देखेगी।"
+    }
+   ],
+   "synonyms": [
+    "be present at",
+    "go to",
+    "take part in"
+   ],
+   "antonyms": [
+    "miss",
+    "skip"
+   ],
+   "related": [
+    "attendance",
+    "attendee",
+    "attention"
+   ],
+   "forms": [
+    {
+     "label": "past",
+     "form": "attended"
+    },
+    {
+     "label": "past participle",
+     "form": "attended"
+    },
+    {
+     "label": "-ing",
+     "form": "attending"
+    },
+    {
+     "label": "3rd person",
+     "form": "attends"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "attend a meeting",
+     "hi": "मीटिंग में शामिल होना"
+    },
+    {
+     "en": "attend school",
+     "hi": "स्कूल जाना"
+    },
+    {
+     "en": "attend to a customer",
+     "hi": "ग्राहक पर ध्यान देना"
+    }
+   ],
+   "formal": "be present at",
+   "informal": "go to"
+  },
+  {
+   "word": "responsible",
+   "pos": "adjective",
+   "ipa": "/rɪˈspɒn.sə.bəl/",
+   "respelling": "ri-SPON-suh-buhl",
+   "hindi": "ज़िम्मेदार",
+   "hindiAlt": [
+    "उत्तरदायी",
+    "जवाबदेह"
+   ],
+   "definition": "having the duty to deal with something; also, sensible and able to be trusted",
+   "hindiExplanation": "किसी काम का ज़िम्मा होना responsible for है: She is responsible for payroll। किसी गलती का कारण होने के लिए भी responsible for लगता है। 'responsible of' गलत है।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Anil is responsible for all customer payments.",
+     "hi": "सभी ग्राहक भुगतानों की ज़िम्मेदारी अनिल की है।"
+    },
+    {
+     "en": "She is a very responsible student who never misses a deadline.",
+     "hi": "वह बहुत ज़िम्मेदार छात्रा है जो कभी डेडलाइन नहीं चूकती।"
+    }
+   ],
+   "synonyms": [
+    "accountable",
+    "in charge",
+    "reliable"
+   ],
+   "antonyms": [
+    "irresponsible"
+   ],
+   "related": [
+    "responsibility",
+    "responsibly"
+   ],
+   "forms": [
+    {
+     "label": "comparative",
+     "form": "more responsible"
+    },
+    {
+     "label": "superlative",
+     "form": "most responsible"
+    },
+    {
+     "label": "adverb",
+     "form": "responsibly"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "responsible for something",
+     "hi": "किसी चीज़ के लिए ज़िम्मेदार"
+    },
+    {
+     "en": "hold someone responsible",
+     "hi": "किसी को ज़िम्मेदार ठहराना"
+    }
+   ],
+   "formal": "accountable"
+  },
+  {
+   "word": "reliable",
+   "pos": "adjective",
+   "ipa": "/rɪˈlaɪ.ə.bəl/",
+   "respelling": "ri-LY-uh-buhl",
+   "hindi": "भरोसेमंद",
+   "hindiAlt": [
+    "विश्वसनीय",
+    "विश्वास योग्य"
+   ],
+   "definition": "able to be trusted to work well or behave as expected every time",
+   "hindiExplanation": "जिस व्यक्ति, मशीन या जानकारी पर हर बार भरोसा किया जा सके, वह reliable है। Verb rely on (भरोसा करना) से बना है: a reliable source, a reliable colleague।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "We need a reliable internet connection for the online exam.",
+     "hi": "ऑनलाइन परीक्षा के लिए हमें भरोसेमंद इंटरनेट कनेक्शन चाहिए।"
+    },
+    {
+     "en": "Suresh is our most reliable driver.",
+     "hi": "सुरेश हमारा सबसे भरोसेमंद ड्राइवर है।"
+    }
+   ],
+   "synonyms": [
+    "dependable",
+    "trustworthy",
+    "consistent"
+   ],
+   "antonyms": [
+    "unreliable"
+   ],
+   "related": [
+    "rely",
+    "reliability",
+    "reliably"
+   ],
+   "forms": [
+    {
+     "label": "comparative",
+     "form": "more reliable"
+    },
+    {
+     "label": "superlative",
+     "form": "most reliable"
+    },
+    {
+     "label": "adverb",
+     "form": "reliably"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "reliable source",
+     "hi": "विश्वसनीय स्रोत"
+    },
+    {
+     "en": "reliable information",
+     "hi": "भरोसेमंद जानकारी"
+    }
+   ]
+  },
+  {
+   "word": "efficient",
+   "pos": "adjective",
+   "ipa": "/ɪˈfɪʃ.ənt/",
+   "respelling": "i-FISH-uhnt",
+   "hindi": "कुशल",
+   "hindiAlt": [
+    "दक्ष",
+    "किफ़ायती"
+   ],
+   "definition": "working well and quickly without wasting time, money or energy",
+   "hindiExplanation": "जो कम समय, पैसे या ऊर्जा में अच्छा काम करे, वह efficient है। Effective का मतलब है जो नतीजा दे; efficient का मतलब है जो बिना बर्बादी के नतीजा दे।",
+   "level": "B2",
+   "examples": [
+    {
+     "en": "The new software makes billing much more efficient.",
+     "hi": "नए सॉफ़्टवेयर से बिलिंग कहीं ज़्यादा कुशल हो गई है।"
+    },
+    {
+     "en": "Pooja is an efficient worker who finishes tasks early.",
+     "hi": "पूजा एक कुशल कर्मचारी है जो काम जल्दी पूरा कर लेती है।"
+    }
+   ],
+   "synonyms": [
+    "productive",
+    "effective",
+    "organised"
+   ],
+   "antonyms": [
+    "inefficient",
+    "wasteful"
+   ],
+   "related": [
+    "efficiency",
+    "efficiently"
+   ],
+   "forms": [
+    {
+     "label": "comparative",
+     "form": "more efficient"
+    },
+    {
+     "label": "superlative",
+     "form": "most efficient"
+    },
+    {
+     "label": "adverb",
+     "form": "efficiently"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "energy-efficient",
+     "hi": "कम बिजली ख़र्च करने वाला"
+    },
+    {
+     "en": "efficient use of time",
+     "hi": "समय का सही उपयोग"
+    }
+   ]
+  },
+  {
+   "word": "flexible",
+   "pos": "adjective",
+   "ipa": "/ˈflek.sə.bəl/",
+   "respelling": "FLEK-suh-buhl",
+   "hindi": "लचीला",
+   "hindiAlt": [
+    "परिवर्तनशील",
+    "ज़रूरत के हिसाब से ढलने वाला"
+   ],
+   "definition": "able to change easily to suit new situations; also, able to bend without breaking",
+   "hindiExplanation": "जो बदलती स्थिति के हिसाब से आसानी से ढल जाए, वह flexible है। Office में flexible timings या flexible working hours बहुत आम है, यानी समय तय नहीं, अपनी सुविधा से।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Our company offers flexible working hours.",
+     "hi": "हमारी कंपनी लचीले कामकाजी घंटे देती है।"
+    },
+    {
+     "en": "I'm flexible about the meeting time, so choose what suits you.",
+     "hi": "मीटिंग के समय को लेकर मुझे कोई दिक़्क़त नहीं, जो आपको ठीक लगे चुन लीजिए।"
+    }
+   ],
+   "synonyms": [
+    "adaptable",
+    "adjustable",
+    "open"
+   ],
+   "antonyms": [
+    "rigid",
+    "inflexible",
+    "strict"
+   ],
+   "related": [
+    "flexibility",
+    "flexibly"
+   ],
+   "forms": [
+    {
+     "label": "comparative",
+     "form": "more flexible"
+    },
+    {
+     "label": "superlative",
+     "form": "most flexible"
+    },
+    {
+     "label": "adverb",
+     "form": "flexibly"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "flexible working hours",
+     "hi": "लचीले काम के घंटे"
+    },
+    {
+     "en": "flexible approach",
+     "hi": "लचीला रवैया"
+    }
+   ]
+  },
+  {
+   "word": "confident",
+   "pos": "adjective",
+   "ipa": "/ˈkɒn.fɪ.dənt/",
+   "respelling": "KON-fi-duhnt",
+   "hindi": "आत्मविश्वासी",
+   "hindiAlt": [
+    "आश्वस्त",
+    "भरोसे से भरा"
+   ],
+   "definition": "sure about your own abilities, or sure that something will happen",
+   "hindiExplanation": "जिसे अपनी क्षमता पर भरोसा हो, वह confident है। किसी नतीजे के बारे में पक्का होने के लिए: I'm confident that we will win। इसे confidential (गोपनीय) से न मिलाएँ।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Practise speaking every day and you will feel more confident.",
+     "hi": "रोज़ बोलने का अभ्यास करें और आप ज़्यादा आत्मविश्वास महसूस करेंगे।"
+    },
+    {
+     "en": "We are confident that the order will arrive on time.",
+     "hi": "हमें भरोसा है कि ऑर्डर समय पर पहुँच जाएगा।"
+    }
+   ],
+   "synonyms": [
+    "self-assured",
+    "sure",
+    "certain"
+   ],
+   "antonyms": [
+    "nervous",
+    "insecure",
+    "unsure"
+   ],
+   "related": [
+    "confidence",
+    "confidently"
+   ],
+   "forms": [
+    {
+     "label": "comparative",
+     "form": "more confident"
+    },
+    {
+     "label": "superlative",
+     "form": "most confident"
+    },
+    {
+     "label": "adverb",
+     "form": "confidently"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "feel confident",
+     "hi": "आत्मविश्वास महसूस करना"
+    },
+    {
+     "en": "confident of success",
+     "hi": "सफलता को लेकर आश्वस्त"
+    }
+   ]
+  },
+  {
+   "word": "patient",
+   "pos": "adjective",
+   "ipa": "/ˈpeɪ.ʃənt/",
+   "respelling": "PAY-shuhnt",
+   "hindi": "धैर्यवान",
+   "hindiAlt": [
+    "सब्र वाला",
+    "धीरज रखने वाला"
+   ],
+   "definition": "able to wait calmly or deal with problems without getting angry",
+   "hindiExplanation": "जो बिना गुस्सा या जल्दबाज़ी के इंतज़ार कर सके, वह patient है। Noun के रूप में patient का मतलब मरीज़ होता है, इसलिए वाक्य से अर्थ समझें: be patient with someone।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Please be patient; the system will be back in ten minutes.",
+     "hi": "कृपया धैर्य रखें, सिस्टम दस मिनट में ठीक हो जाएगा।"
+    },
+    {
+     "en": "A good teacher is patient with slow learners.",
+     "hi": "एक अच्छा शिक्षक धीरे सीखने वालों के साथ धैर्य रखता है।"
+    }
+   ],
+   "synonyms": [
+    "calm",
+    "tolerant",
+    "understanding"
+   ],
+   "antonyms": [
+    "impatient"
+   ],
+   "related": [
+    "patience",
+    "patiently"
+   ],
+   "forms": [
+    {
+     "label": "comparative",
+     "form": "more patient"
+    },
+    {
+     "label": "superlative",
+     "form": "most patient"
+    },
+    {
+     "label": "adverb",
+     "form": "patiently"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "be patient with someone",
+     "hi": "किसी के साथ धैर्य रखना"
+    },
+    {
+     "en": "wait patiently",
+     "hi": "धैर्य से इंतज़ार करना"
+    }
+   ]
+  },
+  {
+   "word": "punctual",
+   "pos": "adjective",
+   "ipa": "/ˈpʌŋk.tʃu.əl/",
+   "respelling": "PUNGK-choo-uhl",
+   "hindi": "समय का पाबंद",
+   "hindiAlt": [
+    "समयनिष्ठ"
+   ],
+   "definition": "arriving or doing something at the agreed time, not late",
+   "hindiExplanation": "जो हमेशा तय समय पर पहुँचे या काम करे, वह punctual है। यह आम तौर पर लोगों के लिए आता है; ट्रेन या फ़्लाइट के लिए on time ज़्यादा स्वाभाविक है।",
+   "level": "B2",
+   "examples": [
+    {
+     "en": "Mr Khan is always punctual for client meetings.",
+     "hi": "ख़ान साहब क्लाइंट मीटिंग में हमेशा समय पर आते हैं।"
+    },
+    {
+     "en": "Being punctual creates a good first impression.",
+     "hi": "समय का पाबंद होना अच्छा पहला प्रभाव डालता है।"
+    }
+   ],
+   "synonyms": [
+    "on time",
+    "prompt"
+   ],
+   "antonyms": [
+    "late",
+    "unpunctual"
+   ],
+   "related": [
+    "punctuality",
+    "punctually"
+   ],
+   "forms": [
+    {
+     "label": "comparative",
+     "form": "more punctual"
+    },
+    {
+     "label": "superlative",
+     "form": "most punctual"
+    },
+    {
+     "label": "adverb",
+     "form": "punctually"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "be punctual",
+     "hi": "समय का पाबंद होना"
+    }
+   ],
+   "informal": "on time"
+  },
+  {
+   "word": "creative",
+   "pos": "adjective",
+   "ipa": "/kriˈeɪ.tɪv/",
+   "respelling": "kree-AY-tiv",
+   "hindi": "रचनात्मक",
+   "hindiAlt": [
+    "सृजनशील",
+    "नए विचारों वाला"
+   ],
+   "definition": "good at thinking of new and original ideas or making new things",
+   "hindiExplanation": "जो नए और अनोखे विचार सोचे या नई चीज़ें बनाए, वह creative है। केवल कला ही नहीं, समस्या हल करने के नए तरीके के लिए भी: a creative solution।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Our design team came up with a creative logo for the brand.",
+     "hi": "हमारी डिज़ाइन टीम ने ब्रांड के लिए एक रचनात्मक लोगो बनाया।"
+    },
+    {
+     "en": "Children are naturally creative.",
+     "hi": "बच्चे स्वाभाविक रूप से रचनात्मक होते हैं।"
+    }
+   ],
+   "synonyms": [
+    "imaginative",
+    "inventive",
+    "original"
+   ],
+   "antonyms": [
+    "unimaginative",
+    "dull"
+   ],
+   "related": [
+    "create",
+    "creativity",
+    "creatively"
+   ],
+   "forms": [
+    {
+     "label": "comparative",
+     "form": "more creative"
+    },
+    {
+     "label": "superlative",
+     "form": "most creative"
+    },
+    {
+     "label": "adverb",
+     "form": "creatively"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "creative thinking",
+     "hi": "रचनात्मक सोच"
+    },
+    {
+     "en": "creative solution",
+     "hi": "रचनात्मक समाधान"
+    }
+   ]
+  },
+  {
+   "word": "curious",
+   "pos": "adjective",
+   "ipa": "/ˈkjʊə.ri.əs/",
+   "respelling": "KYOOR-ee-uhs",
+   "hindi": "जिज्ञासु",
+   "hindiAlt": [
+    "उत्सुक",
+    "अजीब"
+   ],
+   "definition": "wanting to know or learn about something; also, strange or unusual",
+   "hindiExplanation": "जो चीज़ों के बारे में जानने को उत्सुक रहे, वह curious है: curious about something। दूसरा अर्थ अजीब है: a curious noise। 'Just curious' कहकर सवाल पूछना विनम्र तरीका है।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "New employees are often curious about how things work.",
+     "hi": "नए कर्मचारी अक्सर यह जानने को उत्सुक रहते हैं कि चीज़ें कैसे चलती हैं।"
+    },
+    {
+     "en": "I'm curious to know why the sales dropped last month.",
+     "hi": "मैं जानना चाहता हूँ कि पिछले महीने बिक्री क्यों गिरी।"
+    }
+   ],
+   "synonyms": [
+    "inquisitive",
+    "interested",
+    "eager to know"
+   ],
+   "antonyms": [
+    "uninterested",
+    "indifferent"
+   ],
+   "related": [
+    "curiosity",
+    "curiously"
+   ],
+   "forms": [
+    {
+     "label": "comparative",
+     "form": "more curious"
+    },
+    {
+     "label": "superlative",
+     "form": "most curious"
+    },
+    {
+     "label": "adverb",
+     "form": "curiously"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "curious about something",
+     "hi": "किसी चीज़ के बारे में जिज्ञासु"
+    },
+    {
+     "en": "curious to know",
+     "hi": "जानने को उत्सुक"
+    }
+   ],
+   "idioms": [
+    {
+     "en": "curiosity killed the cat",
+     "meaning": "asking too many questions can get you into trouble",
+     "hi": "ज़्यादा ताक-झाँक मुसीबत में डाल सकती है"
+    }
+   ]
+  },
+  {
+   "word": "grateful",
+   "pos": "adjective",
+   "ipa": "/ˈɡreɪt.fəl/",
+   "respelling": "GRAYT-fuhl",
+   "hindi": "आभारी",
+   "hindiAlt": [
+    "कृतज्ञ",
+    "एहसानमंद"
+   ],
+   "definition": "feeling or showing thanks to someone for something they have done",
+   "hindiExplanation": "किसी की मदद के लिए धन्यवाद का भाव grateful है। Spelling ध्यान दें: grateful, न कि greatful। ढाँचा: grateful to someone for something। Formal letter में: I would be grateful if you could…",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "I'm grateful to my mentor for her guidance.",
+     "hi": "मैं अपनी मेंटर के मार्गदर्शन के लिए आभारी हूँ।"
+    },
+    {
+     "en": "I would be grateful if you could reply by Friday.",
+     "hi": "अगर आप शुक्रवार तक जवाब दे सकें तो मैं आभारी रहूँगा।"
+    }
+   ],
+   "synonyms": [
+    "thankful",
+    "appreciative",
+    "obliged"
+   ],
+   "antonyms": [
+    "ungrateful"
+   ],
+   "related": [
+    "gratitude",
+    "gratefully"
+   ],
+   "forms": [
+    {
+     "label": "comparative",
+     "form": "more grateful"
+    },
+    {
+     "label": "superlative",
+     "form": "most grateful"
+    },
+    {
+     "label": "adverb",
+     "form": "gratefully"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "grateful for something",
+     "hi": "किसी चीज़ के लिए आभारी"
+    },
+    {
+     "en": "deeply grateful",
+     "hi": "दिल से आभारी"
+    }
+   ],
+   "formal": "obliged",
+   "informal": "thankful"
+  },
+  {
+   "word": "anxious",
+   "pos": "adjective",
+   "ipa": "/ˈæŋk.ʃəs/",
+   "respelling": "ANGK-shuhs",
+   "hindi": "चिंतित",
+   "hindiAlt": [
+    "बेचैन",
+    "उत्सुक"
+   ],
+   "definition": "worried or nervous about something that might happen; also, wanting something very much",
+   "hindiExplanation": "किसी आने वाली बात को लेकर चिंता होना anxious about है: anxious about the results। दूसरा अर्थ है किसी चीज़ को बहुत चाहना: anxious to start। Nervous थोड़ी देर की घबराहट है, anxious ज़्यादा गहरी चिंता।",
+   "level": "B2",
+   "examples": [
+    {
+     "en": "Ritu was anxious about her first day at the new office.",
+     "hi": "रितु नए ऑफ़िस में अपने पहले दिन को लेकर चिंतित थी।"
+    },
+    {
+     "en": "The parents waited anxiously for the exam results.",
+     "hi": "माता-पिता परीक्षा के नतीजों का बेचैनी से इंतज़ार कर रहे थे।"
+    }
+   ],
+   "synonyms": [
+    "worried",
+    "uneasy",
+    "nervous"
+   ],
+   "antonyms": [
+    "calm",
+    "relaxed"
+   ],
+   "related": [
+    "anxiety",
+    "anxiously"
+   ],
+   "forms": [
+    {
+     "label": "comparative",
+     "form": "more anxious"
+    },
+    {
+     "label": "superlative",
+     "form": "most anxious"
+    },
+    {
+     "label": "adverb",
+     "form": "anxiously"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "anxious about something",
+     "hi": "किसी बात को लेकर चिंतित"
+    },
+    {
+     "en": "anxious to do something",
+     "hi": "कुछ करने को बेताब"
+    }
+   ]
+  },
+  {
+   "word": "nervous",
+   "pos": "adjective",
+   "ipa": "/ˈnɜː.vəs/",
+   "respelling": "NUR-vuhs",
+   "hindi": "घबराया हुआ",
+   "hindiAlt": [
+    "बेचैन",
+    "नर्वस"
+   ],
+   "definition": "feeling worried or a little afraid about something that is going to happen",
+   "hindiExplanation": "किसी काम से पहले हल्का डर या घबराहट होना nervous है, जैसे इंटरव्यू या स्टेज पर बोलने से पहले। ढाँचा: nervous about something या nervous before something।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "I always feel nervous before a presentation.",
+     "hi": "प्रेज़ेंटेशन से पहले मुझे हमेशा घबराहट होती है।"
+    },
+    {
+     "en": "He gave a nervous smile when the boss called his name.",
+     "hi": "बॉस ने जब उसका नाम पुकारा तो वह घबराकर मुस्कुराया।"
+    }
+   ],
+   "synonyms": [
+    "anxious",
+    "tense",
+    "jittery"
+   ],
+   "antonyms": [
+    "calm",
+    "confident",
+    "relaxed"
+   ],
+   "related": [
+    "nerves",
+    "nervously",
+    "nervousness"
+   ],
+   "forms": [
+    {
+     "label": "comparative",
+     "form": "more nervous"
+    },
+    {
+     "label": "superlative",
+     "form": "most nervous"
+    },
+    {
+     "label": "adverb",
+     "form": "nervously"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "feel nervous",
+     "hi": "घबराहट होना"
+    },
+    {
+     "en": "nervous about an interview",
+     "hi": "इंटरव्यू को लेकर घबराया हुआ"
+    }
+   ],
+   "idioms": [
+    {
+     "en": "a bag of nerves",
+     "meaning": "very nervous",
+     "hi": "बहुत घबराया हुआ"
+    },
+    {
+     "en": "butterflies in your stomach",
+     "meaning": "a nervous feeling before something important",
+     "hi": "किसी ज़रूरी काम से पहले पेट में गुदगुदी जैसी घबराहट"
+    }
+   ],
+   "informal": "jittery"
+  },
+  {
+   "word": "embarrassed",
+   "pos": "adjective",
+   "ipa": "/ɪmˈbær.əst/",
+   "respelling": "im-BARR-uhst",
+   "hindi": "शर्मिंदा",
+   "hindiAlt": [
+    "झेंपा हुआ",
+    "लज्जित"
+   ],
+   "definition": "feeling shy, uncomfortable or ashamed because of something you did or that happened to you",
+   "hindiExplanation": "किसी बात पर शर्म या झेंप महसूस करना embarrassed है। Spelling में दो r और दो s होते हैं। Embarrassed व्यक्ति की भावना है; embarrassing वह स्थिति है जो शर्मिंदा करे।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "I was embarrassed when I forgot the client's name.",
+     "hi": "जब मैं क्लाइंट का नाम भूल गया तो मुझे शर्मिंदगी हुई।"
+    },
+    {
+     "en": "She felt embarrassed about the spelling mistake in her email.",
+     "hi": "अपने ईमेल की स्पेलिंग गलती पर उसे शर्मिंदगी महसूस हुई।"
+    }
+   ],
+   "synonyms": [
+    "ashamed",
+    "awkward",
+    "uncomfortable"
+   ],
+   "antonyms": [
+    "proud",
+    "at ease"
+   ],
+   "related": [
+    "embarrass",
+    "embarrassing",
+    "embarrassment"
+   ],
+   "forms": [
+    {
+     "label": "comparative",
+     "form": "more embarrassed"
+    },
+    {
+     "label": "superlative",
+     "form": "most embarrassed"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "feel embarrassed",
+     "hi": "शर्मिंदगी महसूस करना"
+    },
+    {
+     "en": "embarrassed about something",
+     "hi": "किसी बात पर शर्मिंदा"
+    }
+   ]
+  },
+  {
+   "word": "disappointed",
+   "pos": "adjective",
+   "ipa": "/ˌdɪs.əˈpɔɪn.tɪd/",
+   "respelling": "dis-uh-POYN-tid",
+   "hindi": "निराश",
+   "hindiAlt": [
+    "मायूस",
+    "हताश"
+   ],
+   "definition": "unhappy because something was not as good as you hoped or did not happen",
+   "hindiExplanation": "उम्मीद पूरी न होने पर दुखी होना disappointed है। Spelling: एक s, दो p। किसी व्यक्ति से disappointed in/with, नतीजे से disappointed with/by, और बात से disappointed that…",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "We were disappointed with the low turnout at the event.",
+     "hi": "कार्यक्रम में कम लोगों के आने से हम निराश थे।"
+    },
+    {
+     "en": "Rahul was disappointed that he didn't get the promotion.",
+     "hi": "राहुल निराश था कि उसे प्रमोशन नहीं मिला।"
+    }
+   ],
+   "synonyms": [
+    "let down",
+    "dissatisfied",
+    "upset"
+   ],
+   "antonyms": [
+    "pleased",
+    "satisfied"
+   ],
+   "related": [
+    "disappoint",
+    "disappointing",
+    "disappointment"
+   ],
+   "forms": [
+    {
+     "label": "comparative",
+     "form": "more disappointed"
+    },
+    {
+     "label": "superlative",
+     "form": "most disappointed"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "deeply disappointed",
+     "hi": "बहुत निराश"
+    },
+    {
+     "en": "disappointed with the result",
+     "hi": "नतीजे से निराश"
+    }
+   ],
+   "informal": "gutted"
+  },
+  {
+   "word": "excited",
+   "pos": "adjective",
+   "ipa": "/ɪkˈsaɪ.tɪd/",
+   "respelling": "ik-SY-tid",
+   "hindi": "उत्साहित",
+   "hindiAlt": [
+    "रोमांचित",
+    "उत्सुक"
+   ],
+   "definition": "feeling very happy and eager because something good is going to happen",
+   "hindiExplanation": "किसी अच्छी बात को लेकर बहुत ख़ुश और बेताब होना excited है। Excited व्यक्ति की भावना है, exciting वह चीज़ है जो उत्साह पैदा करे। ढाँचा: excited about something या excited to do something।",
+   "level": "A2",
+   "examples": [
+    {
+     "en": "I'm really excited about starting my new job.",
+     "hi": "मैं अपनी नई नौकरी शुरू करने को लेकर बहुत उत्साहित हूँ।"
+    },
+    {
+     "en": "The students were excited to visit the ISRO centre.",
+     "hi": "छात्र इसरो केंद्र देखने को लेकर रोमांचित थे।"
+    }
+   ],
+   "synonyms": [
+    "thrilled",
+    "eager",
+    "enthusiastic"
+   ],
+   "antonyms": [
+    "bored",
+    "calm"
+   ],
+   "related": [
+    "excite",
+    "exciting",
+    "excitement",
+    "excitedly"
+   ],
+   "forms": [
+    {
+     "label": "comparative",
+     "form": "more excited"
+    },
+    {
+     "label": "superlative",
+     "form": "most excited"
+    },
+    {
+     "label": "adverb",
+     "form": "excitedly"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "excited about something",
+     "hi": "किसी बात को लेकर उत्साहित"
+    },
+    {
+     "en": "get excited",
+     "hi": "उत्साहित हो जाना"
+    }
+   ],
+   "informal": "thrilled, pumped"
+  },
+  {
+   "word": "relieved",
+   "pos": "adjective",
+   "ipa": "/rɪˈliːvd/",
+   "respelling": "ri-LEEVD",
+   "hindi": "राहत महसूस करना",
+   "hindiAlt": [
+    "निश्चिंत",
+    "चैन मिलना"
+   ],
+   "definition": "happy and relaxed because a worry or problem has gone away",
+   "hindiExplanation": "चिंता ख़त्म होने पर जो सुकून मिलता है, वह relieved है। ढाँचा: relieved to hear/know या relieved that…, जैसे I was relieved that the server was fixed।",
+   "level": "B2",
+   "examples": [
+    {
+     "en": "I was relieved to hear that the payment had gone through.",
+     "hi": "यह सुनकर मुझे राहत मिली कि भुगतान हो गया था।"
+    },
+    {
+     "en": "Everyone felt relieved when the audit was over.",
+     "hi": "ऑडिट ख़त्म होने पर सबने राहत की साँस ली।"
+    }
+   ],
+   "synonyms": [
+    "reassured",
+    "at ease",
+    "comforted"
+   ],
+   "antonyms": [
+    "worried",
+    "anxious"
+   ],
+   "related": [
+    "relieve",
+    "relief"
+   ],
+   "forms": [
+    {
+     "label": "comparative",
+     "form": "more relieved"
+    },
+    {
+     "label": "superlative",
+     "form": "most relieved"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "relieved to hear",
+     "hi": "सुनकर राहत मिलना"
+    },
+    {
+     "en": "feel relieved",
+     "hi": "राहत महसूस करना"
+    }
+   ],
+   "idioms": [
+    {
+     "en": "breathe a sigh of relief",
+     "meaning": "feel relaxed after a worry ends",
+     "hi": "राहत की साँस लेना"
+    }
+   ]
+  },
+  {
+   "word": "generous",
+   "pos": "adjective",
+   "ipa": "/ˈdʒen.ər.əs/",
+   "respelling": "JEN-uh-ruhs",
+   "hindi": "उदार",
+   "hindiAlt": [
+    "दानशील",
+    "दरियादिल"
+   ],
+   "definition": "happy to give money, time or help to others; also, larger than usual",
+   "hindiExplanation": "जो दूसरों को खुले दिल से पैसा, समय या मदद दे, वह generous है। चीज़ों के लिए इसका अर्थ है ज़्यादा या भरपूर: a generous bonus, a generous discount।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "The company gave a generous Diwali bonus this year.",
+     "hi": "इस साल कंपनी ने अच्छा-ख़ासा दिवाली बोनस दिया।"
+    },
+    {
+     "en": "It was generous of you to share your notes with everyone.",
+     "hi": "अपने नोट्स सबके साथ बाँटना आपकी उदारता थी।"
+    }
+   ],
+   "synonyms": [
+    "kind",
+    "giving",
+    "liberal"
+   ],
+   "antonyms": [
+    "mean",
+    "selfish",
+    "stingy"
+   ],
+   "related": [
+    "generosity",
+    "generously"
+   ],
+   "forms": [
+    {
+     "label": "comparative",
+     "form": "more generous"
+    },
+    {
+     "label": "superlative",
+     "form": "most generous"
+    },
+    {
+     "label": "adverb",
+     "form": "generously"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "generous offer",
+     "hi": "उदार पेशकश"
+    },
+    {
+     "en": "generous with your time",
+     "hi": "अपना समय देने में उदार"
+    }
+   ]
+  },
+  {
+   "word": "humble",
+   "pos": "adjective",
+   "ipa": "/ˈhʌm.bəl/",
+   "respelling": "HUM-buhl",
+   "hindi": "विनम्र",
+   "hindiAlt": [
+    "नम्र",
+    "साधारण"
+   ],
+   "definition": "not proud and not thinking you are better than others; also, simple and ordinary",
+   "hindiExplanation": "जो सफल होकर भी घमंड न करे, वह humble है। दूसरा अर्थ साधारण है: a humble background। Indian English में 'my humble request' जैसा प्रयोग आजकल पुराना और ज़रूरत से ज़्यादा औपचारिक लगता है।",
+   "level": "B2",
+   "examples": [
+    {
+     "en": "Despite his success, our CEO is a very humble man.",
+     "hi": "इतनी सफलता के बावजूद हमारे CEO बहुत विनम्र व्यक्ति हैं।"
+    },
+    {
+     "en": "She comes from a humble family in a small village.",
+     "hi": "वह एक छोटे गाँव के साधारण परिवार से आती है।"
+    }
+   ],
+   "synonyms": [
+    "modest",
+    "down-to-earth",
+    "simple"
+   ],
+   "antonyms": [
+    "proud",
+    "arrogant"
+   ],
+   "related": [
+    "humility",
+    "humbly"
+   ],
+   "forms": [
+    {
+     "label": "comparative",
+     "form": "humbler"
+    },
+    {
+     "label": "superlative",
+     "form": "humblest"
+    },
+    {
+     "label": "adverb",
+     "form": "humbly"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "humble beginnings",
+     "hi": "साधारण शुरुआत"
+    },
+    {
+     "en": "stay humble",
+     "hi": "विनम्र बने रहना"
+    }
+   ],
+   "idioms": [
+    {
+     "en": "eat humble pie",
+     "meaning": "admit that you were wrong",
+     "hi": "अपनी गलती मान लेना"
+    }
+   ],
+   "informal": "down-to-earth"
+  },
+  {
+   "word": "ambitious",
+   "pos": "adjective",
+   "ipa": "/æmˈbɪʃ.əs/",
+   "respelling": "am-BISH-uhs",
+   "hindi": "महत्वाकांक्षी",
+   "hindiAlt": [
+    "ऊँचे इरादों वाला"
+   ],
+   "definition": "having a strong wish to be successful; also, needing a lot of effort to achieve",
+   "hindiExplanation": "जो ज़िंदगी में बहुत आगे बढ़ना चाहे, वह ambitious है। योजना के लिए इसका अर्थ है बड़ी और मुश्किल: an ambitious target। यह आम तौर पर तारीफ़ है, पर संदर्भ से थोड़ा नकारात्मक भी लग सकता है।",
+   "level": "B2",
+   "examples": [
+    {
+     "en": "Aditi is ambitious and wants to start her own company.",
+     "hi": "अदिति महत्वाकांक्षी है और अपनी कंपनी शुरू करना चाहती है।"
+    },
+    {
+     "en": "Doubling sales in one year is an ambitious goal.",
+     "hi": "एक साल में बिक्री दोगुनी करना एक बड़ा और मुश्किल लक्ष्य है।"
+    }
+   ],
+   "synonyms": [
+    "driven",
+    "determined",
+    "aspiring"
+   ],
+   "antonyms": [
+    "unambitious",
+    "modest"
+   ],
+   "related": [
+    "ambition",
+    "ambitiously"
+   ],
+   "forms": [
+    {
+     "label": "comparative",
+     "form": "more ambitious"
+    },
+    {
+     "label": "superlative",
+     "form": "most ambitious"
+    },
+    {
+     "label": "adverb",
+     "form": "ambitiously"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "ambitious plan",
+     "hi": "महत्वाकांक्षी योजना"
+    },
+    {
+     "en": "ambitious target",
+     "hi": "बड़ा लक्ष्य"
+    }
+   ]
+  },
+  {
+   "word": "sincere",
+   "pos": "adjective",
+   "ipa": "/sɪnˈsɪə/",
+   "respelling": "sin-SEER",
+   "hindi": "सच्चा",
+   "hindiAlt": [
+    "ईमानदार",
+    "निष्कपट",
+    "हार्दिक"
+   ],
+   "definition": "honest and meaning what you say or feel",
+   "hindiExplanation": "जो दिल से और सच्चाई से कहे या करे, वह sincere है। Formal letter के अंत में 'Yours sincerely' लिखा जाता है जब पाने वाले का नाम पता हो। Indian English में sincere का मतलब मेहनती भी लिया जाता है, पर असली अर्थ ईमानदार है।",
+   "level": "B2",
+   "examples": [
+    {
+     "en": "Please accept my sincere thanks for your support.",
+     "hi": "आपके सहयोग के लिए मेरा हार्दिक धन्यवाद स्वीकार करें।"
+    },
+    {
+     "en": "His apology sounded sincere.",
+     "hi": "उसकी माफ़ी सच्ची लगी।"
+    }
+   ],
+   "synonyms": [
+    "genuine",
+    "honest",
+    "heartfelt"
+   ],
+   "antonyms": [
+    "insincere",
+    "fake"
+   ],
+   "related": [
+    "sincerely",
+    "sincerity"
+   ],
+   "forms": [
+    {
+     "label": "comparative",
+     "form": "more sincere"
+    },
+    {
+     "label": "superlative",
+     "form": "most sincere"
+    },
+    {
+     "label": "adverb",
+     "form": "sincerely"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "sincere apology",
+     "hi": "सच्ची माफ़ी"
+    },
+    {
+     "en": "Yours sincerely",
+     "hi": "भवदीय (पत्र का अंत)"
+    }
+   ],
+   "formal": "heartfelt",
+   "informal": "genuine"
+  },
+  {
+   "word": "significant",
+   "pos": "adjective",
+   "ipa": "/sɪɡˈnɪf.ɪ.kənt/",
+   "respelling": "sig-NIF-i-kuhnt",
+   "hindi": "महत्वपूर्ण",
+   "hindiAlt": [
+    "उल्लेखनीय",
+    "काफ़ी बड़ा"
+   ],
+   "definition": "large or important enough to have an effect or be noticed",
+   "hindiExplanation": "जो इतना बड़ा या ज़रूरी हो कि उसका असर दिखे, वह significant है। Reports में बहुत आता है: a significant increase (काफ़ी बड़ी बढ़ोतरी)। Important से थोड़ा औपचारिक है।",
+   "level": "B2",
+   "examples": [
+    {
+     "en": "There has been a significant increase in online sales.",
+     "hi": "ऑनलाइन बिक्री में काफ़ी बढ़ोतरी हुई है।"
+    },
+    {
+     "en": "Her research made a significant contribution to the project.",
+     "hi": "उसके शोध ने प्रोजेक्ट में महत्वपूर्ण योगदान दिया।"
+    }
+   ],
+   "synonyms": [
+    "important",
+    "considerable",
+    "notable",
+    "major"
+   ],
+   "antonyms": [
+    "insignificant",
+    "minor",
+    "trivial"
+   ],
+   "related": [
+    "significance",
+    "significantly"
+   ],
+   "forms": [
+    {
+     "label": "comparative",
+     "form": "more significant"
+    },
+    {
+     "label": "superlative",
+     "form": "most significant"
+    },
+    {
+     "label": "adverb",
+     "form": "significantly"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "significant increase",
+     "hi": "उल्लेखनीय वृद्धि"
+    },
+    {
+     "en": "significant role",
+     "hi": "अहम भूमिका"
+    }
+   ],
+   "formal": "significant",
+   "informal": "big"
+  },
+  {
+   "word": "essential",
+   "pos": "adjective",
+   "ipa": "/ɪˈsen.ʃəl/",
+   "respelling": "i-SEN-shuhl",
+   "hindi": "अनिवार्य",
+   "hindiAlt": [
+    "ज़रूरी",
+    "आवश्यक"
+   ],
+   "definition": "completely necessary; extremely important",
+   "hindiExplanation": "जिसके बिना काम न चले, वह essential है। Important से ज़्यादा ज़ोरदार है। ढाँचा: It is essential to… या essential for… । Noun के रूप में essentials का अर्थ है ज़रूरी सामान।",
+   "level": "B2",
+   "examples": [
+    {
+     "en": "Good communication is essential for team work.",
+     "hi": "टीम वर्क के लिए अच्छा संवाद अनिवार्य है।"
+    },
+    {
+     "en": "It is essential to back up your data every week.",
+     "hi": "हर हफ़्ते अपने डेटा का बैकअप लेना ज़रूरी है।"
+    }
+   ],
+   "synonyms": [
+    "necessary",
+    "vital",
+    "crucial",
+    "indispensable"
+   ],
+   "antonyms": [
+    "unnecessary",
+    "optional"
+   ],
+   "related": [
+    "essence",
+    "essentially",
+    "essentials"
+   ],
+   "forms": [
+    {
+     "label": "comparative",
+     "form": "more essential"
+    },
+    {
+     "label": "superlative",
+     "form": "most essential"
+    },
+    {
+     "label": "adverb",
+     "form": "essentially"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "essential services",
+     "hi": "आवश्यक सेवाएँ"
+    },
+    {
+     "en": "absolutely essential",
+     "hi": "बिल्कुल ज़रूरी"
+    }
+   ]
+  },
+  {
+   "word": "appropriate",
+   "pos": "adjective",
+   "ipa": "/əˈprəʊ.pri.ət/",
+   "respelling": "uh-PROH-pree-uht",
+   "hindi": "उचित",
+   "hindiAlt": [
+    "उपयुक्त",
+    "सही"
+   ],
+   "definition": "suitable or right for a particular situation",
+   "hindiExplanation": "जो किसी मौक़े के हिसाब से सही हो, वह appropriate है: appropriate dress, appropriate action। ध्यान दें: verb appropriate (/əˈprəʊ.pri.eɪt/) का मतलब अलग है, किसी चीज़ को अपने लिए ले लेना।",
+   "level": "B2",
+   "examples": [
+    {
+     "en": "Please wear appropriate clothes for the client visit.",
+     "hi": "क्लाइंट विज़िट के लिए कृपया उचित कपड़े पहनें।"
+    },
+    {
+     "en": "The manager will take appropriate action.",
+     "hi": "मैनेजर उचित कार्रवाई करेंगे।"
+    }
+   ],
+   "synonyms": [
+    "suitable",
+    "proper",
+    "fitting"
+   ],
+   "antonyms": [
+    "inappropriate",
+    "unsuitable"
+   ],
+   "related": [
+    "appropriately",
+    "appropriateness"
+   ],
+   "forms": [
+    {
+     "label": "comparative",
+     "form": "more appropriate"
+    },
+    {
+     "label": "superlative",
+     "form": "most appropriate"
+    },
+    {
+     "label": "adverb",
+     "form": "appropriately"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "appropriate action",
+     "hi": "उचित कार्रवाई"
+    },
+    {
+     "en": "where appropriate",
+     "hi": "जहाँ उचित हो"
+    }
+   ],
+   "formal": "appropriate",
+   "informal": "right"
+  },
+  {
+   "word": "accurate",
+   "pos": "adjective",
+   "ipa": "/ˈæk.jə.rət/",
+   "respelling": "AK-yuh-ruht",
+   "hindi": "सटीक",
+   "hindiAlt": [
+    "सही",
+    "ठीक-ठीक"
+   ],
+   "definition": "correct and exact, with no mistakes",
+   "hindiExplanation": "जिसमें कोई गलती न हो और जो बिल्कुल ठीक हो, वह accurate है, जैसे accurate data या accurate figures। Precise का अर्थ बारीक़ी से है, accurate का अर्थ सच से मेल खाना।",
+   "level": "B2",
+   "examples": [
+    {
+     "en": "Please make sure the invoice figures are accurate.",
+     "hi": "कृपया पक्का करें कि इनवॉइस के आँकड़े सटीक हों।"
+    },
+    {
+     "en": "The weather forecast was surprisingly accurate.",
+     "hi": "मौसम का अनुमान हैरानी की हद तक सही निकला।"
+    }
+   ],
+   "synonyms": [
+    "correct",
+    "exact",
+    "precise"
+   ],
+   "antonyms": [
+    "inaccurate",
+    "wrong"
+   ],
+   "related": [
+    "accuracy",
+    "accurately"
+   ],
+   "forms": [
+    {
+     "label": "comparative",
+     "form": "more accurate"
+    },
+    {
+     "label": "superlative",
+     "form": "most accurate"
+    },
+    {
+     "label": "adverb",
+     "form": "accurately"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "accurate information",
+     "hi": "सटीक जानकारी"
+    },
+    {
+     "en": "accurate records",
+     "hi": "सही रिकॉर्ड"
+    }
+   ]
+  },
+  {
+   "word": "temporary",
+   "pos": "adjective",
+   "ipa": "/ˈtem.pər.ər.i/",
+   "respelling": "TEM-puh-ruh-ree",
+   "hindi": "अस्थायी",
+   "hindiAlt": [
+    "कुछ समय का",
+    "कामचलाऊ"
+   ],
+   "definition": "lasting or used for only a short time",
+   "hindiExplanation": "जो थोड़े समय के लिए हो, वह temporary है: a temporary job, a temporary password। इसका उल्टा permanent है। बोलचाल में लोग इसे अक्सर 'temp' कहते हैं।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "You will get a temporary password by SMS.",
+     "hi": "आपको SMS से एक अस्थायी पासवर्ड मिलेगा।"
+    },
+    {
+     "en": "He took a temporary job during the summer holidays.",
+     "hi": "गर्मी की छुट्टियों में उसने एक अस्थायी नौकरी की।"
+    }
+   ],
+   "synonyms": [
+    "short-term",
+    "provisional",
+    "interim"
+   ],
+   "antonyms": [
+    "permanent",
+    "lasting"
+   ],
+   "related": [
+    "temporarily"
+   ],
+   "forms": [
+    {
+     "label": "adverb",
+     "form": "temporarily"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "temporary job",
+     "hi": "अस्थायी नौकरी"
+    },
+    {
+     "en": "temporary solution",
+     "hi": "कामचलाऊ हल"
+    }
+   ],
+   "formal": "interim",
+   "informal": "temp"
+  },
+  {
+   "word": "permanent",
+   "pos": "adjective",
+   "ipa": "/ˈpɜː.mə.nənt/",
+   "respelling": "PUR-muh-nuhnt",
+   "hindi": "स्थायी",
+   "hindiAlt": [
+    "पक्का",
+    "हमेशा का"
+   ],
+   "definition": "lasting for a very long time or for ever",
+   "hindiExplanation": "जो हमेशा या बहुत लंबे समय तक रहे, वह permanent है: a permanent job, permanent address। Indian forms में permanent address का मतलब है घर का स्थायी पता।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "After six months, Kavya was made a permanent employee.",
+     "hi": "छह महीने बाद काव्या को स्थायी कर्मचारी बना दिया गया।"
+    },
+    {
+     "en": "Please write your permanent address on the form.",
+     "hi": "कृपया फ़ॉर्म पर अपना स्थायी पता लिखें।"
+    }
+   ],
+   "synonyms": [
+    "lasting",
+    "fixed",
+    "long-term"
+   ],
+   "antonyms": [
+    "temporary"
+   ],
+   "related": [
+    "permanently",
+    "permanence"
+   ],
+   "forms": [
+    {
+     "label": "comparative",
+     "form": "more permanent"
+    },
+    {
+     "label": "superlative",
+     "form": "most permanent"
+    },
+    {
+     "label": "adverb",
+     "form": "permanently"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "permanent job",
+     "hi": "पक्की नौकरी"
+    },
+    {
+     "en": "permanent address",
+     "hi": "स्थायी पता"
+    },
+    {
+     "en": "permanent solution",
+     "hi": "स्थायी हल"
+    }
+   ]
+  },
+  {
+   "word": "crucial",
+   "pos": "adjective",
+   "ipa": "/ˈkruː.ʃəl/",
+   "respelling": "KROO-shuhl",
+   "hindi": "निर्णायक",
+   "hindiAlt": [
+    "बेहद ज़रूरी",
+    "अहम"
+   ],
+   "definition": "extremely important because it affects what happens next",
+   "hindiExplanation": "जो आगे के नतीजे पर बहुत असर डाले, वह crucial है। Important से बहुत ज़्यादा ज़ोरदार है, इसलिए हर छोटी बात के लिए न लगाएँ। ढाँचा: crucial to/for something।",
+   "level": "B2",
+   "examples": [
+    {
+     "en": "The next two weeks are crucial for the product launch.",
+     "hi": "प्रोडक्ट लॉन्च के लिए अगले दो हफ़्ते बेहद अहम हैं।"
+    },
+    {
+     "en": "Customer feedback played a crucial role in the redesign.",
+     "hi": "नए डिज़ाइन में ग्राहकों की राय ने निर्णायक भूमिका निभाई।"
+    }
+   ],
+   "synonyms": [
+    "vital",
+    "critical",
+    "essential",
+    "key"
+   ],
+   "antonyms": [
+    "unimportant",
+    "minor"
+   ],
+   "related": [
+    "crucially"
+   ],
+   "forms": [
+    {
+     "label": "comparative",
+     "form": "more crucial"
+    },
+    {
+     "label": "superlative",
+     "form": "most crucial"
+    },
+    {
+     "label": "adverb",
+     "form": "crucially"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "crucial role",
+     "hi": "निर्णायक भूमिका"
+    },
+    {
+     "en": "crucial decision",
+     "hi": "अहम फ़ैसला"
+    }
+   ]
+  },
+  {
+   "word": "opportunity",
+   "pos": "noun",
+   "ipa": "/ˌɒp.əˈtjuː.nə.ti/",
+   "respelling": "op-uh-TYOO-nuh-tee",
+   "hindi": "अवसर",
+   "hindiAlt": [
+    "मौक़ा"
+   ],
+   "definition": "a time or situation that makes it possible to do something good or useful",
+   "hindiExplanation": "कुछ अच्छा करने का मौक़ा opportunity है। ढाँचा: an opportunity to do something या an opportunity for someone। Chance से थोड़ा औपचारिक है और आम तौर पर अच्छे मौक़े के लिए आता है।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Thank you for giving me the opportunity to lead this project.",
+     "hi": "इस प्रोजेक्ट का नेतृत्व करने का अवसर देने के लिए धन्यवाद।"
+    },
+    {
+     "en": "The job fair is a great opportunity for fresh graduates.",
+     "hi": "रोज़गार मेला नए स्नातकों के लिए एक बढ़िया मौक़ा है।"
+    }
+   ],
+   "synonyms": [
+    "chance",
+    "opening",
+    "occasion"
+   ],
+   "related": [
+    "opportunist",
+    "opportune"
+   ],
+   "forms": [
+    {
+     "label": "plural",
+     "form": "opportunities"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "take the opportunity",
+     "hi": "मौक़े का फ़ायदा उठाना"
+    },
+    {
+     "en": "miss an opportunity",
+     "hi": "मौक़ा गँवाना"
+    },
+    {
+     "en": "job opportunity",
+     "hi": "नौकरी का अवसर"
+    }
+   ],
+   "idioms": [
+    {
+     "en": "opportunity knocks",
+     "meaning": "a good chance appears",
+     "hi": "अच्छा मौक़ा दरवाज़े पर आता है"
+    }
+   ],
+   "informal": "chance"
+  },
+  {
+   "word": "experience",
+   "pos": "noun",
+   "ipa": "/ɪkˈspɪə.ri.əns/",
+   "respelling": "ik-SPEER-ee-uhns",
+   "hindi": "अनुभव",
+   "hindiAlt": [
+    "तजुर्बा"
+   ],
+   "definition": "knowledge and skill you get by doing something; also, something that happens to you",
+   "hindiExplanation": "काम करके मिली जानकारी experience है और यह uncountable है: I have five years of experience (न कि experiences)। किसी एक घटना के अर्थ में countable है: The trip was a wonderful experience।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "She has three years of experience in sales.",
+     "hi": "उसे सेल्स में तीन साल का अनुभव है।"
+    },
+    {
+     "en": "Speaking at the conference was a great experience.",
+     "hi": "सम्मेलन में बोलना एक शानदार अनुभव था।"
+    }
+   ],
+   "synonyms": [
+    "knowledge",
+    "skill",
+    "practice",
+    "event"
+   ],
+   "antonyms": [
+    "inexperience"
+   ],
+   "related": [
+    "experienced",
+    "experience (verb)"
+   ],
+   "forms": [
+    {
+     "label": "uncountable",
+     "form": "experience (skill)"
+    },
+    {
+     "label": "plural",
+     "form": "experiences (events)"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "work experience",
+     "hi": "काम का अनुभव"
+    },
+    {
+     "en": "gain experience",
+     "hi": "अनुभव हासिल करना"
+    },
+    {
+     "en": "from experience",
+     "hi": "अनुभव से"
+    }
+   ],
+   "idioms": [
+    {
+     "en": "learn the hard way",
+     "meaning": "learn from unpleasant experience",
+     "hi": "ठोकर खाकर सीखना"
+    }
+   ]
+  },
+  {
+   "word": "skill",
+   "pos": "noun",
+   "ipa": "/skɪl/",
+   "respelling": "SKIL",
+   "hindi": "कौशल",
+   "hindiAlt": [
+    "हुनर",
+    "क़ाबिलियत"
+   ],
+   "definition": "the ability to do something well, usually learned through practice",
+   "hindiExplanation": "अभ्यास से सीखी गई किसी काम को अच्छे से करने की क्षमता skill है। Resume में अक्सर लिखा जाता है: communication skills, computer skills। एक व्यक्ति के कई skills हो सकते हैं, इसलिए यह countable है।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Typing fast is a useful skill in an office job.",
+     "hi": "तेज़ टाइप करना ऑफ़िस की नौकरी में एक काम का हुनर है।"
+    },
+    {
+     "en": "The workshop will improve your presentation skills.",
+     "hi": "यह वर्कशॉप आपके प्रेज़ेंटेशन कौशल को बेहतर बनाएगी।"
+    }
+   ],
+   "synonyms": [
+    "ability",
+    "talent",
+    "expertise"
+   ],
+   "related": [
+    "skilled",
+    "skilful"
+   ],
+   "forms": [
+    {
+     "label": "plural",
+     "form": "skills"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "communication skills",
+     "hi": "संवाद कौशल"
+    },
+    {
+     "en": "develop a skill",
+     "hi": "हुनर विकसित करना"
+    },
+    {
+     "en": "soft skills",
+     "hi": "व्यवहार संबंधी कौशल"
+    }
+   ]
+  },
+  {
+   "word": "knowledge",
+   "pos": "noun",
+   "ipa": "/ˈnɒl.ɪdʒ/",
+   "respelling": "NOL-ij",
+   "hindi": "ज्ञान",
+   "hindiAlt": [
+    "जानकारी"
+   ],
+   "definition": "information and understanding that you have about a subject",
+   "hindiExplanation": "किसी विषय की समझ और जानकारी knowledge है। यह uncountable है: 'knowledges' या 'a knowledge' गलत है। K नहीं बोला जाता: NOL-ij। Indian English का 'for your kind knowledge' पुराना है; 'for your information' कहें।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "He has good knowledge of GST rules.",
+     "hi": "उसे GST नियमों की अच्छी जानकारी है।"
+    },
+    {
+     "en": "The quiz tests your general knowledge.",
+     "hi": "यह क्विज़ आपके सामान्य ज्ञान की परीक्षा लेता है।"
+    }
+   ],
+   "synonyms": [
+    "understanding",
+    "information",
+    "expertise"
+   ],
+   "antonyms": [
+    "ignorance"
+   ],
+   "related": [
+    "know",
+    "knowledgeable"
+   ],
+   "forms": [
+    {
+     "label": "uncountable",
+     "form": "knowledge"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "general knowledge",
+     "hi": "सामान्य ज्ञान"
+    },
+    {
+     "en": "to my knowledge",
+     "hi": "मेरी जानकारी में"
+    },
+    {
+     "en": "share knowledge",
+     "hi": "ज्ञान बाँटना"
+    }
+   ],
+   "idioms": [
+    {
+     "en": "knowledge is power",
+     "meaning": "knowing things gives you an advantage",
+     "hi": "ज्ञान ही शक्ति है"
+    }
+   ]
+  },
+  {
+   "word": "responsibility",
+   "pos": "noun",
+   "ipa": "/rɪˌspɒn.səˈbɪl.ə.ti/",
+   "respelling": "ri-spon-suh-BIL-uh-tee",
+   "hindi": "ज़िम्मेदारी",
+   "hindiAlt": [
+    "उत्तरदायित्व",
+    "दायित्व"
+   ],
+   "definition": "a duty to take care of something or someone; also, being the cause of something",
+   "hindiExplanation": "किसी काम या व्यक्ति को संभालने का कर्तव्य responsibility है। ढाँचा: responsibility for something। किसी गलती को मानने के लिए: take responsibility for a mistake।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Handling customer complaints is my main responsibility.",
+     "hi": "ग्राहकों की शिकायतें संभालना मेरी मुख्य ज़िम्मेदारी है।"
+    },
+    {
+     "en": "The manager took full responsibility for the error.",
+     "hi": "मैनेजर ने गलती की पूरी ज़िम्मेदारी ली।"
+    }
+   ],
+   "synonyms": [
+    "duty",
+    "obligation",
+    "accountability"
+   ],
+   "related": [
+    "responsible",
+    "responsibly"
+   ],
+   "forms": [
+    {
+     "label": "plural",
+     "form": "responsibilities"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "take responsibility",
+     "hi": "ज़िम्मेदारी लेना"
+    },
+    {
+     "en": "job responsibilities",
+     "hi": "काम की ज़िम्मेदारियाँ"
+    },
+    {
+     "en": "sense of responsibility",
+     "hi": "ज़िम्मेदारी का एहसास"
+    }
+   ]
+  },
+  {
+   "word": "decision",
+   "pos": "noun",
+   "ipa": "/dɪˈsɪʒ.ən/",
+   "respelling": "di-SIZH-uhn",
+   "hindi": "निर्णय",
+   "hindiAlt": [
+    "फ़ैसला"
+   ],
+   "definition": "a choice you make after thinking about different options",
+   "hindiExplanation": "सोचने के बाद किया गया चुनाव decision है। Make a decision सबसे आम है; British English में take a decision भी सही है, जो भारत में ज़्यादा बोला जाता है। 'Do a decision' गलत है।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "We need to make a decision about the new office by Monday.",
+     "hi": "हमें सोमवार तक नए ऑफ़िस के बारे में फ़ैसला करना होगा।"
+    },
+    {
+     "en": "Leaving my job was a difficult decision.",
+     "hi": "नौकरी छोड़ना एक मुश्किल फ़ैसला था।"
+    }
+   ],
+   "synonyms": [
+    "choice",
+    "judgement",
+    "conclusion"
+   ],
+   "related": [
+    "decide",
+    "decisive"
+   ],
+   "forms": [
+    {
+     "label": "plural",
+     "form": "decisions"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "make a decision",
+     "hi": "फ़ैसला करना"
+    },
+    {
+     "en": "final decision",
+     "hi": "अंतिम निर्णय"
+    },
+    {
+     "en": "decision-making",
+     "hi": "निर्णय लेने की प्रक्रिया"
+    }
+   ]
+  },
+  {
+   "word": "solution",
+   "pos": "noun",
+   "ipa": "/səˈluː.ʃən/",
+   "respelling": "suh-LOO-shuhn",
+   "hindi": "समाधान",
+   "hindiAlt": [
+    "हल",
+    "उपाय"
+   ],
+   "definition": "a way of solving a problem or dealing with a difficult situation",
+   "hindiExplanation": "किसी समस्या को हल करने का तरीका solution है। इसके साथ to लगता है: a solution to the problem (न कि of the problem)। विज्ञान में इसका अर्थ घोल भी है।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "We found a simple solution to the network problem.",
+     "hi": "हमें नेटवर्क की समस्या का एक आसान हल मिल गया।"
+    },
+    {
+     "en": "Working from home is not a permanent solution.",
+     "hi": "घर से काम करना स्थायी समाधान नहीं है।"
+    }
+   ],
+   "synonyms": [
+    "answer",
+    "fix",
+    "remedy"
+   ],
+   "antonyms": [
+    "problem"
+   ],
+   "related": [
+    "solve"
+   ],
+   "forms": [
+    {
+     "label": "plural",
+     "form": "solutions"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "find a solution",
+     "hi": "समाधान ढूँढना"
+    },
+    {
+     "en": "solution to a problem",
+     "hi": "समस्या का हल"
+    },
+    {
+     "en": "practical solution",
+     "hi": "व्यावहारिक उपाय"
+    }
+   ]
+  },
+  {
+   "word": "challenge",
+   "pos": "noun",
+   "ipa": "/ˈtʃæl.ɪndʒ/",
+   "respelling": "CHAL-inj",
+   "hindi": "चुनौती",
+   "hindiAlt": [
+    "कठिन काम"
+   ],
+   "definition": "something difficult that tests your ability or effort",
+   "hindiExplanation": "ऐसा मुश्किल काम जो आपकी क्षमता को परखे, challenge है। Interview में 'problems' की जगह 'challenges' कहना ज़्यादा सकारात्मक लगता है। ढाँचा: face a challenge, rise to the challenge।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Managing a remote team is a big challenge.",
+     "hi": "दूर बैठी टीम को संभालना एक बड़ी चुनौती है।"
+    },
+    {
+     "en": "She enjoys the challenge of learning new software.",
+     "hi": "उसे नया सॉफ़्टवेयर सीखने की चुनौती में मज़ा आता है।"
+    }
+   ],
+   "synonyms": [
+    "difficulty",
+    "test",
+    "problem"
+   ],
+   "related": [
+    "challenging",
+    "challenge (verb)"
+   ],
+   "forms": [
+    {
+     "label": "plural",
+     "form": "challenges"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "face a challenge",
+     "hi": "चुनौती का सामना करना"
+    },
+    {
+     "en": "take on a challenge",
+     "hi": "चुनौती स्वीकार करना"
+    }
+   ],
+   "idioms": [
+    {
+     "en": "rise to the challenge",
+     "meaning": "deal successfully with a difficult situation",
+     "hi": "चुनौती पर खरा उतरना"
+    }
+   ]
+  },
+  {
+   "word": "goal",
+   "pos": "noun",
+   "ipa": "/ɡəʊl/",
+   "respelling": "GOHL",
+   "hindi": "लक्ष्य",
+   "hindiAlt": [
+    "उद्देश्य",
+    "गोल"
+   ],
+   "definition": "something you want to achieve in the future; also, a point scored in sports like football",
+   "hindiExplanation": "जिसे पाने के लिए आप मेहनत करते हैं, वह goal है। Office में set a goal, achieve/reach a goal आम हैं। खेल में इसका अर्थ गोल है।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "My goal is to become a team leader within two years.",
+     "hi": "मेरा लक्ष्य दो साल में टीम लीडर बनना है।"
+    },
+    {
+     "en": "The team met all its quarterly goals.",
+     "hi": "टीम ने अपने सभी तिमाही लक्ष्य पूरे किए।"
+    }
+   ],
+   "synonyms": [
+    "aim",
+    "target",
+    "objective"
+   ],
+   "related": [
+    "goalkeeper"
+   ],
+   "forms": [
+    {
+     "label": "plural",
+     "form": "goals"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "set a goal",
+     "hi": "लक्ष्य तय करना"
+    },
+    {
+     "en": "achieve a goal",
+     "hi": "लक्ष्य हासिल करना"
+    },
+    {
+     "en": "long-term goal",
+     "hi": "दीर्घकालिक लक्ष्य"
+    }
+   ],
+   "formal": "objective",
+   "informal": "aim"
+  },
+  {
+   "word": "success",
+   "pos": "noun",
+   "ipa": "/səkˈses/",
+   "respelling": "suhk-SES",
+   "hindi": "सफलता",
+   "hindiAlt": [
+    "कामयाबी"
+   ],
+   "definition": "achieving what you wanted or planned; also, a person or thing that achieves this",
+   "hindiExplanation": "जो चाहा था उसे पा लेना success है। यह noun है; adjective successful और verb succeed है। 'He got success' की जगह 'He was successful' या 'He succeeded' ज़्यादा स्वाभाविक है।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "The new product was a huge success.",
+     "hi": "नया प्रोडक्ट बहुत सफल रहा।"
+    },
+    {
+     "en": "Hard work is the key to success.",
+     "hi": "मेहनत सफलता की कुंजी है।"
+    }
+   ],
+   "synonyms": [
+    "achievement",
+    "victory",
+    "triumph"
+   ],
+   "antonyms": [
+    "failure"
+   ],
+   "related": [
+    "succeed",
+    "successful",
+    "successfully"
+   ],
+   "forms": [
+    {
+     "label": "uncountable",
+     "form": "success (in general)"
+    },
+    {
+     "label": "plural",
+     "form": "successes"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "key to success",
+     "hi": "सफलता की कुंजी"
+    },
+    {
+     "en": "great success",
+     "hi": "बड़ी सफलता"
+    },
+    {
+     "en": "success story",
+     "hi": "सफलता की कहानी"
+    }
+   ],
+   "idioms": [
+    {
+     "en": "nothing succeeds like success",
+     "meaning": "one success often leads to more",
+     "hi": "एक सफलता से और सफलताएँ मिलती हैं"
+    }
+   ]
+  },
+  {
+   "word": "failure",
+   "pos": "noun",
+   "ipa": "/ˈfeɪ.ljə/",
+   "respelling": "FAYL-yuh",
+   "hindi": "असफलता",
+   "hindiAlt": [
+    "नाकामी",
+    "विफलता",
+    "ख़राबी"
+   ],
+   "definition": "not succeeding in something; also, when a machine or system stops working",
+   "hindiExplanation": "कोशिश के बाद भी सफल न होना failure है। मशीन या सिस्टम के बंद होने के लिए भी: power failure, system failure। Failure to do something का अर्थ है कुछ न कर पाना।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "A power failure stopped work for two hours.",
+     "hi": "बिजली जाने से दो घंटे काम रुका रहा।"
+    },
+    {
+     "en": "Don't be afraid of failure; learn from it.",
+     "hi": "असफलता से डरो मत, उससे सीखो।"
+    }
+   ],
+   "synonyms": [
+    "defeat",
+    "breakdown",
+    "collapse"
+   ],
+   "antonyms": [
+    "success"
+   ],
+   "related": [
+    "fail"
+   ],
+   "forms": [
+    {
+     "label": "plural",
+     "form": "failures"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "power failure",
+     "hi": "बिजली गुल होना"
+    },
+    {
+     "en": "system failure",
+     "hi": "सिस्टम ख़राब होना"
+    },
+    {
+     "en": "end in failure",
+     "hi": "असफल होना"
+    }
+   ],
+   "idioms": [
+    {
+     "en": "failure is the stepping stone to success",
+     "meaning": "mistakes help you succeed later",
+     "hi": "असफलता ही सफलता की सीढ़ी है"
+    }
+   ]
+  },
+  {
+   "word": "mistake",
+   "pos": "noun",
+   "ipa": "/mɪˈsteɪk/",
+   "respelling": "mi-STAYK",
+   "hindi": "गलती",
+   "hindiAlt": [
+    "भूल",
+    "त्रुटि"
+   ],
+   "definition": "something you do or say that is wrong or not correct",
+   "hindiExplanation": "गलत काम या गलत बात mistake है। आम गलती: 'do a mistake'। सही है make a mistake। गलती से कुछ करने के लिए by mistake कहते हैं।",
+   "level": "A2",
+   "examples": [
+    {
+     "en": "I made a mistake in the invoice amount.",
+     "hi": "मुझसे इनवॉइस की रक़म में गलती हो गई।"
+    },
+    {
+     "en": "Sorry, I sent the email to you by mistake.",
+     "hi": "माफ़ कीजिए, मैंने गलती से ईमेल आपको भेज दिया।"
+    }
+   ],
+   "synonyms": [
+    "error",
+    "fault",
+    "slip"
+   ],
+   "related": [
+    "mistaken",
+    "mistakenly"
+   ],
+   "forms": [
+    {
+     "label": "plural",
+     "form": "mistakes"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "make a mistake",
+     "hi": "गलती करना"
+    },
+    {
+     "en": "by mistake",
+     "hi": "गलती से"
+    },
+    {
+     "en": "learn from your mistakes",
+     "hi": "अपनी गलतियों से सीखना"
+    }
+   ],
+   "formal": "error",
+   "informal": "slip-up"
+  },
+  {
+   "word": "advice",
+   "pos": "noun",
+   "ipa": "/ədˈvaɪs/",
+   "respelling": "uhd-VICE",
+   "hindi": "सलाह",
+   "hindiAlt": [
+    "राय",
+    "मशवरा"
+   ],
+   "definition": "an opinion someone gives you about what you should do",
+   "hindiExplanation": "Advice uncountable noun है, इसलिए 'advices' या 'an advice' गलत है। सही: some advice, a piece of advice। Verb है advise (आख़िर में s, ज़ की आवाज़): She advised me to rest।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Can I give you some advice about the interview?",
+     "hi": "क्या मैं इंटरव्यू के बारे में आपको कुछ सलाह दूँ?"
+    },
+    {
+     "en": "My senior gave me a useful piece of advice.",
+     "hi": "मेरे सीनियर ने मुझे एक काम की सलाह दी।"
+    }
+   ],
+   "synonyms": [
+    "guidance",
+    "suggestion",
+    "recommendation"
+   ],
+   "related": [
+    "advise",
+    "adviser",
+    "advisory"
+   ],
+   "forms": [
+    {
+     "label": "uncountable",
+     "form": "advice"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "give advice",
+     "hi": "सलाह देना"
+    },
+    {
+     "en": "take someone's advice",
+     "hi": "किसी की सलाह मानना"
+    },
+    {
+     "en": "a piece of advice",
+     "hi": "एक सलाह"
+    }
+   ],
+   "formal": "guidance",
+   "informal": "tip"
+  },
+  {
+   "word": "permission",
+   "pos": "noun",
+   "ipa": "/pəˈmɪʃ.ən/",
+   "respelling": "puh-MISH-uhn",
+   "hindi": "अनुमति",
+   "hindiAlt": [
+    "इजाज़त",
+    "मंज़ूरी"
+   ],
+   "definition": "the act of allowing someone to do something",
+   "hindiExplanation": "किसी काम को करने की इजाज़त permission है। यह uncountable है: 'a permission' नहीं। ढाँचा: ask for permission, get permission to do something। Verb है permit।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "You need your manager's permission to work from home.",
+     "hi": "घर से काम करने के लिए आपको मैनेजर की अनुमति चाहिए।"
+    },
+    {
+     "en": "She asked for permission to leave early.",
+     "hi": "उसने जल्दी जाने की इजाज़त माँगी।"
+    }
+   ],
+   "synonyms": [
+    "approval",
+    "consent",
+    "authorisation"
+   ],
+   "antonyms": [
+    "refusal",
+    "ban"
+   ],
+   "related": [
+    "permit",
+    "permissible"
+   ],
+   "forms": [
+    {
+     "label": "uncountable",
+     "form": "permission"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "ask for permission",
+     "hi": "अनुमति माँगना"
+    },
+    {
+     "en": "give permission",
+     "hi": "इजाज़त देना"
+    },
+    {
+     "en": "without permission",
+     "hi": "बिना इजाज़त"
+    }
+   ],
+   "formal": "authorisation"
+  },
+  {
+   "word": "complaint",
+   "pos": "noun",
+   "ipa": "/kəmˈpleɪnt/",
+   "respelling": "kuhm-PLAYNT",
+   "hindi": "शिकायत",
+   "hindiAlt": [
+    "परिवाद"
+   ],
+   "definition": "a statement that you are not happy or satisfied with something",
+   "hindiExplanation": "नाराज़गी या असंतोष की बात कहना complaint है। यह noun है और verb complain है: 'I want to complain' या 'I want to make a complaint'। ढाँचा: a complaint about something।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "We received fifty complaints about the late delivery.",
+     "hi": "हमें देर से डिलीवरी की पचास शिकायतें मिलीं।"
+    },
+    {
+     "en": "You can file a complaint online.",
+     "hi": "आप ऑनलाइन शिकायत दर्ज कर सकते हैं।"
+    }
+   ],
+   "synonyms": [
+    "grievance",
+    "objection",
+    "protest"
+   ],
+   "antonyms": [
+    "compliment",
+    "praise"
+   ],
+   "related": [
+    "complain"
+   ],
+   "forms": [
+    {
+     "label": "plural",
+     "form": "complaints"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "make a complaint",
+     "hi": "शिकायत करना"
+    },
+    {
+     "en": "file a complaint",
+     "hi": "शिकायत दर्ज करना"
+    },
+    {
+     "en": "customer complaint",
+     "hi": "ग्राहक की शिकायत"
+    }
+   ]
+  },
+  {
+   "word": "request",
+   "pos": "noun",
+   "ipa": "/rɪˈkwest/",
+   "respelling": "ri-KWEST",
+   "hindi": "अनुरोध",
+   "hindiAlt": [
+    "निवेदन",
+    "गुज़ारिश"
+   ],
+   "definition": "the act of politely or officially asking for something",
+   "hindiExplanation": "विनम्रता से या औपचारिक रूप से कुछ माँगना request है। Noun में ढाँचा: a request for something। Verb में 'request for' गलत है: I requested a refund (न कि requested for a refund)।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Your leave request has been approved.",
+     "hi": "आपकी छुट्टी का अनुरोध मंज़ूर हो गया है।"
+    },
+    {
+     "en": "We received a request for a price quote.",
+     "hi": "हमें कीमत बताने का एक अनुरोध मिला।"
+    }
+   ],
+   "synonyms": [
+    "appeal",
+    "application",
+    "demand"
+   ],
+   "related": [
+    "request (verb)"
+   ],
+   "forms": [
+    {
+     "label": "plural",
+     "form": "requests"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "make a request",
+     "hi": "अनुरोध करना"
+    },
+    {
+     "en": "on request",
+     "hi": "माँगने पर"
+    },
+    {
+     "en": "at the request of",
+     "hi": "के अनुरोध पर"
+    }
+   ],
+   "formal": "request",
+   "informal": "ask"
+  },
+  {
+   "word": "deadline",
+   "pos": "noun",
+   "ipa": "/ˈded.laɪn/",
+   "respelling": "DED-line",
+   "hindi": "अंतिम तिथि",
+   "hindiAlt": [
+    "आख़िरी तारीख़",
+    "समय-सीमा"
+   ],
+   "definition": "the time or date by which something must be finished",
+   "hindiExplanation": "जिस समय तक काम पूरा करना ज़रूरी हो, वह deadline है। Office में आम collocations: meet a deadline (समय पर पूरा करना), miss a deadline (चूक जाना), extend a deadline।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "The deadline for the tax return is 31 July.",
+     "hi": "टैक्स रिटर्न की अंतिम तिथि 31 जुलाई है।"
+    },
+    {
+     "en": "We worked late to meet the deadline.",
+     "hi": "समय-सीमा पर काम पूरा करने के लिए हमने देर तक काम किया।"
+    }
+   ],
+   "synonyms": [
+    "due date",
+    "time limit",
+    "cut-off"
+   ],
+   "related": [],
+   "forms": [
+    {
+     "label": "plural",
+     "form": "deadlines"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "meet a deadline",
+     "hi": "समय पर काम पूरा करना"
+    },
+    {
+     "en": "miss a deadline",
+     "hi": "समय-सीमा चूक जाना"
+    },
+    {
+     "en": "tight deadline",
+     "hi": "कम समय वाली डेडलाइन"
+    }
+   ]
+  },
+  {
+   "word": "schedule",
+   "pos": "noun",
+   "ipa": "/ˈʃedʒ.uːl/",
+   "respelling": "SHEJ-ool",
+   "hindi": "कार्यक्रम",
+   "hindiAlt": [
+    "समय-सारणी",
+    "शेड्यूल"
+   ],
+   "definition": "a plan that lists what will happen and when",
+   "hindiExplanation": "किस समय क्या होगा, इसकी योजना schedule है। British उच्चारण SHEJ-ool है, American SKEJ-ool; दोनों सही हैं। आम phrases: on schedule (समय पर), behind schedule (देर से)।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "My schedule is full this week.",
+     "hi": "इस हफ़्ते मेरा कार्यक्रम पूरी तरह भरा है।"
+    },
+    {
+     "en": "The construction is two months behind schedule.",
+     "hi": "निर्माण तय समय से दो महीने पीछे चल रहा है।"
+    }
+   ],
+   "synonyms": [
+    "timetable",
+    "plan",
+    "agenda"
+   ],
+   "related": [
+    "schedule (verb)",
+    "scheduled"
+   ],
+   "forms": [
+    {
+     "label": "plural",
+     "form": "schedules"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "on schedule",
+     "hi": "तय समय पर"
+    },
+    {
+     "en": "behind schedule",
+     "hi": "तय समय से पीछे"
+    },
+    {
+     "en": "busy schedule",
+     "hi": "व्यस्त कार्यक्रम"
+    }
+   ]
+  },
+  {
+   "word": "salary",
+   "pos": "noun",
+   "ipa": "/ˈsæl.ər.i/",
+   "respelling": "SAL-uh-ree",
+   "hindi": "वेतन",
+   "hindiAlt": [
+    "तनख़्वाह",
+    "सैलरी"
+   ],
+   "definition": "a fixed amount of money that an employee is paid, usually every month",
+   "hindiExplanation": "नौकरी के लिए हर महीने मिलने वाली तय रक़म salary है। घंटे या दिन के हिसाब से मिलने वाले पैसे को wages कहते हैं। Salary is credited का मतलब है खाते में आ गई।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Our salary is credited on the last working day of the month.",
+     "hi": "हमारी सैलरी महीने के आख़िरी कार्यदिवस पर खाते में आती है।"
+    },
+    {
+     "en": "He asked for a higher salary at the interview.",
+     "hi": "उसने इंटरव्यू में ज़्यादा वेतन माँगा।"
+    }
+   ],
+   "synonyms": [
+    "pay",
+    "income",
+    "earnings"
+   ],
+   "related": [
+    "salaried",
+    "wages"
+   ],
+   "forms": [
+    {
+     "label": "plural",
+     "form": "salaries"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "monthly salary",
+     "hi": "मासिक वेतन"
+    },
+    {
+     "en": "salary hike",
+     "hi": "वेतन बढ़ोतरी"
+    },
+    {
+     "en": "salary slip",
+     "hi": "वेतन पर्ची"
+    }
+   ],
+   "formal": "remuneration",
+   "informal": "pay"
+  },
+  {
+   "word": "customer",
+   "pos": "noun",
+   "ipa": "/ˈkʌs.tə.mə/",
+   "respelling": "KUS-tuh-muh",
+   "hindi": "ग्राहक",
+   "hindiAlt": [
+    "ख़रीदार",
+    "कस्टमर"
+   ],
+   "definition": "a person or company that buys goods or services from a business",
+   "hindiExplanation": "जो किसी दुकान या कंपनी से सामान या सेवा ख़रीदे, वह customer है। Professional सेवाओं (वकील, एजेंसी) के लिए client ज़्यादा आम है।",
+   "level": "A2",
+   "examples": [
+    {
+     "en": "Our customers can track their orders on the app.",
+     "hi": "हमारे ग्राहक ऐप पर अपने ऑर्डर ट्रैक कर सकते हैं।"
+    },
+    {
+     "en": "Please treat every customer with respect.",
+     "hi": "कृपया हर ग्राहक के साथ सम्मान से पेश आएँ।"
+    }
+   ],
+   "synonyms": [
+    "client",
+    "buyer",
+    "consumer"
+   ],
+   "antonyms": [
+    "seller",
+    "supplier"
+   ],
+   "related": [
+    "custom",
+    "customise"
+   ],
+   "forms": [
+    {
+     "label": "plural",
+     "form": "customers"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "customer service",
+     "hi": "ग्राहक सेवा"
+    },
+    {
+     "en": "customer care",
+     "hi": "ग्राहक सहायता"
+    },
+    {
+     "en": "regular customer",
+     "hi": "नियमित ग्राहक"
+    }
+   ],
+   "idioms": [
+    {
+     "en": "the customer is always right",
+     "meaning": "businesses should try to keep customers happy",
+     "hi": "ग्राहक हमेशा सही होता है"
+    }
+   ]
+  },
+  {
+   "word": "colleague",
+   "pos": "noun",
+   "ipa": "/ˈkɒl.iːɡ/",
+   "respelling": "KOL-eeg",
+   "hindi": "सहकर्मी",
+   "hindiAlt": [
+    "साथी कर्मचारी",
+    "सहयोगी"
+   ],
+   "definition": "a person you work with",
+   "hindiExplanation": "जिनके साथ आप काम करते हैं, वे colleagues हैं। Spelling कठिन है: c-o-l-l-e-a-g-u-e, और आख़िरी ue नहीं बोले जाते। Co-worker भी इसी अर्थ में आता है।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "I had lunch with my colleagues from the finance team.",
+     "hi": "मैंने फ़ाइनेंस टीम के अपने सहकर्मियों के साथ लंच किया।"
+    },
+    {
+     "en": "A colleague helped me finish the report.",
+     "hi": "एक सहकर्मी ने रिपोर्ट पूरी करने में मेरी मदद की।"
+    }
+   ],
+   "synonyms": [
+    "co-worker",
+    "workmate",
+    "associate"
+   ],
+   "related": [],
+   "forms": [
+    {
+     "label": "plural",
+     "form": "colleagues"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "work colleague",
+     "hi": "दफ़्तर का साथी"
+    },
+    {
+     "en": "former colleague",
+     "hi": "पूर्व सहकर्मी"
+    }
+   ],
+   "formal": "associate",
+   "informal": "workmate"
+  },
+  {
+   "word": "manager",
+   "pos": "noun",
+   "ipa": "/ˈmæn.ɪ.dʒə/",
+   "respelling": "MAN-i-juh",
+   "hindi": "प्रबंधक",
+   "hindiAlt": [
+    "मैनेजर",
+    "व्यवस्थापक"
+   ],
+   "definition": "a person who is in charge of a team, department or business",
+   "hindiExplanation": "जो किसी टीम, विभाग या व्यवसाय को संभाले, वह manager है। अपने मैनेजर को सीधे बात करते समय नाम से संबोधित करना ज़्यादा आम है; 'Dear Manager' की जगह नाम लिखें।",
+   "level": "A2",
+   "examples": [
+    {
+     "en": "I have a meeting with my manager at three.",
+     "hi": "तीन बजे मेरी मैनेजर के साथ मीटिंग है।"
+    },
+    {
+     "en": "She was promoted to branch manager last year.",
+     "hi": "पिछले साल उसे ब्रांच मैनेजर बना दिया गया।"
+    }
+   ],
+   "synonyms": [
+    "boss",
+    "supervisor",
+    "head"
+   ],
+   "antonyms": [
+    "employee",
+    "subordinate"
+   ],
+   "related": [
+    "manage",
+    "management",
+    "managerial"
+   ],
+   "forms": [
+    {
+     "label": "plural",
+     "form": "managers"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "line manager",
+     "hi": "सीधे ऊपर का मैनेजर"
+    },
+    {
+     "en": "branch manager",
+     "hi": "शाखा प्रबंधक"
+    },
+    {
+     "en": "project manager",
+     "hi": "प्रोजेक्ट मैनेजर"
+    }
+   ],
+   "informal": "boss"
+  },
+  {
+   "word": "interview",
+   "pos": "noun",
+   "ipa": "/ˈɪn.tə.vjuː/",
+   "respelling": "IN-tuh-vyoo",
+   "hindi": "साक्षात्कार",
+   "hindiAlt": [
+    "इंटरव्यू",
+    "भेंटवार्ता"
+   ],
+   "definition": "a formal meeting where someone is asked questions, for example for a job",
+   "hindiExplanation": "नौकरी या दाख़िले के लिए सवाल-जवाब की औपचारिक मुलाक़ात interview है। ढाँचा: have/attend an interview, an interview for a job। 'Give an interview' का मतलब पत्रकार को इंटरव्यू देना होता है।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "I have a job interview at an IT company tomorrow.",
+     "hi": "कल मेरा एक आईटी कंपनी में नौकरी का इंटरव्यू है।"
+    },
+    {
+     "en": "The interview lasted about forty minutes.",
+     "hi": "साक्षात्कार लगभग चालीस मिनट चला।"
+    }
+   ],
+   "synonyms": [
+    "meeting",
+    "conversation"
+   ],
+   "related": [
+    "interviewer",
+    "interviewee",
+    "interview (verb)"
+   ],
+   "forms": [
+    {
+     "label": "plural",
+     "form": "interviews"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "job interview",
+     "hi": "नौकरी का इंटरव्यू"
+    },
+    {
+     "en": "clear an interview",
+     "hi": "इंटरव्यू पास करना"
+    },
+    {
+     "en": "interview panel",
+     "hi": "साक्षात्कार पैनल"
+    }
+   ]
+  },
+  {
+   "word": "application",
+   "pos": "noun",
+   "ipa": "/ˌæp.lɪˈkeɪ.ʃən/",
+   "respelling": "ap-li-KAY-shuhn",
+   "hindi": "आवेदन",
+   "hindiAlt": [
+    "अर्ज़ी",
+    "ऐप्लिकेशन",
+    "प्रयोग"
+   ],
+   "definition": "a formal request for something such as a job; also, a computer program or app",
+   "hindiExplanation": "नौकरी, छुट्टी या दाख़िले के लिए औपचारिक अर्ज़ी application है: an application for a job। कंप्यूटर में इसका अर्थ प्रोग्राम या ऐप है। Verb है apply।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "I sent my application for the accountant post last week.",
+     "hi": "मैंने पिछले हफ़्ते अकाउंटेंट पद के लिए अपना आवेदन भेजा।"
+    },
+    {
+     "en": "Please close all applications before restarting the laptop.",
+     "hi": "लैपटॉप दोबारा चालू करने से पहले सभी ऐप्लिकेशन बंद कर दें।"
+    }
+   ],
+   "synonyms": [
+    "request",
+    "form",
+    "program"
+   ],
+   "related": [
+    "apply",
+    "applicant"
+   ],
+   "forms": [
+    {
+     "label": "plural",
+     "form": "applications"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "job application",
+     "hi": "नौकरी का आवेदन"
+    },
+    {
+     "en": "leave application",
+     "hi": "छुट्टी की अर्ज़ी"
+    },
+    {
+     "en": "application form",
+     "hi": "आवेदन पत्र"
+    }
+   ]
+  },
+  {
+   "word": "budget",
+   "pos": "noun",
+   "ipa": "/ˈbʌdʒ.ɪt/",
+   "respelling": "BUJ-it",
+   "hindi": "बजट",
+   "hindiAlt": [
+    "आय-व्यय योजना",
+    "ख़र्च की सीमा"
+   ],
+   "definition": "the amount of money available to spend, or a plan for how it will be spent",
+   "hindiExplanation": "कितना पैसा ख़र्च करना है और कहाँ, इसकी योजना budget है। Within budget का मतलब तय रक़म के अंदर, over budget का मतलब तय से ज़्यादा। Adjective के रूप में budget का अर्थ सस्ता भी है: a budget hotel।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "The marketing budget for this year is fifty lakh rupees.",
+     "hi": "इस साल का मार्केटिंग बजट पचास लाख रुपये है।"
+    },
+    {
+     "en": "We finished the project within budget.",
+     "hi": "हमने प्रोजेक्ट तय बजट के अंदर पूरा किया।"
+    }
+   ],
+   "synonyms": [
+    "allowance",
+    "funds",
+    "financial plan"
+   ],
+   "related": [
+    "budget (verb)",
+    "budgetary"
+   ],
+   "forms": [
+    {
+     "label": "plural",
+     "form": "budgets"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "within budget",
+     "hi": "बजट के अंदर"
+    },
+    {
+     "en": "over budget",
+     "hi": "बजट से ज़्यादा"
+    },
+    {
+     "en": "tight budget",
+     "hi": "सीमित बजट"
+    }
+   ]
+  },
+  {
+   "word": "profit",
+   "pos": "noun",
+   "ipa": "/ˈprɒf.ɪt/",
+   "respelling": "PROF-it",
+   "hindi": "लाभ",
+   "hindiAlt": [
+    "मुनाफ़ा",
+    "फ़ायदा"
+   ],
+   "definition": "money that you earn from business after paying all costs",
+   "hindiExplanation": "सारे ख़र्च निकालने के बाद बचा पैसा profit है। ढाँचा: make a profit, earn a profit। इसका उल्टा loss है। Net profit का अर्थ शुद्ध लाभ है।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "The shop made a good profit during Diwali.",
+     "hi": "दिवाली के दौरान दुकान ने अच्छा मुनाफ़ा कमाया।"
+    },
+    {
+     "en": "Our net profit rose by ten per cent this year.",
+     "hi": "इस साल हमारा शुद्ध लाभ दस प्रतिशत बढ़ा।"
+    }
+   ],
+   "synonyms": [
+    "gain",
+    "earnings",
+    "return"
+   ],
+   "antonyms": [
+    "loss"
+   ],
+   "related": [
+    "profitable",
+    "profitability"
+   ],
+   "forms": [
+    {
+     "label": "plural",
+     "form": "profits"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "make a profit",
+     "hi": "मुनाफ़ा कमाना"
+    },
+    {
+     "en": "net profit",
+     "hi": "शुद्ध लाभ"
+    },
+    {
+     "en": "profit margin",
+     "hi": "लाभ का अंतर"
+    }
+   ]
+  },
+  {
+   "word": "loss",
+   "pos": "noun",
+   "ipa": "/lɒs/",
+   "respelling": "LOSS",
+   "hindi": "हानि",
+   "hindiAlt": [
+    "नुक़सान",
+    "घाटा"
+   ],
+   "definition": "money lost in business; also, the fact of no longer having something or someone",
+   "hindiExplanation": "व्यापार में घाटा loss है: make a loss, at a loss। किसी चीज़ या व्यक्ति के खो जाने के लिए भी: loss of data, loss of a loved one। 'Be at a loss for words' का मतलब है समझ न आना कि क्या कहें।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "The company made a loss in the first year.",
+     "hi": "पहले साल कंपनी को घाटा हुआ।"
+    },
+    {
+     "en": "The power cut caused a loss of important data.",
+     "hi": "बिजली जाने से ज़रूरी डेटा खो गया।"
+    }
+   ],
+   "synonyms": [
+    "deficit",
+    "damage"
+   ],
+   "antonyms": [
+    "profit",
+    "gain"
+   ],
+   "related": [
+    "lose",
+    "lost"
+   ],
+   "forms": [
+    {
+     "label": "plural",
+     "form": "losses"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "make a loss",
+     "hi": "घाटा होना"
+    },
+    {
+     "en": "heavy losses",
+     "hi": "भारी नुक़सान"
+    },
+    {
+     "en": "loss of data",
+     "hi": "डेटा का खो जाना"
+    }
+   ],
+   "idioms": [
+    {
+     "en": "at a loss for words",
+     "meaning": "not knowing what to say",
+     "hi": "समझ न आना कि क्या कहें"
+    },
+    {
+     "en": "cut your losses",
+     "meaning": "stop doing something that is failing before you lose more",
+     "hi": "और नुक़सान से पहले हाथ खींच लेना"
+    }
+   ]
+  },
+  {
+   "word": "policy",
+   "pos": "noun",
+   "ipa": "/ˈpɒl.ə.si/",
+   "respelling": "POL-uh-see",
+   "hindi": "नीति",
+   "hindiAlt": [
+    "पॉलिसी",
+    "बीमा पॉलिसी"
+   ],
+   "definition": "a set of rules or plans an organisation follows; also, an insurance contract",
+   "hindiExplanation": "किसी संस्था के नियम या तरीके policy हैं: leave policy, company policy। बीमा में policy का अर्थ बीमा का अनुबंध है, जिसके लिए premium दिया जाता है।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "According to company policy, laptops must be locked at night.",
+     "hi": "कंपनी की नीति के अनुसार रात में लैपटॉप लॉक करना ज़रूरी है।"
+    },
+    {
+     "en": "My health insurance policy is renewed every March.",
+     "hi": "मेरी स्वास्थ्य बीमा पॉलिसी हर मार्च में रिन्यू होती है।"
+    }
+   ],
+   "synonyms": [
+    "rule",
+    "guideline",
+    "plan"
+   ],
+   "related": [
+    "policyholder",
+    "policymaker"
+   ],
+   "forms": [
+    {
+     "label": "plural",
+     "form": "policies"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "company policy",
+     "hi": "कंपनी की नीति"
+    },
+    {
+     "en": "insurance policy",
+     "hi": "बीमा पॉलिसी"
+    },
+    {
+     "en": "renew a policy",
+     "hi": "पॉलिसी का नवीनीकरण करना"
+    }
+   ],
+   "idioms": [
+    {
+     "en": "honesty is the best policy",
+     "meaning": "it is always better to tell the truth",
+     "hi": "ईमानदारी सबसे अच्छी नीति है"
+    }
+   ]
+  },
+  {
+   "word": "claim",
+   "pos": "noun",
+   "ipa": "/kleɪm/",
+   "respelling": "KLAYM",
+   "hindi": "दावा",
+   "hindiAlt": [
+    "क्लेम",
+    "माँग"
+   ],
+   "definition": "a request for money you believe you have a right to, such as from insurance; also, a statement that something is true",
+   "hindiExplanation": "बीमा कंपनी से पैसे की माँग claim है: make/file a claim, settle a claim। किसी बात को सच बताने के दावे के लिए भी: The claim was false। Verb के रूप में भी यही शब्द आता है।",
+   "level": "B2",
+   "examples": [
+    {
+     "en": "I filed an insurance claim after the accident.",
+     "hi": "दुर्घटना के बाद मैंने बीमा क्लेम दाख़िल किया।"
+    },
+    {
+     "en": "The company rejected the claim due to missing documents.",
+     "hi": "दस्तावेज़ अधूरे होने के कारण कंपनी ने दावा ख़ारिज कर दिया।"
+    }
+   ],
+   "synonyms": [
+    "demand",
+    "application",
+    "assertion"
+   ],
+   "related": [
+    "claim (verb)",
+    "claimant"
+   ],
+   "forms": [
+    {
+     "label": "plural",
+     "form": "claims"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "file a claim",
+     "hi": "दावा दाख़िल करना"
+    },
+    {
+     "en": "settle a claim",
+     "hi": "क्लेम का निपटारा करना"
+    },
+    {
+     "en": "claim settlement",
+     "hi": "दावा निपटान"
+    }
+   ]
+  },
+  {
+   "word": "premium",
+   "pos": "noun",
+   "ipa": "/ˈpriː.mi.əm/",
+   "respelling": "PREE-mee-uhm",
+   "hindi": "प्रीमियम",
+   "hindiAlt": [
+    "बीमा किस्त",
+    "अतिरिक्त राशि"
+   ],
+   "definition": "the amount you pay for an insurance policy; also, an extra amount added to the normal price",
+   "hindiExplanation": "बीमा पॉलिसी के लिए नियमित रूप से दी जाने वाली रक़म premium है। आम बोलचाल में adjective की तरह इसका अर्थ बढ़िया या महँगा भी है: premium quality। 'At a premium' का मतलब है मुश्किल से मिलना या महँगा होना।",
+   "level": "B2",
+   "examples": [
+    {
+     "en": "The annual premium for this health plan is twelve thousand rupees.",
+     "hi": "इस स्वास्थ्य योजना का सालाना प्रीमियम बारह हज़ार रुपये है।"
+    },
+    {
+     "en": "Please pay the premium before the due date to keep the policy active.",
+     "hi": "पॉलिसी चालू रखने के लिए कृपया नियत तिथि से पहले प्रीमियम भरें।"
+    }
+   ],
+   "synonyms": [
+    "instalment",
+    "payment",
+    "surcharge"
+   ],
+   "related": [
+    "premium (adjective)"
+   ],
+   "forms": [
+    {
+     "label": "plural",
+     "form": "premiums"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "pay a premium",
+     "hi": "प्रीमियम भरना"
+    },
+    {
+     "en": "annual premium",
+     "hi": "सालाना प्रीमियम"
+    },
+    {
+     "en": "at a premium",
+     "hi": "मुश्किल से मिलने वाला / महँगा"
+    }
+   ]
+  },
+  {
+   "word": "agreement",
+   "pos": "noun",
+   "ipa": "/əˈɡriː.mənt/",
+   "respelling": "uh-GREE-muhnt",
+   "hindi": "समझौता",
+   "hindiAlt": [
+    "सहमति",
+    "अनुबंध",
+    "करार"
+   ],
+   "definition": "an arrangement or contract between people; also, the state of having the same opinion",
+   "hindiExplanation": "दो पक्षों के बीच तय हुई शर्तें agreement हैं: sign an agreement। एक जैसी राय होने को भी agreement कहते हैं: We are in agreement। Verb agree है।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Both companies signed a five-year agreement.",
+     "hi": "दोनों कंपनियों ने पाँच साल के समझौते पर हस्ताक्षर किए।"
+    },
+    {
+     "en": "After a long discussion, we reached an agreement.",
+     "hi": "लंबी चर्चा के बाद हम एक सहमति पर पहुँचे।"
+    }
+   ],
+   "synonyms": [
+    "contract",
+    "deal",
+    "consensus"
+   ],
+   "antonyms": [
+    "disagreement"
+   ],
+   "related": [
+    "agree",
+    "agreeable"
+   ],
+   "forms": [
+    {
+     "label": "plural",
+     "form": "agreements"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "sign an agreement",
+     "hi": "समझौते पर हस्ताक्षर करना"
+    },
+    {
+     "en": "reach an agreement",
+     "hi": "सहमति पर पहुँचना"
+    },
+    {
+     "en": "rental agreement",
+     "hi": "किराया अनुबंध"
+    }
+   ],
+   "formal": "contract",
+   "informal": "deal"
+  },
+  {
+   "word": "attitude",
+   "pos": "noun",
+   "ipa": "/ˈæt.ɪ.tjuːd/",
+   "respelling": "AT-i-tyood",
+   "hindi": "रवैया",
+   "hindiAlt": [
+    "नज़रिया",
+    "दृष्टिकोण"
+   ],
+   "definition": "the way you think and feel about something, shown in how you behave",
+   "hindiExplanation": "किसी चीज़ के प्रति आपकी सोच और व्यवहार attitude है। Indian English में 'He has attitude' का मतलब घमंड लिया जाता है, पर standard English में attitude के साथ positive या negative जैसा शब्द लगाना बेहतर है।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "She has a positive attitude towards learning.",
+     "hi": "सीखने के प्रति उसका रवैया सकारात्मक है।"
+    },
+    {
+     "en": "Your attitude matters as much as your skills.",
+     "hi": "आपका नज़रिया उतना ही मायने रखता है जितना आपका कौशल।"
+    }
+   ],
+   "synonyms": [
+    "outlook",
+    "approach",
+    "mindset"
+   ],
+   "related": [
+    "attitudinal"
+   ],
+   "forms": [
+    {
+     "label": "plural",
+     "form": "attitudes"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "positive attitude",
+     "hi": "सकारात्मक रवैया"
+    },
+    {
+     "en": "attitude towards something",
+     "hi": "किसी चीज़ के प्रति रवैया"
+    },
+    {
+     "en": "change of attitude",
+     "hi": "सोच में बदलाव"
+    }
+   ]
+  },
+  {
+   "word": "behaviour",
+   "pos": "noun",
+   "ipa": "/bɪˈheɪ.vjə/",
+   "respelling": "bi-HAY-vyuh",
+   "hindi": "व्यवहार",
+   "hindiAlt": [
+    "बर्ताव",
+    "आचरण"
+   ],
+   "definition": "the way a person or animal acts or behaves",
+   "hindiExplanation": "कोई व्यक्ति कैसे पेश आता है, यह behaviour है। British spelling behaviour है, American में behavior। आम तौर पर uncountable है, इसलिए 'behaviours' कम आता है। Verb है behave।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Rude behaviour towards customers will not be accepted.",
+     "hi": "ग्राहकों के साथ बदतमीज़ी भरा व्यवहार स्वीकार नहीं किया जाएगा।"
+    },
+    {
+     "en": "The teacher praised the students for their good behaviour.",
+     "hi": "टीचर ने छात्रों के अच्छे व्यवहार की तारीफ़ की।"
+    }
+   ],
+   "synonyms": [
+    "conduct",
+    "manners",
+    "actions"
+   ],
+   "related": [
+    "behave",
+    "behavioural"
+   ],
+   "forms": [
+    {
+     "label": "uncountable",
+     "form": "behaviour"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "good behaviour",
+     "hi": "अच्छा व्यवहार"
+    },
+    {
+     "en": "professional behaviour",
+     "hi": "पेशेवर आचरण"
+    },
+    {
+     "en": "customer behaviour",
+     "hi": "ग्राहक का व्यवहार"
+    }
+   ],
+   "formal": "conduct"
+  },
+  {
+   "word": "habit",
+   "pos": "noun",
+   "ipa": "/ˈhæb.ɪt/",
+   "respelling": "HAB-it",
+   "hindi": "आदत",
+   "hindiAlt": [
+    "लत",
+    "अभ्यास"
+   ],
+   "definition": "something you do regularly, often without thinking about it",
+   "hindiExplanation": "जो काम आप बार-बार और अपने-आप करते हैं, वह habit है। ढाँचा: have a habit of doing something, get into the habit of। बुरी आदत छोड़ने के लिए break a habit कहते हैं।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Reading the newspaper every morning is a good habit.",
+     "hi": "हर सुबह अख़बार पढ़ना एक अच्छी आदत है।"
+    },
+    {
+     "en": "He has a habit of checking his phone during meetings.",
+     "hi": "उसे मीटिंग के दौरान फ़ोन देखने की आदत है।"
+    }
+   ],
+   "synonyms": [
+    "routine",
+    "practice",
+    "custom"
+   ],
+   "related": [
+    "habitual",
+    "habitually"
+   ],
+   "forms": [
+    {
+     "label": "plural",
+     "form": "habits"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "good habit",
+     "hi": "अच्छी आदत"
+    },
+    {
+     "en": "break a habit",
+     "hi": "आदत छोड़ना"
+    },
+    {
+     "en": "out of habit",
+     "hi": "आदतन"
+    }
+   ],
+   "idioms": [
+    {
+     "en": "old habits die hard",
+     "meaning": "it is difficult to stop doing things you have done for a long time",
+     "hi": "पुरानी आदतें आसानी से नहीं छूटतीं"
+    }
+   ]
+  },
+  {
+   "word": "patience",
+   "pos": "noun",
+   "ipa": "/ˈpeɪ.ʃəns/",
+   "respelling": "PAY-shuhns",
+   "hindi": "धैर्य",
+   "hindiAlt": [
+    "सब्र",
+    "धीरज"
+   ],
+   "definition": "the ability to wait or deal with problems calmly without getting angry",
+   "hindiExplanation": "बिना परेशान हुए इंतज़ार करने या मुश्किलें सहने की क्षमता patience है। यह uncountable है। इसे patients (मरीज़) से न मिलाएँ, दोनों की आवाज़ लगभग एक जैसी है। Customer service में: Thank you for your patience।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Thank you for your patience while we fix the issue.",
+     "hi": "जब तक हम समस्या ठीक कर रहे हैं, आपके धैर्य के लिए धन्यवाद।"
+    },
+    {
+     "en": "Teaching small children needs a lot of patience.",
+     "hi": "छोटे बच्चों को पढ़ाने के लिए बहुत धैर्य चाहिए।"
+    }
+   ],
+   "synonyms": [
+    "tolerance",
+    "calmness",
+    "endurance"
+   ],
+   "antonyms": [
+    "impatience"
+   ],
+   "related": [
+    "patient",
+    "patiently"
+   ],
+   "forms": [
+    {
+     "label": "uncountable",
+     "form": "patience"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "lose patience",
+     "hi": "धैर्य खो देना"
+    },
+    {
+     "en": "have patience",
+     "hi": "सब्र रखना"
+    },
+    {
+     "en": "test someone's patience",
+     "hi": "किसी के सब्र की परीक्षा लेना"
+    }
+   ],
+   "idioms": [
+    {
+     "en": "patience is a virtue",
+     "meaning": "being able to wait calmly is a good quality",
+     "hi": "धैर्य एक गुण है"
+    }
+   ]
+  },
+  {
+   "word": "confidence",
+   "pos": "noun",
+   "ipa": "/ˈkɒn.fɪ.dəns/",
+   "respelling": "KON-fi-duhns",
+   "hindi": "आत्मविश्वास",
+   "hindiAlt": [
+    "भरोसा",
+    "विश्वास"
+   ],
+   "definition": "belief in your own abilities; also, trust in someone or something",
+   "hindiExplanation": "अपनी क्षमता पर भरोसा confidence है, और किसी दूसरे पर भरोसे के लिए confidence in someone। 'In confidence' का मतलब है गोपनीय रूप से। यह आम तौर पर uncountable है।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Practice will give you the confidence to speak in meetings.",
+     "hi": "अभ्यास से आपको मीटिंग में बोलने का आत्मविश्वास मिलेगा।"
+    },
+    {
+     "en": "The board has full confidence in the new CEO.",
+     "hi": "बोर्ड को नए CEO पर पूरा भरोसा है।"
+    }
+   ],
+   "synonyms": [
+    "self-belief",
+    "assurance",
+    "trust"
+   ],
+   "antonyms": [
+    "doubt",
+    "insecurity"
+   ],
+   "related": [
+    "confident",
+    "confidential"
+   ],
+   "forms": [
+    {
+     "label": "uncountable",
+     "form": "confidence"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "gain confidence",
+     "hi": "आत्मविश्वास पाना"
+    },
+    {
+     "en": "lack of confidence",
+     "hi": "आत्मविश्वास की कमी"
+    },
+    {
+     "en": "in confidence",
+     "hi": "गोपनीय रूप से"
+    }
+   ]
+  },
+  {
+   "word": "respect",
+   "pos": "noun",
+   "ipa": "/rɪˈspekt/",
+   "respelling": "ri-SPEKT",
+   "hindi": "सम्मान",
+   "hindiAlt": [
+    "आदर",
+    "इज़्ज़त"
+   ],
+   "definition": "a feeling of admiration for someone because of their qualities or position; also, polite treatment",
+   "hindiExplanation": "किसी के गुणों या पद के लिए आदर का भाव respect है। ढाँचा: respect for someone, treat someone with respect। 'With respect' कहकर विनम्रता से असहमति जताई जाती है। 'In respect of' का अर्थ है के संबंध में।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Everyone in the office has great respect for Mrs Rao.",
+     "hi": "ऑफ़िस में सभी श्रीमती राव का बहुत सम्मान करते हैं।"
+    },
+    {
+     "en": "Treat your juniors with respect.",
+     "hi": "अपने जूनियर्स के साथ सम्मान से पेश आएँ।"
+    }
+   ],
+   "synonyms": [
+    "regard",
+    "admiration",
+    "esteem"
+   ],
+   "antonyms": [
+    "disrespect",
+    "contempt"
+   ],
+   "related": [
+    "respectful",
+    "respectable",
+    "respect (verb)"
+   ],
+   "forms": [
+    {
+     "label": "uncountable",
+     "form": "respect"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "show respect",
+     "hi": "सम्मान दिखाना"
+    },
+    {
+     "en": "earn respect",
+     "hi": "सम्मान कमाना"
+    },
+    {
+     "en": "mutual respect",
+     "hi": "आपसी सम्मान"
+    }
+   ],
+   "formal": "esteem"
+  },
+  {
+   "word": "trust",
+   "pos": "noun",
+   "ipa": "/trʌst/",
+   "respelling": "TRUST",
+   "hindi": "भरोसा",
+   "hindiAlt": [
+    "विश्वास",
+    "यक़ीन",
+    "न्यास"
+   ],
+   "definition": "the belief that someone is honest and will not harm you or let you down",
+   "hindiExplanation": "किसी की ईमानदारी पर भरोसा trust है। ढाँचा: trust in someone, build trust, lose someone's trust। क़ानूनी अर्थ में trust का मतलब न्यास या ट्रस्ट संस्था भी है।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "It takes years to build trust with a client.",
+     "hi": "किसी क्लाइंट के साथ भरोसा बनाने में बरसों लगते हैं।"
+    },
+    {
+     "en": "He lost his manager's trust after hiding the error.",
+     "hi": "गलती छिपाने के बाद उसने अपने मैनेजर का भरोसा खो दिया।"
+    }
+   ],
+   "synonyms": [
+    "faith",
+    "confidence",
+    "belief"
+   ],
+   "antonyms": [
+    "distrust",
+    "mistrust",
+    "doubt"
+   ],
+   "related": [
+    "trustworthy",
+    "trust (verb)",
+    "trustee"
+   ],
+   "forms": [
+    {
+     "label": "uncountable",
+     "form": "trust"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "build trust",
+     "hi": "भरोसा बनाना"
+    },
+    {
+     "en": "lose trust",
+     "hi": "भरोसा खोना"
+    },
+    {
+     "en": "mutual trust",
+     "hi": "आपसी विश्वास"
+    }
+   ]
+  },
+  {
+   "word": "effort",
+   "pos": "noun",
+   "ipa": "/ˈef.ət/",
+   "respelling": "EF-uht",
+   "hindi": "प्रयास",
+   "hindiAlt": [
+    "कोशिश",
+    "मेहनत"
+   ],
+   "definition": "the physical or mental energy you use to do something; an attempt",
+   "hindiExplanation": "कुछ करने में लगाई गई मेहनत या कोशिश effort है। ढाँचा: make an effort to do something, put effort into something। 'Do effort' गलत है।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Thank you for all your effort on this project.",
+     "hi": "इस प्रोजेक्ट पर आपकी सारी मेहनत के लिए धन्यवाद।"
+    },
+    {
+     "en": "Please make an effort to reach on time.",
+     "hi": "कृपया समय पर पहुँचने की कोशिश करें।"
+    }
+   ],
+   "synonyms": [
+    "attempt",
+    "work",
+    "exertion"
+   ],
+   "related": [
+    "effortless",
+    "effortlessly"
+   ],
+   "forms": [
+    {
+     "label": "uncountable",
+     "form": "effort (energy)"
+    },
+    {
+     "label": "plural",
+     "form": "efforts (attempts)"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "make an effort",
+     "hi": "कोशिश करना"
+    },
+    {
+     "en": "put in effort",
+     "hi": "मेहनत लगाना"
+    },
+    {
+     "en": "team effort",
+     "hi": "सामूहिक प्रयास"
+    }
+   ],
+   "idioms": [
+    {
+     "en": "go the extra mile",
+     "meaning": "make more effort than is expected",
+     "hi": "उम्मीद से बढ़कर मेहनत करना"
+    }
+   ]
+  },
+  {
+   "word": "progress",
+   "pos": "noun",
+   "ipa": "/ˈprəʊ.ɡres/",
+   "respelling": "PROH-gres",
+   "hindi": "प्रगति",
+   "hindiAlt": [
+    "तरक़्क़ी",
+    "उन्नति"
+   ],
+   "definition": "movement towards finishing something or getting better",
+   "hindiExplanation": "किसी काम में आगे बढ़ना या सुधरना progress है। यह uncountable है: 'a progress' या 'progresses' नहीं; make progress कहें। Verb में stress बदलता है: progress (proh-GRES)।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "We have made good progress on the new website.",
+     "hi": "नई वेबसाइट पर हमने अच्छी प्रगति की है।"
+    },
+    {
+     "en": "The teacher sends a progress report every term.",
+     "hi": "टीचर हर टर्म में प्रगति रिपोर्ट भेजते हैं।"
+    }
+   ],
+   "synonyms": [
+    "advance",
+    "development",
+    "improvement"
+   ],
+   "antonyms": [
+    "decline",
+    "setback"
+   ],
+   "related": [
+    "progressive",
+    "progress (verb)"
+   ],
+   "forms": [
+    {
+     "label": "uncountable",
+     "form": "progress"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "make progress",
+     "hi": "प्रगति करना"
+    },
+    {
+     "en": "work in progress",
+     "hi": "चल रहा काम"
+    },
+    {
+     "en": "progress report",
+     "hi": "प्रगति रिपोर्ट"
+    }
+   ]
+  },
+  {
+   "word": "achievement",
+   "pos": "noun",
+   "ipa": "/əˈtʃiːv.mənt/",
+   "respelling": "uh-CHEEV-muhnt",
+   "hindi": "उपलब्धि",
+   "hindiAlt": [
+    "कामयाबी",
+    "सफलता"
+   ],
+   "definition": "something good that you have done through effort or skill",
+   "hindiExplanation": "मेहनत से हासिल की गई कोई बड़ी चीज़ achievement है। Resume में 'Key achievements' के नीचे अपने सबसे अच्छे काम लिखे जाते हैं। Verb है achieve।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Winning the national award was a great achievement for our team.",
+     "hi": "राष्ट्रीय पुरस्कार जीतना हमारी टीम के लिए बड़ी उपलब्धि थी।"
+    },
+    {
+     "en": "List your main achievements on your CV.",
+     "hi": "अपने सीवी में अपनी मुख्य उपलब्धियाँ लिखें।"
+    }
+   ],
+   "synonyms": [
+    "accomplishment",
+    "success",
+    "feat"
+   ],
+   "antonyms": [
+    "failure"
+   ],
+   "related": [
+    "achieve",
+    "achiever"
+   ],
+   "forms": [
+    {
+     "label": "plural",
+     "form": "achievements"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "great achievement",
+     "hi": "बड़ी उपलब्धि"
+    },
+    {
+     "en": "sense of achievement",
+     "hi": "कुछ हासिल करने का एहसास"
+    },
+    {
+     "en": "academic achievement",
+     "hi": "शैक्षणिक उपलब्धि"
+    }
+   ]
+  },
+  {
+   "word": "environment",
+   "pos": "noun",
+   "ipa": "/ɪnˈvaɪ.rən.mənt/",
+   "respelling": "in-VY-ruhn-muhnt",
+   "hindi": "पर्यावरण",
+   "hindiAlt": [
+    "वातावरण",
+    "माहौल"
+   ],
+   "definition": "the natural world of land, air and water; also, the conditions around you at work or home",
+   "hindiExplanation": "प्रकृति (हवा, पानी, ज़मीन) को the environment कहते हैं। Office या घर के माहौल के लिए भी: a friendly work environment। Spelling में n को न भूलें: enviroNment।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "We use less paper to protect the environment.",
+     "hi": "पर्यावरण की रक्षा के लिए हम कम काग़ज़ इस्तेमाल करते हैं।"
+    },
+    {
+     "en": "Our office has a friendly work environment.",
+     "hi": "हमारे ऑफ़िस में काम का माहौल दोस्ताना है।"
+    }
+   ],
+   "synonyms": [
+    "surroundings",
+    "nature",
+    "atmosphere",
+    "setting"
+   ],
+   "related": [
+    "environmental",
+    "environmentally"
+   ],
+   "forms": [
+    {
+     "label": "plural",
+     "form": "environments"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "work environment",
+     "hi": "काम का माहौल"
+    },
+    {
+     "en": "protect the environment",
+     "hi": "पर्यावरण की रक्षा करना"
+    },
+    {
+     "en": "environment-friendly",
+     "hi": "पर्यावरण के अनुकूल"
+    }
+   ]
+  },
+  {
+   "word": "technology",
+   "pos": "noun",
+   "ipa": "/tekˈnɒl.ə.dʒi/",
+   "respelling": "tek-NOL-uh-jee",
+   "hindi": "प्रौद्योगिकी",
+   "hindiAlt": [
+    "तकनीक",
+    "टेक्नोलॉजी"
+   ],
+   "definition": "scientific knowledge used to make machines, tools and systems that solve practical problems",
+   "hindiExplanation": "विज्ञान का उपयोग करके बनी मशीनें, उपकरण और सिस्टम technology हैं। सामान्य अर्थ में uncountable है; किसी ख़ास तकनीक के लिए countable: new technologies। बोलचाल में इसे 'tech' भी कहते हैं।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Technology has made banking much easier in villages.",
+     "hi": "तकनीक ने गाँवों में बैंकिंग को बहुत आसान बना दिया है।"
+    },
+    {
+     "en": "She works for an information technology company in Hyderabad.",
+     "hi": "वह हैदराबाद की एक सूचना प्रौद्योगिकी कंपनी में काम करती है।"
+    }
+   ],
+   "synonyms": [
+    "tech",
+    "engineering",
+    "science"
+   ],
+   "related": [
+    "technological",
+    "technical",
+    "technician"
+   ],
+   "forms": [
+    {
+     "label": "uncountable",
+     "form": "technology (in general)"
+    },
+    {
+     "label": "plural",
+     "form": "technologies"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "information technology",
+     "hi": "सूचना प्रौद्योगिकी"
+    },
+    {
+     "en": "latest technology",
+     "hi": "नवीनतम तकनीक"
+    },
+    {
+     "en": "use of technology",
+     "hi": "तकनीक का उपयोग"
+    }
+   ],
+   "informal": "tech"
+  },
+  {
+   "word": "however",
+   "pos": "adverb",
+   "ipa": "/haʊˈev.ə/",
+   "respelling": "how-EV-uh",
+   "hindi": "हालाँकि",
+   "hindiAlt": [
+    "फिर भी",
+    "लेकिन",
+    "चाहे जितना"
+   ],
+   "definition": "used to add a statement that contrasts with what was just said; also, in whatever way or to whatever degree",
+   "hindiExplanation": "पिछली बात से उलटी बात जोड़ने के लिए however आता है। यह but से ज़्यादा औपचारिक है और अक्सर नए वाक्य की शुरुआत में comma के साथ आता है: The plan is good. However, it is expensive। दो वाक्यों को सिर्फ़ comma से जोड़कर however लगाना गलत है।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "The hotel was expensive. However, the service was excellent.",
+     "hi": "होटल महँगा था। फिर भी सेवा बहुत बढ़िया थी।"
+    },
+    {
+     "en": "Sales rose in March; however, profits fell.",
+     "hi": "मार्च में बिक्री बढ़ी, लेकिन मुनाफ़ा घटा।"
+    },
+    {
+     "en": "However hard I try, I can't open this file.",
+     "hi": "मैं चाहे जितनी कोशिश करूँ, यह फ़ाइल नहीं खुल रही।"
+    }
+   ],
+   "synonyms": [
+    "but",
+    "nevertheless",
+    "yet",
+    "still"
+   ],
+   "related": [
+    "although",
+    "whereas"
+   ],
+   "forms": [
+    {
+     "label": "usage",
+     "form": "However, … (sentence start)"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "however much",
+     "hi": "चाहे जितना"
+    },
+    {
+     "en": "however, …",
+     "hi": "फिर भी, …"
+    }
+   ],
+   "formal": "however, nevertheless",
+   "informal": "but, still"
+  },
+  {
+   "word": "therefore",
+   "pos": "adverb",
+   "ipa": "/ˈðeə.fɔː/",
+   "respelling": "THAIR-for",
+   "hindi": "इसलिए",
+   "hindiAlt": [
+    "अतः",
+    "इस कारण"
+   ],
+   "definition": "for that reason; as a result of what has just been said",
+   "hindiExplanation": "किसी कारण का नतीजा बताने के लिए therefore आता है। यह so से ज़्यादा औपचारिक है और reports व emails में अच्छा लगता है। वाक्य के बीच में आए तो semicolon के बाद लिखें: It rained; therefore, the match was stopped।",
+   "level": "B2",
+   "examples": [
+    {
+     "en": "The server is down. Therefore, the portal will be closed today.",
+     "hi": "सर्वर बंद है। इसलिए आज पोर्टल बंद रहेगा।"
+    },
+    {
+     "en": "He missed the deadline and was therefore not paid the bonus.",
+     "hi": "वह डेडलाइन चूक गया और इसलिए उसे बोनस नहीं मिला।"
+    }
+   ],
+   "synonyms": [
+    "so",
+    "thus",
+    "hence",
+    "consequently"
+   ],
+   "related": [
+    "because",
+    "as a result"
+   ],
+   "forms": [
+    {
+     "label": "usage",
+     "form": "Therefore, … / and therefore"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "and therefore",
+     "hi": "और इसलिए"
+    },
+    {
+     "en": "it is therefore",
+     "hi": "इसलिए यह"
+    }
+   ],
+   "formal": "thus, hence",
+   "informal": "so"
+  },
+  {
+   "word": "although",
+   "pos": "conjunction",
+   "ipa": "/ɔːlˈðəʊ/",
+   "respelling": "awl-THOH",
+   "hindi": "हालाँकि",
+   "hindiAlt": [
+    "यद्यपि",
+    "भले ही"
+   ],
+   "definition": "used to introduce a fact that makes the main statement seem surprising",
+   "hindiExplanation": "दो विरोधी बातों को जोड़ने के लिए although आता है। Hindi के 'हालाँकि… लेकिन' की नक़ल में 'Although… but…' लिखना बहुत आम गलती है। सही: Although it was raining, we went out (but नहीं लगेगा)। Though इसका कम औपचारिक रूप है।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Although she was tired, she finished the report.",
+     "hi": "हालाँकि वह थकी हुई थी, फिर भी उसने रिपोर्ट पूरी की।"
+    },
+    {
+     "en": "We went ahead with the launch although the budget was small.",
+     "hi": "बजट कम होने के बावजूद हमने लॉन्च जारी रखा।"
+    }
+   ],
+   "synonyms": [
+    "though",
+    "even though",
+    "while"
+   ],
+   "related": [
+    "despite",
+    "in spite of",
+    "however"
+   ],
+   "forms": [
+    {
+     "label": "short form",
+     "form": "though"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "even though",
+     "hi": "भले ही"
+    }
+   ],
+   "formal": "although",
+   "informal": "though"
+  },
+  {
+   "word": "meanwhile",
+   "pos": "adverb",
+   "ipa": "/ˈmiːn.waɪl/",
+   "respelling": "MEEN-wile",
+   "hindi": "इस बीच",
+   "hindiAlt": [
+    "तब तक",
+    "उसी समय"
+   ],
+   "definition": "during the time that something else is happening, or until something happens",
+   "hindiExplanation": "जब एक काम चल रहा हो, उसी दौरान दूसरा काम हो, तो meanwhile आता है। इसका दूसरा रूप in the meantime भी आम है: The IT team is fixing it; in the meantime, please use the backup system। 'In meanwhile' गलत है।",
+   "level": "B2",
+   "examples": [
+    {
+     "en": "Rohan will check the figures. Meanwhile, I'll prepare the slides.",
+     "hi": "रोहन आँकड़े जाँचेगा। इस बीच मैं स्लाइड्स तैयार करूँगा।"
+    },
+    {
+     "en": "The new system arrives in May; meanwhile, we will use Excel.",
+     "hi": "नया सिस्टम मई में आएगा, तब तक हम Excel इस्तेमाल करेंगे।"
+    }
+   ],
+   "synonyms": [
+    "in the meantime",
+    "at the same time",
+    "for now"
+   ],
+   "related": [
+    "while"
+   ],
+   "forms": [
+    {
+     "label": "usage",
+     "form": "Meanwhile, … / in the meantime"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "in the meantime",
+     "hi": "इस बीच"
+    }
+   ]
+  },
+  {
+   "word": "eventually",
+   "pos": "adverb",
+   "ipa": "/ɪˈven.tʃu.ə.li/",
+   "respelling": "i-VEN-choo-uh-lee",
+   "hindi": "आख़िरकार",
+   "hindiAlt": [
+    "अंत में",
+    "कुछ समय बाद"
+   ],
+   "definition": "in the end, after a long time or a lot of effort",
+   "hindiExplanation": "लंबे समय या कई मुश्किलों के बाद जो हुआ, उसके लिए eventually आता है। इसका अर्थ 'शायद' नहीं है; यह बताता है कि बात आख़िर में हो ही गई। Finally से फ़र्क़: finally अक्सर किसी सूची की आख़िरी बात भी बताता है।",
+   "level": "B2",
+   "examples": [
+    {
+     "en": "After three interviews, she eventually got the job.",
+     "hi": "तीन इंटरव्यू के बाद आख़िरकार उसे नौकरी मिल गई।"
+    },
+    {
+     "en": "The delay was annoying, but the parcel eventually arrived.",
+     "hi": "देरी परेशान करने वाली थी, पर अंत में पार्सल पहुँच गया।"
+    }
+   ],
+   "synonyms": [
+    "finally",
+    "in the end",
+    "ultimately"
+   ],
+   "antonyms": [
+    "immediately"
+   ],
+   "related": [
+    "eventual"
+   ],
+   "forms": [
+    {
+     "label": "adjective",
+     "form": "eventual"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "eventually lead to",
+     "hi": "आख़िरकार किसी नतीजे तक पहुँचाना"
+    }
+   ],
+   "idioms": [
+    {
+     "en": "at the end of the day",
+     "meaning": "when everything is considered; finally",
+     "hi": "आख़िरकार, सब कुछ देखते हुए"
+    }
+   ],
+   "formal": "ultimately",
+   "informal": "in the end"
+  },
+  {
+   "word": "actually",
+   "pos": "adverb",
+   "ipa": "/ˈæk.tʃu.ə.li/",
+   "respelling": "AK-choo-uh-lee",
+   "hindi": "असल में",
+   "hindiAlt": [
+    "वास्तव में",
+    "दरअसल"
+   ],
+   "definition": "used to show what is really true, especially when it is surprising or different from what was expected",
+   "hindiExplanation": "किसी सच्ची या अनपेक्षित बात पर ज़ोर देने के लिए actually आता है: He looks young, but he is actually forty। Indian English में हर वाक्य 'Actually…' से शुरू करना आम आदत है, जो अनावश्यक लगती है; इसे सिर्फ़ तब इस्तेमाल करें जब सच में कोई सुधार या हैरानी बतानी हो।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "I thought the meeting was at two, but it's actually at three.",
+     "hi": "मुझे लगा मीटिंग दो बजे है, पर असल में तीन बजे है।"
+    },
+    {
+     "en": "The new intern is actually very good at Excel.",
+     "hi": "नया इंटर्न दरअसल Excel में बहुत अच्छा है।"
+    }
+   ],
+   "synonyms": [
+    "really",
+    "in fact",
+    "in reality"
+   ],
+   "related": [
+    "actual",
+    "in fact"
+   ],
+   "forms": [
+    {
+     "label": "adjective",
+     "form": "actual"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "what actually happened",
+     "hi": "असल में क्या हुआ"
+    }
+   ],
+   "formal": "in fact",
+   "informal": "really"
+  },
+  {
+   "word": "definitely",
+   "pos": "adverb",
+   "ipa": "/ˈdef.ɪ.nət.li/",
+   "respelling": "DEF-i-nuht-lee",
+   "hindi": "निश्चित रूप से",
+   "hindiAlt": [
+    "ज़रूर",
+    "बेशक",
+    "पक्का"
+   ],
+   "definition": "without any doubt; certainly",
+   "hindiExplanation": "जब किसी बात में बिल्कुल शक न हो, तब definitely कहते हैं: I will definitely come। Spelling में बहुत गलती होती है: definitely सही है, definately या defiantly गलत। बीच में 'finite' याद रखें।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "I will definitely send the report by tonight.",
+     "hi": "मैं आज रात तक रिपोर्ट ज़रूर भेज दूँगा।"
+    },
+    {
+     "en": "This is definitely the best offer we have received.",
+     "hi": "यह निश्चित रूप से अब तक का सबसे अच्छा ऑफ़र है।"
+    }
+   ],
+   "synonyms": [
+    "certainly",
+    "surely",
+    "absolutely"
+   ],
+   "antonyms": [
+    "possibly",
+    "maybe"
+   ],
+   "related": [
+    "definite"
+   ],
+   "forms": [
+    {
+     "label": "adjective",
+     "form": "definite"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "definitely not",
+     "hi": "बिल्कुल नहीं"
+    }
+   ],
+   "formal": "certainly",
+   "informal": "for sure"
+  },
+  {
+   "word": "probably",
+   "pos": "adverb",
+   "ipa": "/ˈprɒb.ə.bli/",
+   "respelling": "PROB-uh-blee",
+   "hindi": "शायद",
+   "hindiAlt": [
+    "संभवतः",
+    "मुमकिन है"
+   ],
+   "definition": "very likely, but not completely certain",
+   "hindiExplanation": "जब किसी बात की संभावना ज़्यादा हो पर पक्का न हो, तब probably कहते हैं। यह maybe से ज़्यादा यक़ीन दिखाता है। Word order: I will probably come, पर negative में: I probably won't come।",
+   "level": "A2",
+   "examples": [
+    {
+     "en": "The client will probably call after lunch.",
+     "hi": "क्लाइंट शायद लंच के बाद फ़ोन करेगा।"
+    },
+    {
+     "en": "It will probably take two days to fix.",
+     "hi": "इसे ठीक करने में संभवतः दो दिन लगेंगे।"
+    }
+   ],
+   "synonyms": [
+    "likely",
+    "most likely",
+    "presumably"
+   ],
+   "antonyms": [
+    "unlikely",
+    "certainly not"
+   ],
+   "related": [
+    "probable",
+    "probability"
+   ],
+   "forms": [
+    {
+     "label": "adjective",
+     "form": "probable"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "most probably",
+     "hi": "बहुत संभव है"
+    },
+    {
+     "en": "probably not",
+     "hi": "शायद नहीं"
+    }
+   ],
+   "informal": "maybe"
+  },
+  {
+   "word": "immediately",
+   "pos": "adverb",
+   "ipa": "/ɪˈmiː.di.ət.li/",
+   "respelling": "i-MEE-dee-uht-lee",
+   "hindi": "तुरंत",
+   "hindiAlt": [
+    "फ़ौरन",
+    "तत्काल",
+    "उसी समय"
+   ],
+   "definition": "now or without any delay",
+   "hindiExplanation": "बिना देर किए, उसी समय कुछ करना immediately है। Office notices में बहुत आता है: Please report immediately। Indian English का 'do the needful immediately' पुराना लगता है; साफ़ बताएँ कि क्या करना है।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Please inform security immediately if you see a stranger.",
+     "hi": "अगर कोई अनजान व्यक्ति दिखे तो तुरंत सुरक्षा को बताएँ।"
+    },
+    {
+     "en": "The new rules take effect immediately.",
+     "hi": "नए नियम तत्काल लागू होते हैं।"
+    }
+   ],
+   "synonyms": [
+    "at once",
+    "instantly",
+    "right away"
+   ],
+   "antonyms": [
+    "later",
+    "eventually"
+   ],
+   "related": [
+    "immediate"
+   ],
+   "forms": [
+    {
+     "label": "adjective",
+     "form": "immediate"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "with immediate effect",
+     "hi": "तत्काल प्रभाव से"
+    },
+    {
+     "en": "immediately after",
+     "hi": "ठीक बाद"
+    }
+   ],
+   "formal": "with immediate effect",
+   "informal": "right away, straight away"
+  },
+  {
+   "word": "unfortunately",
+   "pos": "adverb",
+   "ipa": "/ʌnˈfɔː.tʃən.ət.li/",
+   "respelling": "un-FOR-chuh-nuht-lee",
+   "hindi": "दुर्भाग्य से",
+   "hindiAlt": [
+    "बदक़िस्मती से",
+    "अफ़सोस की बात है"
+   ],
+   "definition": "used to say that something is sad, disappointing or not what you wanted",
+   "hindiExplanation": "किसी बुरी या निराशाजनक ख़बर से पहले unfortunately लगाने से बात विनम्र लगती है, ख़ासकर emails में: Unfortunately, we cannot accept your request। आम तौर पर वाक्य की शुरुआत में comma के साथ आता है।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Unfortunately, the flight has been cancelled.",
+     "hi": "दुर्भाग्य से फ़्लाइट रद्द हो गई है।"
+    },
+    {
+     "en": "Unfortunately, your application was not selected this time.",
+     "hi": "अफ़सोस की बात है कि इस बार आपका आवेदन नहीं चुना गया।"
+    }
+   ],
+   "synonyms": [
+    "sadly",
+    "regrettably",
+    "unluckily"
+   ],
+   "antonyms": [
+    "fortunately",
+    "luckily"
+   ],
+   "related": [
+    "unfortunate",
+    "fortune"
+   ],
+   "forms": [
+    {
+     "label": "adjective",
+     "form": "unfortunate"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "unfortunately not",
+     "hi": "दुर्भाग्य से नहीं"
+    }
+   ],
+   "formal": "regrettably",
+   "informal": "sadly"
+  },
+  {
+   "word": "frequently",
+   "pos": "adverb",
+   "ipa": "/ˈfriː.kwənt.li/",
+   "respelling": "FREE-kwuhnt-lee",
+   "hindi": "अक्सर",
+   "hindiAlt": [
+    "बार-बार",
+    "प्रायः"
+   ],
+   "definition": "many times; often",
+   "hindiExplanation": "जो बात बार-बार हो, उसके लिए frequently आता है। यह often से थोड़ा औपचारिक है। Websites पर FAQ का अर्थ है Frequently Asked Questions, यानी अक्सर पूछे जाने वाले सवाल।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Customers frequently ask about the refund process.",
+     "hi": "ग्राहक अक्सर रिफ़ंड प्रक्रिया के बारे में पूछते हैं।"
+    },
+    {
+     "en": "She travels frequently between Mumbai and Delhi for work.",
+     "hi": "वह काम के लिए अक्सर मुंबई और दिल्ली के बीच आती-जाती है।"
+    }
+   ],
+   "synonyms": [
+    "often",
+    "regularly",
+    "repeatedly"
+   ],
+   "antonyms": [
+    "rarely",
+    "seldom",
+    "occasionally"
+   ],
+   "related": [
+    "frequent",
+    "frequency"
+   ],
+   "forms": [
+    {
+     "label": "adjective",
+     "form": "frequent"
+    },
+    {
+     "label": "comparative",
+     "form": "more frequently"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "frequently asked questions",
+     "hi": "अक्सर पूछे जाने वाले सवाल"
+    }
+   ],
+   "formal": "frequently",
+   "informal": "often"
+  },
+  {
+   "word": "rarely",
+   "pos": "adverb",
+   "ipa": "/ˈreə.li/",
+   "respelling": "RAIR-lee",
+   "hindi": "शायद ही कभी",
+   "hindiAlt": [
+    "कभी-कभार",
+    "बहुत कम"
+   ],
+   "definition": "not often; almost never",
+   "hindiExplanation": "जो बात बहुत कम होती हो, उसके लिए rarely आता है। इसमें पहले से 'नहीं' का भाव है, इसलिए 'I don't rarely go' गलत है। सही: I rarely go। Formal English में वाक्य की शुरुआत में आए तो क्रम उलटता है: Rarely have we seen such results।",
+   "level": "B1",
+   "examples": [
+    {
+     "en": "Our manager rarely takes leave.",
+     "hi": "हमारे मैनेजर शायद ही कभी छुट्टी लेते हैं।"
+    },
+    {
+     "en": "This kind of error rarely happens.",
+     "hi": "इस तरह की गलती बहुत कम होती है।"
+    }
+   ],
+   "synonyms": [
+    "seldom",
+    "hardly ever",
+    "infrequently"
+   ],
+   "antonyms": [
+    "often",
+    "frequently",
+    "usually"
+   ],
+   "related": [
+    "rare",
+    "rarity"
+   ],
+   "forms": [
+    {
+     "label": "adjective",
+     "form": "rare"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "very rarely",
+     "hi": "बहुत ही कम"
+    },
+    {
+     "en": "rarely if ever",
+     "hi": "शायद ही कभी"
+    }
+   ],
+   "formal": "seldom",
+   "informal": "hardly ever"
+  },
+  {
+   "word": "approximately",
+   "pos": "adverb",
+   "ipa": "/əˈprɒk.sɪ.mət.li/",
+   "respelling": "uh-PROK-si-muht-lee",
+   "hindi": "लगभग",
+   "hindiAlt": [
+    "क़रीब",
+    "तक़रीबन"
+   ],
+   "definition": "close to an exact number or amount, but not exactly",
+   "hindiExplanation": "जब सही-सही संख्या न बताकर अंदाज़ा बताना हो, तब approximately कहते हैं। यह about और around से ज़्यादा औपचारिक है, इसलिए reports में आम है। लिखित में इसे approx. छोटा करके भी लिखते हैं।",
+   "level": "B2",
+   "examples": [
+    {
+     "en": "The project will cost approximately ten lakh rupees.",
+     "hi": "प्रोजेक्ट पर लगभग दस लाख रुपये ख़र्च होंगे।"
+    },
+    {
+     "en": "Approximately two hundred people attended the seminar.",
+     "hi": "सेमिनार में क़रीब दो सौ लोग शामिल हुए।"
+    }
+   ],
+   "synonyms": [
+    "about",
+    "around",
+    "roughly",
+    "nearly"
+   ],
+   "antonyms": [
+    "exactly",
+    "precisely"
+   ],
+   "related": [
+    "approximate",
+    "approximation"
+   ],
+   "forms": [
+    {
+     "label": "adjective",
+     "form": "approximate"
+    },
+    {
+     "label": "abbreviation",
+     "form": "approx."
+    }
+   ],
+   "phrases": [
+    {
+     "en": "approximately equal",
+     "hi": "लगभग बराबर"
+    }
+   ],
+   "formal": "approximately",
+   "informal": "about, around"
+  },
+  {
+   "word": "nevertheless",
+   "pos": "adverb",
+   "ipa": "/ˌnev.ə.ðəˈles/",
+   "respelling": "nev-uh-thuh-LESS",
+   "hindi": "फिर भी",
+   "hindiAlt": [
+    "तथापि",
+    "इसके बावजूद"
+   ],
+   "definition": "despite what has just been said; in spite of that",
+   "hindiExplanation": "पिछली बात के बावजूद जो सच है, उसे बताने के लिए nevertheless आता है। यह however जैसा है पर थोड़ा ज़्यादा ज़ोर देता है और औपचारिक लेखन में आता है। यह एक ही शब्द है: never the less अलग-अलग न लिखें।",
+   "level": "C1",
+   "examples": [
+    {
+     "en": "The task was difficult. Nevertheless, the team finished it on time.",
+     "hi": "काम मुश्किल था। फिर भी टीम ने उसे समय पर पूरा किया।"
+    },
+    {
+     "en": "Profits were low; nevertheless, staff received a small bonus.",
+     "hi": "मुनाफ़ा कम था, इसके बावजूद कर्मचारियों को थोड़ा बोनस मिला।"
+    }
+   ],
+   "synonyms": [
+    "however",
+    "nonetheless",
+    "even so",
+    "still"
+   ],
+   "related": [
+    "although",
+    "despite"
+   ],
+   "forms": [
+    {
+     "label": "usage",
+     "form": "Nevertheless, …"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "but nevertheless",
+     "hi": "लेकिन फिर भी"
+    }
+   ],
+   "formal": "nonetheless",
+   "informal": "even so, still"
+  }
+ ]
+}

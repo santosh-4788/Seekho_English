@@ -1,0 +1,90 @@
+{
+  "slug": "pronouns",
+  "title": "Pronouns",
+  "hindiTitle": "सर्वनाम (Pronoun)",
+  "category": "parts-of-speech",
+  "level": "A1",
+  "order": 2,
+  "summary": "Words used in place of nouns so that we do not repeat the same name again and again.",
+  "hindiExplanation": "Pronoun यानी सर्वनाम — वह शब्द जो noun की जगह आता है, ताकि एक ही नाम बार-बार न दोहराना पड़े। जैसे 'Ravi is my friend. He lives in Pune.' — यहाँ He, Ravi की जगह आया है। English में pronoun का रूप बदलता है: काम करने वाला हो तो I/he/she/we/they, और जिस पर काम हो रहा है उसके लिए me/him/her/us/them। 'मेरा' के लिए my, और 'मेरी वाली चीज़' के लिए mine। ख़ुद के लिए myself, himself जैसे शब्द आते हैं, और इशारा करने के लिए this, that, these, those। सवाल पूछने के लिए who, whom, whose, which, what का इस्तेमाल होता है।",
+  "definition": "A pronoun is a word that takes the place of a noun or noun phrase, such as I, you, he, it, mine, myself, this, or who.",
+  "rules": [
+    { "en": "Use subject pronouns (I, you, he, she, it, we, they) before the verb, as the doer of the action.", "hi": "जो काम करता है (subject) उसके लिए I, you, he, she, it, we, they लगाते हैं — She sings. We play cricket." },
+    { "en": "Use object pronouns (me, you, him, her, it, us, them) after a verb or a preposition.", "hi": "Verb या preposition (to, with, for, between) के बाद me, him, her, us, them आते हैं — Call me. Come with us." },
+    { "en": "Possessive adjectives (my, your, his, her, its, our, their) come before a noun; possessive pronouns (mine, yours, his, hers, ours, theirs) stand alone.", "hi": "my/your/her के बाद noun आता है — my book; पर mine/yours/hers अकेले आते हैं — This book is mine। 'mine book' गलत है।" },
+    { "en": "'Its' (no apostrophe) shows possession; 'it's' means 'it is' or 'it has'.", "hi": "its = उसका (चीज़/जानवर का) — The dog wagged its tail. it's = it is — It's raining. दोनों को मत मिलाइए।" },
+    { "en": "Reflexive pronouns (myself, yourself, himself, herself, itself, ourselves, yourselves, themselves) are used when the subject and object are the same person, or for emphasis.", "hi": "जब काम करने वाला और जिस पर काम हो वह एक ही हो, तब myself, himself आदि लगते हैं — I hurt myself. ज़ोर देने के लिए भी — I made it myself (मैंने ख़ुद बनाया)।" },
+    { "en": "This/these point to things near you; that/those point to things far away. This/that are singular; these/those are plural.", "hi": "पास की चीज़ — this (एक), these (कई); दूर की चीज़ — that (एक), those (कई)।" },
+    { "en": "In formal English, 'who' is the subject and 'whom' is the object; 'whose' asks about the owner.", "hi": "Who = कौन (करने वाला), whom = किसे/किसको (formal), whose = किसका। Whose bag is this? = यह किसका बैग है?" }
+  ],
+  "formulas": [
+    { "formula": "Subject pronoun + verb + object pronoun", "example": "She called me yesterday." },
+    { "formula": "Possessive adjective + noun  /  noun + is + possessive pronoun", "example": "This is my pen. → This pen is mine." },
+    { "formula": "Subject + verb + reflexive pronoun (same person)", "example": "Priya taught herself to swim." },
+    { "formula": "this / that + singular noun;  these / those + plural noun", "example": "this mango, those bananas" },
+    { "formula": "Who / Whose / Which / What + verb ...?", "example": "Who broke the glass?" }
+  ],
+  "examples": {
+    "basic": [
+      { "en": "I am a student.", "hi": "मैं एक छात्र हूँ।" },
+      { "en": "He is my brother.", "hi": "वह मेरा भाई है।" },
+      { "en": "Please help me.", "hi": "कृपया मेरी मदद कीजिए।" },
+      { "en": "This is my bag, and that is yours.", "hi": "यह मेरा बैग है, और वह तुम्हारा है।" },
+      { "en": "Who is your teacher?", "hi": "तुम्हारी टीचर कौन हैं?" }
+    ],
+    "intermediate": [
+      { "en": "Priya and I went to the market, and Mummy gave us a list.", "hi": "प्रिया और मैं बाज़ार गए, और मम्मी ने हमें एक लिस्ट दी।" },
+      { "en": "The puppy hurt itself while playing in the garden.", "hi": "बगीचे में खेलते हुए पिल्ले ने ख़ुद को चोट लगा ली।" },
+      { "en": "Those sweets are for Diwali; these are for today.", "hi": "वे मिठाइयाँ दिवाली के लिए हैं; ये आज के लिए हैं।" },
+      { "en": "Whose phone is ringing? — It's hers.", "hi": "किसका फ़ोन बज रहा है? — उसका (लड़की का) है।" }
+    ],
+    "advanced": [
+      { "en": "Between you and me, the manager has already chosen someone.", "hi": "हमारे-तुम्हारे बीच की बात है, मैनेजर ने पहले ही किसी को चुन लिया है।" },
+      { "en": "The company changed its policy after the customers complained.", "hi": "ग्राहकों की शिकायत के बाद कंपनी ने अपनी नीति बदल दी।" },
+      { "en": "To whom should I address this letter?", "hi": "यह पत्र मुझे किसके नाम लिखना चाहिए?" },
+      { "en": "Each of the players has his or her own kit; they bought them themselves.", "hi": "हर खिलाड़ी के पास अपनी किट है; उन्होंने उन्हें ख़ुद खरीदा।" }
+    ]
+  },
+  "correctIncorrect": [
+    { "incorrect": "Me and Ravi went to the match.", "correct": "Ravi and I went to the match.", "why": "The pronoun is part of the subject, so use 'I', not 'me'. Politely, we mention the other person first.", "whyHindi": "यहाँ 'मैं' काम करने वाला है, इसलिए I आएगा, me नहीं। और शिष्टता के लिए दूसरे का नाम पहले लेते हैं।" },
+    { "incorrect": "He gave the tickets to Priya and I.", "correct": "He gave the tickets to Priya and me.", "why": "After the preposition 'to', use the object pronoun 'me'. Test it: 'He gave the tickets to me.'", "whyHindi": "to के बाद object pronoun me आता है। 'Priya and' हटाकर देखिए — to I गलत लगता है, to me सही।" },
+    { "incorrect": "This pen is my.", "correct": "This pen is mine.", "why": "When no noun follows, use the possessive pronoun 'mine'.", "whyHindi": "जब बाद में noun न हो, तो my की जगह mine लगता है।" },
+    { "incorrect": "The cat is licking it's paw.", "correct": "The cat is licking its paw.", "why": "'Its' shows possession; 'it's' means 'it is'.", "whyHindi": "'उसका पंजा' के लिए its चाहिए; it's का मतलब it is होता है।" },
+    { "incorrect": "My mother she is a doctor.", "correct": "My mother is a doctor.", "why": "Do not repeat the subject with a pronoun right after the noun.", "whyHindi": "Noun के ठीक बाद फिर से she लगाना ज़रूरी नहीं — subject एक ही बार आता है।" },
+    { "incorrect": "We enjoyed very much at the party.", "correct": "We enjoyed ourselves very much at the party.", "why": "'Enjoy' needs an object; when you mean 'have a good time', use a reflexive pronoun.", "whyHindi": "Enjoy के बाद object चाहिए — enjoyed ourselves या enjoyed the party। अकेला 'enjoyed' अधूरा है।" }
+  ],
+  "dailyUse": [
+    { "en": "Can you call me after lunch?", "hi": "क्या तुम लंच के बाद मुझे फ़ोन कर सकते हो?" },
+    { "en": "Is this seat yours?", "hi": "क्या यह सीट आपकी है?" },
+    { "en": "Help yourself to the snacks.", "hi": "नाश्ता ख़ुद ले लीजिए, संकोच मत कीजिए।" },
+    { "en": "Who is speaking, please?", "hi": "कौन बोल रहे हैं, कृपया?" },
+    { "en": "Let's do it ourselves.", "hi": "चलो इसे हम ख़ुद कर लेते हैं।" }
+  ],
+  "exercises": {
+    "mcq": [
+      { "id": "m1", "question": "Choose the correct pronoun: '___ am going to school.'", "options": ["Me", "I", "My", "Mine"], "answer": 1, "explanation": "The doer of the action needs the subject pronoun 'I'.", "explanationHindi": "काम करने वाले के लिए subject pronoun I आता है।" },
+      { "id": "m2", "question": "Choose the correct sentence.", "options": ["Sunita and me are cousins.", "Sunita and I are cousins.", "I and Sunita is cousins.", "Me and Sunita are cousins."], "answer": 1, "explanation": "'Sunita and I' is the subject, so use 'I'; the other person comes first, and the verb is 'are'.", "explanationHindi": "Subject में I आएगा, और दूसरे का नाम पहले — Sunita and I are।" },
+      { "id": "m3", "question": "'The teacher praised ___.' (Rahul and Amit)", "options": ["they", "their", "them", "theirs"], "answer": 2, "explanation": "After the verb 'praised', use the object pronoun 'them'.", "explanationHindi": "Verb के बाद object pronoun them आता है।" },
+      { "id": "m4", "question": "'This umbrella is not mine. Is it ___?'", "options": ["your", "yours", "you", "yourself"], "answer": 1, "explanation": "No noun follows, so use the possessive pronoun 'yours'.", "explanationHindi": "बाद में noun नहीं है, इसलिए yours आएगा।" },
+      { "id": "m5", "question": "'Anita cut ___ while chopping onions.'", "options": ["her", "herself", "she", "hers"], "answer": 1, "explanation": "Anita did the action to the same person (Anita), so use the reflexive 'herself'.", "explanationHindi": "अनीता ने ख़ुद को ही काटा — इसलिए herself।" },
+      { "id": "m6", "question": "Choose the correct option: '___ shoes over there are new.'", "options": ["This", "That", "These", "Those"], "answer": 3, "explanation": "'Shoes' is plural and 'over there' shows distance, so use 'those'.", "explanationHindi": "Shoes कई हैं और दूर हैं — those।" },
+      { "id": "m7", "question": "'___ bag is this? It has no name on it.'", "options": ["Who", "Whom", "Whose", "Which's"], "answer": 2, "explanation": "We are asking about the owner, so use 'whose'.", "explanationHindi": "मालिक पूछ रहे हैं — किसका? — whose।" },
+      { "id": "m8", "question": "Which sentence is correct?", "options": ["It's colour is red.", "Its colour is red.", "Its' colour is red.", "It is colour is red."], "answer": 1, "explanation": "The possessive form is 'its', without an apostrophe.", "explanationHindi": "'इसका रंग' — its, बिना apostrophe के।" }
+    ],
+    "fillBlank": [
+      { "id": "f1", "sentence": "Ravi is my neighbour. ___ plays cricket every evening. (Ravi)", "answer": "He", "accept": [], "hint": "subject pronoun", "explanation": "Ravi is a boy and the subject, so use 'He'." },
+      { "id": "f2", "sentence": "Please give the file to ___. (I)", "answer": "me", "accept": [], "hint": "object pronoun", "explanation": "After the preposition 'to', use the object form 'me'." },
+      { "id": "f3", "sentence": "That house is not ours; it is ___. (they)", "answer": "theirs", "accept": [], "hint": "possessive pronoun", "explanation": "No noun follows, so use the possessive pronoun 'theirs'." },
+      { "id": "f4", "sentence": "We decorated the house ___ for Diwali. (we)", "answer": "ourselves", "accept": [], "hint": "reflexive pronoun", "explanation": "The reflexive form of 'we' is 'ourselves'." },
+      { "id": "f5", "sentence": "The bird built ___ nest in the mango tree. (it)", "answer": "its", "accept": [], "hint": "possessive, no apostrophe", "explanation": "'Its' shows possession; 'it's' would mean 'it is'." },
+      { "id": "f6", "sentence": "___ is knocking at the door? (asking about a person)", "answer": "Who", "accept": [], "hint": "question word", "explanation": "We ask about the person doing the action with 'who'." }
+    ],
+    "correction": [
+      { "id": "c1", "incorrect": "Me and my sister watched a movie.", "correct": "My sister and I watched a movie.", "accept": ["My sister and I watched a movie"], "explanation": "Use 'I' in the subject and put the other person first." },
+      { "id": "c2", "incorrect": "This mobile is her.", "correct": "This mobile is hers.", "accept": [], "explanation": "When no noun follows, use the possessive pronoun 'hers'." },
+      { "id": "c3", "incorrect": "The teacher asked Amit and I to stand up.", "correct": "The teacher asked Amit and me to stand up.", "accept": ["The teacher asked me and Amit to stand up."], "explanation": "Amit and I are the object of 'asked', so use 'me'." },
+      { "id": "c4", "incorrect": "They are proud of theirselves.", "correct": "They are proud of themselves.", "accept": [], "explanation": "The reflexive pronoun for 'they' is 'themselves'; 'theirselves' is not a word." },
+      { "id": "c5", "incorrect": "This mangoes are sweet.", "correct": "These mangoes are sweet.", "accept": ["Those mangoes are sweet."], "explanation": "'Mangoes' is plural, so use 'these' (or 'those'), not 'this'." }
+    ]
+  }
+}

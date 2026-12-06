@@ -1,0 +1,103 @@
+{
+  "slug": "negative-sentences",
+  "kind": "lesson",
+  "title": "Negative Sentences",
+  "hindiTitle": "नकारात्मक वाक्य",
+  "minutes": 18,
+  "intro": {
+    "en": "In Hindi we just add 'नहीं'. In English, 'not' must attach to a helping verb, and if there is no helper we bring in do, does or did. This lesson shows you how to make negatives in every common tense.",
+    "hi": "हिंदी में हम बस 'नहीं' जोड़ देते हैं। अंग्रेज़ी में 'not' हमेशा किसी helping verb के साथ आता है, और अगर helper न हो तो do, does या did लाना पड़ता है। इस पाठ में हर आम tense में नकारात्मक वाक्य बनाना सीखिए।"
+  },
+  "sections": [
+    {
+      "heading": "Not after a helping verb",
+      "en": "If the sentence already has a helping verb (am, is, are, was, were, will, can, has, have, should…), put 'not' right after it. Contractions are very common in speech.",
+      "hi": "अगर वाक्य में पहले से helping verb है (am, is, are, was, were, will, can, has, have, should आदि), तो 'not' उसके ठीक बाद लगा दीजिए। बोलचाल में छोटे रूप (isn't, can't, won't) बहुत आम हैं। ध्यान दें: will not = won't और can not = can't (cannot एक शब्द में भी लिखा जाता है)।",
+      "table": {
+        "columns": ["Positive", "Negative", "Short form"],
+        "rows": [
+          ["I am hungry.", "I am not hungry.", "I'm not hungry."],
+          ["She is at home.", "She is not at home.", "She isn't at home."],
+          ["They were late.", "They were not late.", "They weren't late."],
+          ["He will come.", "He will not come.", "He won't come."],
+          ["I can swim.", "I cannot swim.", "I can't swim."],
+          ["We have finished.", "We have not finished.", "We haven't finished."]
+        ]
+      },
+      "rules": [
+        { "en": "There is no 'amn't' in standard English; use 'I'm not'.", "hi": "'amn't' नहीं होता; I'm not बोलिए।" }
+      ]
+    },
+    {
+      "heading": "Do not, does not, did not",
+      "en": "If there is only a main verb, add do not / does not / did not before it. The main verb then goes back to its base form — no -s, no past form.",
+      "hi": "जब वाक्य में सिर्फ़ main verb हो, तब उससे पहले do not / does not / did not लगाइए। सबसे ज़रूरी बात: इसके बाद main verb अपने पहले रूप (V1) में आ जाता है। 'She doesn't likes' और 'I didn't went' बहुत आम ग़लतियाँ हैं — s और past का काम does और did ने पहले ही कर दिया है।",
+      "table": {
+        "columns": ["Positive", "Negative"],
+        "rows": [
+          ["I like coffee.", "I don't like coffee."],
+          ["She works on Saturdays.", "She doesn't work on Saturdays."],
+          ["We went to the wedding.", "We didn't go to the wedding."],
+          ["He bought a ticket.", "He didn't buy a ticket."]
+        ]
+      },
+      "rules": [
+        { "en": "I/you/we/they → don't; he/she/it → doesn't; past → didn't.", "hi": "I/you/we/they के साथ don't, he/she/it के साथ doesn't, और past में सबके साथ didn't।" },
+        { "en": "After don't/doesn't/didn't use V1: She doesn't eat (not 'eats').", "hi": "don't/doesn't/didn't के बाद हमेशा V1: She doesn't eat।" }
+      ]
+    },
+    {
+      "heading": "Negatives in the main tenses",
+      "en": "Here is one sentence in different tenses so you can see where 'not' goes each time.",
+      "hi": "एक ही वाक्य को अलग-अलग tense में देखिए और ध्यान दीजिए कि हर बार 'not' कहाँ लगता है — हमेशा पहले helper के बाद।",
+      "table": {
+        "columns": ["Tense", "Negative sentence", "Hindi"],
+        "rows": [
+          ["Simple present", "Ravi doesn't play cricket.", "रवि क्रिकेट नहीं खेलता।"],
+          ["Present continuous", "Ravi isn't playing cricket.", "रवि क्रिकेट नहीं खेल रहा है।"],
+          ["Present perfect", "Ravi hasn't played cricket.", "रवि ने क्रिकेट नहीं खेला है।"],
+          ["Simple past", "Ravi didn't play cricket.", "रवि ने क्रिकेट नहीं खेला।"],
+          ["Past continuous", "Ravi wasn't playing cricket.", "रवि क्रिकेट नहीं खेल रहा था।"],
+          ["Simple future", "Ravi won't play cricket.", "रवि क्रिकेट नहीं खेलेगा।"]
+        ]
+      },
+      "rules": [
+        { "en": "With two or more helpers, 'not' goes after the first one: He will not have reached.", "hi": "दो helper हों तो not पहले helper के बाद: He will not have reached।" }
+      ]
+    },
+    {
+      "heading": "Other negative words and commands",
+      "en": "English also uses never, no, nothing, nobody and nowhere. Use only ONE negative word in a sentence. For commands, start with Don't.",
+      "hi": "अंग्रेज़ी में never, no, nothing, nobody, nowhere जैसे शब्द भी नकारात्मक अर्थ देते हैं। एक वाक्य में एक ही नकारात्मक शब्द रखिए — 'I don't know nothing' ग़लत है, सही है 'I don't know anything' या 'I know nothing'। मना करने के आदेश के लिए Don't से शुरुआत कीजिए: Don't touch it।",
+      "examples": [
+        { "en": "I have never been to Goa.", "hi": "मैं कभी गोवा नहीं गया।" },
+        { "en": "There is no milk in the fridge.", "hi": "फ़्रिज में दूध नहीं है।" },
+        { "en": "Nobody answered the phone.", "hi": "किसी ने फ़ोन नहीं उठाया।" },
+        { "en": "I didn't say anything.", "hi": "मैंने कुछ नहीं कहा।", "note": "Not 'I didn't say nothing'." },
+        { "en": "Don't park here.", "hi": "यहाँ गाड़ी मत खड़ी कीजिए।" },
+        { "en": "Please don't be late tomorrow.", "hi": "कृपया कल देर मत करना।" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "rewrite", "prompt": "Make it negative: She likes spicy food.", "answer": "She doesn't like spicy food.", "accept": ["She does not like spicy food."], "explanation": "doesn't + V1 (like)." },
+    { "id": "p2", "type": "rewrite", "prompt": "Make it negative: We went to the market.", "answer": "We didn't go to the market.", "accept": ["We did not go to the market."], "explanation": "didn't + V1 (go)." },
+    { "id": "p3", "type": "rewrite", "prompt": "Make it negative: They are coming tonight.", "answer": "They aren't coming tonight.", "accept": ["They are not coming tonight.", "They're not coming tonight."], "explanation": "not after 'are'." },
+    { "id": "p4", "type": "translate", "prompt": "मैं कल ऑफ़िस नहीं जाऊँगा।", "answer": "I won't go to the office tomorrow.", "accept": ["I will not go to the office tomorrow.", "I won't go to office tomorrow.", "I will not go to office tomorrow.", "I won't go to work tomorrow.", "I will not go to work tomorrow."], "explanation": "Future negative: will not / won't." },
+    { "id": "p5", "type": "translate", "prompt": "वह चाय नहीं पीता।", "answer": "He doesn't drink tea.", "accept": ["He does not drink tea."], "explanation": "He + doesn't + drink." },
+    { "id": "p6", "type": "fill", "prompt": "I ___ (not / can) find my glasses.", "answer": "can't", "accept": ["cannot", "can not"], "explanation": "can + not = can't / cannot." },
+    { "id": "p7", "type": "rewrite", "prompt": "Correct the sentence: I don't know nothing.", "answer": "I don't know anything.", "accept": ["I know nothing.", "I do not know anything."], "explanation": "Only one negative word." },
+    { "id": "p8", "type": "translate", "prompt": "यहाँ धूम्रपान मत कीजिए।", "answer": "Don't smoke here.", "accept": ["Do not smoke here.", "Please don't smoke here.", "Please do not smoke here."], "explanation": "Negative command → Don't + V1." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Choose the correct negative.", "options": ["He don't work here.", "He doesn't works here.", "He doesn't work here.", "He not works here."], "answer": 2, "explanation": "doesn't + V1.", "explanationHindi": "He के साथ doesn't और फिर verb का पहला रूप।" },
+    { "id": "q2", "question": "I ___ my homework yesterday.", "options": ["didn't did", "didn't do", "don't did", "not did"], "answer": 1, "explanation": "didn't + V1.", "explanationHindi": "didn't के बाद V1: do।" },
+    { "id": "q3", "question": "The short form of 'will not' is…", "options": ["willn't", "won't", "wont'", "wiln't"], "answer": 1, "explanation": "will not = won't.", "explanationHindi": "will not का छोटा रूप won't होता है।" },
+    { "id": "q4", "question": "Which is correct?", "options": ["I amn't ready.", "I'm not ready.", "I not ready.", "I don't ready."], "answer": 1, "explanation": "I am not = I'm not.", "explanationHindi": "I'm not सही है; amn't नहीं होता।" },
+    { "id": "q5", "question": "Which sentence is correct?", "options": ["Nobody didn't come.", "Nobody came.", "Nobody not came.", "Nobody don't came."], "answer": 1, "explanation": "One negative only.", "explanationHindi": "एक वाक्य में एक ही नकारात्मक शब्द।" },
+    { "id": "q6", "question": "'वह यहाँ नहीं है' is…", "options": ["She not here.", "She doesn't here.", "She isn't here.", "She don't is here."], "answer": 2, "explanation": "be + not: isn't.", "explanationHindi": "is के साथ not: isn't।" },
+    { "id": "q7", "question": "Make it negative: They have paid the bill.", "options": ["They don't have paid the bill.", "They haven't paid the bill.", "They have paid not the bill.", "They didn't have paid the bill."], "answer": 1, "explanation": "not after 'have'.", "explanationHindi": "have पहले से helper है, इसलिए haven't।" },
+    { "id": "q8", "question": "Which is a correct command?", "options": ["Not touch the wire.", "No touch the wire.", "Don't touch the wire.", "Doesn't touch the wire."], "answer": 2, "explanation": "Commands use Don't + V1.", "explanationHindi": "मना करने के लिए Don't + V1।" },
+    { "id": "q9", "question": "My parents ___ like loud music.", "options": ["doesn't", "don't", "isn't", "aren't"], "answer": 1, "explanation": "Parents = they → don't.", "explanationHindi": "Parents (they) के साथ don't।" }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "slug": "translation-practice",
+  "kind": "lesson",
+  "title": "Translation Practice: Hindi to English",
+  "hindiTitle": "अनुवाद अभ्यास: हिंदी से अंग्रेज़ी",
+  "minutes": 22,
+  "intro": {
+    "en": "Translating word by word from Hindi gives wrong English. In this lesson you will learn a simple four-step method — find the tense, find the subject, choose the verb form, then arrange in English order — and practise it on many everyday sentences.",
+    "hi": "हिंदी से शब्द-दर-शब्द अनुवाद करने पर अंग्रेज़ी ग़लत बनती है। इस पाठ में आप चार आसान कदमों वाला तरीका सीखेंगे — tense पहचानो, subject पहचानो, verb का सही रूप चुनो, फिर अंग्रेज़ी क्रम में लगाओ — और रोज़ के बहुत से वाक्यों पर अभ्यास करेंगे।"
+  },
+  "sections": [
+    {
+      "heading": "The four-step method",
+      "en": "Before writing anything, ask four questions. 1) Tense: look at the ending of the Hindi verb (ता है, रहा है, चुका है, था, गा…). 2) Subject: who does the action? Is it singular or plural? 3) Verb form: which helper and which verb form (V1, V2, V3, -ing) does that tense need? 4) Order: Subject + Verb + Object + Place + Time.",
+      "hi": "लिखने से पहले चार सवाल पूछिए। (1) Tense: हिंदी क्रिया का अंत देखिए — ता है, रहा है, चुका है, था, गा आदि। (2) Subject: काम कौन कर रहा है? एक है या ज़्यादा? (3) Verb का रूप: उस tense में कौन-सा helper और verb का कौन-सा रूप (V1, V2, V3, -ing) लगेगा? (4) क्रम: Subject + Verb + Object + जगह + समय। यह तरीका धीरे लगता है, पर कुछ दिनों में दिमाग़ अपने-आप ऐसे सोचने लगता है।",
+      "rules": [
+        { "en": "Step 1 — Tense: identify it from the verb ending and time words.", "hi": "कदम 1 — क्रिया के अंत और समय वाले शब्दों से tense पहचानिए।" },
+        { "en": "Step 2 — Subject: find the doer; note singular/plural and person.", "hi": "कदम 2 — करने वाला कौन है? एकवचन/बहुवचन देखिए।" },
+        { "en": "Step 3 — Verb form: pick the helper + V1/V2/V3/-ing.", "hi": "कदम 3 — सही helper और verb का रूप चुनिए।" },
+        { "en": "Step 4 — Order: S + V + O + Place + Time.", "hi": "कदम 4 — अंग्रेज़ी क्रम में सजाइए: S + V + O + जगह + समय।" }
+      ]
+    },
+    {
+      "heading": "Hindi endings → English tenses",
+      "en": "This table is your translation key. Match the Hindi verb ending to the English pattern.",
+      "hi": "यह तालिका अनुवाद की चाबी है। हिंदी क्रिया का अंत देखिए और सामने लिखा अंग्रेज़ी पैटर्न लगाइए।",
+      "table": {
+        "columns": ["Hindi ending", "Tense", "English pattern", "Example"],
+        "rows": [
+          ["ता / ती / ते है", "Simple present", "V1 / V1+s", "वह पढ़ता है → He reads."],
+          ["रहा / रही / रहे है", "Present continuous", "am/is/are + V-ing", "वह पढ़ रहा है → He is reading."],
+          ["चुका है / लिया है", "Present perfect", "has/have + V3", "वह पढ़ चुका है → He has read."],
+          ["या / ई / ए (ने)", "Simple past", "V2", "उसने पढ़ा → He read."],
+          ["रहा था", "Past continuous", "was/were + V-ing", "वह पढ़ रहा था → He was reading."],
+          ["चुका था", "Past perfect", "had + V3", "वह पढ़ चुका था → He had read."],
+          ["गा / गी / गे", "Simple future", "will + V1", "वह पढ़ेगा → He will read."],
+          ["ता था", "Past habit", "used to + V1", "वह पढ़ता था → He used to read."]
+        ]
+      },
+      "rules": [
+        { "en": "'ने' in Hindi often signals a past or perfect tense — it is not translated as a word.", "hi": "हिंदी का 'ने' अक्सर past/perfect का संकेत है — इसका अलग से अनुवाद नहीं होता: राम ने खाया = Ram ate।" }
+      ]
+    },
+    {
+      "heading": "Worked examples",
+      "en": "Read each example with the four steps in the note. Cover the English and try first, then check.",
+      "hi": "हर उदाहरण में note पढ़िए, जिसमें चारों कदम दिए हैं। पहले अंग्रेज़ी ढककर ख़ुद कोशिश कीजिए, फिर मिलाइए।",
+      "examples": [
+        { "en": "My mother cooks food every day.", "hi": "मेरी माँ रोज़ खाना बनाती है।", "note": "बनाती है → simple present; subject 'my mother' = she → cooks; time at end." },
+        { "en": "The children are playing in the park.", "hi": "बच्चे पार्क में खेल रहे हैं।", "note": "खेल रहे हैं → present continuous; plural → are + playing." },
+        { "en": "I have already paid the electricity bill.", "hi": "मैं बिजली का बिल भर चुका हूँ।", "note": "चुका हूँ → present perfect; I → have + paid (V3)." },
+        { "en": "Rohit hit a six in the last over.", "hi": "रोहित ने आख़िरी ओवर में छक्का मारा।", "note": "ने + मारा → simple past; hit (V2 = hit)." },
+        { "en": "We were sleeping when the guests arrived.", "hi": "जब मेहमान आए, हम सो रहे थे।", "note": "सो रहे थे → past continuous; आए → simple past." },
+        { "en": "The train had left before we reached the station.", "hi": "हमारे स्टेशन पहुँचने से पहले ट्रेन छूट चुकी थी।", "note": "छूट चुकी थी → past perfect: had + left." },
+        { "en": "She will join the new office next Monday.", "hi": "वह अगले सोमवार नया ऑफ़िस जॉइन करेगी।", "note": "करेगी → future: will + join." },
+        { "en": "My grandfather used to walk five kilometres daily.", "hi": "मेरे दादाजी रोज़ पाँच किलोमीटर चलते थे।", "note": "चलते थे (habit in the past) → used to + walk." },
+        { "en": "Does your son go to school by bus?", "hi": "क्या तुम्हारा बेटा बस से स्कूल जाता है?", "note": "Question, simple present, he → Does + go." },
+        { "en": "I didn't understand his point.", "hi": "मुझे उसकी बात समझ नहीं आई।", "note": "मुझे… समझ नहीं आई → English uses 'I' as subject: I didn't understand." }
+      ]
+    },
+    {
+      "heading": "Tricky Hindi patterns",
+      "en": "Some Hindi structures have no direct English copy. Learn these as fixed patterns.",
+      "hi": "कुछ हिंदी ढाँचे अंग्रेज़ी में सीधे नहीं बदलते। इन्हें तय पैटर्न की तरह याद कर लीजिए।",
+      "table": {
+        "columns": ["Hindi", "Wrong (word by word)", "Right"],
+        "rows": [
+          ["मुझे भूख लगी है।", "To me hunger is felt.", "I am hungry."],
+          ["मुझे चाय पसंद है।", "To me tea is liked.", "I like tea."],
+          ["उसके पास कार है।", "Near him is a car.", "He has a car."],
+          ["मुझे जाना है।", "To me to go is.", "I have to go."],
+          ["मैं दो साल से यहाँ रहता हूँ।", "I am living here from two years.", "I have been living here for two years."],
+          ["वह मुझसे बड़ा है।", "He is big from me.", "He is older than me."]
+        ]
+      },
+      "rules": [
+        { "en": "'मुझे…' sentences usually become 'I + verb' in English.", "hi": "'मुझे…' वाले वाक्य अंग्रेज़ी में ज़्यादातर I से शुरू होते हैं।" },
+        { "en": "'से' with time: use 'for' with a period (two years) and 'since' with a starting point (2020).", "hi": "समय के साथ 'से': अवधि हो तो for (for two years), शुरुआत का समय हो तो since (since 2020)।" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "translate", "prompt": "मेरे पापा अख़बार पढ़ रहे हैं।", "answer": "My father is reading the newspaper.", "accept": ["My father is reading a newspaper.", "My dad is reading the newspaper.", "Papa is reading the newspaper.", "My father is reading the paper."], "explanation": "रहे हैं → is reading (father = he)." },
+    { "id": "p2", "type": "translate", "prompt": "उसने अपना काम पूरा कर लिया है।", "answer": "He has completed his work.", "accept": ["He has finished his work.", "She has completed her work.", "She has finished her work.", "He has completed his task.", "She has completed her task."], "explanation": "कर लिया है → present perfect: has + V3." },
+    { "id": "p3", "type": "translate", "prompt": "हम कल शिमला जाएँगे।", "answer": "We will go to Shimla tomorrow.", "accept": ["We'll go to Shimla tomorrow.", "Tomorrow we will go to Shimla.", "We are going to Shimla tomorrow.", "We're going to Shimla tomorrow."], "explanation": "जाएँगे → will + go." },
+    { "id": "p4", "type": "translate", "prompt": "मुझे ठंड लग रही है।", "answer": "I am feeling cold.", "accept": ["I'm feeling cold.", "I am cold.", "I'm cold.", "I feel cold."], "explanation": "'मुझे…' → I + feel/am." },
+    { "id": "p5", "type": "translate", "prompt": "उसके पास दो भाई हैं।", "answer": "He has two brothers.", "accept": ["She has two brothers."], "explanation": "उसके पास… है → has." },
+    { "id": "p6", "type": "translate", "prompt": "मैं 2018 से इस कंपनी में काम कर रहा हूँ।", "answer": "I have been working in this company since 2018.", "accept": ["I have been working at this company since 2018.", "I've been working in this company since 2018.", "I've been working at this company since 2018.", "I have been working for this company since 2018.", "I've been working for this company since 2018."], "explanation": "From a point in time until now → have been + -ing + since." },
+    { "id": "p7", "type": "translate", "prompt": "जब मैंने फ़ोन किया, वह खाना खा रही थी।", "answer": "She was eating when I called.", "accept": ["When I called, she was eating.", "She was having food when I called.", "When I called, she was having food.", "She was eating food when I called.", "When I called, she was eating food.", "She was having lunch when I called.", "She was having dinner when I called."], "explanation": "खा रही थी → past continuous; फ़ोन किया → simple past." },
+    { "id": "p8", "type": "translate", "prompt": "बचपन में मैं बहुत क्रिकेट खेलता था।", "answer": "I used to play a lot of cricket in my childhood.", "accept": ["In my childhood I used to play a lot of cricket.", "I used to play a lot of cricket as a child.", "As a child, I used to play a lot of cricket.", "I played a lot of cricket in my childhood.", "I used to play cricket a lot in my childhood."], "explanation": "Past habit → used to + V1." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "'वह गाना गा रही है' — which tense?", "options": ["Simple present", "Present continuous", "Present perfect", "Simple past"], "answer": 1, "explanation": "रही है → is + -ing.", "explanationHindi": "'रही है' का मतलब present continuous।" },
+    { "id": "q2", "question": "'मैं खाना खा चुका हूँ' in English is…", "options": ["I ate food already.", "I have eaten.", "I am eating.", "I had eat."], "answer": 1, "explanation": "चुका हूँ → have + V3.", "explanationHindi": "'चुका हूँ' = present perfect: have eaten।" },
+    { "id": "q3", "question": "'मुझे चाय पसंद है' is…", "options": ["To me tea is liked.", "I am liking tea.", "I like tea.", "Me tea like."], "answer": 2, "explanation": "'मुझे… पसंद है' → I like…", "explanationHindi": "'मुझे पसंद है' अंग्रेज़ी में I like।" },
+    { "id": "q4", "question": "'वह बचपन में गाँव में रहता था' — best translation:", "options": ["He is living in a village in childhood.", "He used to live in a village as a child.", "He has lived village in childhood.", "He will live in a village."], "answer": 1, "explanation": "Past habit → used to.", "explanationHindi": "बीते समय की आदत के लिए used to।" },
+    { "id": "q5", "question": "Choose the right word: I have lived here ___ five years.", "options": ["since", "from", "for", "by"], "answer": 2, "explanation": "A period of time → for.", "explanationHindi": "अवधि (पाँच साल) के साथ for।" },
+    { "id": "q6", "question": "'राम ने पत्र लिखा' is…", "options": ["Ram has written letter by.", "Ram wrote a letter.", "Ram writes a letter.", "Ram did wrote a letter."], "answer": 1, "explanation": "ने + लिखा → simple past: wrote.", "explanationHindi": "'ने… लिखा' = simple past, 'ने' का अलग अनुवाद नहीं।" },
+    { "id": "q7", "question": "What is the FIRST step of the method?", "options": ["Write the object", "Find the tense", "Translate each word", "Choose the time word"], "answer": 1, "explanation": "Start by identifying the tense.", "explanationHindi": "पहला कदम: tense पहचानना।" },
+    { "id": "q8", "question": "'वे पहुँच चुके थे' is…", "options": ["They have reached.", "They had reached.", "They were reaching.", "They reached will."], "answer": 1, "explanation": "चुके थे → past perfect: had + V3.", "explanationHindi": "'चुके थे' = had + V3।" },
+    { "id": "q9", "question": "'उसके पास लैपटॉप नहीं है' is…", "options": ["Near him no laptop.", "He doesn't have a laptop.", "He hasn't laptop is.", "He not has a laptop."], "answer": 1, "explanation": "Negative of 'has' as main verb → doesn't have.", "explanationHindi": "'पास नहीं है' = doesn't have।" }
+  ]
+}

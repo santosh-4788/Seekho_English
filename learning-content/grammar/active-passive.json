@@ -1,0 +1,97 @@
+{
+  "slug": "active-passive",
+  "title": "Active and Passive Voice",
+  "hindiTitle": "कर्तृवाच्य और कर्मवाच्य (Active–Passive Voice)",
+  "category": "transformation",
+  "level": "B1",
+  "order": 20,
+  "summary": "Active voice focuses on who does the action; passive voice (be + V3) focuses on the action or on who/what receives it.",
+  "hindiExplanation": "Active voice में काम करने वाला (doer) मुख्य होता है — Ramesh painted the wall (रमेश ने दीवार पेंट की)। Passive voice में जिस पर काम हुआ (object) वाक्य की शुरुआत में आ जाता है — The wall was painted by Ramesh (दीवार रमेश द्वारा पेंट की गई)। Passive बनाने का मूल सूत्र है: object को subject बनाओ + be की सही form (tense के हिसाब से) + verb की तीसरी form (V3) + ज़रूरत हो तो by + doer। Tense नहीं बदलता — active present था तो passive भी present रहेगा, बस 'be' उस tense में ढल जाता है। जब करने वाला पता न हो, ज़रूरी न हो या साफ़ हो (जैसे The thief was caught), तब 'by…' हटा देते हैं। ख़बरों, नोटिस, रिपोर्ट और विज्ञान में passive बहुत इस्तेमाल होता है।",
+  "definition": "In the active voice the subject performs the action (The chef cooks the food). In the passive voice the subject receives the action and the verb is formed with a form of 'be' + past participle (The food is cooked by the chef). Only verbs that take an object (transitive verbs) can normally be made passive.",
+  "rules": [
+    { "en": "To change active to passive: (1) the object becomes the subject, (2) use the correct form of 'be' for the same tense, (3) add the past participle (V3), (4) add 'by + agent' only if it is useful.", "hi": "Active से passive: (1) object को subject बनाओ, (2) उसी tense में 'be' की सही form लगाओ, (3) verb की V3 लगाओ, (4) करने वाला बताना ज़रूरी हो तभी 'by + doer' जोड़ो।" },
+    { "en": "The tense stays the same; only 'be' changes: is/am/are → present simple, is being → present continuous, has been → present perfect, was/were → past simple, was being → past continuous, had been → past perfect, will be → future simple.", "hi": "Tense वही रहता है, सिर्फ़ 'be' बदलता है — is/are (present), is being (continuous), has been (perfect), was/were (past), will be (future)।" },
+    { "en": "Pronouns change form: the active subject I/he/she/we/they becomes by me/him/her/us/them; the active object me/him/her/us/them becomes the passive subject I/he/she/we/they.", "hi": "Pronoun का रूप बदलता है — subject I/he/they → by me/him/them; object me/him/them → passive में subject I/he/they।" },
+    { "en": "Omit the 'by' phrase when the doer is unknown, unimportant or obvious: My wallet was stolen. English is spoken all over the world. Rice is grown in Punjab.", "hi": "जब करने वाला पता न हो, ज़रूरी न हो या अपने-आप साफ़ हो, तब 'by…' हटा दो — My wallet was stolen (किसने चुराया, पता नहीं)।" },
+    { "en": "Use the passive to focus on the action or result, in news, notices, reports, processes and formal writing: The bridge was opened in 2019. Mobile phones must be switched off.", "hi": "Passive तब लगाते हैं जब काम या नतीजा ज़्यादा ज़रूरी हो — ख़बरें, नोटिस, रिपोर्ट, प्रक्रिया और औपचारिक लेखन में।" },
+    { "en": "Modal passive: modal + be + V3 (The form must be signed). Imperative passive: Let + object + be + V3 (Let the door be closed), or more naturally today, a polite passive like 'You are requested to close the door'. Verbs with two objects can have either object as the subject: Ravi was given a prize / A prize was given to Ravi.", "hi": "Modal passive: modal + be + V3 (The form must be signed)। आदेश वाला passive: Let + object + be + V3 (Let the door be closed) या 'You are requested to…'। दो object वाले verb (give, tell, show) में कोई भी object subject बन सकता है।" }
+  ],
+  "formulas": [
+    { "formula": "Present simple: is / am / are + V3", "example": "Tea is grown in Assam." },
+    { "formula": "Present continuous: is / am / are + being + V3", "example": "The road is being repaired." },
+    { "formula": "Present perfect: has / have + been + V3", "example": "The results have been announced." },
+    { "formula": "Past simple: was / were + V3", "example": "The Taj Mahal was built by Shah Jahan." },
+    { "formula": "Past continuous: was / were + being + V3", "example": "The patient was being examined when we arrived." },
+    { "formula": "Past perfect: had been + V3", "example": "The train had been cancelled before we reached the station." },
+    { "formula": "Future simple: will be + V3", "example": "The match will be shown live on TV." },
+    { "formula": "Modals: can / must / should / may + be + V3", "example": "This form should be filled in capital letters." },
+    { "formula": "Imperative: Let + object + be + V3", "example": "Let the lights be switched off." }
+  ],
+  "examples": {
+    "basic": [
+      { "en": "Active: Mother cooks dinner. → Passive: Dinner is cooked by Mother.", "hi": "माँ खाना बनाती हैं। → खाना माँ द्वारा बनाया जाता है।" },
+      { "en": "Active: Neha wrote a letter. → Passive: A letter was written by Neha.", "hi": "नेहा ने एक पत्र लिखा। → एक पत्र नेहा द्वारा लिखा गया।" },
+      { "en": "Hindi is spoken in many states.", "hi": "हिंदी कई राज्यों में बोली जाती है।" },
+      { "en": "The windows are cleaned every Saturday.", "hi": "खिड़कियाँ हर शनिवार साफ़ की जाती हैं।" },
+      { "en": "My bicycle was stolen last night.", "hi": "कल रात मेरी साइकिल चोरी हो गई।" }
+    ],
+    "intermediate": [
+      { "en": "Active: They are building a new flyover. → Passive: A new flyover is being built.", "hi": "वे एक नया फ़्लाईओवर बना रहे हैं। → एक नया फ़्लाईओवर बनाया जा रहा है।" },
+      { "en": "Active: Someone has opened my parcel. → Passive: My parcel has been opened.", "hi": "किसी ने मेरा पार्सल खोल दिया है। → मेरा पार्सल खोला जा चुका है।" },
+      { "en": "Active: The principal will distribute the prizes. → Passive: The prizes will be distributed by the principal.", "hi": "प्रिंसिपल इनाम बाँटेंगे। → इनाम प्रिंसिपल द्वारा बाँटे जाएँगे।" },
+      { "en": "Active: Did the electrician fix the fan? → Passive: Was the fan fixed by the electrician?", "hi": "क्या इलेक्ट्रीशियन ने पंखा ठीक किया? → क्या पंखा इलेक्ट्रीशियन द्वारा ठीक किया गया?" },
+      { "en": "Active: Virat hit the ball. → Passive: The ball was hit by Virat.", "hi": "विराट ने गेंद मारी। → गेंद विराट द्वारा मारी गई।" }
+    ],
+    "advanced": [
+      { "en": "Active: You must wear seat belts. → Passive: Seat belts must be worn.", "hi": "आपको सीट बेल्ट ज़रूर पहननी चाहिए। → सीट बेल्ट ज़रूर पहनी जानी चाहिए।" },
+      { "en": "Active: Open the gate. → Passive: Let the gate be opened.", "hi": "गेट खोलो। → गेट खोला जाए।" },
+      { "en": "Active: Please don't touch the exhibits. → Passive: You are requested not to touch the exhibits.", "hi": "कृपया प्रदर्शित वस्तुओं को न छुएँ। → आपसे अनुरोध है कि प्रदर्शित वस्तुओं को न छुएँ।" },
+      { "en": "Active: The company gave Asha a bonus. → Passive: Asha was given a bonus. / A bonus was given to Asha.", "hi": "कंपनी ने आशा को बोनस दिया। → आशा को बोनस दिया गया।" },
+      { "en": "Active: Who invented the telephone? → Passive: By whom was the telephone invented?", "hi": "टेलीफ़ोन का आविष्कार किसने किया? → टेलीफ़ोन का आविष्कार किसके द्वारा किया गया?" }
+    ]
+  },
+  "correctIncorrect": [
+    { "incorrect": "The letter was wrote by Sunil.", "correct": "The letter was written by Sunil.", "why": "The passive needs the past participle (V3), not the past simple (V2).", "whyHindi": "Passive में verb की तीसरी form (written) लगती है, दूसरी (wrote) नहीं।" },
+    { "incorrect": "The cake is being bake now.", "correct": "The cake is being baked now.", "why": "After 'being', use the past participle: baked.", "whyHindi": "'being' के बाद V3 आएगी — baked।" },
+    { "incorrect": "The work has completed.", "correct": "The work has been completed.", "why": "Present perfect passive needs 'been': has been + V3.", "whyHindi": "Present perfect passive में 'been' ज़रूरी है — has been completed।" },
+    { "incorrect": "The accident was happened on the highway.", "correct": "The accident happened on the highway.", "why": "'Happen' has no object, so it cannot be passive.", "whyHindi": "'Happen' के साथ object नहीं आता, इसलिए इसका passive नहीं बनता।" },
+    { "incorrect": "The thieves were caught by them.", "correct": "The thieves were caught.", "why": "When the agent is a vague pronoun like 'them' or 'someone', drop the by-phrase.", "whyHindi": "करने वाला अस्पष्ट हो (them, someone, people) तो 'by…' हटा देना बेहतर है।" },
+    { "incorrect": "The answers should be write in ink.", "correct": "The answers should be written in ink.", "why": "Modal passive is modal + be + V3.", "whyHindi": "Modal passive = modal + be + V3 — should be written।" }
+  ],
+  "dailyUse": [
+    { "en": "I was born in Kanpur.", "hi": "मेरा जन्म कानपुर में हुआ था।" },
+    { "en": "Your order has been shipped.", "hi": "आपका ऑर्डर भेज दिया गया है।" },
+    { "en": "The meeting has been postponed.", "hi": "मीटिंग टाल दी गई है।" },
+    { "en": "Photography is not allowed inside the temple.", "hi": "मंदिर के अंदर फ़ोटो खींचना मना है।" },
+    { "en": "The train is expected to arrive at 6:30.", "hi": "ट्रेन के 6:30 बजे पहुँचने की उम्मीद है।" }
+  ],
+  "exercises": {
+    "mcq": [
+      { "id": "m1", "question": "Passive of 'The peon opens the office.'", "options": ["The office is opened by the peon.", "The office was opened by the peon.", "The office opens by the peon.", "The office is open by the peon."], "answer": 0, "explanation": "Present simple → is/am/are + V3.", "explanationHindi": "Present simple का passive — is + V3 (opened)।" },
+      { "id": "m2", "question": "Passive of 'They are painting the house.'", "options": ["The house is painted.", "The house is being painted.", "The house has been painted.", "The house was being painted."], "answer": 1, "explanation": "Present continuous → is/are + being + V3.", "explanationHindi": "Present continuous का passive — is being + V3।" },
+      { "id": "m3", "question": "Passive of 'Somebody has stolen my phone.'", "options": ["My phone was stolen.", "My phone has stolen.", "My phone has been stolen.", "My phone is stolen by somebody."], "answer": 2, "explanation": "Present perfect → has/have + been + V3; drop 'by somebody'.", "explanationHindi": "Present perfect का passive — has been + V3; 'by somebody' हटा देते हैं।" },
+      { "id": "m4", "question": "Passive of 'The police arrested two men.'", "options": ["Two men are arrested.", "Two men were arrested by the police.", "Two men was arrested by the police.", "Two men had arrested by the police."], "answer": 1, "explanation": "Past simple → was/were + V3; 'two men' is plural, so 'were'.", "explanationHindi": "Past simple — were + V3; two men plural है इसलिए were।" },
+      { "id": "m5", "question": "Passive of 'You must finish the project by Monday.'", "options": ["The project must finish by Monday.", "The project must be finished by Monday.", "The project must been finished by Monday.", "The project must be finish by Monday."], "answer": 1, "explanation": "Modal passive: must + be + V3.", "explanationHindi": "Modal passive — must be + V3 (finished)।" },
+      { "id": "m6", "question": "Which verb CANNOT be made passive?", "options": ["write", "build", "arrive", "clean"], "answer": 2, "explanation": "'Arrive' takes no object (intransitive), so it has no passive.", "explanationHindi": "'Arrive' के साथ object नहीं आता, इसलिए इसका passive नहीं बनता।" },
+      { "id": "m7", "question": "Passive of 'Close the window.'", "options": ["Let the window be closed.", "The window is closed.", "Let the window closed.", "The window be closing."], "answer": 0, "explanation": "Imperative passive: Let + object + be + V3.", "explanationHindi": "आदेश वाले वाक्य का passive — Let + object + be + V3।" },
+      { "id": "m8", "question": "Passive of 'Will the manager approve the leave?'", "options": ["Will the leave approved by the manager?", "Will the leave be approved by the manager?", "Is the leave be approved by the manager?", "Will be the leave approved by the manager?"], "answer": 1, "explanation": "Future passive question: Will + subject + be + V3?", "explanationHindi": "Future passive सवाल — Will + subject + be + V3?" },
+      { "id": "m9", "question": "In which sentence is the by-phrase best left out?", "options": ["The novel was written by Premchand.", "The window was broken by someone.", "The song was sung by Lata Mangeshkar.", "The bridge was designed by a famous engineer."], "answer": 1, "explanation": "'By someone' gives no information, so we normally drop it: The window was broken.", "explanationHindi": "'by someone' से कोई जानकारी नहीं मिलती, इसलिए इसे हटा देते हैं।" }
+    ],
+    "fillBlank": [
+      { "id": "f1", "sentence": "These shirts ___ in Tiruppur. (make, present simple passive)", "answer": "are made", "accept": [], "hint": "are + V3", "explanation": "Plural subject, present simple passive: are made." },
+      { "id": "f2", "sentence": "The new school ___ last year. (open, past simple passive)", "answer": "was opened", "accept": [], "hint": "was + V3", "explanation": "Past simple passive with a singular subject: was opened." },
+      { "id": "f3", "sentence": "The guests ___ to their rooms right now. (take, present continuous passive)", "answer": "are being taken", "accept": [], "hint": "are being + V3", "explanation": "Present continuous passive: are being + V3." },
+      { "id": "f4", "sentence": "All the tickets ___ already. (sell, present perfect passive)", "answer": "have been sold", "accept": [], "hint": "have been + V3", "explanation": "Present perfect passive: have been + V3." },
+      { "id": "f5", "sentence": "The results ___ next week. (declare, future simple passive)", "answer": "will be declared", "accept": [], "hint": "will be + V3", "explanation": "Future passive: will be + V3." },
+      { "id": "f6", "sentence": "This medicine should ___ after meals. (take, modal passive)", "answer": "be taken", "accept": [], "hint": "be + V3", "explanation": "Modal passive: should + be + V3." }
+    ],
+    "correction": [
+      { "id": "c1", "incorrect": "Rewrite in the passive: Kabir sings a song.", "correct": "A song is sung by Kabir.", "accept": [], "explanation": "Present simple passive: is + V3 (sung)." },
+      { "id": "c2", "incorrect": "Rewrite in the passive: The workers had finished the job.", "correct": "The job had been finished by the workers.", "accept": ["The job had been finished."], "explanation": "Past perfect passive: had been + V3." },
+      { "id": "c3", "incorrect": "The match was cancel because of rain.", "correct": "The match was cancelled because of rain.", "accept": ["The match was canceled because of rain."], "explanation": "The passive needs V3: cancelled (British) / canceled (American)." },
+      { "id": "c4", "incorrect": "Rewrite in the passive: The teacher gave me a book.", "correct": "I was given a book by the teacher.", "accept": ["A book was given to me by the teacher.", "I was given a book.", "A book was given to me."], "explanation": "With two objects, either can become the subject." },
+      { "id": "c5", "incorrect": "Rewrite in the passive: Don't waste water.", "correct": "Let water not be wasted.", "accept": ["Water should not be wasted.", "Water must not be wasted.", "Let not water be wasted."], "explanation": "Negative imperative passive: Let + object + not be + V3; a modal passive is the natural modern alternative." },
+      { "id": "c6", "incorrect": "The letters are being type by the clerk.", "correct": "The letters are being typed by the clerk.", "accept": [], "explanation": "After 'being', use V3: typed." }
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "vegetables",
+  "kind": "lesson",
+  "title": "Vegetables",
+  "hindiTitle": "सब्ज़ियाँ",
+  "minutes": 11,
+  "intro": {
+    "en": "Learn the English names of the vegetables in an Indian kitchen, and how to ask for them at the market.",
+    "hi": "भारतीय रसोई की सब्ज़ियों के अंग्रेज़ी नाम सीखिए, और बाज़ार में उन्हें माँगना सीखिए।"
+  },
+  "sections": [
+    {
+      "heading": "Everyday vegetables",
+      "en": "These vegetables are used in most Indian homes.",
+      "hi": "ये सब्ज़ियाँ ज़्यादातर भारतीय घरों में इस्तेमाल होती हैं।",
+      "words": [
+        { "en": "potato", "hi": "आलू", "emoji": "🥔", "example": "I like potato curry." },
+        { "en": "onion", "hi": "प्याज़", "emoji": "🧅", "example": "Cutting onions makes me cry." },
+        { "en": "tomato", "hi": "टमाटर", "emoji": "🍅", "example": "The tomato is red." },
+        { "en": "garlic", "hi": "लहसुन", "emoji": "🧄", "example": "Garlic has a strong smell." },
+        { "en": "ginger", "hi": "अदरक", "emoji": "🫚", "example": "Mummy puts ginger in tea." },
+        { "en": "green chilli", "hi": "हरी मिर्च", "emoji": "🌶️", "example": "Green chillies are hot." },
+        { "en": "carrot", "hi": "गाजर", "emoji": "🥕", "example": "Carrots are good for your eyes." },
+        { "en": "brinjal", "hi": "बैंगन", "emoji": "🍆", "example": "Brinjal is purple. In the USA it is called eggplant." },
+        { "en": "cucumber", "hi": "खीरा", "emoji": "🥒", "example": "Cucumber is cool in summer." },
+        { "en": "peas", "hi": "मटर", "emoji": "🫛", "example": "Peas are small and green." },
+        { "en": "corn", "hi": "मक्का / भुट्टा", "emoji": "🌽", "example": "We eat roasted corn in the rain." },
+        { "en": "capsicum", "hi": "शिमला मिर्च", "emoji": "🫑", "example": "Capsicum can be green, red or yellow." }
+      ]
+    },
+    {
+      "heading": "More Indian vegetables",
+      "en": "Many Indian vegetables have English names that are not so well known. Learn them here.",
+      "hi": "बहुत-सी भारतीय सब्ज़ियों के अंग्रेज़ी नाम कम लोग जानते हैं। यहाँ सीखिए।",
+      "words": [
+        { "en": "cauliflower", "hi": "फूलगोभी", "example": "Aloo gobi is made with potato and cauliflower." },
+        { "en": "cabbage", "hi": "पत्तागोभी / बंदगोभी", "example": "Cabbage has many leaves." },
+        { "en": "spinach", "hi": "पालक", "example": "Palak paneer is made with spinach." },
+        { "en": "lady's finger (okra)", "hi": "भिंडी", "example": "I love fried lady's finger." },
+        { "en": "bottle gourd", "hi": "लौकी / घीया", "example": "Bottle gourd is long and green." },
+        { "en": "bitter gourd", "hi": "करेला", "example": "Bitter gourd tastes bitter." },
+        { "en": "pumpkin", "hi": "कद्दू / सीताफल", "example": "The pumpkin is big and round." },
+        { "en": "radish", "hi": "मूली", "example": "Radish is white." },
+        { "en": "coriander", "hi": "धनिया", "example": "Put some coriander on the dal." },
+        { "en": "beans", "hi": "फलियाँ / बीन्स", "example": "These beans are fresh." }
+      ]
+    },
+    {
+      "heading": "At the vegetable market",
+      "en": "Use these simple sentences to buy vegetables.",
+      "hi": "सब्ज़ी ख़रीदने के लिए ये आसान वाक्य इस्तेमाल कीजिए।",
+      "examples": [
+        { "en": "How much are the tomatoes?", "hi": "टमाटर कितने के हैं?" },
+        { "en": "Tomatoes are forty rupees a kilo.", "hi": "टमाटर चालीस रुपये किलो हैं।" },
+        { "en": "Please give me one kilo of potatoes.", "hi": "कृपया मुझे एक किलो आलू दीजिए।" },
+        { "en": "I want half a kilo of onions.", "hi": "मुझे आधा किलो प्याज़ चाहिए।" },
+        { "en": "Are these vegetables fresh?", "hi": "क्या ये सब्ज़ियाँ ताज़ा हैं?" }
+      ],
+      "rules": [
+        { "en": "Most vegetable words take -s or -es in the plural: potatoes, tomatoes, carrots, onions.", "hi": "ज़्यादातर सब्ज़ियों के plural में -s या -es लगता है: potatoes, tomatoes, carrots।" },
+        { "en": "Some are not counted one by one: spinach, garlic, ginger, coriander (no -s).", "hi": "कुछ सब्ज़ियाँ गिनी नहीं जातीं: spinach, garlic, ginger, coriander (इन पर -s नहीं लगता)।" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "translate", "prompt": "मुझे एक किलो प्याज़ चाहिए।", "answer": "I want one kilo of onions.", "accept": ["I want a kilo of onions.", "I need one kilo of onions.", "I need a kilo of onions."], "explanation": "प्याज़ = onions; one kilo of + plural." },
+    { "id": "p2", "type": "answer", "prompt": "What is 'भिंडी' in English?", "answer": "lady's finger", "accept": ["okra", "ladyfinger", "lady finger", "ladies' finger"], "explanation": "भिंडी = lady's finger, also called okra." },
+    { "id": "p3", "type": "rewrite", "prompt": "Make it plural: one potato → two ___", "answer": "potatoes", "accept": ["two potatoes"], "explanation": "potato → potatoes (add -es)." },
+    { "id": "p4", "type": "translate", "prompt": "टमाटर कितने के हैं?", "answer": "How much are the tomatoes?", "accept": ["How much are tomatoes?", "What is the price of tomatoes?"], "explanation": "Ask prices with 'How much are…?'" },
+    { "id": "p5", "type": "fill", "prompt": "Palak paneer is made with ___. (पालक)", "answer": "spinach", "accept": [], "explanation": "पालक = spinach." },
+    { "id": "p6", "type": "answer", "prompt": "Which vegetable makes you cry when you cut it?", "answer": "onion", "accept": ["an onion", "onions", "An onion makes me cry.", "Onions."], "explanation": "Cutting onions (प्याज़) makes our eyes water." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "What is 'आलू' in English?", "options": ["tomato", "potato", "onion", "radish"], "answer": 1, "explanation": "आलू = potato.", "explanationHindi": "आलू = potato।" },
+    { "id": "q2", "question": "'बैंगन' in English is…", "options": ["brinjal", "cabbage", "cucumber", "carrot"], "answer": 0, "explanation": "बैंगन = brinjal (eggplant in American English).", "explanationHindi": "बैंगन = brinjal।" },
+    { "id": "q3", "question": "What is 'करेला' in English?", "options": ["bottle gourd", "bitter gourd", "beans", "pumpkin"], "answer": 1, "explanation": "करेला = bitter gourd (it tastes bitter).", "explanationHindi": "करेला = bitter gourd, क्योंकि यह कड़वा होता है।" },
+    { "id": "q4", "question": "Choose the correct plural.", "options": ["tomatos", "tomatoes", "tomatoe", "tomatoies"], "answer": 1, "explanation": "tomato → tomatoes.", "explanationHindi": "tomato का plural tomatoes होता है।" },
+    { "id": "q5", "question": "How do you ask the price?", "options": ["How many is onions?", "How much are the onions?", "What much onions?", "Onions how?"], "answer": 1, "explanation": "We ask: How much are the onions?", "explanationHindi": "दाम पूछने के लिए: How much are the onions?" },
+    { "id": "q6", "question": "'शिमला मिर्च' in English is…", "options": ["green chilli", "capsicum", "ginger", "garlic"], "answer": 1, "explanation": "शिमला मिर्च = capsicum.", "explanationHindi": "शिमला मिर्च = capsicum।" },
+    { "id": "q7", "question": "Which vegetable is orange and long?", "options": ["carrot", "peas", "spinach", "cabbage"], "answer": 0, "explanation": "A carrot (गाजर) is orange and long.", "explanationHindi": "गाजर नारंगी और लंबी होती है।" }
+  ]
+}

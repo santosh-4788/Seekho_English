@@ -1,0 +1,114 @@
+{
+  "slug": "present-tenses",
+  "title": "Present tenses",
+  "hindiTitle": "वर्तमान काल (Present Tenses)",
+  "category": "tenses",
+  "level": "A1",
+  "order": 14,
+  "summary": "The four present tenses: simple present (habits, facts), present continuous (now), present perfect (done, result now) and present perfect continuous (since/for, still going on).",
+  "hindiExplanation": "वर्तमान काल के चार रूप हैं। (1) Simple Present — आदत, सच्चाई, रोज़ का काम; हिंदी में 'ता है / ती है / ते हैं' — मैं चाय पीता हूँ = I drink tea; he/she/it के साथ verb में -s/-es लगता है। (2) Present Continuous — अभी चल रहा काम; 'रहा है / रही है / रहे हैं' — I am drinking tea। (3) Present Perfect — काम अभी-अभी पूरा हुआ या उसका असर अभी है; 'चुका है / लिया है / गया है' — I have drunk my tea; इसके साथ yesterday, last week जैसे बीते समय के शब्द नहीं लगते। (4) Present Perfect Continuous — काम पहले शुरू हुआ और अब तक चल रहा है; 'से … रहा है' — I have been waiting for two hours (मैं दो घंटे से इंतज़ार कर रहा हूँ)। समय बिंदु (2010 से, सोमवार से) के लिए since, अवधि (दो घंटे से, तीन साल से) के लिए for लगाइए। know, like, want, understand, believe जैसे verbs (stative verbs) में आमतौर पर -ing नहीं लगता — 'I am knowing' गलत है, 'I know' सही।",
+  "definition": "Present tenses describe actions and states connected to the present: simple present for habits, facts and states; present continuous for actions in progress now or around now; present perfect for past actions with a present result or unfinished time; present perfect continuous for actions that started in the past and are still continuing (or have just stopped).",
+  "rules": [
+    { "en": "Simple present: use V1 for I/you/we/they and V1 + s/es for he/she/it and singular nouns. Use it for habits, routines, facts and timetables.", "hi": "Simple Present: I/you/we/they के साथ V1, he/she/it के साथ V1 + s/es। आदत, रोज़ का काम, सामान्य सच्चाई और टाइम-टेबल के लिए — The sun rises in the east. The train leaves at 6."},
+    { "en": "Simple present negative and question use do/does + V1: She doesn't eat eggs. Does she eat eggs? Never add -s after does.", "hi": "Simple Present के negative और सवाल में do/does + V1 — She doesn't eat eggs. Does she eat eggs? Does के बाद verb में -s नहीं लगता।" },
+    { "en": "Present continuous: am/is/are + V-ing, for actions happening now, temporary situations, and fixed future plans.", "hi": "Present Continuous: am/is/are + V-ing — जो काम अभी चल रहा है (रहा है), कुछ समय की स्थिति (इस हफ़्ते मैं मामा के घर रह रहा हूँ), या पक्का तय प्लान।" },
+    { "en": "Present perfect: have/has + V3, for a finished action whose result matters now, life experience (ever/never), and with just, already, yet, so far, recently.", "hi": "Present Perfect: have/has + V3 — 'चुका है / लिया है'। काम पूरा हो गया पर असर अभी है — I have lost my wallet (बटुआ खो गया है, अभी भी नहीं मिला)। just, already, yet, ever, never के साथ आता है।" },
+    { "en": "Do not use the present perfect with a finished past time (yesterday, last year, in 2019, ago). Use the simple past instead: I saw him yesterday.", "hi": "Present Perfect के साथ yesterday, last week, ago, in 2019 जैसे बीते समय के शब्द नहीं लगते — 'I have seen him yesterday' गलत; 'I saw him yesterday' सही।" },
+    { "en": "Present perfect continuous: have/has + been + V-ing, for an action that began in the past and is still going on, usually with since or for.", "hi": "Present Perfect Continuous: have/has + been + V-ing — 'से … रहा है'। काम पहले शुरू हुआ और अब भी चल रहा है — She has been studying since morning (वह सुबह से पढ़ रही है)।" },
+    { "en": "Since + a point in time (since 2015, since Monday, since 9 o'clock, since childhood). For + a length of time (for two hours, for three years, for a long time).", "hi": "Since = समय का शुरुआती बिंदु (2015 से, सोमवार से, सुबह से); For = कितनी देर से (दो घंटे से, तीन साल से)। हिंदी में दोनों 'से' हैं, इसलिए ध्यान से चुनिए।" },
+    { "en": "Stative verbs (know, believe, understand, like, love, hate, want, need, prefer, own, belong, seem, remember) are usually not used in continuous forms: I know, not I am knowing.", "hi": "भावना, सोच या स्थिति बताने वाले verbs (know, understand, like, love, want, need, believe, belong, remember) के साथ आमतौर पर -ing नहीं लगता — I know him (सही), I am knowing him (गलत)। इनके लिए 'since/for' के साथ present perfect लगाइए — I have known him for ten years।" },
+    { "en": "Hindi clues: 'ता/ती/ते है' → simple present; 'रहा/रही/रहे है' → present continuous; 'चुका है / लिया है / दिया है / गया है' → present perfect; '… से … रहा है' → present perfect continuous.", "hi": "पहचान: 'ता है' → Simple Present; 'रहा है' → Present Continuous; 'चुका है / लिया है / गया है' → Present Perfect; 'से … रहा है' (समय के साथ) → Present Perfect Continuous।" }
+  ],
+  "formulas": [
+    { "formula": "Simple present (+): Subject + V1 / V1+s/es + object", "example": "Ravi plays cricket every Sunday." },
+    { "formula": "Simple present (–): Subject + do/does + not + V1", "example": "Ravi does not play hockey." },
+    { "formula": "Simple present (?): Do/Does + subject + V1 …?", "example": "Does Ravi play cricket?" },
+    { "formula": "Present continuous (+): Subject + am/is/are + V-ing", "example": "Mummy is making pakoras." },
+    { "formula": "Present continuous (–): Subject + am/is/are + not + V-ing", "example": "The children are not sleeping." },
+    { "formula": "Present continuous (?): Am/Is/Are + subject + V-ing …?", "example": "Is it raining outside?" },
+    { "formula": "Present perfect (+): Subject + have/has + V3", "example": "I have finished my project." },
+    { "formula": "Present perfect (–): Subject + have/has + not + V3", "example": "She has not paid the bill yet." },
+    { "formula": "Present perfect (?): Have/Has + subject + V3 …?", "example": "Have you ever been to Kerala?" },
+    { "formula": "Present perfect continuous (+): Subject + have/has + been + V-ing + since/for", "example": "We have been living in Indore since 2018." },
+    { "formula": "Present perfect continuous (–): Subject + have/has + not + been + V-ing", "example": "He has not been feeling well for a few days." },
+    { "formula": "Present perfect continuous (?): Have/Has + subject + been + V-ing …?", "example": "How long have you been learning English?" }
+  ],
+  "examples": {
+    "basic": [
+      { "en": "I go to school by bus.", "hi": "मैं बस से स्कूल जाता हूँ। (Simple Present)" },
+      { "en": "My mother cooks very tasty food.", "hi": "मेरी माँ बहुत स्वादिष्ट खाना बनाती है। (Simple Present)" },
+      { "en": "The baby is sleeping now.", "hi": "बच्चा अभी सो रहा है। (Present Continuous)" },
+      { "en": "We are watching a cartoon.", "hi": "हम कार्टून देख रहे हैं। (Present Continuous)" },
+      { "en": "I have eaten my lunch.", "hi": "मैं खाना खा चुका हूँ। (Present Perfect)" },
+      { "en": "It has been raining since morning.", "hi": "सुबह से बारिश हो रही है। (Present Perfect Continuous)" }
+    ],
+    "intermediate": [
+      { "en": "Water boils at 100 degrees Celsius.", "hi": "पानी 100 डिग्री सेल्सियस पर उबलता है। (सामान्य सच्चाई — Simple Present)" },
+      { "en": "My cousin is staying with us this week.", "hi": "इस हफ़्ते मेरा cousin हमारे यहाँ रह रहा है। (कुछ समय के लिए — Present Continuous)" },
+      { "en": "Have you ever tried Hyderabadi biryani?", "hi": "क्या तुमने कभी हैदराबादी बिरयानी खाई है? (अनुभव — Present Perfect)" },
+      { "en": "She hasn't replied to my message yet.", "hi": "उसने अभी तक मेरे मैसेज का जवाब नहीं दिया है। (Present Perfect + yet)" },
+      { "en": "I have been waiting for the bus for forty minutes.", "hi": "मैं चालीस मिनट से बस का इंतज़ार कर रहा हूँ। (Present Perfect Continuous + for)" },
+      { "en": "I know your brother. We work in the same office.", "hi": "मैं तुम्हारे भाई को जानता हूँ। हम एक ही ऑफ़िस में काम करते हैं। (know — stative, -ing नहीं)" }
+    ],
+    "advanced": [
+      { "en": "The flight to Chennai leaves at 6:40 tomorrow morning.", "hi": "चेन्नई की फ़्लाइट कल सुबह 6:40 पर निकलती है। (टाइम-टेबल — Simple Present भविष्य के लिए)" },
+      { "en": "My brother is always borrowing my clothes without asking!", "hi": "मेरा भाई हमेशा बिना पूछे मेरे कपड़े ले लेता है! (always + continuous = चिढ़ दिखाना)" },
+      { "en": "I have known Meera since we were in Class 3.", "hi": "मैं मीरा को तब से जानता हूँ जब हम तीसरी क्लास में थे। (know के साथ continuous नहीं — Present Perfect + since)" },
+      { "en": "Prices have gone up a lot this year, so we have been cutting down on eating out.", "hi": "इस साल दाम बहुत बढ़ गए हैं, इसलिए हम बाहर खाना कम कर रहे हैं।" },
+      { "en": "Your eyes are red. Have you been crying?", "hi": "तुम्हारी आँखें लाल हैं। क्या तुम रो रही थीं? (काम अभी रुका है, असर दिख रहा है — Present Perfect Continuous)" },
+      { "en": "This is the first time I have visited the Golden Temple.", "hi": "मैं पहली बार स्वर्ण मंदिर आया हूँ। ('the first time' के बाद Present Perfect)" }
+    ]
+  },
+  "correctIncorrect": [
+    { "incorrect": "I am knowing the answer.", "correct": "I know the answer.", "why": "'Know' is a stative verb and is not used in the continuous form.", "whyHindi": "Know एक stative verb है — इसमें -ing नहीं लगता। 'मुझे पता है' = I know।" },
+    { "incorrect": "He don't go to the gym.", "correct": "He doesn't go to the gym.", "why": "With he/she/it, the negative is does not (doesn't).", "whyHindi": "He के साथ don't नहीं, doesn't लगता है।" },
+    { "incorrect": "I have seen him yesterday.", "correct": "I saw him yesterday.", "why": "'Yesterday' is a finished past time, so use the simple past, not the present perfect.", "whyHindi": "Yesterday के साथ present perfect नहीं लगता — simple past (saw) लगाइए।" },
+    { "incorrect": "I am living here since 2015.", "correct": "I have been living here since 2015.", "why": "For an action from the past until now (with since/for), use the present perfect continuous.", "whyHindi": "'2015 से रह रहा हूँ' — 'से … रहा है' का मतलब present perfect continuous है।" },
+    { "incorrect": "She is working here for five years.", "correct": "She has been working here for five years.", "why": "'For five years' up to now needs the present perfect continuous.", "whyHindi": "'पाँच साल से काम कर रही है' — has been working।" },
+    { "incorrect": "My father go to office at 9.", "correct": "My father goes to the office at 9.", "why": "My father = he, so the verb takes -es: goes.", "whyHindi": "My father = he — verb में -es लगेगा: goes।" },
+    { "incorrect": "Does she plays the sitar?", "correct": "Does she play the sitar?", "why": "After 'does', use V1 without -s.", "whyHindi": "Does के बाद V1 — play, plays नहीं।" },
+    { "incorrect": "I have been waiting since two hours.", "correct": "I have been waiting for two hours.", "why": "Two hours is a length of time, so use 'for'.", "whyHindi": "'दो घंटे' अवधि है — for लगेगा, since नहीं।" }
+  ],
+  "dailyUse": [
+    { "en": "I am coming in five minutes.", "hi": "मैं पाँच मिनट में आ रहा हूँ।" },
+    { "en": "What do you do?", "hi": "आप क्या काम करते हैं?" },
+    { "en": "I have already told him.", "hi": "मैंने उसे पहले ही बता दिया है।" },
+    { "en": "How long have you been waiting?", "hi": "आप कब से इंतज़ार कर रहे हैं?" },
+    { "en": "I don't understand. Can you repeat that?", "hi": "मैं समझा नहीं। आप फिर से बोल सकते हैं?" },
+    { "en": "The shop closes at ten.", "hi": "दुकान दस बजे बंद होती है।" }
+  ],
+  "exercises": {
+    "mcq": [
+      { "id": "m1", "question": "My sister ___ to music every evening.", "options": ["listen", "listens", "is listen", "listening"], "answer": 1, "explanation": "A daily habit with she → simple present with -s: listens.", "explanationHindi": "रोज़ की आदत + she → listens।" },
+      { "id": "m2", "question": "Look! The bus ___.", "options": ["comes", "is coming", "has been coming", "come"], "answer": 1, "explanation": "'Look!' shows something happening right now → present continuous.", "explanationHindi": "'Look!' = अभी हो रहा है → is coming।" },
+      { "id": "m3", "question": "I ___ this film three times.", "options": ["see", "am seeing", "have seen", "have been seeing"], "answer": 2, "explanation": "Experience with a number of times → present perfect: have seen.", "explanationHindi": "कितनी बार किया (अनुभव) → have seen।" },
+      { "id": "m4", "question": "They ___ cricket since 4 o'clock.", "options": ["play", "are playing", "have been playing", "plays"], "answer": 2, "explanation": "Started at 4 and still going on, with 'since' → present perfect continuous.", "explanationHindi": "'4 बजे से खेल रहे हैं' → have been playing।" },
+      { "id": "m5", "question": "I ___ what you mean.", "options": ["am understanding", "understand", "understands", "am understand"], "answer": 1, "explanation": "'Understand' is a stative verb → simple present, not -ing.", "explanationHindi": "Understand stative verb है — -ing नहीं लगेगा।" },
+      { "id": "m6", "question": "She has lived in Shimla ___ ten years.", "options": ["since", "for", "from", "by"], "answer": 1, "explanation": "Ten years is a length of time → for.", "explanationHindi": "दस साल = अवधि → for।" },
+      { "id": "m7", "question": "He has worked here ___ January.", "options": ["for", "since", "from", "ago"], "answer": 1, "explanation": "January is a starting point → since.", "explanationHindi": "जनवरी = शुरुआती बिंदु → since।" },
+      { "id": "m8", "question": "Choose the correct sentence.", "options": ["I have met her last week.", "I met her last week.", "I have meet her last week.", "I am meeting her last week."], "answer": 1, "explanation": "'Last week' is finished past time → simple past: met.", "explanationHindi": "Last week के साथ simple past — met।" },
+      { "id": "m9", "question": "'वह अपना काम कर चुकी है।' = ?", "options": ["She does her work.", "She is doing her work.", "She has done her work.", "She has been doing her work."], "answer": 2, "explanation": "'कर चुकी है' = completed → present perfect: has done.", "explanationHindi": "'चुकी है' → Present Perfect — has done।" },
+      { "id": "m10", "question": "___ your parents live in Patna?", "options": ["Does", "Do", "Are", "Is"], "answer": 1, "explanation": "Your parents = they → Do + subject + V1.", "explanationHindi": "Your parents = they → Do।" },
+      { "id": "m11", "question": "Have you finished your homework ___?", "options": ["since", "yet", "ago", "for"], "answer": 1, "explanation": "In questions and negatives, 'yet' goes at the end of the sentence.", "explanationHindi": "सवाल के अंत में 'yet' लगता है — अब तक?" }
+    ],
+    "fillBlank": [
+      { "id": "f1", "sentence": "The earth ___ around the sun. (move)", "answer": "moves", "accept": [], "hint": "fact, simple present", "explanation": "A scientific fact with a singular subject → moves." },
+      { "id": "f2", "sentence": "Please be quiet. Grandpa ___ . (sleep)", "answer": "is sleeping", "accept": ["'s sleeping"], "hint": "happening now", "explanation": "Something happening right now → present continuous." },
+      { "id": "f3", "sentence": "Oh no! I ___ my phone. (lose)", "answer": "have lost", "accept": ["'ve lost"], "hint": "result now", "explanation": "The phone is still lost → present perfect: have lost." },
+      { "id": "f4", "sentence": "She ___ for the exam since morning. (study)", "answer": "has been studying", "accept": ["'s been studying"], "hint": "since + still going on", "explanation": "Started in the morning and still continuing → has been studying." },
+      { "id": "f5", "sentence": "My father ___ tea; he only drinks coffee. (not / drink)", "answer": "doesn't drink", "accept": ["does not drink"], "hint": "simple present negative", "explanation": "He → does not + V1." },
+      { "id": "f6", "sentence": "We have known each other ___ 2012. (since / for)", "answer": "since", "accept": [], "hint": "point in time", "explanation": "2012 is a starting point → since." },
+      { "id": "f7", "sentence": "___ you ever ridden a camel? (have / do)", "answer": "Have", "accept": [], "hint": "experience", "explanation": "Experience with 'ever' → present perfect question: Have you ever + V3?" },
+      { "id": "f8", "sentence": "I ___ this book. It's really good! (love)", "answer": "love", "accept": [], "hint": "stative verb", "explanation": "'Love' is a stative verb, so the simple present is used, not 'am loving'." }
+    ],
+    "correction": [
+      { "id": "c1", "incorrect": "She is having two brothers.", "correct": "She has two brothers.", "accept": [], "explanation": "'Have' meaning possess is a stative verb — no -ing." },
+      { "id": "c2", "incorrect": "I have finished the work two days ago.", "correct": "I finished the work two days ago.", "accept": [], "explanation": "'Ago' shows finished past time → simple past." },
+      { "id": "c3", "incorrect": "We are waiting here since 10 o'clock.", "correct": "We have been waiting here since 10 o'clock.", "accept": ["We've been waiting here since 10 o'clock."], "explanation": "From 10 until now → present perfect continuous." },
+      { "id": "c4", "incorrect": "Do he know your address?", "correct": "Does he know your address?", "accept": [], "explanation": "With he, the question starts with Does." },
+      { "id": "c5", "incorrect": "The children is playing in the park.", "correct": "The children are playing in the park.", "accept": [], "explanation": "Children is plural → are." },
+      { "id": "c6", "incorrect": "He has went to Delhi.", "correct": "He has gone to Delhi.", "accept": [], "explanation": "Present perfect needs V3: gone, not went (V2)." },
+      { "id": "c7", "incorrect": "I am wanting a cup of tea.", "correct": "I want a cup of tea.", "accept": [], "explanation": "'Want' is a stative verb → simple present." }
+    ]
+  }
+}

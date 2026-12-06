@@ -1,0 +1,111 @@
+{
+  "slug": "academic-english",
+  "kind": "lesson",
+  "title": "Academic English",
+  "hindiTitle": "शैक्षणिक अंग्रेज़ी (Academic English)",
+  "minutes": 30,
+  "intro": {
+    "en": "Write and speak in the academic register needed for postgraduate study, research reports and policy papers: formal vocabulary, objective style, careful hedging, referring to sources, and paraphrasing without plagiarism.",
+    "hi": "पोस्ट-ग्रेजुएट पढ़ाई, रिसर्च रिपोर्ट और नीति-पत्रों के लिए ज़रूरी शैक्षणिक भाषा सीखिए: औपचारिक शब्दावली, निष्पक्ष शैली, सावधानी से दावे करना (hedging), स्रोतों का हवाला देना, और बिना नक़ल किए अपने शब्दों में लिखना (paraphrasing)।"
+  },
+  "sections": [
+    {
+      "heading": "Formal academic register",
+      "en": "Academic writing is impersonal, precise and cautious. It avoids contractions, phrasal verbs, rhetorical questions and emotional words. It prefers specific nouns and verbs of Latin origin, and it focuses on evidence rather than the writer's feelings.",
+      "hi": "शैक्षणिक लेखन व्यक्तिगत भावनाओं से दूर, सटीक और सावधान होता है। इसमें contractions (don't, it's), phrasal verbs, भावनात्मक शब्द और 'Isn't it shocking?' जैसे सवाल नहीं होते। यह ठोस संज्ञाओं और औपचारिक क्रियाओं को पसंद करता है, और लेखक की भावना पर नहीं, सबूत पर ध्यान देता है।",
+      "table": {
+        "columns": ["Informal", "Academic"],
+        "rows": [
+          ["It's clear that…", "It is evident that…"],
+          ["look at", "examine / analyse"],
+          ["a lot of", "a considerable number of / substantial"],
+          ["get better", "improve"],
+          ["find out", "establish / determine"],
+          ["I think this proves…", "These findings suggest…"],
+          ["shocking results", "unexpected / notable results"],
+          ["Why is this so? Let's see.", "Several factors may account for this."]
+        ]
+      },
+      "rules": [
+        { "en": "Write out contractions: 'does not', 'it is'.", "hi": "Contractions पूरे लिखिए: does not, it is।" },
+        { "en": "Use 'I' sparingly; many disciplines now accept 'I/we' for methods, but conclusions should rest on evidence.", "hi": "'I' कम इस्तेमाल कीजिए; तरीका बताने में ठीक है, पर निष्कर्ष सबूत पर टिका हो, लेखक की राय पर नहीं।" },
+        { "en": "Avoid absolute words such as 'always', 'never' and 'proves' unless the evidence is conclusive.", "hi": "'always', 'never', 'proves' जैसे पक्के शब्द तभी लिखिए जब सबूत निर्णायक हो।" }
+      ]
+    },
+    {
+      "heading": "Academic hedging",
+      "en": "Researchers rarely claim certainty. Hedging shows you know the limits of your evidence. Combine tentative verbs, modals, adverbs and limiting phrases — but keep the claim meaningful.",
+      "hi": "शोधकर्ता शायद ही कभी पूरी निश्चितता का दावा करते हैं। Hedging दिखाता है कि आप अपने सबूत की सीमा समझते हैं। Tentative verbs (suggest, indicate), modals (may, might), adverbs (possibly, largely) और सीमित करने वाले वाक्यांश मिलाइए — पर इतना भी नहीं कि दावे का कोई अर्थ ही न बचे।",
+      "table": {
+        "columns": ["Type", "Examples"],
+        "rows": [
+          ["Tentative verbs", "suggest, indicate, appear to, tend to"],
+          ["Modals", "may, might, could"],
+          ["Adverbs", "possibly, arguably, largely, relatively"],
+          ["Limiting phrases", "in this sample, to some extent, under these conditions"],
+          ["Distancing", "It has been argued that… / There is some evidence that…"]
+        ]
+      },
+      "examples": [
+        { "en": "Overclaimed: Microfinance eliminates rural poverty.", "hi": "ज़रूरत से ज़्यादा दावा — एक भी विरोधी अध्ययन इसे गिरा देगा।" },
+        { "en": "Hedged: The data suggest that microfinance may reduce household poverty in some rural districts, although the effect appears to weaken over time.", "hi": "संतुलित दावा — सबूत की सीमा के साथ, फिर भी साफ़ निष्कर्ष।", "note": "suggest + may + some + appears to" }
+      ]
+    },
+    {
+      "heading": "Referring to sources",
+      "en": "Academic work builds on others' ideas, and you must show where each idea comes from. Use reporting verbs to introduce sources; the verb you choose shows your stance towards the source. Always follow the citation style your institution requires (e.g. APA or Harvard).",
+      "hi": "शैक्षणिक काम दूसरों के विचारों पर आधारित होता है, और हर विचार कहाँ से आया यह बताना ज़रूरी है। स्रोत का ज़िक्र reporting verbs से कीजिए — आप कौन सी क्रिया चुनते हैं, उससे स्रोत के प्रति आपका नज़रिया दिखता है। 'claims' में थोड़ा संदेह है, 'demonstrates' में पूरा भरोसा। अपनी संस्था की citation शैली (जैसे APA या Harvard) का पालन कीजिए।",
+      "table": {
+        "columns": ["Stance", "Reporting verbs", "Example"],
+        "rows": [
+          ["Neutral", "states, notes, describes, reports", "Rao (2021) notes that rural bank branches doubled in a decade."],
+          ["Writer agrees", "demonstrates, shows, establishes", "Mehta (2019) demonstrates a clear link between literacy and savings."],
+          ["Writer is cautious", "claims, asserts, suggests", "Some analysts claim that digital payments have ended cash use."],
+          ["Disagreement noted", "challenges, questions, disputes", "Iyer (2022) questions the reliability of the survey data."]
+        ]
+      },
+      "rules": [
+        { "en": "Reporting verbs are usually in the present simple: 'Sen (2020) argues…'.", "hi": "Reporting verbs आमतौर पर present simple में: 'Sen (2020) argues…'" },
+        { "en": "Every idea, statistic or quotation that is not common knowledge needs a citation.", "hi": "हर विचार, आँकड़ा या उद्धरण जो सामान्य ज्ञान नहीं है, उसका स्रोत देना ज़रूरी है।" }
+      ],
+      "examples": [
+        { "en": "According to a 2020 survey by the author's research group, 62% of respondents preferred mobile banking.", "hi": "'According to' से स्रोत का ज़िक्र — तटस्थ तरीका।", "note": "Illustrative citation" }
+      ]
+    },
+    {
+      "heading": "Paraphrasing without plagiarism",
+      "en": "Paraphrasing means expressing a source's idea in your own words and structure — and still citing it. Changing a few words ('patchwriting') is still plagiarism. Read, close the source, write from understanding, then compare and cite.",
+      "hi": "Paraphrasing का मतलब है स्रोत के विचार को अपने शब्दों और अपनी वाक्य-संरचना में लिखना — और फिर भी स्रोत का नाम देना। सिर्फ़ कुछ शब्द बदल देना ('patchwriting') भी नक़ल ही मानी जाती है। तरीका: पढ़िए, स्रोत बंद कीजिए, अपनी समझ से लिखिए, फिर मिलाकर देखिए और citation दीजिए।",
+      "examples": [
+        { "en": "Original (invented source): 'Small businesses that adopted digital payments between 2017 and 2020 reported higher monthly sales than those that remained cash-only.'", "hi": "मूल वाक्य (काल्पनिक स्रोत)।" },
+        { "en": "Patchwriting (not acceptable): Small firms that adopted digital payments from 2017 to 2020 reported greater monthly sales than cash-only ones.", "hi": "सिर्फ़ कुछ शब्द बदले — ढाँचा वही है, यह नक़ल है।", "note": "Plagiarism" },
+        { "en": "Good paraphrase: According to Kulkarni (2021), the shift away from cash appears to have boosted turnover for small traders during that period.", "hi": "अच्छा paraphrase — नए शब्द, नई संरचना, hedging और citation के साथ।", "note": "New words + new structure + citation" }
+      ],
+      "rules": [
+        { "en": "Change the structure (e.g. active ↔ passive, clause order), not just the vocabulary.", "hi": "सिर्फ़ शब्द नहीं, वाक्य-संरचना भी बदलिए।" },
+        { "en": "Keep technical terms that have no synonym (e.g. 'repo rate'); you don't need to change everything.", "hi": "तकनीकी शब्द (जैसे 'repo rate') वैसे ही रख सकते हैं।" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "rewrite", "prompt": "Make it academic: It's clear that a lot of students got better results.", "answer": "It is evident that a considerable number of students achieved better results.", "accept": ["It is evident that many students achieved better results.", "It is evident that a substantial number of students achieved better results.", "It is evident that a considerable number of students obtained better results.", "It is clear that a considerable number of students achieved better results."], "explanation": "No contraction; formal quantity and verb." },
+    { "id": "p2", "type": "rewrite", "prompt": "Hedge the claim: This policy proves that subsidies reduce poverty.", "answer": "This policy suggests that subsidies may reduce poverty.", "accept": ["This policy indicates that subsidies may reduce poverty.", "The evidence suggests that subsidies may reduce poverty.", "This policy suggests that subsidies can reduce poverty.", "This policy suggests that subsidies might reduce poverty."], "explanation": "'Proves' → 'suggests'; add a modal." },
+    { "id": "p3", "type": "fill", "prompt": "Iyer (2022) ___ the reliability of the survey, arguing that the sample was too small. (शक जताती हैं)", "answer": "questions", "accept": ["challenges", "disputes"], "explanation": "Questions/challenges show disagreement with a source." },
+    { "id": "p4", "type": "fill", "prompt": "Mehta (2019) ___ a clear link between literacy and savings. (writer agrees)", "answer": "demonstrates", "accept": ["shows", "establishes"], "explanation": "Demonstrates/shows signal that you accept the finding." },
+    { "id": "p5", "type": "answer", "prompt": "What is it called when you change only a few words of a source but keep its structure?", "answer": "patchwriting", "accept": ["plagiarism", "patch writing"], "explanation": "Patchwriting is a form of plagiarism." },
+    { "id": "p6", "type": "rewrite", "prompt": "Make it academic: Let's look at why this happened.", "answer": "Several factors may account for this.", "accept": ["This section examines the reasons for this.", "The following section examines why this occurred.", "Several factors may explain this.", "The reasons for this are examined below."], "explanation": "Avoid 'Let's' and phrasal verbs; use formal, impersonal phrasing." },
+    { "id": "p7", "type": "fill", "prompt": "Reporting verbs are usually in the present ___: 'Sen (2020) argues…'.", "answer": "simple", "accept": [], "explanation": "Present simple is the convention for reporting sources." },
+    { "id": "p8", "type": "translate", "prompt": "ये निष्कर्ष संकेत देते हैं कि…", "answer": "These findings suggest that…", "accept": ["These findings suggest that", "These findings indicate that", "These findings indicate that…", "These results suggest that", "These results suggest that…"], "explanation": "A standard hedged academic opener." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Which sentence is most appropriate in academic writing?", "options": ["The results were totally shocking!", "The results were unexpected.", "Guess what? The results were weird.", "The results were super surprising."], "answer": 1, "explanation": "Neutral, precise, unemotional.", "explanationHindi": "तटस्थ, सटीक और बिना भावना वाला शब्द।" },
+    { "id": "q2", "question": "Which reporting verb shows the writer accepts the source's finding?", "options": ["claims", "demonstrates", "asserts", "alleges"], "answer": 1, "explanation": "'Demonstrates' signals the finding is well supported.", "explanationHindi": "'Demonstrates' से पता चलता है कि लेखक इस निष्कर्ष को मानता है।" },
+    { "id": "q3", "question": "Which is a well-hedged claim?", "options": ["Online learning always fails.", "Online learning may be less effective for practical subjects.", "Online learning might perhaps possibly sometimes fail maybe.", "Online learning is the worst."], "answer": 1, "explanation": "Cautious but still meaningful.", "explanationHindi": "सावधान दावा, फिर भी अर्थपूर्ण।" },
+    { "id": "q4", "question": "What makes a paraphrase acceptable?", "options": ["Changing two or three words", "New wording and structure, plus a citation", "Removing the citation", "Copying and adding quotation marks around one word"], "answer": 1, "explanation": "Own words, own structure, and credit to the source.", "explanationHindi": "अपने शब्द, अपनी संरचना, और स्रोत का नाम।" },
+    { "id": "q5", "question": "Which should be avoided in formal academic prose?", "options": ["Passive voice", "Contractions like 'don't'", "Citations", "Reporting verbs"], "answer": 1, "explanation": "Contractions are informal.", "explanationHindi": "Contractions अनौपचारिक हैं।" },
+    { "id": "q6", "question": "'There is some evidence that…' is an example of…", "options": ["a distancing hedge", "a contraction", "a rhetorical question", "plagiarism"], "answer": 0, "explanation": "It presents a claim cautiously.", "explanationHindi": "यह दावे को सावधानी से, थोड़ी दूरी रखकर पेश करता है।" },
+    { "id": "q7", "question": "Which needs a citation?", "options": ["Delhi is the capital of India.", "A 2021 study found that 40% of MSMEs lacked formal credit.", "Water boils at 100 °C at sea level.", "There are seven days in a week."], "answer": 1, "explanation": "Specific research findings are not common knowledge.", "explanationHindi": "ख़ास शोध के आँकड़े सामान्य ज्ञान नहीं हैं, उनका स्रोत देना ज़रूरी है।" },
+    { "id": "q8", "question": "The best academic replacement for 'find out' is…", "options": ["get to know", "determine", "check up", "figure"], "answer": 1, "explanation": "'Determine' is formal and precise.", "explanationHindi": "'Determine' औपचारिक और सटीक है।" },
+    { "id": "q9", "question": "Which tense is conventional for 'Sen (2020) ___ that…'?", "options": ["is arguing", "argues", "had argued", "will argue"], "answer": 1, "explanation": "Present simple for reporting published work.", "explanationHindi": "प्रकाशित काम का ज़िक्र present simple में होता है।" }
+  ]
+}

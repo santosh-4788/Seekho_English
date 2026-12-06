@@ -1,0 +1,94 @@
+{
+  "slug": "subject-verb-agreement",
+  "title": "Subject-Verb Agreement",
+  "hindiTitle": "कर्ता और क्रिया का मेल (Subject-Verb Agreement)",
+  "category": "usage",
+  "level": "B1",
+  "order": 18,
+  "summary": "The verb must match its subject in number: a singular subject takes a singular verb, a plural subject takes a plural verb.",
+  "hindiExplanation": "Subject-Verb Agreement का मतलब है कि verb अपने subject के हिसाब से बदलता है। एक व्यक्ति या चीज़ (singular) हो तो is/was/has/goes जैसा singular verb, और कई हों (plural) तो are/were/have/go जैसा plural verb। हिंदी में हम 'लड़का जाता है, लड़के जाते हैं' बदलते हैं — अंग्रेज़ी में भी यही सोच है, बस नियम थोड़े अलग हैं। Each, every, everyone, either, neither और 'one of the…' के साथ verb singular रहता है। 'along with', 'as well as' वाला हिस्सा verb को नहीं बदलता — असली subject देखिए। 'There is/There are' में verb उसके बाद आने वाले noun से मेल खाता है।",
+  "definition": "Subject-verb agreement is the rule that a verb must agree with its subject in number (singular or plural) and person (I, you, he/she/it, we, they).",
+  "rules": [
+    { "en": "A singular subject takes a singular verb; a plural subject takes a plural verb. In the present simple, he/she/it and singular nouns take -s/-es: The train leaves; the trains leave.", "hi": "एक subject = singular verb, कई subject = plural verb। Present simple में he/she/it या एक noun के साथ verb में -s/-es लगता है — The train leaves, The trains leave।" },
+    { "en": "Each, every, everyone, everybody, someone, nobody, anything and 'every/each + noun' take a singular verb: Every student has a locker. Each of the boys is ready.", "hi": "Each, every, everyone, everybody, nobody जैसे शब्दों के साथ singular verb — Every student has… और Each of the boys is…, भले ही बाद में boys आए।" },
+    { "en": "'One of the + plural noun' takes a singular verb because the subject is 'one': One of my cousins lives in Canada.", "hi": "'One of the …' में असली subject 'one' है, इसलिए verb singular — One of my cousins lives…, न कि live।" },
+    { "en": "With 'either…or' and 'neither…nor', the verb agrees with the nearer subject: Neither the manager nor the clerks were present. Either the clerks or the manager is responsible. Alone, 'either' and 'neither' take a singular verb: Neither of them is right (in formal English).", "hi": "Either…or / Neither…nor में verb उस subject से मेल खाता है जो verb के पास है। अकेले either/neither (of them) के साथ औपचारिक अंग्रेज़ी में singular verb — Neither of them is right।" },
+    { "en": "Words like 'along with', 'as well as', 'together with', 'with' and 'besides' do not change the subject: The captain, along with his players, is at the airport.", "hi": "'along with', 'as well as', 'together with' वाला हिस्सा subject में नहीं जुड़ता — The captain, along with his players, is… (verb captain से मेल खाएगा)।" },
+    { "en": "Collective nouns (team, family, committee, audience) usually take a singular verb when the group acts as one unit: The jury has given its verdict. In British English a plural verb is also possible when we think of the members separately. Words like 'police' and 'people' are always plural.", "hi": "Team, family, committee जैसे समूह वाले noun एक इकाई की तरह काम करें तो आमतौर पर singular verb। ब्रिटिश अंग्रेज़ी में सदस्यों को अलग-अलग सोचें तो plural भी चलता है। 'police' और 'people' हमेशा plural होते हैं — The police are…" },
+    { "en": "In 'there is / there are', the verb agrees with the noun that comes after it: There is a temple near our house. There are two temples near our house.", "hi": "'There is/are' में verb बाद वाले noun से मेल खाता है — एक चीज़ हो तो there is, कई हों तो there are।" }
+  ],
+  "formulas": [
+    { "formula": "Singular subject + singular verb (is / was / has / V1+s)", "example": "My father works in a bank." },
+    { "formula": "Plural subject + plural verb (are / were / have / V1)", "example": "My parents work in a bank." },
+    { "formula": "Each / Every / One of the + noun → singular verb", "example": "One of the fans is waving the flag." },
+    { "formula": "Neither A nor B + verb agreeing with B", "example": "Neither Ravi nor his friends were at the station." },
+    { "formula": "Subject + along with / as well as + X + verb agreeing with Subject", "example": "Meena, as well as her sisters, sings bhajans." },
+    { "formula": "There is + singular / uncountable noun; There are + plural noun", "example": "There is some milk. There are some eggs." }
+  ],
+  "examples": {
+    "basic": [
+      { "en": "She plays badminton every evening.", "hi": "वह हर शाम बैडमिंटन खेलती है।" },
+      { "en": "The children are in the park.", "hi": "बच्चे पार्क में हैं।" },
+      { "en": "There is a cat on the wall.", "hi": "दीवार पर एक बिल्ली है।" },
+      { "en": "My shoes are dirty.", "hi": "मेरे जूते गंदे हैं।" },
+      { "en": "Everyone likes Diwali sweets.", "hi": "सबको दिवाली की मिठाई पसंद है।" }
+    ],
+    "intermediate": [
+      { "en": "Each of the students has a library card.", "hi": "हर छात्र के पास लाइब्रेरी कार्ड है।" },
+      { "en": "One of my colleagues is from Kerala.", "hi": "मेरा एक सहकर्मी केरल से है।" },
+      { "en": "There are a lot of people at the railway station today.", "hi": "आज रेलवे स्टेशन पर बहुत लोग हैं।" },
+      { "en": "The news is good: the exam has been postponed.", "hi": "ख़बर अच्छी है: परीक्षा टल गई है।" },
+      { "en": "Neither my brother nor my sister likes karela.", "hi": "न मेरे भाई को करेला पसंद है, न मेरी बहन को।" }
+    ],
+    "advanced": [
+      { "en": "The principal, along with the teachers, was invited to the function.", "hi": "प्रिंसिपल को, शिक्षकों के साथ, समारोह में बुलाया गया था।" },
+      { "en": "Neither the coach nor the players were happy with the pitch.", "hi": "न कोच पिच से खुश था, न खिलाड़ी।" },
+      { "en": "The committee has approved the new budget.", "hi": "समिति ने नया बजट मंज़ूर कर दिया है।" },
+      { "en": "Twenty thousand rupees is too much for a phone like this.", "hi": "ऐसे फ़ोन के लिए बीस हज़ार रुपये बहुत ज़्यादा हैं।" },
+      { "en": "The number of online orders has doubled, and a number of shops are hiring delivery staff.", "hi": "ऑनलाइन ऑर्डरों की संख्या दोगुनी हो गई है, और कई दुकानें डिलीवरी स्टाफ़ रख रही हैं।" }
+    ]
+  },
+  "correctIncorrect": [
+    { "incorrect": "He go to office by metro.", "correct": "He goes to the office by metro.", "why": "With he/she/it in the present simple, the verb takes -s/-es.", "whyHindi": "He के साथ present simple में verb में -es लगेगा — goes।" },
+    { "incorrect": "One of my friends live in Dubai.", "correct": "One of my friends lives in Dubai.", "why": "The subject is 'one', which is singular.", "whyHindi": "असली subject 'one' है, इसलिए lives।" },
+    { "incorrect": "Every student have to bring a photo.", "correct": "Every student has to bring a photo.", "why": "'Every + singular noun' takes a singular verb.", "whyHindi": "Every के बाद singular verb — has।" },
+    { "incorrect": "There is many problems in this plan.", "correct": "There are many problems in this plan.", "why": "The noun after 'there' is plural (problems), so use 'are'.", "whyHindi": "Problems plural है, इसलिए there are।" },
+    { "incorrect": "The teacher, along with her students, are going on a trip.", "correct": "The teacher, along with her students, is going on a trip.", "why": "'Along with her students' does not change the subject 'the teacher'.", "whyHindi": "'along with…' subject में नहीं जुड़ता; subject teacher है — is।" },
+    { "incorrect": "The police is searching for the thief.", "correct": "The police are searching for the thief.", "why": "'Police' is always plural in English.", "whyHindi": "'Police' हमेशा plural माना जाता है — are।" }
+  ],
+  "dailyUse": [
+    { "en": "Everyone is waiting for you.", "hi": "सब तुम्हारा इंतज़ार कर रहे हैं।" },
+    { "en": "There are no seats left in the bus.", "hi": "बस में कोई सीट नहीं बची है।" },
+    { "en": "My family lives in Jaipur.", "hi": "मेरा परिवार जयपुर में रहता है।" },
+    { "en": "Each ticket costs two hundred rupees.", "hi": "हर टिकट दो सौ रुपये का है।" },
+    { "en": "One of the lights isn't working.", "hi": "एक लाइट काम नहीं कर रही।" }
+  ],
+  "exercises": {
+    "mcq": [
+      { "id": "m1", "question": "My sister ___ in a software company.", "options": ["work", "works", "working", "are working"], "answer": 1, "explanation": "'My sister' is singular, so the present simple verb takes -s: works.", "explanationHindi": "My sister singular है — works।" },
+      { "id": "m2", "question": "Each of the players ___ a new jersey.", "options": ["have", "are having", "has", "were having"], "answer": 2, "explanation": "'Each of…' takes a singular verb: has.", "explanationHindi": "'Each of' के साथ singular verb — has।" },
+      { "id": "m3", "question": "One of the windows ___ broken.", "options": ["is", "are", "were", "have"], "answer": 0, "explanation": "The subject is 'one', so the verb is singular.", "explanationHindi": "Subject 'one' है — is।" },
+      { "id": "m4", "question": "Neither the students nor the teacher ___ the answer.", "options": ["know", "knows", "are knowing", "have known"], "answer": 1, "explanation": "With neither…nor, the verb agrees with the nearer subject, 'the teacher' (singular).", "explanationHindi": "Verb के पास वाला subject 'the teacher' singular है — knows।" },
+      { "id": "m5", "question": "There ___ some mangoes in the fridge.", "options": ["is", "was", "are", "has"], "answer": 2, "explanation": "'Mangoes' is plural, so 'there are'.", "explanationHindi": "Mangoes plural है — there are।" },
+      { "id": "m6", "question": "Ramesh, as well as his brothers, ___ cricket every Sunday.", "options": ["play", "plays", "are playing", "have played"], "answer": 1, "explanation": "'As well as his brothers' does not change the subject 'Ramesh'.", "explanationHindi": "'as well as…' हटाकर देखें — Ramesh plays।" },
+      { "id": "m7", "question": "Which sentence is correct?", "options": ["The people is very friendly here.", "The people are very friendly here.", "The people was very friendly here.", "The people has been very friendly here."], "answer": 1, "explanation": "'People' is a plural noun.", "explanationHindi": "'People' plural है — are।" },
+      { "id": "m8", "question": "Neither of the answers ___ correct. (formal English)", "options": ["is", "are", "were", "have"], "answer": 0, "explanation": "In formal English, 'neither of + plural noun' takes a singular verb.", "explanationHindi": "औपचारिक अंग्रेज़ी में 'neither of' के साथ singular verb — is।" },
+      { "id": "m9", "question": "Five kilometres ___ a long way to walk in this heat.", "options": ["are", "is", "were", "have"], "answer": 1, "explanation": "An amount of distance, money or time seen as one quantity takes a singular verb.", "explanationHindi": "दूरी/पैसा/समय को एक मात्रा मानें तो singular verb — is।" }
+    ],
+    "fillBlank": [
+      { "id": "f1", "sentence": "Everybody ___ the national anthem. (know, present simple)", "answer": "knows", "accept": [], "hint": "everybody = singular", "explanation": "'Everybody' takes a singular verb." },
+      { "id": "f2", "sentence": "There ___ a lot of traffic on the highway today. (is/are)", "answer": "is", "accept": [], "hint": "traffic is uncountable", "explanation": "'Traffic' is uncountable, so 'there is'." },
+      { "id": "f3", "sentence": "One of my uncles ___ a farmer. (be, present)", "answer": "is", "accept": [], "hint": "subject = one", "explanation": "The subject is 'one', so 'is'." },
+      { "id": "f4", "sentence": "Either my parents or my grandfather ___ coming to the meeting. (be, present)", "answer": "is", "accept": [], "hint": "nearer subject", "explanation": "The nearer subject 'my grandfather' is singular." },
+      { "id": "f5", "sentence": "The cars in that showroom ___ very expensive. (be, present)", "answer": "are", "accept": [], "hint": "real subject = cars", "explanation": "The subject is 'the cars', not 'that showroom'." },
+      { "id": "f6", "sentence": "Mathematics ___ my favourite subject. (be, present)", "answer": "is", "accept": [], "hint": "subject name ending in -s", "explanation": "Subjects like mathematics and physics are singular." }
+    ],
+    "correction": [
+      { "id": "c1", "incorrect": "She don't like spicy food.", "correct": "She doesn't like spicy food.", "accept": ["She does not like spicy food."], "explanation": "With she, use 'doesn't'." },
+      { "id": "c2", "incorrect": "The list of items are on the table.", "correct": "The list of items is on the table.", "accept": [], "explanation": "The subject is 'the list' (singular), not 'items'." },
+      { "id": "c3", "incorrect": "There is three buses to Agra in the morning.", "correct": "There are three buses to Agra in the morning.", "accept": [], "explanation": "'Three buses' is plural, so 'there are'." },
+      { "id": "c4", "incorrect": "Each of the girls have a mobile phone.", "correct": "Each of the girls has a mobile phone.", "accept": [], "explanation": "'Each of' takes a singular verb." },
+      { "id": "c5", "incorrect": "The manager, together with his assistants, were late.", "correct": "The manager, together with his assistants, was late.", "accept": [], "explanation": "'Together with his assistants' does not change the singular subject." }
+    ]
+  }
+}

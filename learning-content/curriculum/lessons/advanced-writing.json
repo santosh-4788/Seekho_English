@@ -1,0 +1,121 @@
+{
+  "slug": "advanced-writing",
+  "kind": "lesson",
+  "title": "Advanced Writing",
+  "hindiTitle": "उन्नत लेखन",
+  "minutes": 30,
+  "intro": {
+    "en": "Write like an expert: build cohesion so ideas flow, cut every unnecessary word, control tone precisely, and remove the redundancies that are common in Indian English.",
+    "hi": "विशेषज्ञ की तरह लिखिए: ऐसा जुड़ाव (cohesion) बनाइए कि विचार सहज बहें, हर फ़ालतू शब्द हटाइए, लहजे पर सटीक नियंत्रण रखिए, और Indian English में आम दोहराव (redundancies) से छुटकारा पाइए।"
+  },
+  "sections": [
+    {
+      "heading": "Cohesion: making ideas flow",
+      "en": "Cohesive writing links each sentence to the one before. Three tools do most of the work: (1) reference words (this, these, such, the former), (2) linking adverbials (however, as a result, in contrast, moreover), and (3) the 'known-new' principle — start a sentence with information the reader already knows and end with the new information.",
+      "hi": "जुड़ा हुआ (cohesive) लेखन हर वाक्य को पिछले वाक्य से जोड़ता है। तीन औज़ार ज़्यादातर काम करते हैं: (1) संदर्भ शब्द — this, these, such, the former; (2) जोड़ने वाले शब्द — however, as a result, in contrast; और (3) 'known-new' सिद्धांत — वाक्य की शुरुआत उस बात से कीजिए जो पाठक पहले से जानता है, और नई जानकारी अंत में रखिए। इससे पाठक को हर वाक्य पिछले से निकलता हुआ लगता है।",
+      "examples": [
+        { "en": "Disjointed: The bank launched a new app. Customer complaints fell by 30%. Branch footfall also dropped. Staff were redeployed to sales.", "hi": "बिखरा हुआ: चार सही वाक्य, पर उनका आपसी रिश्ता पाठक को ख़ुद अंदाज़ा लगाना पड़ता है।" },
+        { "en": "Cohesive: The bank launched a new app last year. Since then, customer complaints have fallen by 30%. This drop was matched by lower branch footfall, which allowed the bank to redeploy staff to sales.", "hi": "जुड़ा हुआ: 'Since then', 'This drop' और 'which' हर वाक्य को पिछले से बाँधते हैं — कारण और परिणाम साफ़ दिखते हैं।", "note": "Reference + linkers + known-new" }
+      ],
+      "table": {
+        "columns": ["Relationship", "Linkers"],
+        "rows": [
+          ["Addition", "moreover, furthermore, in addition, equally"],
+          ["Contrast", "however, nevertheless, in contrast, on the other hand"],
+          ["Cause / result", "consequently, as a result, therefore, hence"],
+          ["Example", "for instance, notably, in particular"],
+          ["Concession", "admittedly, granted, even so"]
+        ]
+      },
+      "rules": [
+        { "en": "'However' joining two clauses needs a semicolon or full stop: 'Sales rose; however, profit fell.'", "hi": "दो clauses को 'however' से जोड़ें तो उससे पहले semicolon या full stop चाहिए, सिर्फ़ comma नहीं।" },
+        { "en": "Don't start every sentence with a linker; overuse makes writing mechanical.", "hi": "हर वाक्य linker से शुरू मत कीजिए — इससे लेखन मशीनी लगता है।" }
+      ]
+    },
+    {
+      "heading": "Conciseness: cutting the clutter",
+      "en": "Expert writing respects the reader's time. Remove wordy phrases, empty openers and nominalisations (turning verbs into heavy nouns). Ask of every word: does the sentence lose meaning without it?",
+      "hi": "विशेषज्ञ लेखन पाठक के समय का सम्मान करता है। लंबे-चौड़े वाक्यांश, खोखली शुरुआतें और nominalisation (क्रिया को भारी संज्ञा बना देना — जैसे 'make a decision' की जगह 'decide' न लिखना) हटाइए। हर शब्द से पूछिए: इसके बिना क्या अर्थ कम होता है? नहीं, तो उसे काट दीजिए।",
+      "table": {
+        "columns": ["Wordy", "Concise"],
+        "rows": [
+          ["due to the fact that", "because"],
+          ["at this point in time", "now"],
+          ["in the event that", "if"],
+          ["for the purpose of", "to / for"],
+          ["make a decision regarding", "decide on"],
+          ["carry out an investigation into", "investigate"],
+          ["It is important to note that the deadline is Friday.", "The deadline is Friday."],
+          ["There are many employees who prefer hybrid work.", "Many employees prefer hybrid work."]
+        ]
+      },
+      "rules": [
+        { "en": "Prefer active verbs to noun phrases: 'We analysed the data', not 'An analysis of the data was performed by us'.", "hi": "Noun phrase की जगह active क्रिया: 'We analysed the data'।" },
+        { "en": "Cut empty intensifiers: very, really, quite, basically, actually.", "hi": "खोखले ज़ोर वाले शब्द हटाइए: very, really, basically, actually।" }
+      ]
+    },
+    {
+      "heading": "Indian-English redundancies",
+      "en": "Some redundant phrases are so common in Indian offices that they feel correct. In expert international writing, the extra word is a sign of carelessness. These are the most frequent.",
+      "hi": "कुछ दोहराव वाले वाक्यांश भारतीय ऑफ़िसों में इतने आम हैं कि सही लगने लगते हैं — 'revert back', 'return back', 'discuss about'। अंतरराष्ट्रीय स्तर के लेखन में यह अतिरिक्त शब्द लापरवाही का संकेत है। सबसे आम उदाहरण नीचे हैं।",
+      "table": {
+        "columns": ["Redundant", "Correct", "Why"],
+        "rows": [
+          ["revert back", "reply / revert", "'Revert' already means 'go back'."],
+          ["return back", "return", "'Return' means 'come back'."],
+          ["discuss about", "discuss", "'Discuss' takes a direct object."],
+          ["repeat again", "repeat", "'Repeat' means do again."],
+          ["cope up with", "cope with", "No 'up'."],
+          ["each and every", "every / each", "Double emphasis."],
+          ["the reason is because", "the reason is that", "'Reason' already implies 'because'."],
+          ["PIN number, ATM machine", "PIN, ATM", "N = number, M = machine."],
+          ["free gift, past history, future plans", "gift, history, plans", "The adjective adds nothing."],
+          ["comprise of", "comprise / consist of", "'Comprise' needs no 'of'."]
+        ]
+      },
+      "examples": [
+        { "en": "Before: We will discuss about each and every issue and revert back.", "hi": "पहले: तीन दोहराव — 'discuss about', 'each and every', 'revert back'।" },
+        { "en": "After: We will discuss every issue and reply by Friday.", "hi": "बाद में: छोटा, साफ़, और एक तारीख़ भी जुड़ गई।" }
+      ]
+    },
+    {
+      "heading": "Controlling tone",
+      "en": "Tone is the attitude your words carry. The same message can sound cold, aggressive, neutral or warm. Expert writers adjust tone deliberately through word choice, sentence length, modal verbs and how directly they address the reader.",
+      "hi": "Tone यानी आपके शब्दों में छिपा रवैया। एक ही संदेश ठंडा, आक्रामक, सामान्य या गर्मजोशी भरा लग सकता है। अच्छे लेखक शब्दों के चुनाव, वाक्य की लंबाई, modal verbs और पाठक से कितनी सीधे बात करते हैं — इनसे लहजा सोच-समझकर तय करते हैं। लिखित संदेश में आवाज़ का उतार-चढ़ाव नहीं होता, इसलिए छोटी सी चूक भी रूखी लग सकती है।",
+      "table": {
+        "columns": ["Tone", "Same message"],
+        "rows": [
+          ["Aggressive", "You failed to submit the report again."],
+          ["Cold / bureaucratic", "It has been observed that the report has not been submitted."],
+          ["Neutral / professional", "The report hasn't come through yet. Could you send it by 4 p.m.?"],
+          ["Warm", "I know it's been a hectic week — could you send the report across by 4 p.m.? Thanks so much."]
+        ]
+      },
+      "rules": [
+        { "en": "'You' + negative verb sounds accusatory; focus on the situation instead: 'The form is incomplete' rather than 'You didn't complete the form'.", "hi": "'You' के साथ नकारात्मक क्रिया आरोप जैसी लगती है; स्थिति पर ध्यान दीजिए।" },
+        { "en": "Avoid 'Please note that…' and 'It has been observed…' when writing to colleagues — they sound like a government notice.", "hi": "साथियों को लिखते समय 'It has been observed…' जैसे वाक्य सरकारी नोटिस जैसे लगते हैं।" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "rewrite", "prompt": "Remove the redundancy: Please revert back by Monday.", "answer": "Please reply by Monday.", "accept": ["Please get back to me by Monday.", "Please respond by Monday.", "Please revert by Monday."], "explanation": "'Revert' already includes 'back'; 'reply' is clearer internationally." },
+    { "id": "p2", "type": "rewrite", "prompt": "Remove the redundancy: We need to discuss about the budget.", "answer": "We need to discuss the budget.", "accept": [], "explanation": "Discuss + object, no 'about'." },
+    { "id": "p3", "type": "rewrite", "prompt": "Make it concise: Due to the fact that the server was down, the batch failed.", "answer": "Because the server was down, the batch failed.", "accept": ["The batch failed because the server was down.", "As the server was down, the batch failed."], "explanation": "Due to the fact that → because." },
+    { "id": "p4", "type": "rewrite", "prompt": "Make it concise: There are many customers who prefer UPI.", "answer": "Many customers prefer UPI.", "accept": [], "explanation": "Remove the empty 'There are … who' structure." },
+    { "id": "p5", "type": "rewrite", "prompt": "Make it concise and active: An investigation was carried out by the audit team.", "answer": "The audit team investigated.", "accept": ["The audit team investigated the matter.", "The audit team investigated the issue.", "The audit team carried out an investigation."], "explanation": "Turn the noun 'investigation' back into the verb 'investigate'." },
+    { "id": "p6", "type": "rewrite", "prompt": "Correct the punctuation: Sales rose, however profit fell.", "answer": "Sales rose; however, profit fell.", "accept": ["Sales rose. However, profit fell."], "explanation": "'However' between clauses needs a semicolon or full stop, and a comma after it." },
+    { "id": "p7", "type": "rewrite", "prompt": "Make the tone neutral and professional: You failed to attach the invoice.", "answer": "The invoice wasn't attached. Could you resend it?", "accept": ["The invoice wasn't attached. Could you please resend it?", "The invoice doesn't seem to be attached. Could you resend it?", "I don't think the invoice was attached. Could you resend it?", "The invoice was not attached. Could you please resend it?"], "explanation": "Focus on the situation and the next step, not the person's failure." },
+    { "id": "p8", "type": "fill", "prompt": "The reason for the delay is ___ the vendor changed the design. (because नहीं)", "answer": "that", "accept": [], "explanation": "The reason is that… ('reason is because' is redundant)." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Which sentence has no redundancy?", "options": ["Please return back the file.", "Please return the file.", "Please return back again the file.", "Please revert back the file."], "answer": 1, "explanation": "'Return' already means 'give back'.", "explanationHindi": "'Return' में 'back' का अर्थ पहले से है।" },
+    { "id": "q2", "question": "Which is the most concise version?", "options": ["At this point in time, we are in a position to approve it.", "We can approve it now.", "We are now in the position of approving it at this time.", "Currently, at present, we can approve."], "answer": 1, "explanation": "Same meaning, fewest words.", "explanationHindi": "अर्थ वही, शब्द सबसे कम।" },
+    { "id": "q3", "question": "What does the 'known-new' principle suggest?", "options": ["Put new information at the start of every sentence", "Begin with familiar information and end with new information", "Never repeat any word", "Use only short sentences"], "answer": 1, "explanation": "It links each sentence smoothly to the previous one.", "explanationHindi": "जानी हुई बात पहले, नई बात बाद में — इससे वाक्य आपस में जुड़ते हैं।" },
+    { "id": "q4", "question": "Which is correctly punctuated?", "options": ["The plan is good, however it is costly.", "The plan is good; however, it is costly.", "The plan is good however, it is costly.", "The plan is good however it is costly."], "answer": 1, "explanation": "Semicolon before and comma after 'however'.", "explanationHindi": "'However' से पहले semicolon और बाद में comma।" },
+    { "id": "q5", "question": "Choose the correct phrase.", "options": ["The team comprises of six members.", "The team comprises six members.", "The team is comprising of six members.", "The team comprise of six member."], "answer": 1, "explanation": "'Comprise' takes a direct object; 'consist of' takes 'of'.", "explanationHindi": "'Comprise' के बाद 'of' नहीं लगता; 'consist of' में लगता है।" },
+    { "id": "q6", "question": "Which tone is neutral and professional?", "options": ["You never follow instructions.", "It has been observed that instructions are not followed.", "The steps in section 3 were skipped. Could we go through them together?", "Why can't you read?"], "answer": 2, "explanation": "Factual, solution-focused, not personal.", "explanationHindi": "तथ्य पर आधारित, समाधान की ओर, व्यक्तिगत आरोप नहीं।" },
+    { "id": "q7", "question": "'Carry out an investigation into' can be reduced to…", "options": ["investigate", "do investigate", "make investigation", "investigation"], "answer": 0, "explanation": "Turning nominalisations back into verbs saves words.", "explanationHindi": "भारी noun phrase को सीधी क्रिया में बदलिए।" },
+    { "id": "q8", "question": "Which phrase is redundant?", "options": ["ATM", "PIN", "PIN number", "personal identification number"], "answer": 2, "explanation": "The N in PIN already means 'number'.", "explanationHindi": "PIN में N का मतलब ही 'number' है।" },
+    { "id": "q9", "question": "Which linker shows a result?", "options": ["however", "consequently", "admittedly", "for instance"], "answer": 1, "explanation": "Consequently = as a result.", "explanationHindi": "Consequently = इसके परिणामस्वरूप।" }
+  ]
+}

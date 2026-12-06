@@ -1,0 +1,12 @@
+{
+  "slug": "intermediate-direct-indirect",
+  "kind": "grammar",
+  "grammarTopic": "direct-indirect",
+  "title": "Direct and indirect speech",
+  "hindiTitle": "प्रत्यक्ष और अप्रत्यक्ष कथन",
+  "minutes": 20,
+  "intro": {
+    "en": "Report what someone said: He said, \"I am tired.\" → He said that he was tired.",
+    "hi": "किसी की कही बात आगे बताना: उसने कहा कि वह थका है।"
+  }
+}

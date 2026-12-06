@@ -1,0 +1,99 @@
+{
+  "slug": "helping-verbs",
+  "title": "Helping Verbs (Be, Do, Have)",
+  "hindiTitle": "सहायक क्रिया (Helping Verbs)",
+  "category": "verbs",
+  "level": "A1",
+  "order": 13,
+  "summary": "Be, do and have help the main verb to show tense, and to make negatives and questions.",
+  "hindiExplanation": "Helping verb (सहायक क्रिया) मुख्य verb की मदद करता है — वह tense बताता है और negative व सवाल बनाने में काम आता है। तीन मुख्य helping verbs हैं: be (am, is, are, was, were), do (do, does, did) और have (have, has, had)। मोटे तौर पर हिंदी का 'है/हैं/हूँ' = am/is/are और 'था/थे/थी' = was/were। जब वाक्य में कोई helping verb न हो (जैसे 'He plays'), तब negative और सवाल बनाने के लिए do/does/did लगाते हैं — He doesn't play, Does he play? ध्यान रखें: does और did के बाद main verb हमेशा पहली form (V1) में आता है — 'Did he go?' सही है, 'Did he went?' गलत।",
+  "definition": "Helping (auxiliary) verbs — forms of be, do and have — are used with a main verb to form tenses, the passive, negatives and questions.",
+  "rules": [
+    { "en": "Be: use am with I; is with he/she/it and singular nouns; are with you/we/they and plural nouns. Past: was (I/he/she/it), were (you/we/they).", "hi": "I के साथ am; he/she/it और एक चीज़ के साथ is; you/we/they और कई चीज़ों के साथ are। भूतकाल में I/he/she/it के साथ was, you/we/they के साथ were।" },
+    { "en": "Hindi 'है / हैं / हूँ' usually maps to is / are / am, and 'था / थे / थी' to was / were. But 'रहा है' = is + -ing, and 'ता है' (habit) is simple present with NO 'is': He goes, not He is go.", "hi": "'है' का मतलब हर बार is नहीं होता! 'वह जाता है' = He goes (is नहीं लगेगा)। 'वह जा रहा है' = He is going। 'वह डॉक्टर है' = He is a doctor। 'था' = was/were — 'मैं बीमार था' = I was ill।" },
+    { "en": "Do/does/did help to make negatives and questions in the simple present and simple past: do not / does not / did not + V1; Do/Does/Did + subject + V1?", "hi": "Simple present और simple past में negative और सवाल बनाने के लिए do/does/did लगाते हैं — I do not like, She does not like, They did not come; Do you…? Does she…? Did they…?" },
+    { "en": "After do, does and did, the main verb is ALWAYS the base form (V1): She doesn't know (not knows). Did he come? (not came).", "hi": "Do, does, did के बाद main verb हमेशा V1 — does के बाद -s हटता है (She doesn't know), did के बाद V2 नहीं आती (Did he come?)।" },
+    { "en": "Have/has/had + V3 make the perfect tenses: I have finished. She has eaten. They had left.", "hi": "Have/has/had + V3 से perfect tense बनता है — 'चुका है / चुका था' वाला भाव: I have finished (मैं ख़त्म कर चुका हूँ)।" },
+    { "en": "To make a negative, put 'not' after the first helping verb: is not, have not, will not. To make a question, move the first helping verb before the subject: Is she…? Have you…?", "hi": "Negative के लिए पहले helping verb के बाद not लगाइए (is not, has not); सवाल के लिए पहला helping verb subject से पहले ले आइए — She is ready → Is she ready?" },
+    { "en": "Be, do and have can also be main verbs: I am a teacher. I do my homework. She has a car. 'Have' as a main verb uses do/does/did in negatives and questions: Do you have a pen?", "hi": "ये तीनों main verb भी बन सकते हैं — I do my homework (मैं होमवर्क करता हूँ), She has a car (उसके पास कार है)। Main verb 'have' के सवाल में do लगता है — Do you have a pen?" },
+    { "en": "Common contractions: isn't, aren't, wasn't, weren't, don't, doesn't, didn't, haven't, hasn't, hadn't. 'Am not' contracts to I'm not (not 'I amn't').", "hi": "बोलचाल में छोटे रूप चलते हैं — isn't, don't, doesn't, didn't, haven't। 'Am not' का छोटा रूप I'm not है।" }
+  ],
+  "formulas": [
+    { "formula": "Subject + am/is/are + complement / V-ing", "example": "She is a nurse. / She is cooking." },
+    { "formula": "Subject + was/were + complement / V-ing", "example": "We were at home. / We were watching TV." },
+    { "formula": "Subject + do/does/did + not + V1", "example": "He does not eat meat. / I did not see her." },
+    { "formula": "Do/Does/Did + subject + V1 …?", "example": "Does your brother live in Delhi?" },
+    { "formula": "Subject + have/has/had + V3", "example": "They have reached the station." },
+    { "formula": "Helping verb + subject + … ? (question with be/have)", "example": "Are you ready? / Has the bus left?" },
+    { "formula": "Wh-word + helping verb + subject + main verb?", "example": "Where do you work? / Why is she crying?" }
+  ],
+  "examples": {
+    "basic": [
+      { "en": "I am a student.", "hi": "मैं एक छात्र हूँ।" },
+      { "en": "They are not at home.", "hi": "वे घर पर नहीं हैं।" },
+      { "en": "Do you like mangoes?", "hi": "क्या तुम्हें आम पसंद हैं?" },
+      { "en": "She was ill yesterday.", "hi": "वह कल बीमार थी।" },
+      { "en": "He doesn't drink coffee.", "hi": "वह कॉफ़ी नहीं पीता।" }
+    ],
+    "intermediate": [
+      { "en": "Did you watch the match last night?", "hi": "क्या तुमने कल रात मैच देखा?" },
+      { "en": "My parents have gone to the temple.", "hi": "मेरे माता-पिता मंदिर गए हैं।" },
+      { "en": "Is the bank open on Saturday?", "hi": "क्या बैंक शनिवार को खुला रहता है?" },
+      { "en": "We weren't ready when the guests arrived.", "hi": "जब मेहमान आए तब हम तैयार नहीं थे।" },
+      { "en": "Where does your sister work?", "hi": "तुम्हारी बहन कहाँ काम करती है?" }
+    ],
+    "advanced": [
+      { "en": "Has anyone seen my charger? I had kept it on this table.", "hi": "किसी ने मेरा चार्जर देखा है? मैंने इसे इसी मेज़ पर रखा था।" },
+      { "en": "I do understand your problem, but I can't help right now.", "hi": "मैं तुम्हारी परेशानी सच में समझता हूँ, पर अभी मदद नहीं कर सकता। ('do' ज़ोर देने के लिए)" },
+      { "en": "Why didn't you tell me that the meeting had been cancelled?", "hi": "तुमने मुझे क्यों नहीं बताया कि मीटिंग रद्द हो गई थी?" },
+      { "en": "The bridge is being repaired, so the buses are taking a longer route.", "hi": "पुल की मरम्मत हो रही है, इसलिए बसें लंबे रास्ते से जा रही हैं।" },
+      { "en": "Not only does she sing well, but she also writes her own songs.", "hi": "वह न सिर्फ़ अच्छा गाती है, बल्कि अपने गाने ख़ुद लिखती भी है।" }
+    ]
+  },
+  "correctIncorrect": [
+    { "incorrect": "He don't like spicy food.", "correct": "He doesn't like spicy food.", "why": "With he/she/it in the simple present, use does not (doesn't).", "whyHindi": "He/she/it के साथ don't नहीं, doesn't लगता है।" },
+    { "incorrect": "Did he went to school?", "correct": "Did he go to school?", "why": "After 'did', the main verb is always V1.", "whyHindi": "Did ख़ुद past बता देता है, इसलिए उसके बाद V1 (go) आता है, went नहीं।" },
+    { "incorrect": "She doesn't knows the answer.", "correct": "She doesn't know the answer.", "why": "After 'does', drop the -s from the main verb.", "whyHindi": "Does में पहले से s है — main verb में दोबारा -s नहीं लगेगा।" },
+    { "incorrect": "He is go to office daily.", "correct": "He goes to the office daily.", "why": "For a daily habit ('जाता है'), use simple present without 'is'.", "whyHindi": "'वह रोज़ ऑफ़िस जाता है' में 'है' देखकर is मत लगाइए — आदत के लिए He goes।" },
+    { "incorrect": "You are knowing him?", "correct": "Do you know him?", "why": "'Know' is not used in the -ing form, and a question needs the helping verb first.", "whyHindi": "Know के साथ -ing नहीं लगता, और सवाल में helping verb (Do) पहले आता है।" },
+    { "incorrect": "Where you are going?", "correct": "Where are you going?", "why": "In a Wh-question, the helping verb comes before the subject.", "whyHindi": "Wh-सवाल में helping verb (are) subject (you) से पहले आता है।" },
+    { "incorrect": "I am not agree with you.", "correct": "I do not agree with you.", "why": "'Agree' is a verb, so its negative uses do not, not 'am not'.", "whyHindi": "Agree ख़ुद verb है — इसलिए 'I don't agree' कहते हैं, 'I am not agree' नहीं।" }
+  ],
+  "dailyUse": [
+    { "en": "Are you free this evening?", "hi": "क्या तुम आज शाम फ़्री हो?" },
+    { "en": "I don't know.", "hi": "मुझे नहीं पता।" },
+    { "en": "Did you have lunch?", "hi": "खाना खा लिया?" },
+    { "en": "Have you seen my keys?", "hi": "मेरी चाबियाँ देखी हैं क्या?" },
+    { "en": "It wasn't my fault.", "hi": "मेरी गलती नहीं थी।" }
+  ],
+  "exercises": {
+    "mcq": [
+      { "id": "m1", "question": "My sister ___ a doctor.", "options": ["am", "is", "are", "do"], "answer": 1, "explanation": "My sister = she, so 'is'.", "explanationHindi": "My sister = she — is।" },
+      { "id": "m2", "question": "___ your father work in a bank?", "options": ["Do", "Does", "Is", "Are"], "answer": 1, "explanation": "Simple present question with he (your father): Does + subject + V1.", "explanationHindi": "Your father = he, सवाल में Does + V1।" },
+      { "id": "m3", "question": "Choose the correct sentence.", "options": ["Did you saw the film?", "Did you see the film?", "Do you saw the film?", "Did you seen the film?"], "answer": 1, "explanation": "After 'did', use V1: see.", "explanationHindi": "Did के बाद V1 — see।" },
+      { "id": "m4", "question": "We ___ in Lucknow last year.", "options": ["was", "were", "are", "did"], "answer": 1, "explanation": "Past of 'are' with 'we' is 'were'.", "explanationHindi": "We के साथ भूतकाल में were।" },
+      { "id": "m5", "question": "'वह रोज़ योग करती है।' = ?", "options": ["She is do yoga daily.", "She does yoga daily.", "She is doing yoga daily.", "She do yoga daily."], "answer": 1, "explanation": "A daily habit is simple present: She does yoga daily. 'है' here does not mean 'is'.", "explanationHindi": "आदत = simple present — She does yoga। यहाँ 'है' का मतलब is नहीं।" },
+      { "id": "m6", "question": "They ___ finished their homework.", "options": ["has", "have", "is", "does"], "answer": 1, "explanation": "Present perfect with 'they': have + V3.", "explanationHindi": "They के साथ have + V3।" },
+      { "id": "m7", "question": "Make it negative: 'He plays chess.'", "options": ["He not plays chess.", "He don't play chess.", "He doesn't play chess.", "He doesn't plays chess."], "answer": 2, "explanation": "does not + V1: He doesn't play chess.", "explanationHindi": "Doesn't + V1 (play)।" },
+      { "id": "m8", "question": "Why ___ the baby crying?", "options": ["does", "is", "do", "has"], "answer": 1, "explanation": "'Crying' (-ing) needs a form of be: is.", "explanationHindi": "-ing के साथ be (is) लगता है।" },
+      { "id": "m9", "question": "___ you have a pen?", "options": ["Are", "Have", "Do", "Is"], "answer": 2, "explanation": "'Have' is the main verb here, so the question uses 'Do'.", "explanationHindi": "यहाँ have main verb है — सवाल में Do लगेगा।" }
+    ],
+    "fillBlank": [
+      { "id": "f1", "sentence": "I ___ not like bitter gourd. (do / does)", "answer": "do", "accept": [], "hint": "I", "explanation": "With I, use 'do not'." },
+      { "id": "f2", "sentence": "___ she speak Tamil? (do / does)", "answer": "Does", "accept": [], "hint": "she", "explanation": "With she, the question starts with 'Does'." },
+      { "id": "f3", "sentence": "The children ___ playing outside an hour ago. (was / were)", "answer": "were", "accept": [], "hint": "plural, past", "explanation": "Children is plural, so 'were'." },
+      { "id": "f4", "sentence": "Did you ___ the email? (send)", "answer": "send", "accept": [], "hint": "after did", "explanation": "After 'did', the main verb is V1." },
+      { "id": "f5", "sentence": "My brother ___ bought a new bike. (have / has)", "answer": "has", "accept": [], "hint": "he", "explanation": "My brother = he, so 'has'." },
+      { "id": "f6", "sentence": "I ___ not hungry right now. (be)", "answer": "am", "accept": [], "hint": "I", "explanation": "With I, the present of be is 'am'." },
+      { "id": "f7", "sentence": "Rahul ___ come to class yesterday. (not / do)", "answer": "didn't", "accept": ["did not"], "hint": "past negative", "explanation": "Simple past negative: did not + V1." }
+    ],
+    "correction": [
+      { "id": "c1", "incorrect": "She don't have a car.", "correct": "She doesn't have a car.", "accept": ["She does not have a car."], "explanation": "With she, use does not." },
+      { "id": "c2", "incorrect": "Did they reached on time?", "correct": "Did they reach on time?", "accept": [], "explanation": "After 'did', use V1." },
+      { "id": "c3", "incorrect": "What you want?", "correct": "What do you want?", "accept": [], "explanation": "A Wh-question in the simple present needs do/does." },
+      { "id": "c4", "incorrect": "I am live in Nagpur.", "correct": "I live in Nagpur.", "accept": [], "explanation": "For facts and habits, use simple present without 'am'." },
+      { "id": "c5", "incorrect": "He have finished his work.", "correct": "He has finished his work.", "accept": [], "explanation": "With he, use 'has'." },
+      { "id": "c6", "incorrect": "Was you at the party?", "correct": "Were you at the party?", "accept": [], "explanation": "With you, the past of be is 'were'." }
+    ]
+  }
+}

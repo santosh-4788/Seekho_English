@@ -1,0 +1,101 @@
+{
+  "slug": "basic-sentences",
+  "kind": "lesson",
+  "title": "Your First Sentences",
+  "hindiTitle": "आपके पहले वाक्य",
+  "minutes": 15,
+  "intro": {
+    "en": "Learn five simple sentence patterns. Change one word, and you can make hundreds of new sentences.",
+    "hi": "पाँच आसान वाक्य-ढाँचे सीखिए। बस एक शब्द बदलिए, और आप सैकड़ों नए वाक्य बना सकते हैं।"
+  },
+  "sections": [
+    {
+      "heading": "English word order",
+      "en": "In Hindi the action word usually comes at the end. In English it comes in the middle: who + action + what.",
+      "hi": "हिंदी में क्रिया (action) आमतौर पर आख़िर में आती है। अंग्रेज़ी में यह बीच में आती है: कौन + क्या करता है + किसे/क्या।",
+      "table": {
+        "columns": ["Hindi order", "English order"],
+        "rows": [
+          ["मैं चाय पीता हूँ। (मैं + चाय + पीता हूँ)", "I drink tea. (I + drink + tea)"],
+          ["राम किताब पढ़ता है।", "Ram reads a book."],
+          ["हम खाना खाते हैं।", "We eat food."]
+        ]
+      },
+      "rules": [
+        { "en": "Pattern: Subject + Verb + Object. I + eat + rice.", "hi": "ढाँचा: करने वाला + क्रिया + चीज़। I + eat + rice (मैं चावल खाता हूँ)।" }
+      ]
+    },
+    {
+      "heading": "This is… / That is…",
+      "en": "Use 'This is…' to show or introduce something or someone near you.",
+      "hi": "पास की किसी चीज़ या व्यक्ति को दिखाने या मिलवाने के लिए 'This is…' बोलिए।",
+      "examples": [
+        { "en": "This is my house.", "hi": "यह मेरा घर है।" },
+        { "en": "This is my friend, Aman.", "hi": "यह मेरा दोस्त अमन है।" },
+        { "en": "That is a temple.", "hi": "वह एक मंदिर है।" },
+        { "en": "Is this your phone? — Yes, it is.", "hi": "क्या यह तुम्हारा फ़ोन है? — हाँ, है।" }
+      ]
+    },
+    {
+      "heading": "I am… / I have…",
+      "en": "'I am' tells who or how you are. 'I have' tells what you own or have with you.",
+      "hi": "'I am' बताता है कि आप कौन हैं या कैसे हैं। 'I have' बताता है कि आपके पास क्या है।",
+      "examples": [
+        { "en": "I am happy.", "hi": "मैं ख़ुश हूँ।" },
+        { "en": "I am a student.", "hi": "मैं विद्यार्थी हूँ।" },
+        { "en": "I am hungry.", "hi": "मुझे भूख लगी है।", "note": "Hindi says 'मुझे भूख लगी है', but English says 'I am hungry'." },
+        { "en": "I have a bicycle.", "hi": "मेरे पास एक साइकिल है।" },
+        { "en": "I have two sisters.", "hi": "मेरी दो बहनें हैं।" },
+        { "en": "I have a cold.", "hi": "मुझे ज़ुकाम है।" }
+      ],
+      "rules": [
+        { "en": "With he / she use 'is' and 'has': She is tall. He has a car.", "hi": "he / she के साथ 'is' और 'has' लगता है: She is tall. He has a car." }
+      ]
+    },
+    {
+      "heading": "I want… / I like…",
+      "en": "'I want' tells what you wish to get now. 'I like' tells what you enjoy in general.",
+      "hi": "'I want' बताता है कि आपको अभी क्या चाहिए। 'I like' बताता है कि आपको आमतौर पर क्या पसंद है।",
+      "examples": [
+        { "en": "I want water.", "hi": "मुझे पानी चाहिए।" },
+        { "en": "I want to go home.", "hi": "मैं घर जाना चाहता/चाहती हूँ।", "note": "want + to + action" },
+        { "en": "I like ice cream.", "hi": "मुझे आइसक्रीम पसंद है।" },
+        { "en": "I like to read stories. / I like reading stories.", "hi": "मुझे कहानियाँ पढ़ना पसंद है।" },
+        { "en": "I don't like rain.", "hi": "मुझे बारिश पसंद नहीं है।", "note": "don't = do not" }
+      ],
+      "rules": [
+        { "en": "Hindi says 'मुझे' (to me), but English starts with 'I': I want, I like — not 'Me want'.", "hi": "हिंदी में 'मुझे' कहते हैं, पर अंग्रेज़ी में 'I' से शुरू करते हैं: I want, I like — 'Me want' नहीं।" }
+      ]
+    },
+    {
+      "heading": "Where is…? / Where are…?",
+      "en": "Use 'Where is' for one thing and 'Where are' for many. Answer with in, on, under or near.",
+      "hi": "एक चीज़ के लिए 'Where is' और कई चीज़ों के लिए 'Where are'। जवाब में in (में), on (पर), under (नीचे) या near (पास) लगाइए।",
+      "examples": [
+        { "en": "Where is the bathroom?", "hi": "बाथरूम कहाँ है?" },
+        { "en": "Where is my bag? — It is on the chair.", "hi": "मेरा बैग कहाँ है? — वह कुर्सी पर है।" },
+        { "en": "Where are my keys? — They are in the drawer.", "hi": "मेरी चाबियाँ कहाँ हैं? — वे दराज़ में हैं।" },
+        { "en": "The cat is under the table.", "hi": "बिल्ली मेज़ के नीचे है।" },
+        { "en": "The bank is near the market.", "hi": "बैंक बाज़ार के पास है।" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "translate", "prompt": "मुझे पानी चाहिए।", "answer": "I want water.", "accept": ["I want some water.", "I need water.", "I need some water.", "I want water, please."], "explanation": "Start with I: I want water." },
+    { "id": "p2", "type": "translate", "prompt": "मेरे पास एक मोबाइल है।", "answer": "I have a mobile.", "accept": ["I have a mobile phone.", "I have a phone.", "I have a cell phone."], "explanation": "मेरे पास … है = I have …" },
+    { "id": "p3", "type": "translate", "prompt": "मुझे भूख लगी है।", "answer": "I am hungry.", "accept": ["I'm hungry."], "explanation": "English says 'I am hungry', not 'Me hungry'." },
+    { "id": "p4", "type": "fill", "prompt": "Where ___ my shoes?", "answer": "are", "accept": [], "explanation": "shoes is plural, so 'Where are…?'." },
+    { "id": "p5", "type": "rewrite", "prompt": "Put the words in order: tea / drink / I", "answer": "I drink tea.", "accept": [], "explanation": "Subject + verb + object: I drink tea." },
+    { "id": "p6", "type": "translate", "prompt": "यह मेरा दोस्त है।", "answer": "This is my friend.", "accept": ["He is my friend."], "explanation": "Use 'This is…' to introduce someone." },
+    { "id": "p7", "type": "rewrite", "prompt": "Make it negative: I like rain.", "answer": "I don't like rain.", "accept": ["I do not like rain."], "explanation": "Add don't before like." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Which sentence has the correct English word order?", "options": ["I tea drink.", "I drink tea.", "Tea I drink.", "Drink I tea."], "answer": 1, "explanation": "English order: subject + verb + object.", "explanationHindi": "अंग्रेज़ी में क्रिया बीच में आती है: I drink tea।" },
+    { "id": "q2", "question": "'मुझे आम पसंद है' in English is…", "options": ["Me like mango.", "I like mangoes.", "Mango is like me.", "I am like mangoes."], "answer": 1, "explanation": "English starts with 'I': I like mangoes.", "explanationHindi": "अंग्रेज़ी में 'I' से शुरू करते हैं: I like mangoes।" },
+    { "id": "q3", "question": "Choose the correct question.", "options": ["Where is my glasses?", "Where are my keys?", "Where are my bag?", "Where my phone is?"], "answer": 1, "explanation": "Plural (keys) takes 'are'; one thing takes 'is'.", "explanationHindi": "कई चीज़ों के लिए are, एक के लिए is।" },
+    { "id": "q4", "question": "Choose the correct sentence.", "options": ["She have a car.", "She has a car.", "She is have a car.", "She haves a car."], "answer": 1, "explanation": "With he / she, use 'has'.", "explanationHindi": "he / she के साथ 'has' लगता है।" },
+    { "id": "q5", "question": "'मैं घर जाना चाहता हूँ' in English is…", "options": ["I want go home.", "I want to go home.", "I am want go home.", "I go home want."], "answer": 1, "explanation": "want + to + action: I want to go home.", "explanationHindi": "want के बाद to + क्रिया: I want to go home।" },
+    { "id": "q6", "question": "The book is ___ the table. (मेज़ पर)", "options": ["under", "on", "near", "in"], "answer": 1, "explanation": "पर = on.", "explanationHindi": "'पर' के लिए on।" },
+    { "id": "q7", "question": "You show your friend Aman to your mother. You say…", "options": ["That are Aman.", "This is my friend, Aman.", "He my friend Aman.", "It is Aman friend."], "answer": 1, "explanation": "Introduce someone with 'This is…'.", "explanationHindi": "किसी को मिलवाने के लिए 'This is…' कहते हैं।" }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "slug": "common-mistakes",
+  "title": "Common Mistakes Indian Speakers Make",
+  "hindiTitle": "भारतीयों की आम अंग्रेज़ी गलतियाँ",
+  "category": "usage",
+  "level": "B1",
+  "order": 28,
+  "summary": "The most frequent Indian-English mistakes — extra words, wrong prepositions, Hindi-style phrasing and Indian-only words — and how to fix them.",
+  "hindiExplanation": "हम में से ज़्यादातर लोग अंग्रेज़ी बोलते समय मन में हिंदी से अनुवाद करते हैं, इसलिए कुछ गलतियाँ लगभग हर जगह सुनाई देती हैं। जैसे 'discuss about' (discuss का मतलब ही 'के बारे में बात करना' है, इसलिए about नहीं लगता), 'return back' (return में ही 'वापस' छिपा है), या 'cousin brother' (अंग्रेज़ी में सिर्फ़ cousin कहते हैं)। कुछ शब्द, जैसे 'prepone' और 'do the needful', भारत में तो चलते हैं पर विदेशी क्लाइंट या परीक्षा में अजीब लगते हैं। यहाँ हम ऐसी आम गलतियों को पहचानेंगे और उनके सही, स्वाभाविक रूप सीखेंगे — ताकि आपकी अंग्रेज़ी इंटरव्यू, ईमेल और मीटिंग में साफ़ और प्रोफ़ेशनल लगे।",
+  "definition": "Common Indian-English mistakes are errors that come from translating Hindi directly into English, adding unnecessary words, using the wrong preposition or tense, or using words that are understood only in India.",
+  "rules": [
+    { "en": "Some verbs already contain the meaning of a preposition or adverb, so don't add another: discuss (not discuss about), return/revert (not return back), repeat (not repeat again), enter (not enter into a room), reach (not reach to).", "hi": "कुछ verbs में 'बारे में', 'वापस', 'फिर से' का अर्थ पहले से है — discuss, return, repeat, reach, enter के साथ about / back / again / to / into मत जोड़िए।" },
+    { "en": "Use 'for' with a period of time and 'since' with a starting point: for two years, since 2022, since Monday.", "hi": "समय की अवधि के साथ for (for two years), और शुरुआत के बिंदु के साथ since (since 2022, since Monday)।" },
+    { "en": "State verbs (have for possession, know, understand, believe, own, want) are not normally used in continuous tenses: I have a car, I know him, I understand.", "hi": "स्थिति बताने वाले verbs (have = पास होना, know, understand, believe, want) आम तौर पर -ing रूप में नहीं आते — I have a car, न कि I am having a car।" },
+    { "en": "'One of' is always followed by a plural noun and a singular verb: One of my friends is a pilot.", "hi": "One of के बाद noun plural होता है, पर verb singular — One of my friends is a pilot।" },
+    { "en": "Senior, junior, superior, inferior, prior and prefer take 'to', not 'than': He is senior to me.", "hi": "senior, junior, superior, inferior, prior, prefer के साथ than नहीं, to लगता है — He is senior to me।" },
+    { "en": "Avoid Indian-only or Hindi-style expressions in international or formal English: cousin brother → cousin; do one thing → here's what you can do; revert (meaning reply) → reply; prepone → bring forward; do the needful → please do what is needed; today morning → this morning.", "hi": "कुछ शब्द सिर्फ़ भारत में चलते हैं — cousin brother, do one thing, revert (जवाब देने के अर्थ में), prepone, do the needful, today morning। बाहर के लोगों से बात करते समय या परीक्षा में इनके स्टैंडर्ड रूप इस्तेमाल करें।" }
+  ],
+  "formulas": [
+    { "formula": "discuss / reach / return / enter + object (no extra preposition)", "example": "We discussed the budget." },
+    { "formula": "for + period of time | since + starting point", "example": "I have lived here for six years / since 2019." },
+    { "formula": "One of + the/my + plural noun + singular verb", "example": "One of my colleagues is on leave." },
+    { "formula": "senior / junior / superior / prefer + to", "example": "She is junior to me but prefers tea to coffee." },
+    { "formula": "Subject + have/has (possession) — no -ing", "example": "My father has two scooters." }
+  ],
+  "examples": {
+    "basic": [
+      { "en": "I have a red car.", "hi": "मेरे पास एक लाल कार है।" },
+      { "en": "She is my cousin.", "hi": "वह मेरी चचेरी बहन है।" },
+      { "en": "We reached the station at nine.", "hi": "हम नौ बजे स्टेशन पहुँचे।" },
+      { "en": "Please lend me your pen.", "hi": "कृपया मुझे अपना पेन दे दो (उधार)।" },
+      { "en": "I got up early this morning.", "hi": "मैं आज सुबह जल्दी उठा।" }
+    ],
+    "intermediate": [
+      { "en": "We discussed the new project in the meeting.", "hi": "हमने मीटिंग में नए प्रोजेक्ट पर चर्चा की।" },
+      { "en": "I have been working here for three years.", "hi": "मैं यहाँ तीन साल से काम कर रहा हूँ।" },
+      { "en": "One of my friends lives in Canada.", "hi": "मेरा एक दोस्त कनाडा में रहता है।" },
+      { "en": "He returned from Kolkata last night.", "hi": "वह कल रात कोलकाता से लौटा।" },
+      { "en": "I graduated from Delhi University in 2020.", "hi": "मैंने 2020 में दिल्ली यूनिवर्सिटी से ग्रेजुएशन किया।" }
+    ],
+    "advanced": [
+      { "en": "Mr Rao is senior to me, but he never makes me feel junior.", "hi": "राव साहब मुझसे सीनियर हैं, लेकिन वे कभी मुझे जूनियर महसूस नहीं होने देते।" },
+      { "en": "Could you please reply by Friday?", "hi": "क्या आप कृपया शुक्रवार तक जवाब दे सकते हैं?" },
+      { "en": "The client asked us to bring the meeting forward to Tuesday.", "hi": "क्लाइंट ने हमें मीटिंग पहले करके मंगलवार को रखने को कहा।" },
+      { "en": "Neither of them is coming to the wedding.", "hi": "उन दोनों में से कोई भी शादी में नहीं आ रहा।" },
+      { "en": "Here's what you can do: call the bank and block the card first.", "hi": "आप ऐसा कीजिए: पहले बैंक को फ़ोन करके कार्ड ब्लॉक करवाइए।" }
+    ]
+  },
+  "correctIncorrect": [
+    { "incorrect": "Let's discuss about the salary.", "correct": "Let's discuss the salary.", "why": "Discuss means 'talk about', so 'about' is extra. (You can say 'talk about' or 'have a discussion about'.)", "whyHindi": "discuss में 'के बारे में' पहले से है, इसलिए about नहीं लगता। 'talk about the salary' भी सही है।" },
+    { "incorrect": "When will you return back?", "correct": "When will you return?", "why": "Return already means 'come back'; 'back' is repeated.", "whyHindi": "return का मतलब ही 'वापस आना' है, back दोबारा लगाना बेकार है। 'come back' भी कह सकते हैं।" },
+    { "incorrect": "He is my cousin brother.", "correct": "He is my cousin.", "why": "In standard English 'cousin' is used for both male and female cousins.", "whyHindi": "अंग्रेज़ी में cousin लड़के और लड़की दोनों के लिए होता है — cousin brother / cousin sister नहीं कहते।" },
+    { "incorrect": "I am having a car.", "correct": "I have a car.", "why": "'Have' meaning possession is a state verb and is not used in the continuous form. ('I am having lunch' is fine, because it is an action.)", "whyHindi": "पास होने के अर्थ में have का -ing रूप नहीं बनता। हाँ, 'I am having lunch' (खाना खा रहा हूँ) सही है, क्योंकि वह एक क्रिया है।" },
+    { "incorrect": "Do one thing, send me the file by email.", "correct": "Here's what you can do: send me the file by email.", "why": "'Do one thing' is a direct translation of 'एक काम करो'. Simply say 'Please send me the file by email' or 'Why don't you send me the file?'", "whyHindi": "'Do one thing' हिंदी 'एक काम करो' का शब्दशः अनुवाद है। सीधे 'Please send me the file' या 'Why don't you...' कहिए।" },
+    { "incorrect": "Please revert with your answer.", "correct": "Please reply with your answer.", "why": "Outside India, 'revert' means 'go back to an earlier state'. To ask for an answer, use 'reply', 'respond' or 'get back to me'.", "whyHindi": "Revert का असली मतलब है 'पुरानी स्थिति में लौटना'। जवाब माँगने के लिए reply, respond या get back to me कहें।" },
+    { "incorrect": "The exam has been preponed to Monday.", "correct": "The exam has been brought forward to Monday.", "why": "'Prepone' is understood in India but not in most other countries. Use 'bring forward' or 'move up'.", "whyHindi": "Prepone भारत में चलता है, पर विदेश में लोग इसे नहीं समझते। bring forward या move up बोलें।" },
+    { "incorrect": "I am working here since two years.", "correct": "I have been working here for two years.", "why": "Use 'for' with a length of time, and the present perfect continuous for an action that started in the past and continues now.", "whyHindi": "अवधि (two years) के साथ for आता है, और 'से कर रहा हूँ' के लिए have been working लगता है।" },
+    { "incorrect": "He is senior than me.", "correct": "He is senior to me.", "why": "Senior and junior are Latin comparatives and take 'to', not 'than'.", "whyHindi": "senior/junior के साथ than नहीं, to लगता है।" },
+    { "incorrect": "One of my friend is a doctor.", "correct": "One of my friends is a doctor.", "why": "'One of' is followed by a plural noun (friends) but a singular verb (is).", "whyHindi": "One of के बाद friends (plural) आएगा, लेकिन verb is (singular) रहेगा।" },
+    { "incorrect": "I passed out from IIT in 2018.", "correct": "I graduated from IIT in 2018.", "why": "To 'pass out' usually means to faint. Use 'graduate' or 'complete my degree'.", "whyHindi": "'Pass out' का आम मतलब है बेहोश हो जाना। graduated from या completed my degree कहें।" },
+    { "incorrect": "Can you borrow me your charger?", "correct": "Can you lend me your charger?", "why": "You lend something to someone; you borrow something from someone.", "whyHindi": "देने वाला lend करता है, लेने वाला borrow करता है — Can I borrow your charger? या Can you lend me your charger?" },
+    { "incorrect": "I woke up late today morning.", "correct": "I woke up late this morning.", "why": "English uses 'this morning / this evening', not 'today morning'. ('Yesterday morning' and 'tomorrow morning' are correct.)", "whyHindi": "'आज सुबह' = this morning, today morning नहीं। yesterday morning और tomorrow morning सही हैं।" },
+    { "incorrect": "Myself Ankit, from the sales team.", "correct": "I'm Ankit, from the sales team.", "why": "'Myself' is a reflexive pronoun and can't be the subject. Say 'I am...' or 'My name is...'.", "whyHindi": "Myself से परिचय नहीं शुरू होता। 'I am Ankit' या 'My name is Ankit' कहें।" }
+  ],
+  "dailyUse": [
+    { "en": "Let's discuss this after lunch.", "hi": "लंच के बाद इस पर बात करते हैं।" },
+    { "en": "Please get back to me by tomorrow.", "hi": "कृपया कल तक मुझे जवाब दीजिए।" },
+    { "en": "Can I borrow your umbrella?", "hi": "क्या मैं तुम्हारा छाता ले सकता हूँ?" },
+    { "en": "I've been waiting for twenty minutes.", "hi": "मैं बीस मिनट से इंतज़ार कर रहा हूँ।" },
+    { "en": "Can we move the call up to 11 a.m.?", "hi": "क्या हम कॉल पहले करके सुबह 11 बजे रख सकते हैं?" },
+    { "en": "I'll be out of town next week.", "hi": "मैं अगले हफ़्ते शहर से बाहर रहूँगा।" }
+  ],
+  "exercises": {
+    "mcq": [
+      { "id": "m1", "question": "Choose the correct sentence.", "options": ["We will discuss about it tomorrow.", "We will discuss it tomorrow.", "We will discuss on it tomorrow.", "We will discuss regarding about it tomorrow."], "answer": 1, "explanation": "Discuss takes a direct object with no preposition.", "explanationHindi": "discuss के बाद सीधे object आता है — about/on नहीं।" },
+      { "id": "m2", "question": "My sister has been living in Pune ___ 2021.", "options": ["for", "since", "from", "till"], "answer": 1, "explanation": "2021 is a starting point, so use 'since'.", "explanationHindi": "2021 शुरुआत का बिंदु है — since।" },
+      { "id": "m3", "question": "Which sentence is correct?", "options": ["She is senior than me.", "She is senior to me.", "She is more senior than to me.", "She is senior from me."], "answer": 1, "explanation": "Senior takes 'to'.", "explanationHindi": "senior के साथ to लगता है।" },
+      { "id": "m4", "question": "Choose the correct option: 'One of my ___ working in Dubai.'", "options": ["brother is", "brothers are", "brothers is", "brother are"], "answer": 2, "explanation": "One of + plural noun + singular verb.", "explanationHindi": "One of + plural noun + singular verb — brothers is।" },
+      { "id": "m5", "question": "Which is the best way to write this in an email to a client abroad?", "options": ["Kindly revert at the earliest.", "Kindly revert back at the earliest.", "Please reply at your earliest convenience.", "Please do the needful and revert."], "answer": 2, "explanation": "'Reply' is clear everywhere; 'revert' (to mean reply) and 'do the needful' are Indian-English usages.", "explanationHindi": "reply हर जगह समझा जाता है; revert और do the needful भारतीय अंग्रेज़ी के प्रयोग हैं।" },
+      { "id": "m6", "question": "Choose the correct sentence.", "options": ["I am knowing him for years.", "I know him since years.", "I have known him for years.", "I am known him for years."], "answer": 2, "explanation": "'Know' is a state verb: use the present perfect simple with 'for'.", "explanationHindi": "know का -ing रूप नहीं बनता; 'सालों से जानता हूँ' = I have known him for years।" },
+      { "id": "m7", "question": "Which word means 'to move an event to an earlier time' in standard international English?", "options": ["prepone", "bring forward", "postpone", "put off"], "answer": 1, "explanation": "'Bring forward' is standard. 'Prepone' is Indian English; postpone and put off mean the opposite.", "explanationHindi": "bring forward मानक अंग्रेज़ी है; prepone सिर्फ़ भारत में चलता है।" },
+      { "id": "m8", "question": "Choose the correct sentence.", "options": ["Can you borrow me ₹500?", "Can you lend me ₹500?", "Can you lend from me ₹500?", "Can you borrow to me ₹500?"], "answer": 1, "explanation": "The giver lends; the receiver borrows.", "explanationHindi": "देने वाला lend करता है — Can you lend me ₹500?" },
+      { "id": "m9", "question": "Which sentence is correct?", "options": ["We reached to Jaipur at night.", "We reached at Jaipur at night.", "We reached Jaipur at night.", "We reached in Jaipur at night."], "answer": 2, "explanation": "Reach takes a direct object (no 'to', 'at' or 'in'). You can also say 'arrived in Jaipur'.", "explanationHindi": "reach के बाद to/at/in नहीं लगता — reached Jaipur।" }
+    ],
+    "fillBlank": [
+      { "id": "f1", "sentence": "I have been learning the guitar ___ six months. (period of time)", "answer": "for", "accept": [], "hint": "for or since?", "explanation": "Six months is a period of time, so use 'for'." },
+      { "id": "f2", "sentence": "One of my ___ is getting married in December. (colleague)", "answer": "colleagues", "accept": [], "hint": "one of + ?", "explanation": "'One of' is followed by a plural noun." },
+      { "id": "f3", "sentence": "My manager is senior ___ me by ten years. (preposition)", "answer": "to", "accept": [], "hint": "senior + ?", "explanation": "Senior takes 'to'." },
+      { "id": "f4", "sentence": "I ___ a flat in Thane. (have — possession, present)", "answer": "have", "accept": ["own"], "hint": "state verb", "explanation": "Possession: simple present, not continuous." },
+      { "id": "f5", "sentence": "Can I ___ your notes for the exam? (take for a short time)", "answer": "borrow", "accept": [], "hint": "lend or borrow?", "explanation": "The person who takes something for a short time borrows it." },
+      { "id": "f6", "sentence": "I had a headache ___ morning, so I skipped breakfast. (today's morning)", "answer": "this", "accept": [], "hint": "not 'today'", "explanation": "English says 'this morning', not 'today morning'." }
+    ],
+    "correction": [
+      { "id": "c1", "incorrect": "Please repeat it again.", "correct": "Please repeat it.", "accept": ["Please say it again.", "Please repeat that."], "explanation": "Repeat already means 'say again'." },
+      { "id": "c2", "incorrect": "He is my cousin sister's husband.", "correct": "He is my cousin's husband.", "accept": [], "explanation": "Standard English says 'cousin', not 'cousin sister'." },
+      { "id": "c3", "incorrect": "She is living in Kochi since 2015.", "correct": "She has been living in Kochi since 2015.", "accept": ["She has lived in Kochi since 2015."], "explanation": "An action that started in the past and continues now needs the present perfect (continuous)." },
+      { "id": "c4", "incorrect": "We should discuss about the budget.", "correct": "We should discuss the budget.", "accept": ["We should talk about the budget."], "explanation": "Discuss does not take 'about'." },
+      { "id": "c5", "incorrect": "The shop owner returned back my money.", "correct": "The shop owner returned my money.", "accept": ["The shop owner gave back my money.", "The shop owner gave my money back.", "The shop owner paid back my money.", "The shop owner paid my money back."], "explanation": "Return already means 'give back'." },
+      { "id": "c6", "incorrect": "I am understanding your point.", "correct": "I understand your point.", "accept": ["I understand what you mean."], "explanation": "Understand is a state verb and is not normally used in the continuous." }
+    ]
+  }
+}

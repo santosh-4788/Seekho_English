@@ -1,0 +1,115 @@
+{
+  "slug": "natural-conversation",
+  "kind": "lesson",
+  "title": "Natural Conversation",
+  "hindiTitle": "स्वाभाविक बातचीत",
+  "minutes": 25,
+  "intro": {
+    "en": "Sound natural, not textbook: use fillers and softeners the way fluent speakers do, make small talk that flows, react with the right phrase, and shift register smoothly between the boardroom and the canteen.",
+    "hi": "किताबी नहीं, स्वाभाविक अंग्रेज़ी बोलिए: fillers और softeners का वैसा इस्तेमाल जैसा fluent लोग करते हैं, बहती हुई small talk, सही मौक़े पर सही प्रतिक्रिया, और बोर्डरूम से कैंटीन तक भाषा के स्तर (register) को सहजता से बदलना।"
+  },
+  "sections": [
+    {
+      "heading": "Fillers and thinking time",
+      "en": "Fluent speakers are not people who never hesitate; they hesitate naturally. Short fillers buy you a second to think without long silences or repeated 'umm'. Use them lightly — one per answer, not one per sentence. Overusing 'basically' and 'actually' is a common habit to break.",
+      "hi": "Fluent होने का मतलब यह नहीं कि आप कभी रुकते नहीं — बल्कि यह कि आप स्वाभाविक तरीके से रुकते हैं। छोटे fillers आपको सोचने का एक पल देते हैं, बिना लंबी चुप्पी या बार-बार 'umm' के। इन्हें थोड़ा-थोड़ा इस्तेमाल कीजिए — हर जवाब में एक, हर वाक्य में नहीं। हर दूसरे वाक्य में 'basically' और 'actually' बोलना बहुत आम आदत है जिसे छोड़ना चाहिए।",
+      "table": {
+        "columns": ["Purpose", "Natural fillers"],
+        "rows": [
+          ["Thinking time", "Let me think… / That's a good question. / Hmm, how do I put this?"],
+          ["Searching for a word", "What's the word… / It's a kind of… / You know, the thing that…"],
+          ["Rephrasing", "I mean… / What I'm trying to say is… / Or rather…"],
+          ["Approximating", "sort of / kind of / or so / something like that"],
+          ["Returning to topic", "Anyway… / So, where was I? / Coming back to…"]
+        ]
+      },
+      "examples": [
+        { "en": "Hmm, how do I put this? The new process is faster, but it's sort of confusing at first.", "hi": "हम्म, कैसे कहूँ? नई प्रक्रिया तेज़ है, पर शुरू में थोड़ी उलझन वाली है।" },
+        { "en": "We'll need, I don't know, thirty or so people for the off-site.", "hi": "ऑफ़-साइट के लिए हमें, पता नहीं, लगभग तीस लोग चाहिए होंगे।", "note": "'or so' = approximately" }
+      ]
+    },
+    {
+      "heading": "Softeners",
+      "en": "Native speakers constantly soften what they say so it doesn't sound blunt. Indian learners often translate directly from Hindi, which can make English sound abrupt. Softeners include 'a bit', 'just', 'I was wondering', 'maybe', 'not really', and past tenses used for politeness.",
+      "hi": "Native speakers अपनी बात को लगातार नरम करते रहते हैं ताकि वह रूखी न लगे। हिंदी से सीधे अनुवाद करने पर अंग्रेज़ी अक्सर कठोर लगती है — 'Give me the file' हिंदी के 'फ़ाइल दे दो' जितना नरम नहीं है। 'a bit', 'just', 'I was wondering', 'maybe', 'not really' जैसे softeners और विनम्रता के लिए past tense ('I wanted to ask…') बहुत काम आते हैं।",
+      "table": {
+        "columns": ["Blunt", "Softened"],
+        "rows": [
+          ["Your report is late.", "Your report's running a bit late, isn't it?"],
+          ["I don't like the design.", "I'm not really sure about the design."],
+          ["Give me five minutes.", "Could you just give me five minutes?"],
+          ["Can you help me?", "I was wondering if you could help me with something."],
+          ["That's wrong.", "I think that might not be quite right."],
+          ["I want to ask about my leave.", "I wanted to ask about my leave."]
+        ]
+      },
+      "rules": [
+        { "en": "Past tense softens requests: 'I wanted to ask…', 'I was hoping…' sound gentler than the present.", "hi": "Past tense अनुरोध को नरम बनाता है: 'I wanted to ask…' ज़्यादा विनम्र लगता है।" },
+        { "en": "Negative + positive adjective softens criticism: 'not ideal', 'not great', 'not the best'.", "hi": "नकारात्मक + अच्छा शब्द आलोचना को नरम करता है: 'not ideal' = बुरा, पर विनम्रता से।" }
+      ]
+    },
+    {
+      "heading": "Small talk and reacting naturally",
+      "en": "Small talk builds relationships before and after meetings. Keep topics safe (weather, travel, weekend, food, cricket, festivals), ask follow-up questions, and share a little about yourself. Just as important is reacting: short responses show you are listening and keep the conversation alive.",
+      "hi": "Small talk मीटिंग से पहले और बाद रिश्ते बनाती है। विषय सुरक्षित रखिए — मौसम, यात्रा, वीकेंड, खाना, क्रिकेट, त्योहार — और सैलरी, धर्म, राजनीति, 'शादी कब कर रहे हो?' जैसे सवालों से बचिए। Follow-up सवाल पूछिए और अपने बारे में भी थोड़ा बताइए। उतना ही ज़रूरी है प्रतिक्रिया देना — छोटे-छोटे जवाब बताते हैं कि आप सुन रहे हैं और बातचीत चलती रहती है।",
+      "examples": [
+        { "en": "A: How was the drive in? — B: Not too bad, actually. The flyover's finally open, so it took half the time. How about you?", "hi": "A: आना कैसा रहा? — B: ठीक था। फ़्लाईओवर आख़िर खुल गया, आधा समय लगा। आपका?", "note": "Answer + detail + return the question" },
+        { "en": "A: Did you do anything nice over Diwali? — B: We went back to Indore to see my parents. It was lovely, but I ate far too much!", "hi": "A: दिवाली पर कुछ अच्छा किया? — B: हम इंदौर गए थे मम्मी-पापा से मिलने। बहुत अच्छा रहा, पर खाना बहुत ज़्यादा खा लिया!" }
+      ],
+      "table": {
+        "columns": ["Situation", "Natural reactions"],
+        "rows": [
+          ["Good news", "That's brilliant! / Congratulations — well deserved. / Oh, that's great to hear."],
+          ["Bad news", "Oh no, I'm sorry to hear that. / That must be really tough."],
+          ["Surprise", "Really? / No way! / You're joking!"],
+          ["Agreement", "Tell me about it! / I know, right? / Exactly."],
+          ["Showing interest", "Oh, really? How come? / What happened then? / That sounds fun."],
+          ["Sympathy for a small problem", "Ugh, that's annoying. / Oh, what a pain."]
+        ]
+      },
+      "rules": [
+        { "en": "'Tell me about it!' usually means 'I completely agree — I've experienced that too', not a request for details.", "hi": "'Tell me about it!' का मतलब अक्सर 'बिल्कुल, मेरे साथ भी यही होता है' होता है — ब्योरा माँगना नहीं।" }
+      ]
+    },
+    {
+      "heading": "Shifting register",
+      "en": "Register is the level of formality. Expert speakers move between registers within minutes: formal with the regional head, neutral in a team meeting, casual with a friend at lunch. The same idea changes its words, length and grammar.",
+      "hi": "Register यानी भाषा की औपचारिकता का स्तर। कुशल वक्ता कुछ ही मिनटों में स्तर बदल लेते हैं: रीजनल हेड के साथ औपचारिक, टीम मीटिंग में सामान्य, और लंच पर दोस्त के साथ बेतकल्लुफ़। एक ही विचार के शब्द, लंबाई और व्याकरण बदल जाते हैं। ग़लत स्तर — जैसे बॉस से 'Yo, what's up?' या दोस्त से 'I would be grateful if…' — दोनों अजीब लगते हैं।",
+      "table": {
+        "columns": ["Formal", "Neutral", "Casual"],
+        "rows": [
+          ["I'm afraid I won't be able to attend.", "Sorry, I can't make it.", "Can't make it, sorry!"],
+          ["Would you like to join us for lunch?", "Do you want to join us for lunch?", "Lunch? Coming?"],
+          ["I would appreciate your feedback.", "Let me know what you think.", "Thoughts?"],
+          ["I apologise for the delay.", "Sorry for the delay.", "Sorry, my bad!"],
+          ["Could you clarify what you mean?", "What do you mean?", "Meaning?"]
+        ]
+      },
+      "rules": [
+        { "en": "Casual register uses contractions, ellipsis (dropping words) and phrasal verbs.", "hi": "Casual स्तर में contractions, शब्द छोड़ देना ('Coming?') और phrasal verbs आम हैं।" },
+        { "en": "When unsure, choose neutral — it is safe in almost every workplace situation.", "hi": "शक हो तो neutral चुनिए — यह लगभग हर ऑफ़िस स्थिति में सुरक्षित है।" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "rewrite", "prompt": "Soften it: I don't like this colour scheme.", "answer": "I'm not really sure about this colour scheme.", "accept": ["I'm not sure about this colour scheme.", "I'm not really sold on this colour scheme.", "I'm not a big fan of this colour scheme.", "I'm not really a fan of this colour scheme."], "explanation": "'Not really sure about' softens dislike." },
+    { "id": "p2", "type": "rewrite", "prompt": "Soften it: Can you help me with Excel?", "answer": "I was wondering if you could help me with Excel.", "accept": ["I was wondering if you could help me with Excel?", "Could you help me with Excel?", "Could you possibly help me with Excel?", "Would you mind helping me with Excel?"], "explanation": "'I was wondering if…' is a gentle request." },
+    { "id": "p3", "type": "answer", "prompt": "Your colleague says: 'I got the promotion!' Give a natural reaction.", "answer": "Congratulations!", "accept": ["That's brilliant!", "Congratulations, well deserved!", "That's great news!", "Congrats!", "That's great to hear!", "Well done!"], "explanation": "Celebrate good news warmly." },
+    { "id": "p4", "type": "answer", "prompt": "Your friend says: 'My flight got cancelled.' Give a natural reaction.", "answer": "Oh no, that's annoying!", "accept": ["Oh no!", "Oh no, I'm sorry to hear that.", "Ugh, what a pain!", "Oh no, that's a pain.", "That's annoying!"], "explanation": "Show sympathy for a small problem." },
+    { "id": "p5", "type": "rewrite", "prompt": "Make it casual (to a close friend): I'm afraid I won't be able to attend.", "answer": "Can't make it, sorry!", "accept": ["Sorry, I can't make it.", "Sorry, can't make it!", "I can't make it, sorry!"], "explanation": "Casual register: shorter, contractions, dropped subject." },
+    { "id": "p6", "type": "rewrite", "prompt": "Make it formal (to a senior client): Sorry, my bad!", "answer": "I apologise for the error.", "accept": ["I apologise for the mistake.", "I apologise for my mistake.", "Please accept my apologies for the error.", "I'm sorry for the error.", "I apologise for the oversight."], "explanation": "Formal register: full words, 'apologise'." },
+    { "id": "p7", "type": "fill", "prompt": "We need thirty ___ so chairs. (लगभग)", "answer": "or", "accept": [], "explanation": "'Thirty or so' = about thirty." },
+    { "id": "p8", "type": "translate", "prompt": "मैं आपसे अपनी छुट्टी के बारे में पूछना चाह रहा था।", "answer": "I wanted to ask you about my leave.", "accept": ["I was wanting to ask you about my leave.", "I wanted to ask about my leave.", "I was hoping to ask you about my leave.", "I was wondering if I could ask you about my leave."], "explanation": "Past tense softens the request." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Which is the most natural softened version of 'Your slides have mistakes'?", "options": ["Your slides are wrong.", "There might be a couple of small things to fix on the slides.", "Mistakes everywhere.", "You made mistakes, fix them."], "answer": 1, "explanation": "'Might', 'a couple of' and 'small' soften the message.", "explanationHindi": "'might', 'a couple of' और 'small' बात को नरम बनाते हैं।" },
+    { "id": "q2", "question": "A colleague says, 'The traffic was terrible today.' You reply 'Tell me about it!' You mean…", "options": ["Please describe the traffic.", "I completely agree; I had the same experience.", "I don't believe you.", "I wasn't listening."], "answer": 1, "explanation": "An idiomatic way of agreeing strongly.", "explanationHindi": "इसका अर्थ है 'बिल्कुल, मेरे साथ भी यही हुआ' — पूरी सहमति।" },
+    { "id": "q3", "question": "Which small-talk topic is safest with a new client?", "options": ["Their salary", "Their religion", "Their weekend or travel", "Why they aren't married"], "answer": 2, "explanation": "Keep small talk light and non-personal.", "explanationHindi": "Small talk हल्की और ग़ैर-निजी रखिए — वीकेंड, यात्रा सुरक्षित विषय हैं।" },
+    { "id": "q4", "question": "Which register suits a WhatsApp message to a close teammate?", "options": ["I would be most grateful for your kind consideration.", "Free for chai at 4?", "Kindly confirm your availability for refreshments.", "It is requested that you attend tea."], "answer": 1, "explanation": "Casual register fits a close teammate.", "explanationHindi": "क़रीबी साथी के लिए casual भाषा ठीक है।" },
+    { "id": "q5", "question": "Why does 'I wanted to ask…' sound polite?", "options": ["It is the future tense.", "Using the past tense creates distance, which softens the request.", "It is grammatically incorrect.", "It is more direct."], "answer": 1, "explanation": "Past forms are a common politeness strategy.", "explanationHindi": "Past tense थोड़ी दूरी बनाता है, जिससे अनुरोध नरम लगता है।" },
+    { "id": "q6", "question": "What is the problem with saying 'basically' in every sentence?", "options": ["It is a rude word.", "Overused fillers distract listeners and sound nervous.", "It is too formal.", "It is British only."], "answer": 1, "explanation": "Fillers should be occasional.", "explanationHindi": "बार-बार filler बोलने से ध्यान भटकता है और घबराहट दिखती है।" },
+    { "id": "q7", "question": "Your colleague tells you their father is in hospital. Which reaction fits?", "options": ["No way!", "Oh, I'm sorry to hear that. I hope he's better soon.", "Tell me about it!", "Cool."], "answer": 1, "explanation": "Serious news needs sincere sympathy.", "explanationHindi": "गंभीर ख़बर पर सच्ची सहानुभूति दिखाइए।" },
+    { "id": "q8", "question": "Which reply keeps small talk going best? A: 'How was your weekend?'", "options": ["Fine.", "Good.", "Really nice — we finally tried that new Kerala restaurant in Koramangala. Have you been?", "Why?"], "answer": 2, "explanation": "Detail plus a return question keeps the conversation flowing.", "explanationHindi": "थोड़ा ब्योरा और वापस सवाल पूछने से बातचीत चलती रहती है।" },
+    { "id": "q9", "question": "Which is the neutral version of 'Thoughts?'", "options": ["Let me know what you think.", "I would be deeply obliged for your esteemed opinion.", "Speak.", "Thoughts???"], "answer": 0, "explanation": "Neutral register: polite but not stiff.", "explanationHindi": "Neutral स्तर: विनम्र पर भारी नहीं।" }
+  ]
+}

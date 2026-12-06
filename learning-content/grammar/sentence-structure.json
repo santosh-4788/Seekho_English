@@ -1,0 +1,92 @@
+{
+  "slug": "sentence-structure",
+  "title": "Sentence Structure",
+  "hindiTitle": "वाक्य संरचना (Sentence Structure)",
+  "category": "sentences",
+  "level": "B1",
+  "order": 27,
+  "summary": "Basic English word order (Subject–Verb–Object), the four sentence types, and how to avoid fragments and run-on sentences.",
+  "hindiExplanation": "अंग्रेज़ी वाक्य का क्रम हिंदी से अलग है। हिंदी में हम कहते हैं 'मैं चाय पीता हूँ' (कर्ता–कर्म–क्रिया), लेकिन अंग्रेज़ी में 'I drink tea' (Subject–Verb–Object) — verb बीच में आता है। हर पूरे वाक्य में कम से कम एक subject और एक finite verb होना ज़रूरी है। वाक्य चार तरह के होते हैं: Simple (एक clause), Compound (दो बराबर clauses जो and, but, or, so से जुड़े हों), Complex (एक main clause + एक dependent clause जो because, when, although, if जैसे शब्दों से शुरू हो) और Compound-complex (दोनों का मेल)। अधूरा वाक्य (fragment), जैसे 'Because I was late.', और बिना सही जोड़ के चिपके वाक्य (run-on) लिखने में सबसे आम गलतियाँ हैं।",
+  "definition": "Sentence structure is the way words, phrases and clauses are arranged in a sentence. A clause has a subject and a finite verb; an independent clause can stand alone as a sentence, while a dependent clause cannot.",
+  "rules": [
+    { "en": "The normal English order is Subject + Verb + Object (+ Place + Time): Ravi bought a phone in Delhi yesterday.", "hi": "अंग्रेज़ी में सामान्य क्रम है Subject + Verb + Object, फिर जगह और फिर समय — Ravi bought a phone in Delhi yesterday। verb को अंत में न ले जाएँ।" },
+    { "en": "The five basic patterns are: S+V (She smiled), S+V+O (She wrote a letter), S+V+Complement (She is a nurse), S+V+Indirect Object+Direct Object (She gave me a gift), S+V+O+Complement (They made him captain).", "hi": "पाँच मूल ढाँचे: S+V (She smiled), S+V+O (She wrote a letter), S+V+C (She is a nurse), S+V+IO+DO (She gave me a gift), S+V+O+C (They made him captain)।" },
+    { "en": "A simple sentence has one independent clause. A compound sentence joins two independent clauses with a coordinating conjunction (for, and, nor, but, or, yet, so) or a semicolon.", "hi": "Simple sentence में एक ही clause होता है। Compound sentence में दो स्वतंत्र clauses and, but, or, so, yet जैसे शब्दों से (या semicolon से) जुड़े होते हैं।" },
+    { "en": "A complex sentence has one independent clause and at least one dependent clause, introduced by words like because, although, when, if, while, since, who, which or that.", "hi": "Complex sentence में एक main clause और कम से कम एक dependent clause होता है, जो because, although, when, if, who, which, that जैसे शब्दों से शुरू होता है।" },
+    { "en": "A compound-complex sentence has at least two independent clauses and at least one dependent clause.", "hi": "Compound-complex sentence में कम से कम दो स्वतंत्र clauses और कम से कम एक dependent clause होता है।" },
+    { "en": "Avoid fragments (an incomplete sentence missing a subject, a verb or a main clause) and run-ons (two sentences joined with no punctuation or only a comma).", "hi": "Fragment यानी अधूरा वाक्य (जैसे 'Because the bus was late.') और run-on यानी बिना सही जोड़ के चिपके दो वाक्य — दोनों से बचें। Fragment को main clause से जोड़ें; run-on को full stop, semicolon या conjunction से अलग करें।" }
+  ],
+  "formulas": [
+    { "formula": "Subject + Verb + Object + Place + Time", "example": "We watched a movie at PVR last night." },
+    { "formula": "Simple: Independent clause", "example": "The train arrived late." },
+    { "formula": "Compound: Independent clause + , + and/but/or/so + Independent clause", "example": "The train arrived late, so I took an auto." },
+    { "formula": "Complex: Dependent clause (Because/When/If...) + , + Independent clause", "example": "Because the train arrived late, I missed the meeting." },
+    { "formula": "Compound-complex: Independent clause + conjunction + Independent clause + Dependent clause", "example": "I missed the meeting, but my boss understood because the trains were delayed." }
+  ],
+  "examples": {
+    "basic": [
+      { "en": "The baby is sleeping.", "hi": "बच्चा सो रहा है।" },
+      { "en": "Meera drinks coffee every morning.", "hi": "मीरा हर सुबह कॉफ़ी पीती है।" },
+      { "en": "My uncle is a farmer.", "hi": "मेरे चाचा किसान हैं।" },
+      { "en": "Dad gave me a new watch.", "hi": "पापा ने मुझे एक नई घड़ी दी।" },
+      { "en": "I like mangoes, but my brother likes bananas.", "hi": "मुझे आम पसंद हैं, लेकिन मेरे भाई को केले पसंद हैं।" }
+    ],
+    "intermediate": [
+      { "en": "The class elected Tanvi monitor.", "hi": "कक्षा ने तन्वी को मॉनिटर चुना।" },
+      { "en": "We can take the metro, or we can book a cab.", "hi": "हम मेट्रो ले सकते हैं, या कैब बुक कर सकते हैं।" },
+      { "en": "When the power went off, the children lit candles.", "hi": "जब बिजली चली गई, तो बच्चों ने मोमबत्तियाँ जलाईं।" },
+      { "en": "I didn't go to the gym because I had a fever.", "hi": "मैं जिम नहीं गया क्योंकि मुझे बुख़ार था।" },
+      { "en": "The book that you lent me is very interesting.", "hi": "जो किताब तुमने मुझे दी थी, वह बहुत दिलचस्प है।" }
+    ],
+    "advanced": [
+      { "en": "Although the monsoon arrived late, the farmers had a good harvest.", "hi": "हालाँकि मानसून देर से आया, फिर भी किसानों की फ़सल अच्छी हुई।" },
+      { "en": "The client approved the design, but she asked for changes because the colours looked dull.", "hi": "क्लाइंट ने डिज़ाइन मंज़ूर कर दिया, लेकिन उसने बदलाव माँगे क्योंकि रंग फीके लग रहे थे।" },
+      { "en": "If the server goes down again, call the IT team, and they will restart it.", "hi": "अगर सर्वर फिर से बंद हो जाए, तो आईटी टीम को फ़ोन करना, और वे उसे फिर से चालू कर देंगे।" },
+      { "en": "Those who finish early may leave; the others must stay until five.", "hi": "जो जल्दी काम ख़त्म कर लें, वे जा सकते हैं; बाकी लोगों को पाँच बजे तक रुकना होगा।" },
+      { "en": "Every evening, in the small park near our house, old men discuss politics.", "hi": "हर शाम हमारे घर के पास वाले छोटे पार्क में बुज़ुर्ग राजनीति पर चर्चा करते हैं।" }
+    ]
+  },
+  "correctIncorrect": [
+    { "incorrect": "I tea drink every morning.", "correct": "I drink tea every morning.", "why": "In English the verb comes before the object (S + V + O), unlike Hindi.", "whyHindi": "हिंदी की तरह verb अंत में नहीं आता — पहले verb (drink), फिर object (tea)।" },
+    { "incorrect": "Because I was stuck in traffic.", "correct": "I was late because I was stuck in traffic.", "why": "A 'because' clause alone is a fragment; it needs a main clause.", "whyHindi": "सिर्फ़ because वाला हिस्सा अधूरा वाक्य है; इसके साथ main clause जोड़ें।" },
+    { "incorrect": "The shop was closed we went home.", "correct": "The shop was closed, so we went home.", "why": "This is a run-on: two sentences joined with nothing. Add a conjunction or a full stop.", "whyHindi": "दो वाक्य बिना जोड़ के चिपके हैं (run-on)। so लगाएँ या full stop लगाएँ।" },
+    { "incorrect": "She speaks very well English.", "correct": "She speaks English very well.", "why": "Don't put an adverb between the verb and its object. Order: Subject + Verb + Object + Manner.", "whyHindi": "Verb और object के बीच adverb नहीं आता। क्रम: S + V + O + कैसे (very well)।" },
+    { "incorrect": "My sister she works in a bank.", "correct": "My sister works in a bank.", "why": "Don't repeat the subject with a pronoun.", "whyHindi": "Subject दो बार न लिखें — My sister के बाद she की ज़रूरत नहीं।" },
+    { "incorrect": "Although it was raining, but we played the match.", "correct": "Although it was raining, we played the match.", "why": "Use either 'although' or 'but', not both, in one sentence.", "whyHindi": "एक ही वाक्य में although और but दोनों नहीं आते (हिंदी के 'हालाँकि… लेकिन' जैसा नहीं)।" },
+    { "incorrect": "Very happy to see you.", "correct": "I am very happy to see you.", "why": "In formal writing a sentence needs a subject and a finite verb. (In casual speech this short form is fine.)", "whyHindi": "लिखित अंग्रेज़ी में subject और verb ज़रूरी हैं — I am very happy...।" }
+  ],
+  "dailyUse": [
+    { "en": "I'll call you when I reach home.", "hi": "घर पहुँचकर मैं तुम्हें फ़ोन करूँगा।" },
+    { "en": "The meeting is over, so you can leave now.", "hi": "मीटिंग ख़त्म हो गई है, इसलिए आप अब जा सकते हैं।" },
+    { "en": "Please send me the file that we discussed.", "hi": "कृपया वह फ़ाइल भेज दीजिए जिसकी हमने बात की थी।" },
+    { "en": "If you are free, let's have lunch together.", "hi": "अगर तुम फ़्री हो, तो चलो साथ में लंच करते हैं।" },
+    { "en": "She speaks Tamil at home and English at work.", "hi": "वह घर पर तमिल और ऑफ़िस में अंग्रेज़ी बोलती है।" }
+  ],
+  "exercises": {
+    "mcq": [
+      { "id": "m1", "question": "Choose the sentence with correct word order.", "options": ["She a letter wrote.", "She wrote a letter.", "Wrote she a letter.", "A letter she wrote it."], "answer": 1, "explanation": "English uses Subject + Verb + Object.", "explanationHindi": "क्रम: Subject + Verb + Object।" },
+      { "id": "m2", "question": "What type of sentence is this? 'I was hungry, so I made some Maggi.'", "options": ["Simple", "Compound", "Complex", "Compound-complex"], "answer": 1, "explanation": "Two independent clauses joined by 'so'.", "explanationHindi": "दो स्वतंत्र clauses so से जुड़े हैं — compound।" },
+      { "id": "m3", "question": "What type of sentence is this? 'Although she was tired, she finished the report.'", "options": ["Simple", "Compound", "Complex", "Compound-complex"], "answer": 2, "explanation": "One dependent clause (Although...) + one independent clause.", "explanationHindi": "एक dependent clause (Although...) और एक main clause — complex।" },
+      { "id": "m4", "question": "Which is a fragment?", "options": ["The bus left.", "When the bus left.", "The bus left early.", "I missed the bus."], "answer": 1, "explanation": "'When the bus left' is a dependent clause with no main clause.", "explanationHindi": "'When the bus left' अधूरा है — main clause नहीं है।" },
+      { "id": "m5", "question": "Which is a run-on sentence?", "options": ["I called him, but he was busy.", "I called him. He was busy.", "I called him he was busy.", "I called him because I needed help."], "answer": 2, "explanation": "Two independent clauses with no punctuation or conjunction between them.", "explanationHindi": "दो वाक्य बिना किसी जोड़ या विराम के — run-on।" },
+      { "id": "m6", "question": "Which pattern is 'They named their daughter Ishita'?", "options": ["S + V", "S + V + O", "S + V + O + Complement", "S + V + Complement"], "answer": 2, "explanation": "'their daughter' is the object; 'Ishita' completes it (object complement).", "explanationHindi": "their daughter object है और Ishita उसके बारे में पूरा करता है — S+V+O+C।" },
+      { "id": "m7", "question": "Identify the compound-complex sentence.", "options": ["The phone rang, and I answered it.", "When the phone rang, I answered it.", "When the phone rang, I answered it, but nobody spoke.", "I answered the phone."], "answer": 2, "explanation": "It has a dependent clause (When...) and two independent clauses joined by 'but'.", "explanationHindi": "एक dependent clause (When...) और but से जुड़े दो स्वतंत्र clauses।" },
+      { "id": "m8", "question": "Choose the correct sentence.", "options": ["Although the food was cold, but we ate it.", "Although the food was cold, we ate it.", "The food was cold, although but we ate it.", "Although the food cold, we ate it."], "answer": 1, "explanation": "Use 'although' without 'but', and every clause needs a verb.", "explanationHindi": "although के साथ but नहीं आता, और हर clause में verb चाहिए।" }
+    ],
+    "fillBlank": [
+      { "id": "f1", "sentence": "I wanted to call you, ___ my phone battery was dead. (contrast conjunction)", "answer": "but", "accept": ["yet"], "hint": "coordinating conjunction", "explanation": "'But' joins two contrasting independent clauses." },
+      { "id": "f2", "sentence": "___ it was a holiday, the roads were empty. (reason, at the start of the sentence)", "answer": "Because", "accept": ["Since", "As"], "hint": "subordinating conjunction", "explanation": "A reason clause at the start makes a complex sentence." },
+      { "id": "f3", "sentence": "My grandmother told ___ a story every night. (us — indirect object)", "answer": "us", "accept": [], "hint": "S + V + IO + DO", "explanation": "Pattern: told (V) + us (IO) + a story (DO)." },
+      { "id": "f4", "sentence": "You can pay by cash, ___ you can pay by UPI. (choice)", "answer": "or", "accept": [], "hint": "coordinating conjunction", "explanation": "'Or' gives a choice between two clauses." },
+      { "id": "f5", "sentence": "The laptop ___ I bought last month has stopped working. (relative pronoun for a thing)", "answer": "that", "accept": ["which"], "hint": "relative pronoun", "explanation": "That/which introduces a dependent (relative) clause about a thing." },
+      { "id": "f6", "sentence": "We will start the match ___ the rain stops. (time — as soon as it happens)", "answer": "when", "accept": ["once", "as soon as", "after"], "hint": "time conjunction", "explanation": "A time clause makes this a complex sentence." }
+    ],
+    "correction": [
+      { "id": "c1", "incorrect": "My brother in Bengaluru works.", "correct": "My brother works in Bengaluru.", "accept": [], "explanation": "Put the verb straight after the subject: S + V + Place." },
+      { "id": "c2", "incorrect": "It started raining we ran inside.", "correct": "It started raining, so we ran inside.", "accept": ["It started raining. We ran inside.", "It started raining; we ran inside.", "It started raining and we ran inside.", "It started raining, and we ran inside.", "When it started raining, we ran inside.", "We ran inside because it started raining."], "explanation": "This is a run-on. Separate or join the two clauses correctly." },
+      { "id": "c3", "incorrect": "Although he studied hard, but he failed.", "correct": "Although he studied hard, he failed.", "accept": ["He studied hard, but he failed."], "explanation": "Use either although or but, not both." },
+      { "id": "c4", "incorrect": "The teacher she gave us homework.", "correct": "The teacher gave us homework.", "accept": [], "explanation": "Don't repeat the subject with a pronoun." },
+      { "id": "c5", "incorrect": "If you need help. Call me.", "correct": "If you need help, call me.", "accept": [], "explanation": "'If you need help' is a fragment; join it to the main clause with a comma." }
+    ]
+  }
+}

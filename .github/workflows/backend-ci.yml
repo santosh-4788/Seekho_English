@@ -1,0 +1,41 @@
+# Builds and tests the ASP.NET Core backend on every change. This does NOT host the API:
+# GitHub Actions is never used as a server. Download the "api-publish" artifact to deploy it yourself.
+name: Backend CI
+
+on:
+  push:
+    branches: [main]
+    paths: ['backend/**', 'learning-content/**', '.github/workflows/backend-ci.yml']
+  pull_request:
+    paths: ['backend/**', 'learning-content/**']
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate learning content
+        run: node ../learning-content/tools/validate.mjs
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 9.0.x
+      - run: dotnet restore
+      - run: dotnet build --no-restore -c Release
+      - run: dotnet test --no-build -c Release --logger "console;verbosity=normal"
+      - name: Publish framework-dependent build
+        run: dotnet publish EnglishLearning.API -c Release -o ../publish/api --no-build
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'push'
+        with:
+          name: api-publish
+          path: publish/api
+          retention-days: 14

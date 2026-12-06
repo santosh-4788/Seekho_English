@@ -1,0 +1,90 @@
+{
+  "slug": "prepositions",
+  "title": "Prepositions",
+  "hindiTitle": "संबंधसूचक अव्यय (Preposition)",
+  "category": "parts-of-speech",
+  "level": "A2",
+  "order": 7,
+  "summary": "Small words like in, on, at, to, and from that show place, time, direction, and relationship.",
+  "hindiExplanation": "Preposition वह छोटा शब्द है जो noun या pronoun का वाक्य के बाकी हिस्से से संबंध बताता है — जगह (in the box), समय (at 5 o'clock), दिशा (to Delhi)। Hindi में ये शब्द noun के बाद आते हैं (मेज़ पर, घर में), पर English में पहले आते हैं — on the table, in the house, इसीलिए इन्हें pre-position कहते हैं। सबसे ज़्यादा उलझन in, on, at में होती है: समय के लिए at (ठीक वक़्त), on (दिन/तारीख़), in (महीना, साल, लंबा समय)। कुछ verbs के साथ preposition बिल्कुल नहीं लगता, जैसे discuss, enter, reach — 'discuss about' और 'reach to' भारत में आम गलतियाँ हैं।",
+  "definition": "A preposition is a word placed before a noun or pronoun to show its relation to another word in the sentence — in place, time, direction, or manner.",
+  "rules": [
+    { "en": "Time — use 'at' for exact times and points (at 7 o'clock, at noon, at night), 'on' for days and dates (on Monday, on 15 August, on Diwali day), and 'in' for months, years, seasons, and parts of the day (in May, in 2025, in winter, in the morning).", "hi": "समय: at — ठीक समय (at 7), on — दिन/तारीख़ (on Sunday), in — महीना, साल, मौसम, दिन का हिस्सा (in June, in the evening)।" },
+    { "en": "Place — use 'at' for a point or address (at the gate, at 21 MG Road), 'on' for a surface or a line (on the table, on the wall, on the road), and 'in' for an enclosed space or area (in the room, in Pune, in India).", "hi": "जगह: at — एक बिंदु (at the bus stop), on — सतह पर (on the table), in — किसी चीज़ के अंदर या शहर/देश में (in the bag, in Mumbai)।" },
+    { "en": "Direction — 'to' shows movement towards a place (go to Delhi), 'into' shows movement inside (jump into the pool), 'from' shows the starting point, and 'towards' shows direction.", "hi": "दिशा: to — की ओर/तक (go to school), into — अंदर की ओर (into the room), from — से (from Lucknow)।" },
+    { "en": "Some verbs take a direct object with NO preposition: discuss, enter, reach, attend, marry, resemble, order, request. (discuss the plan, reach home, enter the room)", "hi": "discuss, enter, reach, attend, marry, resemble — इनके बाद about/to/into नहीं लगता। discuss the matter, reach Delhi, enter the hall।" },
+    { "en": "Use 'since' with a point of time and 'for' with a length of time: since 2020, since Monday; for two years, for three hours.", "hi": "since — कब से (since 2019, since morning); for — कितनी देर से (for 2 hours, for 5 years)।" },
+    { "en": "No preposition before 'next', 'last', 'this', 'every', 'today', 'tomorrow', 'yesterday', or 'home' after go/come: I'll see you next Monday. Come home.", "hi": "next, last, this, every, today, tomorrow से पहले on/in/at नहीं लगता — next Sunday, last year। go home में to नहीं लगता।" },
+    { "en": "After a preposition, use a noun, pronoun (object form), or -ing verb: She is good at singing. Talk to me.", "hi": "Preposition के बाद noun, object pronoun या verb+ing आता है — interested in learning, with him।" }
+  ],
+  "formulas": [
+    { "formula": "at + clock time / point; on + day / date; in + month / year / season", "example": "at 6 pm on Friday in July" },
+    { "formula": "Subject + be + in / on / at + place", "example": "The keys are on the table." },
+    { "formula": "Subject + verb of movement + to / into / from + place", "example": "She walked into the classroom." },
+    { "formula": "since + point of time; for + period of time", "example": "I have lived here since 2018 / for seven years." },
+    { "formula": "preposition + noun / pronoun / verb-ing", "example": "He is fond of reading." }
+  ],
+  "examples": {
+    "basic": [
+      { "en": "The book is on the table.", "hi": "किताब मेज़ पर है।" },
+      { "en": "The cat is under the bed.", "hi": "बिल्ली बिस्तर के नीचे है।" },
+      { "en": "I live in Pune.", "hi": "मैं पुणे में रहता हूँ।" },
+      { "en": "School starts at nine o'clock.", "hi": "स्कूल नौ बजे शुरू होता है।" },
+      { "en": "My birthday is on 5 May.", "hi": "मेरा जन्मदिन 5 मई को है।" }
+    ],
+    "intermediate": [
+      { "en": "We go to my grandparents' village in the summer holidays.", "hi": "हम गर्मी की छुट्टियों में दादा-दादी के गाँव जाते हैं।" },
+      { "en": "Wait for me at the station.", "hi": "स्टेशन पर मेरा इंतज़ार करना।" },
+      { "en": "She has been working here since March.", "hi": "वह मार्च से यहाँ काम कर रही है।" },
+      { "en": "The children ran into the house when it started raining.", "hi": "बारिश शुरू होते ही बच्चे भागकर घर के अंदर चले गए।" }
+    ],
+    "advanced": [
+      { "en": "We discussed the budget at the meeting on Monday morning.", "hi": "हमने सोमवार सुबह मीटिंग में बजट पर चर्चा की।" },
+      { "en": "Despite the traffic, they reached the airport in time for the flight.", "hi": "ट्रैफ़िक के बावजूद वे फ़्लाइट से पहले समय रहते एयरपोर्ट पहुँच गए।" },
+      { "en": "He has been preparing for the UPSC exam for three years.", "hi": "वह तीन साल से UPSC परीक्षा की तैयारी कर रहा है।" },
+      { "en": "The decision depends on the results, not on anyone's opinion.", "hi": "फ़ैसला नतीजों पर निर्भर है, किसी की राय पर नहीं।" }
+    ]
+  },
+  "correctIncorrect": [
+    { "incorrect": "Let us discuss about the project.", "correct": "Let us discuss the project.", "why": "'Discuss' already means 'talk about', so it takes a direct object with no 'about'. (But: a discussion about the project.)", "whyHindi": "discuss में ही 'के बारे में' का अर्थ है, इसलिए about नहीं लगता।" },
+    { "incorrect": "I reached to Delhi at night.", "correct": "I reached Delhi at night.", "why": "'Reach' takes a direct object. Use 'arrive in/at' or 'get to' if you want a preposition.", "whyHindi": "reach के बाद to नहीं लगता — reached Delhi (या arrived in Delhi)।" },
+    { "incorrect": "I have been living here since five years.", "correct": "I have been living here for five years.", "why": "'Five years' is a length of time, so use 'for'.", "whyHindi": "पाँच साल एक अवधि है — for लगेगा; since किसी शुरुआत के समय (since 2020) के साथ आता है।" },
+    { "incorrect": "The meeting is on 4 pm.", "correct": "The meeting is at 4 pm.", "why": "Use 'at' with clock times.", "whyHindi": "घड़ी के समय के साथ at लगता है।" },
+    { "incorrect": "He entered into the room quietly.", "correct": "He entered the room quietly.", "why": "'Enter' (a place) takes a direct object with no 'into'.", "whyHindi": "enter में ही 'अंदर जाना' है — into नहीं लगाना।" },
+    { "incorrect": "She is married with a doctor.", "correct": "She is married to a doctor.", "why": "The correct phrase is 'married to'. (Or: She married a doctor.)", "whyHindi": "सही phrase है married to; या सीधे She married a doctor।" }
+  ],
+  "dailyUse": [
+    { "en": "I'll meet you at the gate.", "hi": "मैं तुम्हें गेट पर मिलूँगा।" },
+    { "en": "The shop is closed on Sundays.", "hi": "दुकान रविवार को बंद रहती है।" },
+    { "en": "I'm on my way.", "hi": "मैं रास्ते में हूँ।" },
+    { "en": "He is waiting for the bus.", "hi": "वह बस का इंतज़ार कर रहा है।" },
+    { "en": "Please call me in the evening.", "hi": "कृपया मुझे शाम को फ़ोन करना।" }
+  ],
+  "exercises": {
+    "mcq": [
+      { "id": "m1", "question": "'The train leaves ___ 6:30 am.'", "options": ["in", "on", "at", "by the"], "answer": 2, "explanation": "Use 'at' with exact clock times.", "explanationHindi": "ठीक समय के साथ at।" },
+      { "id": "m2", "question": "'We celebrate Independence Day ___ 15 August.'", "options": ["in", "on", "at", "since"], "answer": 1, "explanation": "Use 'on' with dates.", "explanationHindi": "तारीख़ के साथ on।" },
+      { "id": "m3", "question": "'My cousin was born ___ 2010.'", "options": ["in", "on", "at", "for"], "answer": 0, "explanation": "Use 'in' with years.", "explanationHindi": "साल के साथ in।" },
+      { "id": "m4", "question": "Choose the correct sentence.", "options": ["We discussed about the plan.", "We discussed the plan.", "We discussed on the plan.", "We discussed over about the plan."], "answer": 1, "explanation": "'Discuss' takes a direct object with no preposition.", "explanationHindi": "discuss के बाद about/on नहीं लगता।" },
+      { "id": "m5", "question": "'She has been sick ___ Tuesday.'", "options": ["for", "since", "from since", "in"], "answer": 1, "explanation": "Tuesday is a starting point, so use 'since'.", "explanationHindi": "मंगलवार से (शुरुआत का समय) — since।" },
+      { "id": "m6", "question": "'The picture is hanging ___ the wall.'", "options": ["in", "at", "on", "into"], "answer": 2, "explanation": "Something touching a surface like a wall takes 'on'.", "explanationHindi": "दीवार की सतह पर — on the wall।" },
+      { "id": "m7", "question": "'The boy jumped ___ the river.'", "options": ["in to", "into", "at", "on"], "answer": 1, "explanation": "Movement from outside to inside takes 'into'.", "explanationHindi": "बाहर से अंदर की ओर जाना — into।" },
+      { "id": "m8", "question": "Which sentence is correct?", "options": ["I will see you on next Friday.", "I will see you in next Friday.", "I will see you next Friday.", "I will see you at next Friday."], "answer": 2, "explanation": "No preposition is used before 'next'.", "explanationHindi": "next से पहले on/in/at नहीं लगता।" }
+    ],
+    "fillBlank": [
+      { "id": "f1", "sentence": "The milk is ___ the fridge.", "answer": "in", "accept": ["inside"], "hint": "enclosed space", "explanation": "Inside a closed space: in." },
+      { "id": "f2", "sentence": "I usually go for a walk ___ the evening.", "answer": "in", "accept": ["during"], "hint": "part of the day", "explanation": "Parts of the day take 'in': in the morning/afternoon/evening." },
+      { "id": "f3", "sentence": "He has worked at the bank ___ ten years. (for / since)", "answer": "for", "accept": [], "hint": "length of time", "explanation": "'Ten years' is a period, so 'for'." },
+      { "id": "f4", "sentence": "Rohan is very good ___ maths.", "answer": "at", "accept": [], "hint": "good + ?", "explanation": "The fixed phrase is 'good at'." },
+      { "id": "f5", "sentence": "I'm waiting ___ my friend outside the cinema.", "answer": "for", "accept": [], "hint": "wait + ?", "explanation": "The verb 'wait' takes 'for' before the person or thing." },
+      { "id": "f6", "sentence": "Owls hunt for food ___ night. (preposition)", "answer": "at", "accept": ["by"], "hint": "fixed phrase with night", "explanation": "We say 'at night' (but 'in the morning', 'in the evening')." }
+    ],
+    "correction": [
+      { "id": "c1", "incorrect": "We reached to the hotel late.", "correct": "We reached the hotel late.", "accept": ["We arrived at the hotel late.", "We got to the hotel late."], "explanation": "'Reach' needs no 'to'." },
+      { "id": "c2", "incorrect": "My exam is in Monday.", "correct": "My exam is on Monday.", "accept": [], "explanation": "Days of the week take 'on'." },
+      { "id": "c3", "incorrect": "She has been studying since two hours.", "correct": "She has been studying for two hours.", "accept": [], "explanation": "Use 'for' with a length of time." },
+      { "id": "c4", "incorrect": "The manager will discuss about the targets tomorrow.", "correct": "The manager will discuss the targets tomorrow.", "accept": ["The manager will talk about the targets tomorrow."], "explanation": "'Discuss' takes a direct object; remove 'about'." },
+      { "id": "c5", "incorrect": "He is going to home now.", "correct": "He is going home now.", "accept": [], "explanation": "No 'to' before 'home' after verbs of movement." }
+    ]
+  }
+}

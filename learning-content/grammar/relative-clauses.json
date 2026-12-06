@@ -1,0 +1,94 @@
+{
+  "slug": "relative-clauses",
+  "title": "Relative Clauses",
+  "hindiTitle": "संबंधवाचक उपवाक्य (Relative Clauses — who, which, that…)",
+  "category": "sentences",
+  "level": "B2",
+  "order": 23,
+  "summary": "Clauses beginning with who, which, that, whose, where or when that give more information about a noun, joining two ideas into one sentence.",
+  "hindiExplanation": "Relative clause किसी noun के बारे में और जानकारी देता है और दो छोटे वाक्यों को जोड़ देता है — हिंदी के 'जो', 'जिसका', 'जहाँ', 'जब' की तरह। जैसे: The man who lives next door is a doctor (जो आदमी बगल में रहता है, वह डॉक्टर है)। लोगों के लिए who, चीज़ों और जानवरों के लिए which, दोनों के लिए that, 'जिसका' के लिए whose, जगह के लिए where और समय के लिए when। Defining clause बताता है कि हम किसकी बात कर रहे हैं — इसके बिना अर्थ अधूरा रहता है, और comma नहीं लगता। Non-defining clause सिर्फ़ अतिरिक्त जानकारी देता है — commas के बीच आता है और उसमें that नहीं लगता। हिंदी बोलने वाले अक्सर दोबारा pronoun लगा देते हैं — The book which I bought it गलत है; it हटाइए।",
+  "definition": "A relative clause is a dependent clause introduced by a relative pronoun or adverb (who, whom, which, that, whose, where, when) that describes or identifies a noun in the main clause. Defining clauses identify the noun; non-defining clauses add extra information and are set off by commas.",
+  "rules": [
+    { "en": "Use who for people, which for things and animals, and that for people or things (in defining clauses). Whose shows possession (for people and things); where refers to places; when refers to times.", "hi": "लोगों के लिए who, चीज़ों/जानवरों के लिए which, और दोनों के लिए that (सिर्फ़ defining में)। 'जिसका/जिसकी' के लिए whose, जगह के लिए where, समय के लिए when।" },
+    { "en": "A defining relative clause identifies which person or thing we mean. It has no commas and is necessary for the meaning: Students who finish early can leave.", "hi": "Defining clause बताता है कि कौन-सा व्यक्ति या चीज़ — इसके बिना अर्थ बदल जाता है। इसमें comma नहीं लगता — Students who finish early can leave (सिर्फ़ वही छात्र)।" },
+    { "en": "A non-defining relative clause adds extra information about a noun that is already clear. It goes between commas, and you cannot use 'that' in it: My father, who is a teacher, loves cricket.", "hi": "Non-defining clause पहले से साफ़ noun के बारे में अतिरिक्त जानकारी देता है। यह commas के बीच आता है और इसमें that नहीं लगता — My father, who is a teacher, …" },
+    { "en": "In a defining clause you can leave out who/which/that when it is the object of the clause: The phone (that) I bought is great. You cannot omit it when it is the subject: The man who called me (not The man called me).", "hi": "Defining clause में अगर who/which/that उस clause का object हो, तो उसे हटा सकते हैं — The phone I bought…। अगर वह subject हो (बाद में सीधे verb आए), तो नहीं हटा सकते — The man who called me।" },
+    { "en": "Do not repeat the noun or add an extra pronoun inside the relative clause: The book which I bought (not The book which I bought it).", "hi": "Relative clause के अंदर दोबारा pronoun मत लगाइए — The book which I bought, न कि …which I bought it। हिंदी की आदत ('जो किताब मैंने ख़रीदी, वह…') से यह गलती होती है।" },
+    { "en": "Formal English uses 'whom' as the object for people and puts prepositions before which/whom: the person to whom I spoke, the house in which I grew up. In everyday English we say: the person I spoke to, the house I grew up in. After a preposition, never use 'that' or 'who'.", "hi": "औपचारिक अंग्रेज़ी में object वाले व्यक्ति के लिए whom, और preposition which/whom से पहले — the house in which I grew up। बोलचाल में — the house I grew up in। Preposition के ठीक बाद that या who नहीं आता।" }
+  ],
+  "formulas": [
+    { "formula": "Noun (person) + who / that + verb …", "example": "The girl who won the race is my cousin." },
+    { "formula": "Noun (thing) + which / that + (subject) + verb …", "example": "The bus that goes to Howrah is always crowded." },
+    { "formula": "Noun + whose + noun + verb …", "example": "The boy whose bag was lost is crying." },
+    { "formula": "Place + where + subject + verb / Time + when + subject + verb", "example": "This is the hospital where I was born. I remember the day when we moved to Delhi." },
+    { "formula": "Noun, + who / which + … , + rest of sentence (non-defining)", "example": "Kolkata, which was once the capital, is famous for its sweets." },
+    { "formula": "Noun + (that/which/who omitted) + subject + verb (object clause)", "example": "The movie we watched last night was boring." }
+  ],
+  "examples": {
+    "basic": [
+      { "en": "I have a friend who plays the flute.", "hi": "मेरा एक दोस्त है जो बाँसुरी बजाता है।" },
+      { "en": "This is the pen which I lost.", "hi": "यह वही पेन है जो मैंने खोया था।" },
+      { "en": "The dog that lives next door barks all night.", "hi": "बगल में रहने वाला कुत्ता पूरी रात भौंकता है।" },
+      { "en": "That is the school where my mother teaches.", "hi": "वह वही स्कूल है जहाँ मेरी माँ पढ़ाती हैं।" },
+      { "en": "The boy whose kite was cut is upset.", "hi": "जिस लड़के की पतंग कट गई, वह उदास है।" }
+    ],
+    "intermediate": [
+      { "en": "The laptop I bought last month has stopped working.", "hi": "पिछले महीने जो लैपटॉप मैंने ख़रीदा था, उसने काम करना बंद कर दिया है।" },
+      { "en": "My grandfather, who is eighty, still walks five kilometres a day.", "hi": "मेरे दादाजी, जो अस्सी साल के हैं, अब भी रोज़ पाँच किलोमीटर पैदल चलते हैं।" },
+      { "en": "I still remember the day when India won the World Cup.", "hi": "मुझे आज भी वह दिन याद है जब भारत ने वर्ल्ड कप जीता था।" },
+      { "en": "Varanasi, which is on the Ganga, is one of the oldest cities in the world.", "hi": "वाराणसी, जो गंगा के किनारे है, दुनिया के सबसे पुराने शहरों में से एक है।" },
+      { "en": "People who drive without a licence can be fined.", "hi": "जो लोग बिना लाइसेंस गाड़ी चलाते हैं, उन पर जुर्माना लग सकता है।" }
+    ],
+    "advanced": [
+      { "en": "The officer to whom I submitted my application was very helpful.", "hi": "जिस अधिकारी को मैंने अपना आवेदन जमा किया, वे बहुत मददगार थे।" },
+      { "en": "The flat we're moving into has a view of the sea.", "hi": "जिस फ़्लैट में हम शिफ़्ट हो रहे हैं, वहाँ से समुद्र दिखता है।" },
+      { "en": "He passed the exam with distinction, which surprised everyone.", "hi": "उसने परीक्षा distinction के साथ पास की, जिससे सब हैरान रह गए।" },
+      { "en": "My brother who lives in Dubai is an engineer, and my brother who lives in Patna is a lawyer.", "hi": "मेरा जो भाई दुबई में रहता है, वह इंजीनियर है, और जो पटना में रहता है, वह वकील है। (कई भाई हैं, इसलिए defining — comma नहीं)" },
+      { "en": "The company, whose profits doubled this year, has announced a bonus for all staff.", "hi": "कंपनी, जिसका मुनाफ़ा इस साल दोगुना हो गया, ने सभी कर्मचारियों के लिए बोनस की घोषणा की है।" }
+    ]
+  },
+  "correctIncorrect": [
+    { "incorrect": "The book which I bought it is very interesting.", "correct": "The book which I bought is very interesting.", "why": "The relative pronoun already stands for the object; don't add 'it'.", "whyHindi": "Which पहले से 'book' की जगह है, इसलिए it दोबारा मत लगाओ।" },
+    { "incorrect": "The man which came yesterday is my uncle.", "correct": "The man who came yesterday is my uncle.", "why": "Use who (or that) for people, not which.", "whyHindi": "व्यक्ति के लिए who (या that) लगता है, which नहीं।" },
+    { "incorrect": "My mother, that is a nurse, works at night.", "correct": "My mother, who is a nurse, works at night.", "why": "'That' cannot be used in a non-defining clause (with commas).", "whyHindi": "Commas वाले non-defining clause में that नहीं लगता — who लगाओ।" },
+    { "incorrect": "The girl who her father is a pilot sits next to me.", "correct": "The girl whose father is a pilot sits next to me.", "why": "Use 'whose' to show possession, not 'who her'.", "whyHindi": "'जिसके पिता' के लिए whose लगता है, 'who her' नहीं।" },
+    { "incorrect": "This is the village where I was born there.", "correct": "This is the village where I was born.", "why": "'Where' already means 'in that place', so don't add 'there'.", "whyHindi": "Where का मतलब ही 'जहाँ' है, इसलिए there दोबारा नहीं लगेगा।" },
+    { "incorrect": "The lady lives upstairs is a dentist.", "correct": "The lady who lives upstairs is a dentist.", "why": "When the relative pronoun is the subject of the clause, it cannot be left out.", "whyHindi": "जब who उस clause का subject हो, तो उसे हटा नहीं सकते।" }
+  ],
+  "dailyUse": [
+    { "en": "Is this the bus that goes to the airport?", "hi": "क्या यह वही बस है जो एयरपोर्ट जाती है?" },
+    { "en": "The person I wanted to meet wasn't there.", "hi": "जिस व्यक्ति से मैं मिलना चाहता था, वह वहाँ नहीं था।" },
+    { "en": "Do you know anyone who can fix a washing machine?", "hi": "क्या तुम किसी को जानते हो जो वॉशिंग मशीन ठीक कर सके?" },
+    { "en": "That's the restaurant where we had our first date.", "hi": "यह वही रेस्टोरेंट है जहाँ हम पहली बार डेट पर गए थे।" },
+    { "en": "The shirt you gave me fits perfectly.", "hi": "जो शर्ट तुमने मुझे दी, वह बिलकुल फ़िट है।" }
+  ],
+  "exercises": {
+    "mcq": [
+      { "id": "m1", "question": "The woman ___ sells vegetables here is very kind.", "options": ["which", "who", "whose", "where"], "answer": 1, "explanation": "'Who' is used for people.", "explanationHindi": "व्यक्ति के लिए who।" },
+      { "id": "m2", "question": "This is the house ___ Gandhiji stayed.", "options": ["which", "who", "where", "whose"], "answer": 2, "explanation": "'Where' is used for places when it means 'in which'.", "explanationHindi": "जगह के लिए where — जहाँ गांधीजी ठहरे थे।" },
+      { "id": "m3", "question": "I met a man ___ son plays for the state team.", "options": ["who", "whose", "whom", "that"], "answer": 1, "explanation": "'Whose' shows possession: the man's son.", "explanationHindi": "'जिसका बेटा' — whose।" },
+      { "id": "m4", "question": "Which sentence is correctly punctuated? (Mumbai has only one Gateway of India.)", "options": ["The Gateway of India which is in Mumbai attracts many tourists.", "The Gateway of India, which is in Mumbai, attracts many tourists.", "The Gateway of India, that is in Mumbai, attracts many tourists.", "The Gateway of India, which is in Mumbai attracts many tourists."], "answer": 1, "explanation": "There is only one Gateway of India, so the clause is extra information — non-defining, between two commas, with 'which'.", "explanationHindi": "Gateway of India एक ही है, इसलिए यह अतिरिक्त जानकारी है — दोनों तरफ़ comma और which।" },
+      { "id": "m5", "question": "In which sentence can the relative pronoun be left out?", "options": ["The boy who broke the window ran away.", "The cake that Mom made was delicious.", "The bus which leaves at six is cheaper.", "The girl who sings in the choir is my sister."], "answer": 1, "explanation": "In 'the cake that Mom made', 'that' is the object (Mom is the subject), so it can be omitted: The cake Mom made…", "explanationHindi": "'that Mom made' में that object है (subject Mom है), इसलिए हटा सकते हैं।" },
+      { "id": "m6", "question": "Diwali is the time ___ families clean and decorate their homes.", "options": ["where", "which", "when", "whose"], "answer": 2, "explanation": "'When' is used after a time noun.", "explanationHindi": "समय के लिए when।" },
+      { "id": "m7", "question": "Choose the correct sentence.", "options": ["The movie which we saw it was long.", "The movie we saw was long.", "The movie who we saw was long.", "The movie we saw it was long."], "answer": 1, "explanation": "The relative pronoun (object) is omitted and no extra 'it' is added.", "explanationHindi": "Object वाला which हटाया जा सकता है, और it दोबारा नहीं लगता।" },
+      { "id": "m8", "question": "The manager, ___ I spoke to yesterday, has approved my leave.", "options": ["that", "which", "who", "whose"], "answer": 2, "explanation": "Non-defining clause about a person → who (whom in formal style); 'that' is not allowed with commas.", "explanationHindi": "Commas वाला clause, व्यक्ति के बारे में — who (औपचारिक रूप में whom); that नहीं।" },
+      { "id": "m9", "question": "The chair on ___ you are sitting is 100 years old.", "options": ["that", "which", "who", "where"], "answer": 1, "explanation": "After a preposition, use 'which' for things (never 'that').", "explanationHindi": "Preposition के बाद चीज़ के लिए which आता है, that नहीं।" }
+    ],
+    "fillBlank": [
+      { "id": "f1", "sentence": "The doctor ___ treated my father is very experienced. (relative pronoun for people, not 'that')", "answer": "who", "accept": [], "hint": "person, subject", "explanation": "'Who' is used for people." },
+      { "id": "f2", "sentence": "I lost the watch ___ my uncle gave me. (relative pronoun for things, not 'that')", "answer": "which", "accept": [], "hint": "thing", "explanation": "'Which' is used for things." },
+      { "id": "f3", "sentence": "That's the neighbour ___ car was stolen last week. (possession)", "answer": "whose", "accept": [], "hint": "possession", "explanation": "'Whose' shows possession." },
+      { "id": "f4", "sentence": "Shimla is the place ___ we spent our honeymoon. (place)", "answer": "where", "accept": ["in which"], "hint": "place", "explanation": "'Where' refers to places." },
+      { "id": "f5", "sentence": "2020 was the year ___ everyone stayed at home. (time)", "answer": "when", "accept": ["in which"], "hint": "time", "explanation": "'When' refers to times." },
+      { "id": "f6", "sentence": "The person to ___ this letter is addressed has left the company. (formal, object of preposition)", "answer": "whom", "accept": [], "hint": "formal, after 'to'", "explanation": "After a preposition, use 'whom' for people." }
+    ],
+    "correction": [
+      { "id": "c1", "incorrect": "The students which passed will get certificates.", "correct": "The students who passed will get certificates.", "accept": ["The students that passed will get certificates."], "explanation": "Use who (or that) for people." },
+      { "id": "c2", "incorrect": "The cricket bat that I bought it is very light.", "correct": "The cricket bat that I bought is very light.", "accept": ["The cricket bat which I bought is very light.", "The cricket bat I bought is very light."], "explanation": "Don't repeat the object with 'it'." },
+      { "id": "c3", "incorrect": "Delhi, that is the capital of India, is very crowded.", "correct": "Delhi, which is the capital of India, is very crowded.", "accept": [], "explanation": "Non-defining clauses use which, not that." },
+      { "id": "c4", "incorrect": "Rewrite as one sentence using 'whose': I know a girl. Her mother is a famous singer.", "correct": "I know a girl whose mother is a famous singer.", "accept": [], "explanation": "'Her mother' becomes 'whose mother'." },
+      { "id": "c5", "incorrect": "Rewrite as one sentence using 'where': This is the temple. My parents got married there.", "correct": "This is the temple where my parents got married.", "accept": ["This is the temple in which my parents got married.", "This is the temple which my parents got married in.", "This is the temple that my parents got married in.", "This is the temple my parents got married in."], "explanation": "'There' becomes 'where', and it is not repeated." },
+      { "id": "c6", "incorrect": "The man helped me is a policeman.", "correct": "The man who helped me is a policeman.", "accept": ["The man that helped me is a policeman."], "explanation": "A subject relative pronoun cannot be omitted." }
+    ]
+  }
+}

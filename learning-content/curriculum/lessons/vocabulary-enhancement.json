@@ -1,0 +1,127 @@
+{
+  "slug": "vocabulary-enhancement",
+  "kind": "lesson",
+  "title": "Vocabulary Enhancement",
+  "hindiTitle": "शब्द-भंडार बढ़ाना",
+  "minutes": 22,
+  "intro": {
+    "en": "Do you say 'good', 'bad' and 'very' in every sentence? This lesson gives you stronger replacements for overused words, natural word partnerships (collocations) and word families, so you can express exactly what you mean.",
+    "hi": "क्या आप हर वाक्य में 'good', 'bad' और 'very' ही बोलते हैं? इस पाठ में आप इन घिसे-पिटे शब्दों की जगह बेहतर शब्द, स्वाभाविक शब्द-जोड़ियाँ (collocations) और word families सीखेंगे, ताकि ठीक वही कह सकें जो आप कहना चाहते हैं।"
+  },
+  "sections": [
+    {
+      "heading": "Better words for 'good' and 'bad'",
+      "en": "'Good' and 'bad' are not wrong, but they are vague. Choose a word that matches what you are describing.",
+      "hi": "'Good' और 'bad' ग़लत नहीं हैं, पर ये बहुत धुँधले हैं। आप जिस चीज़ की बात कर रहे हैं, उसके हिसाब से सटीक शब्द चुनिए — खाना 'delicious' होता है, फ़िल्म 'entertaining', और मौसम 'pleasant'।",
+      "table": {
+        "columns": ["Instead of", "Use", "Hindi", "Example"],
+        "rows": [
+          ["good food", "delicious / tasty", "स्वादिष्ट", "Your mother's rajma is delicious."],
+          ["good weather", "pleasant", "सुहावना", "The weather in Shillong is pleasant."],
+          ["good work", "excellent / impressive", "शानदार / प्रभावशाली", "Your presentation was impressive."],
+          ["good person", "kind / generous", "दयालु / उदार", "Our neighbour is very generous."],
+          ["bad food", "tasteless / stale", "बेस्वाद / बासी", "The sandwich was stale."],
+          ["bad weather", "awful / stormy", "ख़राब / तूफ़ानी", "The weather was stormy all week."],
+          ["bad behaviour", "rude", "बदतमीज़", "The waiter was rude to us."],
+          ["bad situation", "serious / terrible", "गंभीर / भयानक", "The flood situation is serious."]
+        ]
+      }
+    },
+    {
+      "heading": "Strong adjectives instead of 'very'",
+      "en": "Instead of 'very + adjective', use one strong adjective. Note: strong adjectives take 'absolutely' or 'really', not 'very' ('absolutely exhausted', not 'very exhausted').",
+      "hi": "'very + adjective' की जगह एक ही दमदार शब्द इस्तेमाल कीजिए: very tired → exhausted। ध्यान रखिए — ऐसे strong adjectives के साथ very नहीं, absolutely या really लगता है: 'absolutely exhausted' सही है, 'very exhausted' अटपटा लगता है।",
+      "words": [
+        { "en": "very tired → exhausted", "hi": "बहुत थका हुआ → थककर चूर", "example": "After the trek, I was exhausted." },
+        { "en": "very hungry → starving", "hi": "बहुत भूखा → भूख से बेहाल", "example": "I skipped lunch, so I'm starving." },
+        { "en": "very big → huge / enormous", "hi": "बहुत बड़ा → विशाल", "example": "They live in a huge bungalow." },
+        { "en": "very small → tiny", "hi": "बहुत छोटा → नन्हा", "example": "The flat has a tiny kitchen." },
+        { "en": "very happy → delighted", "hi": "बहुत ख़ुश → बेहद प्रसन्न", "example": "We were delighted with the result." },
+        { "en": "very angry → furious", "hi": "बहुत ग़ुस्सा → आग-बबूला", "example": "Dad was furious about the bill." },
+        { "en": "very cold → freezing", "hi": "बहुत ठंडा → कड़ाके की ठंड", "example": "Delhi is freezing in January." },
+        { "en": "very hot → boiling", "hi": "बहुत गरम → तपता हुआ", "example": "It's boiling in Nagpur in May." },
+        { "en": "very scared → terrified", "hi": "बहुत डरा हुआ → सहमा हुआ", "example": "The child was terrified of the dog." },
+        { "en": "very important → essential / crucial", "hi": "बहुत ज़रूरी → अनिवार्य", "example": "Sleep is essential for health." }
+      ]
+    },
+    {
+      "heading": "Alternatives to 'said'",
+      "en": "In stories and reports, 'said' repeated again and again is boring. Choose a verb that shows HOW something was said.",
+      "hi": "कहानी या रिपोर्ट में बार-बार 'said' लिखना उबाऊ लगता है। ऐसा verb चुनिए जो बताए कि बात किस अंदाज़ में कही गई।",
+      "table": {
+        "columns": ["Verb", "Meaning", "Hindi", "Example"],
+        "rows": [
+          ["explained", "made something clear", "समझाया", "The teacher explained the rule again."],
+          ["whispered", "said very softly", "फुसफुसाया", "She whispered the answer to her friend."],
+          ["shouted", "said very loudly", "चिल्लाया", "The coach shouted, 'Run!'"],
+          ["replied", "gave an answer", "जवाब दिया", "'Not yet,' he replied."],
+          ["complained", "said you were unhappy", "शिकायत की", "The customer complained about the delay."],
+          ["admitted", "agreed something was true, unwillingly", "स्वीकार किया", "He admitted that he had forgotten."],
+          ["suggested", "gave an idea", "सुझाव दिया", "Meena suggested a trip to Ooty."],
+          ["insisted", "said firmly", "ज़ोर देकर कहा", "Grandma insisted that we stay for dinner."]
+        ]
+      }
+    },
+    {
+      "heading": "Collocations: words that go together",
+      "en": "Some words naturally go together. Hindi speakers often say 'do a mistake' because 'गलती करना' uses 'करना'. In English we say 'make a mistake'. Learn these pairs as single units.",
+      "hi": "कुछ शब्द स्वाभाविक रूप से साथ आते हैं — इन्हें collocations कहते हैं। हम हिंदी के 'करना' की वजह से 'do a mistake' बोल देते हैं, पर अंग्रेज़ी में 'make a mistake' होता है। इन जोड़ियों को एक साथ याद कीजिए।",
+      "table": {
+        "columns": ["Verb", "Goes with", "Wrong (common error)"],
+        "rows": [
+          ["make", "a mistake, a decision, a plan, money, a phone call, progress", "do a mistake"],
+          ["do", "homework, the dishes, business, exercise, your best, a favour", "make homework"],
+          ["take", "a photo, a break, a decision, medicine, a bus", "eat medicine"],
+          ["have", "breakfast, a shower, a meeting, fun, a cold", "take fun"],
+          ["pay", "attention, a bill, a visit, a compliment", "give attention"],
+          ["catch", "a train, a cold, someone's attention", "hold a train"]
+        ]
+      },
+      "examples": [
+        { "en": "Please pay attention in class.", "hi": "कक्षा में ध्यान दो।" },
+        { "en": "I took some medicine for my headache.", "hi": "सिरदर्द के लिए मैंने दवा ली।", "note": "Not 'ate a medicine'." },
+        { "en": "Could you do me a favour?", "hi": "क्या आप मेरा एक काम कर देंगे?" }
+      ]
+    },
+    {
+      "heading": "Word families",
+      "en": "One root word can become a noun, verb, adjective and adverb. Learning the family multiplies your vocabulary.",
+      "hi": "एक मूल शब्द से noun, verb, adjective और adverb बनते हैं। पूरा परिवार एक साथ सीखेंगे तो एक शब्द के बदले चार शब्द आ जाएँगे।",
+      "table": {
+        "columns": ["Noun", "Verb", "Adjective", "Adverb"],
+        "rows": [
+          ["success", "succeed", "successful", "successfully"],
+          ["decision", "decide", "decisive", "decisively"],
+          ["care", "care", "careful", "carefully"],
+          ["beauty", "beautify", "beautiful", "beautifully"],
+          ["creation", "create", "creative", "creatively"],
+          ["danger", "endanger", "dangerous", "dangerously"]
+        ]
+      },
+      "rules": [
+        { "en": "Use the adjective before a noun and the adverb after a verb: a careful driver / drive carefully.", "hi": "Noun से पहले adjective, verb के बाद adverb: a careful driver / drive carefully।" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "rewrite", "prompt": "Use one strong adjective: I am very tired.", "answer": "I am exhausted.", "accept": ["I'm exhausted."], "explanation": "very tired = exhausted." },
+    { "id": "p2", "type": "rewrite", "prompt": "Correct the collocation: I did a mistake.", "answer": "I made a mistake.", "accept": [], "explanation": "make a mistake." },
+    { "id": "p3", "type": "fill", "prompt": "Please ___ attention to the instructions.", "answer": "pay", "accept": [], "explanation": "pay attention." },
+    { "id": "p4", "type": "fill", "prompt": "She sings ___. (beautiful → adverb)", "answer": "beautifully", "accept": [], "explanation": "Adverb after the verb." },
+    { "id": "p5", "type": "rewrite", "prompt": "Use a better word for 'good': The food at the wedding was good.", "answer": "The food at the wedding was delicious.", "accept": ["The food at the wedding was tasty."], "explanation": "Food → delicious/tasty." },
+    { "id": "p6", "type": "fill", "prompt": "'Don't wake the baby,' she ___. (said very softly)", "answer": "whispered", "accept": [], "explanation": "whisper = say very softly." },
+    { "id": "p7", "type": "translate", "prompt": "मैं भूख से बेहाल हूँ।", "answer": "I am starving.", "accept": ["I'm starving."], "explanation": "very hungry = starving." },
+    { "id": "p8", "type": "fill", "prompt": "He worked hard and ___ in his exams. (success → verb, past)", "answer": "succeeded", "accept": [], "explanation": "succeed → succeeded." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Which is the correct collocation?", "options": ["do a decision", "make a decision", "give a decision", "keep a decision"], "answer": 1, "explanation": "make a decision.", "explanationHindi": "फ़ैसला लेना = make a decision।" },
+    { "id": "q2", "question": "A strong word for 'very angry' is…", "options": ["furious", "tiny", "pleasant", "starving"], "answer": 0, "explanation": "furious = very angry.", "explanationHindi": "furious = बहुत ग़ुस्से में।" },
+    { "id": "q3", "question": "Which sounds natural?", "options": ["very exhausted", "absolutely exhausted", "very much exhausted", "more exhausted very"], "answer": 1, "explanation": "Strong adjectives take 'absolutely'.", "explanationHindi": "Strong adjectives के साथ absolutely लगता है, very नहीं।" },
+    { "id": "q4", "question": "I ___ my homework every evening.", "options": ["make", "do", "take", "have"], "answer": 1, "explanation": "do homework.", "explanationHindi": "होमवर्क के साथ do।" },
+    { "id": "q5", "question": "'The customer ___ about the cold food.' (expressed unhappiness)", "options": ["whispered", "suggested", "complained", "admitted"], "answer": 2, "explanation": "complain = say you are unhappy.", "explanationHindi": "शिकायत करना = complain।" },
+    { "id": "q6", "question": "The adjective form of 'danger' is…", "options": ["dangerly", "dangerous", "endanger", "dangerness"], "answer": 1, "explanation": "danger → dangerous.", "explanationHindi": "danger का adjective dangerous।" },
+    { "id": "q7", "question": "Best word for 'good weather':", "options": ["delicious", "pleasant", "generous", "rude"], "answer": 1, "explanation": "Weather is pleasant.", "explanationHindi": "मौसम के लिए pleasant (सुहावना)।" },
+    { "id": "q8", "question": "Which is correct for 'दवा लेना'?", "options": ["eat medicine", "drink medicine", "take medicine", "do medicine"], "answer": 2, "explanation": "take medicine.", "explanationHindi": "दवा के साथ take।" },
+    { "id": "q9", "question": "Drive ___! The road is wet.", "options": ["careful", "carefully", "care", "careless"], "answer": 1, "explanation": "Adverb after the verb 'drive'.", "explanationHindi": "Verb (drive) के बाद adverb: carefully।" }
+  ]
+}

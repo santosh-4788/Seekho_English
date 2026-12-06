@@ -1,0 +1,90 @@
+{
+  "slug": "conjunctions",
+  "title": "Conjunctions",
+  "hindiTitle": "समुच्चयबोधक / योजक (Conjunction)",
+  "category": "parts-of-speech",
+  "level": "A2",
+  "order": 8,
+  "summary": "Joining words like and, but, because, and although that connect words, phrases, and sentences.",
+  "hindiExplanation": "Conjunction यानी जोड़ने वाला शब्द — यह दो शब्दों, वाक्यांशों या वाक्यों को जोड़ता है। जैसे Ravi and Priya, tea or coffee, I was tired but I finished my work। तीन मुख्य प्रकार हैं: (1) coordinating — बराबर के दो हिस्सों को जोड़ने वाले सात शब्द, जिन्हें FANBOYS से याद रखते हैं: for, and, nor, but, or, yet, so; (2) subordinating — मुख्य वाक्य के साथ एक आश्रित हिस्सा जोड़ने वाले, जैसे because, although, when, if, unless, while; (3) correlative — जोड़ी में आने वाले, जैसे both...and, either...or, neither...nor, not only...but also। Hindi की आदत से हम 'हालाँकि... लेकिन' की तरह although और but को एक साथ लगा देते हैं — English में यह गलत है, दोनों में से एक ही लगता है।",
+  "definition": "A conjunction is a word that joins words, phrases, or clauses: coordinating (for, and, nor, but, or, yet, so), subordinating (because, although, when, if, unless...), and correlative pairs (either...or, neither...nor, both...and, not only...but also).",
+  "rules": [
+    { "en": "Coordinating conjunctions (FANBOYS: for, and, nor, but, or, yet, so) join two equal parts. When they join two full sentences, a comma usually comes before them: It was raining, so we stayed inside.", "hi": "FANBOYS (for, and, nor, but, or, yet, so) बराबर के दो हिस्से जोड़ते हैं। दो पूरे वाक्य जोड़ें तो आम तौर पर इनसे पहले comma लगता है।" },
+    { "en": "Subordinating conjunctions (because, since, although, though, when, while, if, unless, until, before, after) begin a dependent clause. If that clause comes first, put a comma after it: When I reached home, it was dark.", "hi": "because, although, if, when आदि से शुरू हुआ हिस्सा अकेला पूरा वाक्य नहीं होता। यह हिस्सा पहले आए तो उसके बाद comma लगता है।" },
+    { "en": "Use only ONE linking word for one link. 'Although ... but' and 'Because ... so' are wrong in English: Although he was ill, he came. / Because it rained, the match was cancelled.", "hi": "Hindi में 'हालाँकि... लेकिन' और 'क्योंकि... इसलिए' दोनों बोलते हैं, पर English में एक ही लगेगा — although या but; because या so।" },
+    { "en": "Correlative conjunctions come in pairs: both...and, either...or, neither...nor, not only...but also, whether...or. Put each part just before the matching words: She speaks not only Hindi but also Tamil.", "hi": "कुछ conjunction जोड़ी में आते हैं — either...or (या तो... या), neither...nor (न... न), both...and (दोनों)। दोनों हिस्से मिलते-जुलते शब्दों के ठीक पहले लगते हैं।" },
+    { "en": "With 'either...or' and 'neither...nor', the verb agrees with the nearer subject: Neither the students nor the teacher was ready.", "hi": "either...or / neither...nor में verb पास वाले subject के हिसाब से लगता है — Neither Ravi nor his friends were there।" },
+    { "en": "'Neither...nor' is already negative, so do not add 'not': Neither Amit nor Sunil came (not 'didn't come').", "hi": "neither...nor में पहले से 'नहीं' का अर्थ है — इसके साथ not/didn't मत लगाइए।" },
+    { "en": "'Unless' means 'if ... not', so do not add another 'not': Unless you study, you will fail (not 'Unless you don't study').", "hi": "unless = अगर... नहीं। इसलिए unless के साथ दोबारा not नहीं लगता।" }
+  ],
+  "formulas": [
+    { "formula": "Clause 1 + , + FANBOYS + clause 2", "example": "I called him, but he didn't answer." },
+    { "formula": "Main clause + subordinating conjunction + clause", "example": "We stayed home because it was raining." },
+    { "formula": "Subordinating conjunction + clause + , + main clause", "example": "Although it was late, they kept working." },
+    { "formula": "either A or B / neither A nor B / both A and B", "example": "You can pay either by cash or by UPI." },
+    { "formula": "not only A but also B", "example": "She is not only a doctor but also a singer." }
+  ],
+  "examples": {
+    "basic": [
+      { "en": "Ravi and Priya are friends.", "hi": "रवि और प्रिया दोस्त हैं।" },
+      { "en": "Do you want tea or coffee?", "hi": "आप चाय लेंगे या कॉफ़ी?" },
+      { "en": "I am tired, but I will finish my homework.", "hi": "मैं थका हूँ, लेकिन मैं अपना होमवर्क पूरा करूँगा।" },
+      { "en": "It was hot, so we bought ice cream.", "hi": "गर्मी थी, इसलिए हमने आइसक्रीम खरीदी।" },
+      { "en": "She is absent because she is sick.", "hi": "वह अनुपस्थित है क्योंकि वह बीमार है।" }
+    ],
+    "intermediate": [
+      { "en": "When the guests arrived, Mummy served hot samosas.", "hi": "जब मेहमान आए, मम्मी ने गरम समोसे परोसे।" },
+      { "en": "You will miss the train unless you leave now.", "hi": "अगर तुम अभी नहीं निकले तो ट्रेन छूट जाएगी।" },
+      { "en": "Both my brother and my sister live in Bengaluru.", "hi": "मेरा भाई और मेरी बहन, दोनों बेंगलुरु में रहते हैं।" },
+      { "en": "Although the shop was crowded, we found everything quickly.", "hi": "हालाँकि दुकान में भीड़ थी, फिर भी हमें सब कुछ जल्दी मिल गया।" }
+    ],
+    "advanced": [
+      { "en": "Neither the manager nor the employees were aware of the new rule.", "hi": "न तो मैनेजर को और न ही कर्मचारियों को नए नियम के बारे में पता था।" },
+      { "en": "She not only cleared the exam but also topped the state.", "hi": "उसने न सिर्फ़ परीक्षा पास की, बल्कि पूरे राज्य में टॉप भी किया।" },
+      { "en": "The team played well, yet it could not win the final.", "hi": "टीम ने अच्छा खेला, फिर भी वह फ़ाइनल नहीं जीत पाई।" },
+      { "en": "Whether you take the flight or the train, book your ticket before Holi.", "hi": "चाहे तुम फ़्लाइट लो या ट्रेन, होली से पहले टिकट बुक कर लेना।" }
+    ]
+  },
+  "correctIncorrect": [
+    { "incorrect": "Although he is rich, but he is not happy.", "correct": "Although he is rich, he is not happy.", "why": "'Although' and 'but' both show contrast; use only one. (Or: He is rich, but he is not happy.)", "whyHindi": "although और but दोनों विरोध बताते हैं — एक ही लगाइए।" },
+    { "incorrect": "Because it was raining, so the match was stopped.", "correct": "Because it was raining, the match was stopped.", "why": "'Because' and 'so' do the same job; use only one. (Or: It was raining, so the match was stopped.)", "whyHindi": "because और so एक साथ नहीं लगते — 'क्योंकि... इसलिए' का सीधा अनुवाद गलत है।" },
+    { "incorrect": "Neither Ravi nor Sunil didn't come.", "correct": "Neither Ravi nor Sunil came.", "why": "'Neither...nor' is already negative; a second negative is wrong.", "whyHindi": "neither...nor में पहले से 'नहीं' है — didn't लगाने से दोहरा नकार हो जाता है।" },
+    { "incorrect": "Unless you don't work hard, you won't pass.", "correct": "Unless you work hard, you won't pass.", "why": "'Unless' already means 'if not'.", "whyHindi": "unless का मतलब ही 'अगर नहीं' है — don't हटाइए।" },
+    { "incorrect": "Either you can come today or tomorrow.", "correct": "You can come either today or tomorrow.", "why": "Place 'either' directly before the first of the two choices (today / tomorrow).", "whyHindi": "either को दोनों विकल्पों में से पहले विकल्प के ठीक पहले रखिए — either today or tomorrow।" },
+    { "incorrect": "She is not only intelligent but hardworking also.", "correct": "She is not only intelligent but also hardworking.", "why": "The pair is 'not only ... but also', with 'also' right after 'but'.", "whyHindi": "सही जोड़ी है not only ... but also — also, but के ठीक बाद आता है।" }
+  ],
+  "dailyUse": [
+    { "en": "I'll call you when I reach home.", "hi": "घर पहुँचकर मैं तुम्हें फ़ोन करूँगा।" },
+    { "en": "Hurry up, or we'll be late.", "hi": "जल्दी करो, वरना हमें देर हो जाएगी।" },
+    { "en": "I like it, but it's too expensive.", "hi": "मुझे यह पसंद है, लेकिन यह बहुत महँगा है।" },
+    { "en": "If you are free, let's have dinner together.", "hi": "अगर तुम फ़्री हो तो साथ में डिनर करते हैं।" },
+    { "en": "Wait here until I come back.", "hi": "जब तक मैं वापस न आऊँ, यहीं रुकना।" }
+  ],
+  "exercises": {
+    "mcq": [
+      { "id": "m1", "question": "'I wanted to go out, ___ it was raining heavily.'", "options": ["and", "but", "so", "or"], "answer": 1, "explanation": "The two ideas contrast, so use 'but'.", "explanationHindi": "दोनों बातें उलटी हैं — but।" },
+      { "id": "m2", "question": "'She was hungry, ___ she ate two parathas.'", "options": ["but", "or", "so", "nor"], "answer": 2, "explanation": "The second part is the result of the first, so use 'so'.", "explanationHindi": "भूख का नतीजा — so (इसलिए)।" },
+      { "id": "m3", "question": "Choose the correct sentence.", "options": ["Although it was cold, but we went swimming.", "Although it was cold, we went swimming.", "Although it was cold, so we went swimming.", "Although cold, but we went swimming."], "answer": 1, "explanation": "Use 'although' alone; do not add 'but' or 'so'.", "explanationHindi": "although के साथ but/so नहीं लगता।" },
+      { "id": "m4", "question": "Which word is a coordinating conjunction (FANBOYS)?", "options": ["because", "although", "yet", "unless"], "answer": 2, "explanation": "FANBOYS = for, and, nor, but, or, yet, so. The others are subordinating.", "explanationHindi": "yet, FANBOYS में से एक है।" },
+      { "id": "m5", "question": "'Neither Meena nor her sisters ___ at the party.'", "options": ["was", "were", "wasn't", "weren't"], "answer": 1, "explanation": "The verb agrees with the nearer subject 'sisters' (plural), and no extra negative is needed.", "explanationHindi": "पास वाला subject sisters (बहुवचन) है — were; not नहीं लगेगा।" },
+      { "id": "m6", "question": "'You can't enter the hall ___ you have a pass.'", "options": ["if", "unless", "because", "so"], "answer": 1, "explanation": "'Unless' = 'if ... not': you can't enter if you don't have a pass.", "explanationHindi": "unless = अगर नहीं — पास न हो तो अंदर नहीं जा सकते।" },
+      { "id": "m7", "question": "Complete the pair: 'not only ... ___'", "options": ["and also", "but also", "or also", "so also"], "answer": 1, "explanation": "The correlative pair is 'not only ... but also'.", "explanationHindi": "सही जोड़ी — not only ... but also।" },
+      { "id": "m8", "question": "'I stayed at home ___ I had a fever.'", "options": ["because", "although", "but", "unless"], "answer": 0, "explanation": "The fever is the reason, so use 'because'.", "explanationHindi": "कारण बताने के लिए because।" }
+    ],
+    "fillBlank": [
+      { "id": "f1", "sentence": "Would you like rice ___ roti? (choice)", "answer": "or", "accept": [], "hint": "choice", "explanation": "'Or' gives a choice between two things." },
+      { "id": "f2", "sentence": "___ she was tired, she helped her mother in the kitchen. (contrast, at the start)", "answer": "Although", "accept": ["Though", "Even though"], "hint": "contrast, comes first", "explanation": "'Although' (or 'though') starts a contrast clause; do not add 'but' later." },
+      { "id": "f3", "sentence": "You can pay either in cash ___ by card.", "answer": "or", "accept": [], "hint": "either ... ?", "explanation": "'Either' pairs with 'or'." },
+      { "id": "f4", "sentence": "Neither Raju ___ Pinky likes karela.", "answer": "nor", "accept": [], "hint": "neither ... ?", "explanation": "'Neither' pairs with 'nor'." },
+      { "id": "f5", "sentence": "Switch off the lights ___ you leave the room. (time: just before)", "answer": "before", "accept": ["when"], "hint": "time conjunction", "explanation": "'Before' shows the light should be off before you go out; 'when' is also acceptable." },
+      { "id": "f6", "sentence": "Both Delhi ___ Mumbai are big cities.", "answer": "and", "accept": [], "hint": "both ... ?", "explanation": "'Both' pairs with 'and'." }
+    ],
+    "correction": [
+      { "id": "c1", "incorrect": "Though he tried hard, but he failed.", "correct": "Though he tried hard, he failed.", "accept": ["He tried hard, but he failed.", "Although he tried hard, he failed."], "explanation": "Use either 'though' or 'but', not both." },
+      { "id": "c2", "incorrect": "Because the road was blocked, so we took another route.", "correct": "Because the road was blocked, we took another route.", "accept": ["The road was blocked, so we took another route."], "explanation": "Use either 'because' or 'so', not both." },
+      { "id": "c3", "incorrect": "Unless you don't hurry, you will miss the bus.", "correct": "Unless you hurry, you will miss the bus.", "accept": ["If you don't hurry, you will miss the bus."], "explanation": "'Unless' already contains 'not'." },
+      { "id": "c4", "incorrect": "Neither my father nor my mother don't speak English.", "correct": "Neither my father nor my mother speaks English.", "accept": [], "explanation": "No second negative; the verb agrees with 'my mother' (singular): speaks." },
+      { "id": "c5", "incorrect": "He is not only a good singer but a dancer also.", "correct": "He is not only a good singer but also a dancer.", "accept": ["He is not only a good singer but also a good dancer."], "explanation": "The pair is 'not only ... but also'." }
+    ]
+  }
+}

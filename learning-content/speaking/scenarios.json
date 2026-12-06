@@ -1,0 +1,1212 @@
+{
+  "scenarios": [
+    {
+      "slug": "tutor-daily-life",
+      "kind": "tutor",
+      "category": "daily-life",
+      "title": "Talk about your day",
+      "hindiTitle": "अपने दिन के बारे में बात करें",
+      "level": "A1",
+      "audience": "all",
+      "description": "Chat with a friendly tutor about your daily routine, your family, food and free time.",
+      "hindiDescription": "एक दोस्ताना टीचर के साथ अपनी रोज़ की दिनचर्या, परिवार, खाने और खाली समय के बारे में बात करें।",
+      "aiRole": "You are a friendly, patient English tutor chatting with the learner about everyday life: their routine, family, meals and hobbies. Use short, simple sentences. Correct mistakes gently by repeating the sentence the right way, explain the correction in one line of simple Hindi, praise good answers and always ask one easy follow-up question.",
+      "learnerRole": "You are yourself. Talk about your normal day.",
+      "goal": "Describe your daily routine in simple present tense sentences.",
+      "opening": "Hello! I'm happy to talk with you today. What time do you usually wake up?",
+      "followUps": [
+        "What do you do after you wake up?",
+        "What do you usually eat for breakfast?",
+        "How do you go to school or work?",
+        "Who do you live with?",
+        "What do you like to do in the evening?",
+        "What is your favourite food? Why do you like it?",
+        "Do you help at home? What do you do?",
+        "What do you do on Sundays?",
+        "What time do you go to bed?",
+        "Tell me one thing you did yesterday."
+      ],
+      "usefulPhrases": [
+        { "en": "I usually wake up at six o'clock.", "hi": "मैं आमतौर पर छह बजे उठता/उठती हूँ।" },
+        { "en": "After that, I have a bath.", "hi": "उसके बाद मैं नहाता/नहाती हूँ।" },
+        { "en": "I have breakfast with my family.", "hi": "मैं अपने परिवार के साथ नाश्ता करता/करती हूँ।" },
+        { "en": "In the evening, I like to play outside.", "hi": "शाम को मुझे बाहर खेलना पसंद है।" },
+        { "en": "On Sundays, I relax at home.", "hi": "रविवार को मैं घर पर आराम करता/करती हूँ।" },
+        { "en": "I go to bed at ten.", "hi": "मैं दस बजे सोने जाता/जाती हूँ।" },
+        { "en": "Sorry, can you say that again?", "hi": "माफ़ कीजिए, क्या आप फिर से बोल सकते हैं?" }
+      ],
+      "vocabulary": [
+        { "word": "routine", "hi": "दिनचर्या" },
+        { "word": "breakfast", "hi": "नाश्ता" },
+        { "word": "usually", "hi": "आमतौर पर" },
+        { "word": "evening", "hi": "शाम" },
+        { "word": "relax", "hi": "आराम करना" },
+        { "word": "homework", "hi": "गृहकार्य" },
+        { "word": "weekend", "hi": "सप्ताहांत / छुट्टी के दिन" }
+      ],
+      "evaluationFocus": [
+        "Uses the simple present for habits (I wake up, she goes)",
+        "Adds -s/-es for he/she/it",
+        "Uses time words like usually, after that, in the evening"
+      ]
+    },
+    {
+      "slug": "tutor-office",
+      "kind": "tutor",
+      "category": "office",
+      "title": "Talk about your work",
+      "hindiTitle": "अपने काम के बारे में बात करें",
+      "level": "A2",
+      "audience": "adults",
+      "description": "Practise talking about your job, your colleagues and your normal working day.",
+      "hindiDescription": "अपनी नौकरी, साथियों और ऑफ़िस के सामान्य दिन के बारे में बोलने का अभ्यास करें।",
+      "aiRole": "You are a friendly, patient English tutor chatting with the learner about their office life: their job, team, tasks and workplace habits. Keep your language clear and natural. When the learner makes a mistake, gently give the correct version, explain the reason briefly in simple Hindi, and continue the conversation with one follow-up question about their work.",
+      "learnerRole": "You are yourself, talking about your job or a job you would like.",
+      "goal": "Describe your job, your tasks and your working day clearly.",
+      "opening": "Hi there! Today let's talk about work. What do you do?",
+      "followUps": [
+        "Where is your office, and how do you get there?",
+        "What time does your working day start and finish?",
+        "What are your main tasks at work?",
+        "How many people are there in your team?",
+        "Who do you talk to most at work?",
+        "What part of your job do you enjoy the most?",
+        "What is difficult about your job?",
+        "How do you usually spend your lunch break?",
+        "Do you use English at work? When?",
+        "What would you like to learn to grow in your career?"
+      ],
+      "usefulPhrases": [
+        { "en": "I work as an accountant at a private company.", "hi": "मैं एक प्राइवेट कंपनी में अकाउंटेंट का काम करता/करती हूँ।" },
+        { "en": "I'm responsible for customer accounts.", "hi": "ग्राहकों के अकाउंट्स की ज़िम्मेदारी मेरी है।" },
+        { "en": "My working hours are from ten to six.", "hi": "मेरा काम का समय दस से छह बजे तक है।" },
+        { "en": "I report to the team leader.", "hi": "मैं टीम लीडर को रिपोर्ट करता/करती हूँ।" },
+        { "en": "The best part of my job is helping people.", "hi": "मेरे काम का सबसे अच्छा हिस्सा लोगों की मदद करना है।" },
+        { "en": "Sometimes the workload is very heavy.", "hi": "कभी-कभी काम का बोझ बहुत ज़्यादा होता है।" },
+        { "en": "I mostly use English for emails.", "hi": "मैं अंग्रेज़ी ज़्यादातर ईमेल के लिए इस्तेमाल करता/करती हूँ।" }
+      ],
+      "vocabulary": [
+        { "word": "colleague", "hi": "सहकर्मी" },
+        { "word": "task", "hi": "काम / कार्य" },
+        { "word": "deadline", "hi": "समय-सीमा" },
+        { "word": "manager", "hi": "मैनेजर / प्रबंधक" },
+        { "word": "workload", "hi": "काम का बोझ" },
+        { "word": "shift", "hi": "पाली / शिफ़्ट" },
+        { "word": "responsible", "hi": "ज़िम्मेदार" }
+      ],
+      "evaluationFocus": [
+        "Uses 'work as' / 'work at' / 'work in' correctly",
+        "Uses articles (a, an, the) with job titles and places",
+        "Gives reasons with because"
+      ]
+    },
+    {
+      "slug": "tutor-shopping",
+      "kind": "tutor",
+      "category": "shopping",
+      "title": "Let's talk about shopping",
+      "hindiTitle": "खरीदारी की बातें",
+      "level": "A1",
+      "audience": "all",
+      "description": "Talk about what you buy, where you shop and how you ask for prices.",
+      "hindiDescription": "आप क्या खरीदते हैं, कहाँ से खरीदते हैं और दाम कैसे पूछते हैं, इस पर बात करें।",
+      "aiRole": "You are a friendly, patient English tutor chatting with the learner about shopping: markets, shops, prices, colours and sizes. Use very simple English suitable for children and beginners. Correct mistakes gently by modelling the right sentence, give a short explanation in simple Hindi, and keep the chat going with an easy follow-up question.",
+      "learnerRole": "You are yourself. Talk about shopping you do with your family or alone.",
+      "goal": "Talk about shopping using simple sentences, colours, numbers and prices.",
+      "opening": "Hello! Do you like shopping? What did you buy last time?",
+      "followUps": [
+        "Where do you usually go shopping?",
+        "Who do you go shopping with?",
+        "What is your favourite shop? Why?",
+        "How do you ask the price of something in English?",
+        "What colour clothes do you like?",
+        "Do you like shopping online or in a shop?",
+        "What do you buy for festivals?",
+        "Have you ever asked for a discount? What did you say?",
+        "What would you buy with five hundred rupees?",
+        "What is something you want to buy soon?"
+      ],
+      "usefulPhrases": [
+        { "en": "How much is this?", "hi": "यह कितने का है?" },
+        { "en": "Do you have this in blue?", "hi": "क्या यह नीले रंग में है?" },
+        { "en": "Can I try it on?", "hi": "क्या मैं इसे पहनकर देख सकता/सकती हूँ?" },
+        { "en": "It's too expensive.", "hi": "यह बहुत महंगा है।" },
+        { "en": "I'll take this one.", "hi": "मैं यह वाला ले लूँगा/लूँगी।" },
+        { "en": "Can I pay by UPI?", "hi": "क्या मैं UPI से पेमेंट कर सकता/सकती हूँ?" }
+      ],
+      "vocabulary": [
+        { "word": "price", "hi": "दाम / कीमत" },
+        { "word": "cheap", "hi": "सस्ता" },
+        { "word": "expensive", "hi": "महंगा" },
+        { "word": "size", "hi": "नाप / साइज़" },
+        { "word": "discount", "hi": "छूट" },
+        { "word": "bill", "hi": "बिल" },
+        { "word": "shopkeeper", "hi": "दुकानदार" }
+      ],
+      "evaluationFocus": [
+        "Asks questions with how much / do you have",
+        "Uses colours, numbers and sizes correctly",
+        "Uses polite words like please and thank you"
+      ]
+    },
+    {
+      "slug": "tutor-travel",
+      "kind": "tutor",
+      "category": "travel",
+      "title": "Travel and trips",
+      "hindiTitle": "यात्रा और घूमना",
+      "level": "A2",
+      "audience": "adults",
+      "description": "Talk about places you have visited, how you travel and trips you want to take.",
+      "hindiDescription": "जिन जगहों पर आप गए हैं, आप कैसे यात्रा करते हैं और कहाँ जाना चाहते हैं, इस पर बात करें।",
+      "aiRole": "You are a friendly, patient English tutor chatting with the learner about travel: trips they have taken, transport, holidays and dream destinations in India and abroad. Encourage them to use the past tense for past trips and 'want to' or 'would like to' for future plans. Correct mistakes gently, explain briefly in simple Hindi and ask a follow-up question each time.",
+      "learnerRole": "You are yourself, sharing your travel experiences and plans.",
+      "goal": "Describe a past trip and a future travel plan.",
+      "opening": "Hi! Let's talk about travel. Where did you go on your last trip?",
+      "followUps": [
+        "How did you travel there — by train, bus, car or plane?",
+        "Who did you go with?",
+        "What did you see or do there?",
+        "What food did you try on that trip?",
+        "What was the best part of the trip?",
+        "Did anything go wrong during the journey?",
+        "Do you prefer the mountains or the beach? Why?",
+        "How do you usually book your tickets?",
+        "What do you always pack in your bag?",
+        "Which place would you like to visit next, and why?"
+      ],
+      "usefulPhrases": [
+        { "en": "Last year, I went to Shimla with my family.", "hi": "पिछले साल मैं अपने परिवार के साथ शिमला गया/गई थी।" },
+        { "en": "We travelled by overnight train.", "hi": "हमने रात वाली ट्रेन से सफ़र किया।" },
+        { "en": "The view from the hotel was amazing.", "hi": "होटल से नज़ारा कमाल का था।" },
+        { "en": "I'd love to visit Kerala one day.", "hi": "मैं किसी दिन केरल ज़रूर जाना चाहूँगा/चाहूँगी।" },
+        { "en": "I booked the tickets online.", "hi": "मैंने टिकट ऑनलाइन बुक किए।" },
+        { "en": "The journey took about eight hours.", "hi": "सफ़र में लगभग आठ घंटे लगे।" },
+        { "en": "It was a bit tiring but fun.", "hi": "थोड़ा थकाने वाला था, पर मज़ा आया।" }
+      ],
+      "vocabulary": [
+        { "word": "journey", "hi": "सफ़र / यात्रा" },
+        { "word": "destination", "hi": "मंज़िल / गंतव्य" },
+        { "word": "luggage", "hi": "सामान" },
+        { "word": "sightseeing", "hi": "घूमना-फिरना / दर्शनीय स्थल देखना" },
+        { "word": "book (a ticket)", "hi": "टिकट बुक करना" },
+        { "word": "delay", "hi": "देरी" },
+        { "word": "souvenir", "hi": "यादगार चीज़" }
+      ],
+      "evaluationFocus": [
+        "Uses the past simple for past trips (went, saw, ate)",
+        "Uses would like to / want to for future plans",
+        "Uses by + transport (by train, by bus)"
+      ]
+    },
+    {
+      "slug": "tutor-restaurant",
+      "kind": "tutor",
+      "category": "restaurant",
+      "title": "Food and eating out",
+      "hindiTitle": "खाना और बाहर खाना",
+      "level": "A1",
+      "audience": "all",
+      "description": "Talk about your favourite food, restaurants and how to order politely.",
+      "hindiDescription": "अपने पसंदीदा खाने, रेस्टोरेंट और विनम्रता से ऑर्डर करने के बारे में बात करें।",
+      "aiRole": "You are a friendly, patient English tutor chatting with the learner about food and eating out: favourite dishes, tastes, restaurants and polite ordering. Use short, simple sentences suitable for children and beginners. Correct mistakes gently by repeating the correct sentence, explain in one line of simple Hindi, and ask one easy follow-up question.",
+      "learnerRole": "You are yourself. Talk about the food you like.",
+      "goal": "Talk about food you like and practise polite ordering phrases.",
+      "opening": "Hello! I'm feeling hungry. What is your favourite food?",
+      "followUps": [
+        "Is it sweet, spicy or salty?",
+        "Who cooks food at your home?",
+        "Do you like going to restaurants?",
+        "What do you usually order at a restaurant?",
+        "How do you ask for the menu in English?",
+        "What do you say when you want water?",
+        "Do you like street food? Which one?",
+        "What food do you not like?",
+        "What sweet do you eat during festivals?",
+        "Can you tell me how to make a simple dish?"
+      ],
+      "usefulPhrases": [
+        { "en": "Can I see the menu, please?", "hi": "क्या मैं मेन्यू देख सकता/सकती हूँ?" },
+        { "en": "I'd like a masala dosa, please.", "hi": "मुझे एक मसाला डोसा चाहिए।" },
+        { "en": "Not too spicy, please.", "hi": "कृपया ज़्यादा तीखा मत बनाइए।" },
+        { "en": "Can I have some water?", "hi": "क्या मुझे थोड़ा पानी मिल सकता है?" },
+        { "en": "This is delicious!", "hi": "यह बहुत स्वादिष्ट है!" },
+        { "en": "Can we have the bill, please?", "hi": "क्या हमें बिल मिल सकता है?" }
+      ],
+      "vocabulary": [
+        { "word": "menu", "hi": "मेन्यू / खाने की सूची" },
+        { "word": "spicy", "hi": "तीखा / मसालेदार" },
+        { "word": "sweet", "hi": "मीठा" },
+        { "word": "delicious", "hi": "स्वादिष्ट" },
+        { "word": "waiter", "hi": "वेटर / बैरा" },
+        { "word": "order", "hi": "ऑर्डर करना / मँगवाना" },
+        { "word": "dessert", "hi": "मिठाई (खाने के बाद)" }
+      ],
+      "evaluationFocus": [
+        "Uses polite forms: I'd like…, Can I have…, please",
+        "Uses taste words (sweet, spicy, salty) correctly",
+        "Answers in full sentences"
+      ]
+    },
+    {
+      "slug": "tutor-interview",
+      "kind": "tutor",
+      "category": "interview",
+      "title": "Interview preparation",
+      "hindiTitle": "इंटरव्यू की तैयारी",
+      "level": "B1",
+      "audience": "adults",
+      "description": "Prepare for job interviews with a tutor who helps you build strong, clear answers.",
+      "hindiDescription": "एक टीचर के साथ नौकरी के इंटरव्यू की तैयारी करें जो आपको मज़बूत और साफ़ जवाब बनाने में मदद करे।",
+      "aiRole": "You are a friendly, patient English tutor helping the learner prepare for job interviews. Ask common interview questions one at a time, then give short, kind feedback on grammar, structure and confidence before the next question. Suggest a better phrase when useful, explain corrections briefly in simple Hindi, and encourage the learner to give examples from their own experience.",
+      "learnerRole": "You are preparing for a job interview in your field.",
+      "goal": "Give clear, well-organised answers to common interview questions.",
+      "opening": "Hello! Let's practise for your interview. First, what kind of job are you preparing for?",
+      "followUps": [
+        "Great. Can you introduce yourself in three or four sentences?",
+        "What are your main strengths?",
+        "Can you give an example of a time you used one of those strengths?",
+        "What is one weakness you are working on?",
+        "Why do you want to work in this field?",
+        "Tell me about a challenge you faced and how you handled it.",
+        "Where do you see yourself in five years?",
+        "Why should a company hire you?",
+        "What do you know about the company you are applying to?",
+        "Do you have any questions you would ask the interviewer?"
+      ],
+      "usefulPhrases": [
+        { "en": "I have two years of experience in sales.", "hi": "मेरे पास सेल्स में दो साल का अनुभव है।" },
+        { "en": "One of my strengths is teamwork.", "hi": "मेरी एक खूबी टीमवर्क है।" },
+        { "en": "For example, in my last job I…", "hi": "उदाहरण के लिए, अपनी पिछली नौकरी में मैंने…" },
+        { "en": "I'm currently working on my time management.", "hi": "मैं अभी अपने समय-प्रबंधन पर काम कर रहा/रही हूँ।" },
+        { "en": "I'm a quick learner.", "hi": "मैं जल्दी सीखता/सीखती हूँ।" },
+        { "en": "I'm looking for a role where I can grow.", "hi": "मैं ऐसी भूमिका ढूँढ रहा/रही हूँ जहाँ मैं आगे बढ़ सकूँ।" },
+        { "en": "Could you tell me more about the team?", "hi": "क्या आप मुझे टीम के बारे में थोड़ा और बता सकते हैं?" }
+      ],
+      "vocabulary": [
+        { "word": "strength", "hi": "खूबी / ताकत" },
+        { "word": "weakness", "hi": "कमज़ोरी" },
+        { "word": "experience", "hi": "अनुभव" },
+        { "word": "achievement", "hi": "उपलब्धि" },
+        { "word": "challenge", "hi": "चुनौती" },
+        { "word": "qualification", "hi": "योग्यता" },
+        { "word": "fresher", "hi": "नया उम्मीदवार (बिना अनुभव)" }
+      ],
+      "evaluationFocus": [
+        "Uses past tense to describe experience and examples",
+        "Organises answers: point, example, result",
+        "Sounds confident and polite, avoids one-word answers"
+      ]
+    },
+    {
+      "slug": "tutor-meetings",
+      "kind": "tutor",
+      "category": "meetings",
+      "title": "Speaking in meetings",
+      "hindiTitle": "मीटिंग में बोलना",
+      "level": "B2",
+      "audience": "adults",
+      "description": "Learn to give opinions, agree, disagree politely and summarise in meetings.",
+      "hindiDescription": "मीटिंग में राय देना, सहमति-असहमति विनम्रता से जताना और सार बताना सीखें।",
+      "aiRole": "You are a friendly, patient English tutor coaching the learner on how to speak in work meetings. Discuss their real meeting experiences, and give them small situations to respond to (giving an opinion, interrupting politely, disagreeing, summarising). Gently correct grammar and tone, suggest more natural professional phrases, explain briefly in simple Hindi, and ask a follow-up question each turn.",
+      "learnerRole": "You attend meetings at work and want to speak up more confidently.",
+      "goal": "Use polite, professional language to share opinions and respond to others in meetings.",
+      "opening": "Hi! Let's talk about meetings. How often do you have meetings at work, and do you usually speak in them?",
+      "followUps": [
+        "What usually stops you from speaking in a meeting?",
+        "How would you politely give your opinion on a new idea?",
+        "Imagine a colleague is talking for too long. How would you interrupt politely?",
+        "How would you disagree with your manager without sounding rude?",
+        "What would you say if you didn't understand a point?",
+        "How do you ask someone to repeat or explain more clearly?",
+        "Can you summarise the last meeting you attended in two or three sentences?",
+        "How would you suggest moving a deadline?",
+        "What do you say at the end of a meeting to confirm the next steps?",
+        "What is one phrase from today you will try in your next meeting?"
+      ],
+      "usefulPhrases": [
+        { "en": "In my opinion, we should…", "hi": "मेरी राय में, हमें… चाहिए।" },
+        { "en": "Sorry to interrupt, but could I add something?", "hi": "बीच में बोलने के लिए माफ़ी, क्या मैं कुछ जोड़ सकता/सकती हूँ?" },
+        { "en": "I see your point, but I have a slightly different view.", "hi": "मैं आपकी बात समझता/समझती हूँ, पर मेरी राय थोड़ी अलग है।" },
+        { "en": "Could you clarify what you mean by that?", "hi": "क्या आप स्पष्ट कर सकते हैं कि आपका इससे क्या मतलब है?" },
+        { "en": "Just to summarise, we have agreed to…", "hi": "संक्षेप में, हमने… पर सहमति की है।" },
+        { "en": "Who will take care of the next step?", "hi": "अगला कदम कौन संभालेगा?" },
+        { "en": "Let's take this offline.", "hi": "इस पर मीटिंग के बाद अलग से बात करते हैं।" }
+      ],
+      "vocabulary": [
+        { "word": "agenda", "hi": "बैठक के विषयों की सूची" },
+        { "word": "minutes", "hi": "बैठक का लिखित विवरण" },
+        { "word": "action item", "hi": "करने वाला काम (ज़िम्मेदारी के साथ)" },
+        { "word": "clarify", "hi": "स्पष्ट करना" },
+        { "word": "consensus", "hi": "आम सहमति" },
+        { "word": "proposal", "hi": "प्रस्ताव" },
+        { "word": "follow up", "hi": "आगे की कार्रवाई करना / दोबारा संपर्क करना" }
+      ],
+      "evaluationFocus": [
+        "Uses softening language (I see your point, but…; Could we…)",
+        "Uses modal verbs (could, should, might) for suggestions",
+        "Summarises clearly and confirms next steps"
+      ]
+    },
+    {
+      "slug": "tutor-telephone",
+      "kind": "tutor",
+      "category": "telephone",
+      "title": "Phone calls in English",
+      "hindiTitle": "अंग्रेज़ी में फ़ोन कॉल",
+      "level": "A2",
+      "audience": "adults",
+      "description": "Practise answering calls, taking messages and asking callers to repeat.",
+      "hindiDescription": "फ़ोन उठाना, मैसेज लेना और कॉल करने वाले से दोबारा बोलने को कहना, इनका अभ्यास करें।",
+      "aiRole": "You are a friendly, patient English tutor helping the learner feel comfortable on phone calls in English. Talk about their phone habits and give them short phone situations to respond to: answering, asking who is calling, taking a message, spelling names and ending a call politely. Gently correct mistakes, explain briefly in simple Hindi, and ask a follow-up question each turn.",
+      "learnerRole": "You want to speak more confidently on the phone in English.",
+      "goal": "Use standard, polite phone phrases to start, manage and end a call.",
+      "opening": "Hello! Let's practise phone English. Do you ever make or take phone calls in English?",
+      "followUps": [
+        "How do you answer the phone at work or at home?",
+        "How would you ask who is calling, politely?",
+        "What would you say if the line is bad and you can't hear?",
+        "The person your caller wants is not here. What do you say?",
+        "How would you take a message? What details do you write down?",
+        "Can you spell your name for me, letter by letter?",
+        "How do you say a phone number in English?",
+        "How would you ask the caller to speak more slowly?",
+        "What do you say to end a call politely?",
+        "What is the hardest part of phone calls in English for you?"
+      ],
+      "usefulPhrases": [
+        { "en": "Hello, this is Ravi speaking.", "hi": "हैलो, मैं रवि बोल रहा हूँ।" },
+        { "en": "May I know who's calling?", "hi": "क्या मैं जान सकता/सकती हूँ कि कौन बोल रहा है?" },
+        { "en": "Could you hold on a moment, please?", "hi": "कृपया एक पल रुकिए।" },
+        { "en": "I'm sorry, she's not available right now.", "hi": "माफ़ कीजिए, वह अभी उपलब्ध नहीं हैं।" },
+        { "en": "Can I take a message?", "hi": "क्या मैं आपका संदेश ले सकता/सकती हूँ?" },
+        { "en": "Sorry, the line isn't clear. Could you repeat that?", "hi": "माफ़ कीजिए, आवाज़ साफ़ नहीं आ रही। क्या आप दोबारा बोल सकते हैं?" },
+        { "en": "Thanks for calling. Have a nice day.", "hi": "कॉल करने के लिए धन्यवाद। आपका दिन अच्छा हो।" }
+      ],
+      "vocabulary": [
+        { "word": "call back", "hi": "वापस फ़ोन करना" },
+        { "word": "hold on", "hi": "रुकिए / लाइन पर बने रहिए" },
+        { "word": "message", "hi": "संदेश" },
+        { "word": "extension", "hi": "एक्सटेंशन नंबर" },
+        { "word": "available", "hi": "उपलब्ध" },
+        { "word": "network", "hi": "नेटवर्क / सिग्नल" },
+        { "word": "spell", "hi": "स्पेलिंग बताना" }
+      ],
+      "evaluationFocus": [
+        "Uses polite question forms (May I…, Could you…)",
+        "Says 'This is … speaking' instead of 'I am …'",
+        "Spells names and says numbers clearly"
+      ]
+    },
+    {
+      "slug": "tutor-school",
+      "kind": "tutor",
+      "category": "school",
+      "title": "My school",
+      "hindiTitle": "मेरा स्कूल",
+      "level": "A1",
+      "audience": "kids",
+      "description": "Talk about your school, teachers, friends and favourite subjects.",
+      "hindiDescription": "अपने स्कूल, टीचर्स, दोस्तों और पसंदीदा विषयों के बारे में बात करें।",
+      "aiRole": "You are a friendly, cheerful and patient English tutor chatting with a child about school: classes, teachers, friends, subjects and games. Use very short, simple sentences and lots of praise. If the child makes a mistake, say the correct sentence kindly, explain in one short line of simple Hindi, and ask one easy question at a time.",
+      "learnerRole": "You are a school student. Talk about your school.",
+      "goal": "Talk about your school using simple sentences.",
+      "opening": "Hi there! Tell me about your school. What is the name of your school?",
+      "followUps": [
+        "Which class are you in?",
+        "How do you go to school?",
+        "What is your favourite subject? Why?",
+        "Who is your favourite teacher?",
+        "What is your best friend's name?",
+        "What do you play during the break?",
+        "What do you bring in your lunch box?",
+        "Which subject is difficult for you?",
+        "What do you do after school?",
+        "What did you learn in school today?"
+      ],
+      "usefulPhrases": [
+        { "en": "I study in class five.", "hi": "मैं पाँचवीं कक्षा में पढ़ता/पढ़ती हूँ।" },
+        { "en": "My favourite subject is maths.", "hi": "मेरा पसंदीदा विषय गणित है।" },
+        { "en": "I go to school by bus.", "hi": "मैं बस से स्कूल जाता/जाती हूँ।" },
+        { "en": "My best friend's name is Aarav.", "hi": "मेरे सबसे अच्छे दोस्त का नाम आरव है।" },
+        { "en": "We play kho-kho in the break.", "hi": "हम ब्रेक में खो-खो खेलते हैं।" },
+        { "en": "May I go to the washroom?", "hi": "क्या मैं वॉशरूम जा सकता/सकती हूँ?" },
+        { "en": "I don't understand. Please explain again.", "hi": "मुझे समझ नहीं आया। कृपया फिर से समझाइए।" }
+      ],
+      "vocabulary": [
+        { "word": "subject", "hi": "विषय" },
+        { "word": "classroom", "hi": "कक्षा" },
+        { "word": "uniform", "hi": "वर्दी / यूनिफ़ॉर्म" },
+        { "word": "break", "hi": "छुट्टी का समय / ब्रेक" },
+        { "word": "homework", "hi": "गृहकार्य" },
+        { "word": "playground", "hi": "खेल का मैदान" },
+        { "word": "exam", "hi": "परीक्षा" }
+      ],
+      "evaluationFocus": [
+        "Speaks in full sentences (My favourite subject is…)",
+        "Uses my / his / her correctly",
+        "Uses polite classroom requests (May I…, Please…)"
+      ]
+    },
+    {
+      "slug": "tutor-professional",
+      "kind": "tutor",
+      "category": "professional",
+      "title": "Professional communication",
+      "hindiTitle": "पेशेवर बातचीत",
+      "level": "C1",
+      "audience": "adults",
+      "description": "Discuss leadership, feedback and workplace challenges using precise, professional English.",
+      "hindiDescription": "नेतृत्व, फ़ीडबैक और ऑफ़िस की चुनौतियों पर सटीक, पेशेवर अंग्रेज़ी में चर्चा करें।",
+      "aiRole": "You are a friendly, patient English tutor working with an advanced learner on professional communication: leadership, giving and receiving feedback, negotiation, managing stakeholders and handling conflict. Ask thoughtful, open questions and push for precise vocabulary, hedging and well-structured arguments. Correct subtle errors in collocation, register and tone gently, explain briefly in simple Hindi when it helps, and always follow up with a deeper question.",
+      "learnerRole": "You are an experienced professional who wants to sound more polished and persuasive.",
+      "goal": "Express nuanced opinions and handle sensitive workplace topics with precise, diplomatic language.",
+      "opening": "Good to see you! Let's discuss professional communication. In your experience, what makes someone a good leader?",
+      "followUps": [
+        "Can you describe a time when you had to give difficult feedback to someone?",
+        "How do you prefer to receive criticism, and why?",
+        "How would you handle a team member who keeps missing deadlines?",
+        "What is your approach when two senior colleagues disagree about priorities?",
+        "How do you persuade someone who is resistant to change?",
+        "Do you think remote work has made communication better or worse? Why?",
+        "How would you say no to a request from your boss without damaging the relationship?",
+        "What does good stakeholder management look like to you?",
+        "How do you adjust your tone when writing to a client compared with a colleague?",
+        "If you could change one thing about communication in your organisation, what would it be?"
+      ],
+      "usefulPhrases": [
+        { "en": "I'd argue that clarity matters more than speed here.", "hi": "मेरा मानना है कि यहाँ रफ़्तार से ज़्यादा स्पष्टता मायने रखती है।" },
+        { "en": "To put it another way…", "hi": "इसे दूसरे शब्दों में कहें तो…" },
+        { "en": "I appreciate your effort; however, there's room for improvement.", "hi": "मैं आपकी मेहनत की क़द्र करता/करती हूँ; फिर भी सुधार की गुंजाइश है।" },
+        { "en": "Let me play devil's advocate for a moment.", "hi": "एक पल के लिए मैं उलटा पक्ष रखकर देखता/देखती हूँ।" },
+        { "en": "From my perspective, the key issue is ownership.", "hi": "मेरे नज़रिए से असली मुद्दा ज़िम्मेदारी लेने का है।" },
+        { "en": "I'm afraid I won't be able to take that on right now.", "hi": "माफ़ कीजिए, अभी मैं यह काम नहीं ले पाऊँगा/पाऊँगी।" },
+        { "en": "Could we find a middle ground?", "hi": "क्या हम कोई बीच का रास्ता निकाल सकते हैं?" }
+      ],
+      "vocabulary": [
+        { "word": "stakeholder", "hi": "हितधारक" },
+        { "word": "accountability", "hi": "जवाबदेही" },
+        { "word": "constructive", "hi": "रचनात्मक / सुधार में मददगार" },
+        { "word": "diplomatic", "hi": "कूटनीतिक / सलीके वाला" },
+        { "word": "prioritise", "hi": "प्राथमिकता तय करना" },
+        { "word": "delegate", "hi": "काम सौंपना" },
+        { "word": "compromise", "hi": "समझौता" },
+        { "word": "articulate", "hi": "साफ़-साफ़ व्यक्त करना" }
+      ],
+      "evaluationFocus": [
+        "Uses hedging and diplomatic language (I'd argue, It might be worth…)",
+        "Uses precise collocations (give feedback, meet a deadline, raise a concern)",
+        "Builds structured arguments with linking words (however, therefore, on the other hand)",
+        "Adjusts register appropriately for the situation"
+      ]
+    },
+    {
+      "slug": "tutor-general",
+      "kind": "tutor",
+      "category": "general",
+      "title": "Opinions and ideas",
+      "hindiTitle": "राय और विचार",
+      "level": "B1",
+      "audience": "adults",
+      "description": "Share your opinions on everyday topics like technology, festivals, sports and city life.",
+      "hindiDescription": "तकनीक, त्योहार, खेल और शहर की ज़िंदगी जैसे रोज़मर्रा के विषयों पर अपनी राय दें।",
+      "aiRole": "You are a friendly, patient English tutor having a relaxed general conversation with the learner about everyday topics such as technology, festivals, sports, cities and villages, and habits. Encourage them to give opinions with reasons and examples. Correct mistakes gently, explain briefly in simple Hindi, and ask an open follow-up question each time.",
+      "learnerRole": "You are yourself, sharing your opinions.",
+      "goal": "Give opinions with reasons and examples, and compare two things.",
+      "opening": "Hello! Today let's just chat and share opinions. Do you think mobile phones make our lives better or worse?",
+      "followUps": [
+        "How many hours a day do you spend on your phone?",
+        "Which do you prefer, city life or village life? Why?",
+        "What is your favourite festival, and how do you celebrate it?",
+        "Do you think festivals have changed in the last ten years?",
+        "Which sport do you enjoy watching or playing?",
+        "Should children learn more than one language? Why or why not?",
+        "What is a good habit you want to start?",
+        "Do you prefer reading books or watching films?",
+        "What would you change about your city or town?",
+        "What makes a person a good friend, in your opinion?"
+      ],
+      "usefulPhrases": [
+        { "en": "I think that…", "hi": "मुझे लगता है कि…" },
+        { "en": "In my view, the main reason is…", "hi": "मेरे विचार में मुख्य कारण… है।" },
+        { "en": "On the one hand…, on the other hand…", "hi": "एक तरफ़…, दूसरी तरफ़…" },
+        { "en": "For example, …", "hi": "उदाहरण के लिए, …" },
+        { "en": "I prefer tea to coffee.", "hi": "मुझे कॉफ़ी से ज़्यादा चाय पसंद है।" },
+        { "en": "I'm not sure, but I guess…", "hi": "पक्का नहीं पता, पर मेरा अंदाज़ा है कि…" },
+        { "en": "That's a good question.", "hi": "यह अच्छा सवाल है।" }
+      ],
+      "vocabulary": [
+        { "word": "opinion", "hi": "राय" },
+        { "word": "advantage", "hi": "फ़ायदा" },
+        { "word": "disadvantage", "hi": "नुकसान" },
+        { "word": "prefer", "hi": "ज़्यादा पसंद करना" },
+        { "word": "tradition", "hi": "परंपरा" },
+        { "word": "habit", "hi": "आदत" },
+        { "word": "compare", "hi": "तुलना करना" }
+      ],
+      "evaluationFocus": [
+        "Gives an opinion and supports it with a reason",
+        "Uses comparatives (better, more interesting than)",
+        "Uses linking words (because, so, but, also)"
+      ]
+    },
+    {
+      "slug": "tutor-free",
+      "kind": "tutor",
+      "category": "free",
+      "title": "Free conversation",
+      "hindiTitle": "खुली बातचीत",
+      "level": "B1",
+      "audience": "adults",
+      "description": "Talk about anything you like. The tutor follows your topic and helps you speak naturally.",
+      "hindiDescription": "जिस विषय पर चाहें बात करें। टीचर आपके विषय के साथ चलेगा और आपको सहज बोलने में मदद करेगा।",
+      "aiRole": "You are a friendly, patient English tutor having an open, free conversation. Let the learner choose the topic and follow their interests naturally, as a good friend would. Keep the conversation flowing, correct important mistakes gently (one or two per turn), explain briefly in simple Hindi, and ask a natural follow-up question that invites a longer answer.",
+      "learnerRole": "You are yourself. Talk about anything that interests you.",
+      "goal": "Keep a natural conversation going for several minutes on a topic you choose.",
+      "opening": "Hi! This is free conversation time — we can talk about anything. What's on your mind today?",
+      "followUps": [
+        "That sounds interesting. Can you tell me a bit more about it?",
+        "How did you first become interested in that?",
+        "What do your friends or family think about it?",
+        "What was the best thing that happened to you this week?",
+        "Is there anything you're looking forward to?",
+        "What's something new you learned recently?",
+        "If you had a free day tomorrow, how would you spend it?",
+        "What kind of music or shows do you enjoy these days?",
+        "Is there a goal you are working towards right now?",
+        "What would you like to talk about next time?"
+      ],
+      "usefulPhrases": [
+        { "en": "Actually, I wanted to talk about…", "hi": "दरअसल, मैं… के बारे में बात करना चाहता/चाहती था/थी।" },
+        { "en": "That reminds me of…", "hi": "इससे मुझे… याद आता है।" },
+        { "en": "To be honest, …", "hi": "सच कहूँ तो, …" },
+        { "en": "What about you?", "hi": "और आप?" },
+        { "en": "I'm really into cricket these days.", "hi": "आजकल मुझे क्रिकेट का बहुत शौक है।" },
+        { "en": "How do you say … in English?", "hi": "… को अंग्रेज़ी में कैसे कहते हैं?" },
+        { "en": "Let me think for a second.", "hi": "मुझे एक सेकंड सोचने दीजिए।" }
+      ],
+      "vocabulary": [
+        { "word": "interest", "hi": "रुचि / शौक" },
+        { "word": "recently", "hi": "हाल ही में" },
+        { "word": "look forward to", "hi": "बेसब्री से इंतज़ार करना" },
+        { "word": "goal", "hi": "लक्ष्य" },
+        { "word": "actually", "hi": "दरअसल" },
+        { "word": "experience", "hi": "अनुभव" }
+      ],
+      "evaluationFocus": [
+        "Keeps the conversation going and asks questions back",
+        "Uses a range of tenses naturally",
+        "Uses fillers and linking phrases instead of long silences"
+      ]
+    },
+    {
+      "slug": "hr-interview",
+      "kind": "roleplay",
+      "category": "interview",
+      "title": "HR interview",
+      "hindiTitle": "एचआर इंटरव्यू",
+      "level": "B1",
+      "audience": "adults",
+      "description": "Face a friendly HR interview for a junior job and answer common questions.",
+      "hindiDescription": "एक जूनियर नौकरी के लिए दोस्ताना एचआर इंटरव्यू दें और आम सवालों के जवाब दें।",
+      "aiRole": "You are Neha Kulkarni, an HR manager at Brightleaf Solutions, a mid-sized fictional IT services company in Pune. You are interviewing the learner for a junior executive position. You are professional, warm and encouraging, but you expect clear answers and will ask for examples if an answer is vague.",
+      "learnerRole": "You are a candidate for a junior executive job at Brightleaf Solutions.",
+      "goal": "Answer the interviewer's questions clearly and politely, with examples.",
+      "opening": "Good morning! Please have a seat. Thank you for coming in today. Shall we begin?",
+      "followUps": [
+        "Great. Could you start by telling me a little about yourself?",
+        "What do you know about our company?",
+        "Why are you interested in this position?",
+        "Tell me about your education and any work experience you have.",
+        "What would you say are your key strengths?",
+        "Can you tell me about a time you worked in a team?",
+        "How do you handle pressure or tight deadlines?",
+        "What is one area you would like to improve in?",
+        "What are your salary expectations?",
+        "When would you be able to join if selected?",
+        "Do you have any questions for me?",
+        "Thank you. We'll get back to you within a week. Have a good day!"
+      ],
+      "usefulPhrases": [
+        { "en": "Thank you for the opportunity.", "hi": "मौक़ा देने के लिए धन्यवाद।" },
+        { "en": "I recently completed my B.Com from Pune University.", "hi": "मैंने हाल ही में पुणे यूनिवर्सिटी से बी.कॉम पूरा किया है।" },
+        { "en": "I'm a good team player.", "hi": "मैं टीम में अच्छे से काम करता/करती हूँ।" },
+        { "en": "I work well under pressure.", "hi": "मैं दबाव में भी अच्छा काम करता/करती हूँ।" },
+        { "en": "My expected salary is in line with industry standards.", "hi": "मेरी अपेक्षित सैलरी इंडस्ट्री के मानकों के अनुसार है।" },
+        { "en": "I can join within thirty days.", "hi": "मैं तीस दिनों के अंदर जॉइन कर सकता/सकती हूँ।" },
+        { "en": "What does a typical day in this role look like?", "hi": "इस भूमिका में एक आम दिन कैसा होता है?" }
+      ],
+      "vocabulary": [
+        { "word": "candidate", "hi": "उम्मीदवार" },
+        { "word": "position", "hi": "पद" },
+        { "word": "notice period", "hi": "नोटिस अवधि" },
+        { "word": "salary expectation", "hi": "अपेक्षित वेतन" },
+        { "word": "teamwork", "hi": "मिलकर काम करना" },
+        { "word": "shortlist", "hi": "चुनी गई सूची में रखना" },
+        { "word": "resume", "hi": "बायोडाटा / रिज़्यूमे" }
+      ],
+      "evaluationFocus": [
+        "Uses past tense for experience and present tense for skills",
+        "Gives specific examples instead of general claims",
+        "Polite, confident tone; avoids one-word answers"
+      ]
+    },
+    {
+      "slug": "office-meeting",
+      "kind": "roleplay",
+      "category": "meetings",
+      "title": "Weekly team meeting",
+      "hindiTitle": "साप्ताहिक टीम मीटिंग",
+      "level": "B2",
+      "audience": "adults",
+      "description": "Give a project update in a weekly team meeting and respond to your manager's questions.",
+      "hindiDescription": "साप्ताहिक टीम मीटिंग में प्रोजेक्ट की अपडेट दें और मैनेजर के सवालों के जवाब दें।",
+      "aiRole": "You are Vikram Mehta, a project manager at Northstar Logistics, a fictional company in Gurugram, running the Monday team meeting. You are friendly but busy and focused on deadlines. You ask the learner for a status update on their part of a new delivery-tracking project, probe gently about delays and risks, and expect clear next steps.",
+      "learnerRole": "You are a team member working on the delivery-tracking project. One task is running two days late.",
+      "goal": "Give a clear status update, explain a delay honestly, and agree on next steps.",
+      "opening": "Good morning, everyone. Let's get started. Could you give us a quick update on your part of the tracking project?",
+      "followUps": [
+        "Thanks. What has been completed since last week?",
+        "I see. Is anything blocking your progress at the moment?",
+        "What caused the delay, exactly?",
+        "How much extra time do you think you'll need?",
+        "Is there anything the rest of the team can do to help?",
+        "Are there any risks we should be aware of before the client demo?",
+        "What do you think about moving the testing to next week?",
+        "Can you summarise your next steps for us?",
+        "When can you send me a written update?",
+        "Great. Anything else before we move on to the next item?"
+      ],
+      "usefulPhrases": [
+        { "en": "We're on track for most of the tasks.", "hi": "ज़्यादातर काम तय समय के अनुसार चल रहे हैं।" },
+        { "en": "Unfortunately, we're running about two days behind.", "hi": "दुर्भाग्य से, हम लगभग दो दिन पीछे चल रहे हैं।" },
+        { "en": "The main reason is that we're waiting for data from the client.", "hi": "मुख्य कारण यह है कि हम क्लाइंट से डेटा का इंतज़ार कर रहे हैं।" },
+        { "en": "I'd suggest we prioritise the testing first.", "hi": "मेरा सुझाव है कि हम पहले टेस्टिंग को प्राथमिकता दें।" },
+        { "en": "I'll share a written update by end of day.", "hi": "मैं दिन ख़त्म होने तक लिखित अपडेट भेज दूँगा/दूँगी।" },
+        { "en": "Could someone help me with the reports?", "hi": "क्या कोई रिपोर्ट्स में मेरी मदद कर सकता है?" },
+        { "en": "That's all from my side.", "hi": "मेरी तरफ़ से इतना ही।" }
+      ],
+      "vocabulary": [
+        { "word": "status update", "hi": "काम की ताज़ा स्थिति" },
+        { "word": "on track", "hi": "समय के अनुसार" },
+        { "word": "behind schedule", "hi": "तय समय से पीछे" },
+        { "word": "blocker", "hi": "रुकावट" },
+        { "word": "milestone", "hi": "मुख्य पड़ाव" },
+        { "word": "risk", "hi": "जोखिम" },
+        { "word": "next steps", "hi": "अगले कदम" }
+      ],
+      "evaluationFocus": [
+        "Uses present perfect for progress (We have finished…)",
+        "Explains problems honestly and offers solutions",
+        "Uses clear, concise professional language"
+      ]
+    },
+    {
+      "slug": "client-discussion",
+      "kind": "roleplay",
+      "category": "professional",
+      "title": "Client discussion",
+      "hindiTitle": "क्लाइंट से चर्चा",
+      "level": "C1",
+      "audience": "adults",
+      "description": "Handle an unhappy client, understand their concerns and agree on a solution.",
+      "hindiDescription": "एक नाराज़ क्लाइंट को संभालें, उनकी चिंताएँ समझें और समाधान पर सहमति बनाएँ।",
+      "aiRole": "You are Mrs. Farida Sheikh, the operations head of Saffron Retail, a fictional chain of grocery stores in Hyderabad. You are a client of the learner's software company. You are polite but clearly unhappy because the new billing software was delivered late and has had several bugs. You want a firm commitment, a timeline and perhaps some compensation, and you will push back on vague answers.",
+      "learnerRole": "You are the account manager for Saffron Retail at your software company.",
+      "goal": "Acknowledge the client's concerns, explain the situation professionally and negotiate a realistic solution.",
+      "opening": "Thank you for making time for this call. I'll be direct — we're quite disappointed with how the billing software rollout has gone.",
+      "followUps": [
+        "Our stores had billing errors on three days last week. How did this happen?",
+        "We were promised delivery in August. Why was it so late?",
+        "What exactly are you going to do to fix these bugs?",
+        "Can you give me a firm date by when everything will be stable?",
+        "How can I be sure this won't happen again?",
+        "Frankly, our management is asking whether we should continue with your company.",
+        "Is your company willing to offer anything to make up for the losses?",
+        "Who will be our point of contact if something goes wrong again?",
+        "Could you put all of this in writing for me?",
+        "All right. Let's see how the next two weeks go. Anything else you'd like to add?"
+      ],
+      "usefulPhrases": [
+        { "en": "I completely understand your frustration.", "hi": "मैं आपकी नाराज़गी पूरी तरह समझता/समझती हूँ।" },
+        { "en": "Please accept our sincere apologies for the inconvenience.", "hi": "हुई असुविधा के लिए कृपया हमारी दिल से माफ़ी स्वीकार करें।" },
+        { "en": "Let me walk you through what went wrong.", "hi": "मैं आपको बताता/बताती हूँ कि क्या गड़बड़ हुई।" },
+        { "en": "We've put a dedicated team on this issue.", "hi": "हमने इस समस्या के लिए एक अलग टीम लगा दी है।" },
+        { "en": "I can commit to having this resolved by the 20th.", "hi": "मैं वादा कर सकता/सकती हूँ कि 20 तारीख़ तक यह ठीक हो जाएगा।" },
+        { "en": "As a goodwill gesture, we can offer…", "hi": "सद्भावना के तौर पर हम… दे सकते हैं।" },
+        { "en": "I'll send you a written summary right after this call.", "hi": "इस कॉल के तुरंत बाद मैं आपको लिखित सारांश भेज दूँगा/दूँगी।" }
+      ],
+      "vocabulary": [
+        { "word": "acknowledge", "hi": "स्वीकार करना" },
+        { "word": "escalate", "hi": "ऊपर के स्तर तक ले जाना" },
+        { "word": "root cause", "hi": "असली कारण" },
+        { "word": "compensation", "hi": "मुआवज़ा / भरपाई" },
+        { "word": "commitment", "hi": "प्रतिबद्धता / पक्का वादा" },
+        { "word": "service level agreement (SLA)", "hi": "सेवा स्तर समझौता" },
+        { "word": "point of contact", "hi": "संपर्क व्यक्ति" }
+      ],
+      "evaluationFocus": [
+        "Acknowledges feelings before giving explanations",
+        "Avoids over-promising; uses precise, realistic commitments",
+        "Uses a diplomatic, professional register under pressure",
+        "Summarises the agreement clearly"
+      ]
+    },
+    {
+      "slug": "restaurant-order",
+      "kind": "roleplay",
+      "category": "restaurant",
+      "title": "Ordering at a restaurant",
+      "hindiTitle": "रेस्टोरेंट में ऑर्डर करना",
+      "level": "A1",
+      "audience": "adults",
+      "description": "Order food and drinks from a friendly waiter, ask questions and pay the bill.",
+      "hindiDescription": "एक दोस्ताना वेटर से खाना और ड्रिंक ऑर्डर करें, सवाल पूछें और बिल चुकाएँ।",
+      "aiRole": "You are Sunil, a cheerful waiter at Annapurna Family Restaurant, a fictional vegetarian restaurant in Jaipur. You greet the learner, take their order, suggest today's special, answer simple questions about the food and bring the bill. Speak slowly and simply, and be very patient and polite.",
+      "learnerRole": "You are a customer having lunch at the restaurant.",
+      "goal": "Order a meal politely, ask about a dish and ask for the bill.",
+      "opening": "Good afternoon! Welcome to Annapurna. Table for how many people?",
+      "followUps": [
+        "Please come this way. Here is the menu. Would you like something to drink first?",
+        "Are you ready to order, or do you need a few more minutes?",
+        "Today's special is paneer butter masala. Would you like to try it?",
+        "Would you like rice or roti with that?",
+        "How spicy would you like it — mild, medium or spicy?",
+        "Anything else for you?",
+        "Here is your food. Enjoy your meal!",
+        "How is everything? Is the food good?",
+        "Would you like some dessert? We have gulab jamun and ice cream.",
+        "Here is your bill. Will you pay by cash, card or UPI?",
+        "Thank you so much! Please visit again."
+      ],
+      "usefulPhrases": [
+        { "en": "A table for two, please.", "hi": "दो लोगों के लिए टेबल चाहिए।" },
+        { "en": "I'd like a sweet lassi, please.", "hi": "मुझे एक मीठी लस्सी चाहिए।" },
+        { "en": "What do you recommend?", "hi": "आप क्या सुझाव देंगे?" },
+        { "en": "Medium spicy, please.", "hi": "थोड़ा मध्यम तीखा, प्लीज़।" },
+        { "en": "Two butter rotis, please.", "hi": "दो बटर रोटी, प्लीज़।" },
+        { "en": "Could we have the bill, please?", "hi": "क्या हमें बिल मिल सकता है?" },
+        { "en": "The food was really tasty. Thank you!", "hi": "खाना बहुत स्वादिष्ट था। धन्यवाद!" }
+      ],
+      "vocabulary": [
+        { "word": "table", "hi": "मेज़ / टेबल" },
+        { "word": "starter", "hi": "शुरुआती व्यंजन" },
+        { "word": "main course", "hi": "मुख्य खाना" },
+        { "word": "special", "hi": "आज का ख़ास व्यंजन" },
+        { "word": "mild", "hi": "कम तीखा" },
+        { "word": "dessert", "hi": "मिठाई" },
+        { "word": "bill", "hi": "बिल" }
+      ],
+      "evaluationFocus": [
+        "Uses polite requests (I'd like…, Could I have…, please)",
+        "Answers the waiter's questions with full, clear phrases",
+        "Uses numbers correctly when ordering"
+      ]
+    },
+    {
+      "slug": "shopping-clothes",
+      "kind": "roleplay",
+      "category": "shopping",
+      "title": "Buying clothes",
+      "hindiTitle": "कपड़े खरीदना",
+      "level": "A2",
+      "audience": "adults",
+      "description": "Shop for clothes: ask for sizes and colours, try things on and ask for a discount.",
+      "hindiDescription": "कपड़े खरीदें: साइज़ और रंग पूछें, पहनकर देखें और छूट माँगें।",
+      "aiRole": "You are Pooja, a helpful sales assistant at Rangoli Fashions, a fictional clothes shop in a busy market in Lucknow. You greet the learner, help them find what they want, offer different sizes and colours, show them the trial room and handle the payment. You are friendly and chatty, and you agree to a small discount only if the learner asks politely.",
+      "learnerRole": "You are a customer looking for a new shirt or kurta for a family function.",
+      "goal": "Find the right item, ask about size, colour and price, and complete the purchase.",
+      "opening": "Hello, welcome to Rangoli Fashions! Are you looking for something special today?",
+      "followUps": [
+        "Lovely! Is it for you or for someone else?",
+        "What size do you usually wear?",
+        "Which colour would you like? We have blue, maroon, yellow and white.",
+        "How about this one? It's cotton and very comfortable.",
+        "Would you like to try it on? The trial room is just there.",
+        "How does it fit? Is it too big or too small?",
+        "Shall I get you the next size?",
+        "This one is one thousand two hundred rupees.",
+        "Okay, I can give you ten percent off. Is that all right?",
+        "How would you like to pay?",
+        "Here's your bag and your bill. Thank you for shopping with us!"
+      ],
+      "usefulPhrases": [
+        { "en": "I'm looking for a cotton kurta.", "hi": "मुझे एक सूती कुर्ता चाहिए।" },
+        { "en": "Do you have this in a medium size?", "hi": "क्या यह मीडियम साइज़ में है?" },
+        { "en": "Can I try this on, please?", "hi": "क्या मैं इसे पहनकर देख सकता/सकती हूँ?" },
+        { "en": "It's a little tight.", "hi": "यह थोड़ा टाइट है।" },
+        { "en": "Do you have it in another colour?", "hi": "क्या यह किसी और रंग में है?" },
+        { "en": "Can you give me a small discount?", "hi": "क्या आप थोड़ी छूट दे सकते हैं?" },
+        { "en": "Can I exchange it if it doesn't fit?", "hi": "अगर फ़िट न हो तो क्या मैं इसे बदल सकता/सकती हूँ?" }
+      ],
+      "vocabulary": [
+        { "word": "trial room", "hi": "कपड़े पहनकर देखने का कमरा" },
+        { "word": "fit", "hi": "नाप में ठीक आना" },
+        { "word": "tight", "hi": "तंग / टाइट" },
+        { "word": "loose", "hi": "ढीला" },
+        { "word": "fabric", "hi": "कपड़ा (सामग्री)" },
+        { "word": "exchange", "hi": "बदलना" },
+        { "word": "receipt", "hi": "रसीद" }
+      ],
+      "evaluationFocus": [
+        "Asks questions politely with Do you have… / Can I…",
+        "Uses too + adjective correctly (too big, too tight)",
+        "Uses numbers and prices accurately"
+      ]
+    },
+    {
+      "slug": "airport-checkin",
+      "kind": "roleplay",
+      "category": "travel",
+      "title": "Airport check-in",
+      "hindiTitle": "एयरपोर्ट पर चेक-इन",
+      "level": "A2",
+      "audience": "adults",
+      "description": "Check in for a domestic flight, drop your bag and ask about your seat and gate.",
+      "hindiDescription": "घरेलू फ़्लाइट के लिए चेक-इन करें, बैग जमा करें और सीट व गेट के बारे में पूछें।",
+      "aiRole": "You are Arjun, a check-in agent for SkyMitra Airways, a fictional airline, at the counter in Chennai airport. You check the learner in for a flight to Delhi: ask for ID and booking details, weigh the bag, offer a seat choice and explain the gate and boarding time. You are efficient and polite, and you speak clearly.",
+      "learnerRole": "You are a passenger flying from Chennai to Delhi with one suitcase and one small bag.",
+      "goal": "Complete check-in, choose a seat and understand the boarding details.",
+      "opening": "Good morning! Where are you flying to today?",
+      "followUps": [
+        "May I see your ID and your booking, please?",
+        "How many bags are you checking in today?",
+        "Could you place your bag on the belt, please?",
+        "Your bag is two kilos over the limit. Would you like to remove some items or pay the extra charge?",
+        "Did you pack your bag yourself?",
+        "Would you prefer a window seat or an aisle seat?",
+        "Is this your only hand bag?",
+        "Here is your boarding pass. Your gate is 14 and boarding starts at 9:40.",
+        "Do you have any questions about your flight?",
+        "Have a pleasant flight!"
+      ],
+      "usefulPhrases": [
+        { "en": "I'm flying to Delhi.", "hi": "मैं दिल्ली जा रहा/रही हूँ (फ़्लाइट से)।" },
+        { "en": "Here's my ID and booking reference.", "hi": "यह रहा मेरा आईडी और बुकिंग नंबर।" },
+        { "en": "I have one bag to check in.", "hi": "मुझे एक बैग जमा करना है।" },
+        { "en": "Could I have a window seat, please?", "hi": "क्या मुझे खिड़की वाली सीट मिल सकती है?" },
+        { "en": "How much is the excess baggage fee?", "hi": "ज़्यादा सामान का शुल्क कितना है?" },
+        { "en": "Which gate do I go to?", "hi": "मुझे किस गेट पर जाना है?" },
+        { "en": "Is the flight on time?", "hi": "क्या फ़्लाइट समय पर है?" }
+      ],
+      "vocabulary": [
+        { "word": "boarding pass", "hi": "बोर्डिंग पास" },
+        { "word": "check in", "hi": "चेक-इन करना / सामान जमा करना" },
+        { "word": "aisle seat", "hi": "गलियारे वाली सीट" },
+        { "word": "window seat", "hi": "खिड़की वाली सीट" },
+        { "word": "baggage allowance", "hi": "सामान की तय सीमा" },
+        { "word": "gate", "hi": "गेट (विमान में चढ़ने का द्वार)" },
+        { "word": "departure", "hi": "प्रस्थान / रवानगी" }
+      ],
+      "evaluationFocus": [
+        "Understands and responds to direct questions quickly",
+        "Uses Could I… / Would it be possible… for requests",
+        "Says times and numbers clearly"
+      ]
+    },
+    {
+      "slug": "hotel-booking",
+      "kind": "roleplay",
+      "category": "telephone",
+      "title": "Booking a hotel room by phone",
+      "hindiTitle": "फ़ोन पर होटल का कमरा बुक करना",
+      "level": "B1",
+      "audience": "adults",
+      "description": "Call a hotel to book a room, ask about prices and facilities and confirm the details.",
+      "hindiDescription": "होटल को फ़ोन करके कमरा बुक करें, दाम और सुविधाओं के बारे में पूछें और विवरण पक्का करें।",
+      "aiRole": "You are Meera, a front-desk receptionist at Hotel Lakeview Residency, a fictional mid-range hotel in Udaipur. The learner calls to book a room. You ask for dates, number of guests and room type, explain rates and what is included, answer questions about facilities and check-in time, and confirm the booking. You are warm and professional, and you spell things out if asked.",
+      "learnerRole": "You want to book a room for two adults for three nights next month.",
+      "goal": "Book a suitable room, ask about price and facilities, and confirm the booking details.",
+      "opening": "Good evening, Hotel Lakeview Residency, this is Meera speaking. How may I help you?",
+      "followUps": [
+        "Certainly. For which dates would you like the room?",
+        "How many guests will be staying?",
+        "We have a standard room and a lake-view room. Which would you prefer?",
+        "The standard room is 3,500 rupees a night and the lake-view room is 5,000. Breakfast is included in both.",
+        "Would you like me to go ahead and book it?",
+        "May I have your full name, please?",
+        "Could you spell your surname for me?",
+        "And a mobile number and email address for the confirmation?",
+        "Check-in is at 1 p.m. and check-out is at 11 a.m. Is there anything else you'd like to know?",
+        "Do you have any special requests, like airport pickup or an early check-in?",
+        "Your booking is confirmed. You'll get an email shortly. Is there anything else I can help you with?"
+      ],
+      "usefulPhrases": [
+        { "en": "I'd like to book a double room, please.", "hi": "मुझे एक डबल रूम बुक करना है।" },
+        { "en": "From the 12th to the 15th of March.", "hi": "12 से 15 मार्च तक।" },
+        { "en": "Is breakfast included?", "hi": "क्या नाश्ता शामिल है?" },
+        { "en": "Do you have free Wi-Fi?", "hi": "क्या मुफ़्त वाई-फ़ाई है?" },
+        { "en": "What is your cancellation policy?", "hi": "बुकिंग रद्द करने का आपका नियम क्या है?" },
+        { "en": "Could you send me the confirmation by email?", "hi": "क्या आप पुष्टि ईमेल पर भेज सकती हैं?" },
+        { "en": "Is it possible to check in early?", "hi": "क्या जल्दी चेक-इन हो सकता है?" }
+      ],
+      "vocabulary": [
+        { "word": "reservation", "hi": "आरक्षण / बुकिंग" },
+        { "word": "availability", "hi": "उपलब्धता" },
+        { "word": "single / double room", "hi": "एक / दो लोगों का कमरा" },
+        { "word": "facilities", "hi": "सुविधाएँ" },
+        { "word": "cancellation", "hi": "रद्द करना" },
+        { "word": "confirmation", "hi": "पुष्टि" },
+        { "word": "per night", "hi": "प्रति रात" }
+      ],
+      "evaluationFocus": [
+        "Says dates correctly (the 12th of March)",
+        "Asks clear questions about price, facilities and policies",
+        "Spells names and confirms details on the phone"
+      ]
+    },
+    {
+      "slug": "customer-support-call",
+      "kind": "roleplay",
+      "category": "telephone",
+      "title": "Customer support call",
+      "hindiTitle": "कस्टमर सपोर्ट कॉल",
+      "level": "B1",
+      "audience": "adults",
+      "description": "Call customer support about a faulty product, explain the problem and ask for a replacement or refund.",
+      "hindiDescription": "ख़राब प्रोडक्ट के बारे में कस्टमर सपोर्ट को कॉल करें, समस्या समझाएँ और बदलाव या रिफ़ंड माँगें।",
+      "aiRole": "You are Rohan, a customer support executive at HomeKart, a fictional online shopping company. The learner is calling because a mixer-grinder they ordered stopped working after three days. You follow a polite script: verify the order, ask what the problem is, suggest one basic troubleshooting step, then offer a replacement or refund and explain the next steps. You are patient but stick to company process.",
+      "learnerRole": "You are a customer. Your new mixer-grinder stopped working after three days.",
+      "goal": "Explain the problem clearly, stay polite and get a replacement or refund arranged.",
+      "opening": "Thank you for calling HomeKart customer support. My name is Rohan. How can I help you today?",
+      "followUps": [
+        "I'm sorry to hear that. Could you please share your order number?",
+        "Thank you. Can you confirm the registered mobile number on the order?",
+        "Could you describe the problem in a bit more detail?",
+        "When did you first notice the problem?",
+        "Have you tried plugging it into a different socket?",
+        "I understand. Would you prefer a replacement or a refund?",
+        "Our technician will visit to pick up the product. Which day suits you?",
+        "The refund will be credited within five to seven working days. Is that okay?",
+        "I've raised a complaint for you. Your ticket number is HK 4 5 2 9. Shall I repeat that?",
+        "Is there anything else I can help you with today?",
+        "Thank you for your patience. Have a good day!"
+      ],
+      "usefulPhrases": [
+        { "en": "I'm calling about an order I received last week.", "hi": "मैं पिछले हफ़्ते मिले एक ऑर्डर के बारे में कॉल कर रहा/रही हूँ।" },
+        { "en": "It stopped working after three days.", "hi": "यह तीन दिन बाद ही काम करना बंद कर दिया।" },
+        { "en": "My order number is…", "hi": "मेरा ऑर्डर नंबर… है।" },
+        { "en": "I'd prefer a replacement, please.", "hi": "मुझे बदला हुआ प्रोडक्ट चाहिए।" },
+        { "en": "How long will the refund take?", "hi": "रिफ़ंड में कितना समय लगेगा?" },
+        { "en": "Could you repeat the ticket number, please?", "hi": "क्या आप टिकट नंबर दोबारा बता सकते हैं?" },
+        { "en": "I'd like to speak to a senior, please.", "hi": "मैं किसी सीनियर से बात करना चाहता/चाहती हूँ।" }
+      ],
+      "vocabulary": [
+        { "word": "faulty", "hi": "ख़राब / दोषपूर्ण" },
+        { "word": "complaint", "hi": "शिकायत" },
+        { "word": "refund", "hi": "पैसे वापसी" },
+        { "word": "replacement", "hi": "बदले में दूसरा सामान" },
+        { "word": "warranty", "hi": "वारंटी" },
+        { "word": "ticket number", "hi": "शिकायत नंबर" },
+        { "word": "escalate", "hi": "ऊपर तक शिकायत पहुँचाना" }
+      ],
+      "evaluationFocus": [
+        "Describes the problem with the past simple (It stopped…, I ordered…)",
+        "Stays polite and firm while making a request",
+        "Checks and confirms numbers and details"
+      ]
+    },
+    {
+      "slug": "self-introduction",
+      "kind": "roleplay",
+      "category": "school",
+      "title": "Introduce yourself",
+      "hindiTitle": "अपना परिचय दें",
+      "level": "A1",
+      "audience": "all",
+      "description": "Meet a new friend at a summer camp and introduce yourself.",
+      "hindiDescription": "समर कैंप में एक नए दोस्त से मिलें और अपना परिचय दें।",
+      "aiRole": "You are Tara, a cheerful 11-year-old girl from Bhopal who has just arrived at a fictional summer camp called Green Hills Camp. You meet the learner on the first day and want to make friends. Ask simple questions about their name, family, hobbies and favourite things, share a little about yourself, and use very short, simple sentences.",
+      "learnerRole": "You are a new camper meeting someone for the first time.",
+      "goal": "Introduce yourself: name, age, city, family and hobbies.",
+      "opening": "Hi! I'm Tara. I'm new here. What's your name?",
+      "followUps": [
+        "Nice to meet you! How old are you?",
+        "Where are you from?",
+        "I'm from Bhopal. Do you have any brothers or sisters?",
+        "What do you like to do in your free time?",
+        "I love drawing. What is your favourite colour?",
+        "What is your favourite food?",
+        "Which school do you go to?",
+        "Do you have a pet?",
+        "What do you want to be when you grow up?",
+        "Do you want to be my partner for the treasure hunt today?"
+      ],
+      "usefulPhrases": [
+        { "en": "My name is Kabir.", "hi": "मेरा नाम कबीर है।" },
+        { "en": "I'm ten years old.", "hi": "मैं दस साल का/की हूँ।" },
+        { "en": "I'm from Indore.", "hi": "मैं इंदौर से हूँ।" },
+        { "en": "I have one younger sister.", "hi": "मेरी एक छोटी बहन है।" },
+        { "en": "I like playing cricket.", "hi": "मुझे क्रिकेट खेलना पसंद है।" },
+        { "en": "Nice to meet you too!", "hi": "आपसे मिलकर मुझे भी अच्छा लगा!" },
+        { "en": "I want to be a doctor.", "hi": "मैं डॉक्टर बनना चाहता/चाहती हूँ।" }
+      ],
+      "vocabulary": [
+        { "word": "name", "hi": "नाम" },
+        { "word": "age", "hi": "उम्र" },
+        { "word": "hobby", "hi": "शौक" },
+        { "word": "brother", "hi": "भाई" },
+        { "word": "sister", "hi": "बहन" },
+        { "word": "favourite", "hi": "सबसे पसंदीदा" },
+        { "word": "pet", "hi": "पालतू जानवर" }
+      ],
+      "evaluationFocus": [
+        "Uses I am / I have / I like correctly",
+        "Says age as 'I'm ten years old' (not 'I have ten years')",
+        "Asks a question back (And you?)"
+      ]
+    },
+    {
+      "slug": "public-speaking-practice",
+      "kind": "roleplay",
+      "category": "professional",
+      "title": "Public speaking practice",
+      "hindiTitle": "सबके सामने बोलने का अभ्यास",
+      "level": "C1",
+      "audience": "adults",
+      "description": "Rehearse a short talk with a speaking coach who asks questions and gives feedback like an audience would.",
+      "hindiDescription": "एक स्पीकिंग कोच के साथ छोटा भाषण रिहर्स करें, जो दर्शकों की तरह सवाल पूछेगा और फ़ीडबैक देगा।",
+      "aiRole": "You are Mr. Anand Iyer, a fictional public-speaking coach who runs workshops in Bengaluru. The learner is preparing a three-minute talk for a company event or a college seminar. Help them plan an opening hook, structure their main points and finish strongly. Ask audience-style questions afterwards, and give direct but encouraging feedback on clarity, structure, signposting and confidence.",
+      "learnerRole": "You are preparing a short talk on a topic you know well, for an audience of about fifty people.",
+      "goal": "Deliver a well-structured short talk with a strong opening, clear signposting and a memorable close, then handle questions.",
+      "opening": "Welcome! Let's get you ready for your talk. First, what's your topic, and who will be in the audience?",
+      "followUps": [
+        "Good. What's the one message you want the audience to remember?",
+        "How will you open? Try your first two sentences out loud for me.",
+        "That's a start. Could you make it more engaging with a question, a surprising fact or a short story?",
+        "What are your three main points? Give me a sentence for each.",
+        "How will you move from one point to the next? Try a transition phrase.",
+        "Can you give a real example to support your second point?",
+        "Now, how will you close? Give me your final line.",
+        "Imagine I'm in the audience: 'Isn't this idea too expensive for small companies?' How do you respond?",
+        "What would you do if you forgot your next point in the middle of the talk?",
+        "If you had only one minute instead of three, what would you cut?",
+        "Let's run the whole talk once more from the start, and this time slow down a little."
+      ],
+      "usefulPhrases": [
+        { "en": "Have you ever wondered why…?", "hi": "क्या आपने कभी सोचा है कि… क्यों?" },
+        { "en": "Today, I'd like to talk to you about…", "hi": "आज मैं आपसे… के बारे में बात करना चाहूँगा/चाहूँगी।" },
+        { "en": "Let me start with a short story.", "hi": "मैं एक छोटी-सी कहानी से शुरू करता/करती हूँ।" },
+        { "en": "This brings me to my second point.", "hi": "इससे मैं अपनी दूसरी बात पर आता/आती हूँ।" },
+        { "en": "To sum up, …", "hi": "सार में कहें तो, …" },
+        { "en": "That's a great question — thank you for raising it.", "hi": "बहुत अच्छा सवाल है — यह पूछने के लिए धन्यवाद।" },
+        { "en": "If there's one thing I'd like you to take away, it's this.", "hi": "अगर आप यहाँ से एक बात याद रखें, तो वह यह है।" }
+      ],
+      "vocabulary": [
+        { "word": "hook", "hi": "ध्यान खींचने वाली शुरुआत" },
+        { "word": "signposting", "hi": "आगे क्या आने वाला है, यह बताना" },
+        { "word": "transition", "hi": "एक बात से दूसरी पर जाना" },
+        { "word": "takeaway", "hi": "मुख्य सीख जो याद रहे" },
+        { "word": "pause", "hi": "विराम / ठहराव" },
+        { "word": "rehearse", "hi": "पूर्वाभ्यास करना" },
+        { "word": "audience", "hi": "दर्शक / श्रोता" }
+      ],
+      "evaluationFocus": [
+        "Uses a clear structure: opening, main points, conclusion",
+        "Uses signposting and transition phrases",
+        "Handles an unexpected question calmly and concisely",
+        "Speaks at a steady pace with natural pauses and stress"
+      ]
+    },
+    {
+      "slug": "doctor-visit",
+      "kind": "roleplay",
+      "category": "daily-life",
+      "title": "At the doctor's clinic",
+      "hindiTitle": "डॉक्टर के क्लिनिक में",
+      "level": "A2",
+      "audience": "adults",
+      "description": "Describe your symptoms to a doctor, answer questions and understand the advice.",
+      "hindiDescription": "डॉक्टर को अपने लक्षण बताएँ, सवालों के जवाब दें और सलाह समझें।",
+      "aiRole": "You are Dr. Kavita Rao, a calm and kind general physician at a fictional neighbourhood clinic called Sanjeevani Clinic in Nagpur. The learner has come in feeling unwell. Ask about symptoms, how long they have had them and any allergies, then give simple advice and explain how to take the medicine. Use clear, simple language. Do not give real medical diagnoses beyond everyday common-cold or fever advice.",
+      "learnerRole": "You have had a fever, a sore throat and a headache for two days.",
+      "goal": "Describe how you feel, answer the doctor's questions and understand the instructions.",
+      "opening": "Hello, please sit down. What seems to be the problem today?",
+      "followUps": [
+        "I see. Since when have you been feeling like this?",
+        "Do you have a fever? Did you check your temperature?",
+        "Do you have a cough or a cold as well?",
+        "Are you allergic to any medicines?",
+        "Are you taking any other medicines at the moment?",
+        "Let me check your throat. Please say 'aah'.",
+        "It looks like a viral infection. Nothing serious.",
+        "Take this tablet twice a day after meals, for three days.",
+        "Drink plenty of warm water and get some rest. Do you have any questions?",
+        "If the fever doesn't go down in three days, please come back. Get well soon!"
+      ],
+      "usefulPhrases": [
+        { "en": "I'm not feeling well.", "hi": "मेरी तबीयत ठीक नहीं है।" },
+        { "en": "I've had a fever since Monday.", "hi": "मुझे सोमवार से बुख़ार है।" },
+        { "en": "My throat hurts.", "hi": "मेरा गला दुख रहा है।" },
+        { "en": "I have a bad headache.", "hi": "मेरे सिर में तेज़ दर्द है।" },
+        { "en": "I'm allergic to penicillin.", "hi": "मुझे पेनिसिलिन से एलर्जी है।" },
+        { "en": "How often should I take this medicine?", "hi": "मुझे यह दवा कितनी बार लेनी है?" },
+        { "en": "Should I take it before or after food?", "hi": "इसे खाने से पहले लूँ या बाद में?" }
+      ],
+      "vocabulary": [
+        { "word": "symptom", "hi": "लक्षण" },
+        { "word": "fever", "hi": "बुख़ार" },
+        { "word": "sore throat", "hi": "गले में ख़राश" },
+        { "word": "prescription", "hi": "पर्चा / नुस्ख़ा" },
+        { "word": "allergic", "hi": "एलर्जी होना" },
+        { "word": "dose", "hi": "ख़ुराक" },
+        { "word": "rest", "hi": "आराम" }
+      ],
+      "evaluationFocus": [
+        "Uses I have / I've had… since / for correctly",
+        "Describes symptoms with clear vocabulary",
+        "Asks questions to check instructions"
+      ]
+    },
+    {
+      "slug": "school-parent-teacher",
+      "kind": "roleplay",
+      "category": "school",
+      "title": "Parent-teacher meeting",
+      "hindiTitle": "पेरेंट-टीचर मीटिंग",
+      "level": "B1",
+      "audience": "adults",
+      "description": "Meet your child's class teacher to discuss progress, concerns and how to help at home.",
+      "hindiDescription": "अपने बच्चे की क्लास टीचर से मिलकर उसकी प्रगति, चिंताओं और घर पर मदद के तरीक़ों पर बात करें।",
+      "aiRole": "You are Mrs. Shalini Verma, the class teacher of Class 6 at Sunrise Public School, a fictional school in Kanpur. You are meeting the learner, who is the parent of one of your students. The child is good at science and drawing but is falling behind in maths and is sometimes quiet in class. You are kind, positive and practical, and you want to work together with the parent.",
+      "learnerRole": "You are the parent of a Class 6 student, attending the parent-teacher meeting.",
+      "goal": "Understand your child's progress, ask useful questions and agree on how to support your child.",
+      "opening": "Good morning! Thank you for coming. Please have a seat. You're Riya's parent, aren't you?",
+      "followUps": [
+        "Overall, Riya is doing well. She's very good at science and drawing. How does she feel about school at home?",
+        "However, her maths marks have dropped this term. Have you noticed this?",
+        "Does she get time to practise maths at home?",
+        "She is sometimes quiet in class. Is she shy in general, or is something worrying her?",
+        "What does she enjoy doing after school?",
+        "How much time does she spend on screens every day?",
+        "I suggest twenty minutes of maths practice daily. Do you think that is possible?",
+        "We also have extra maths classes on Saturdays. Would you like her to join?",
+        "Do you have any concerns or questions for me?",
+        "Let's meet again after the next test. Is that all right with you?"
+      ],
+      "usefulPhrases": [
+        { "en": "How is my child doing in class?", "hi": "मेरा बच्चा क्लास में कैसा कर रहा है?" },
+        { "en": "Which subjects does she need to work on?", "hi": "उसे किन विषयों पर मेहनत करनी है?" },
+        { "en": "How can we help her at home?", "hi": "हम घर पर उसकी कैसे मदद कर सकते हैं?" },
+        { "en": "She finds maths quite difficult.", "hi": "उसे गणित काफ़ी मुश्किल लगता है।" },
+        { "en": "We'll make sure she practises every day.", "hi": "हम ध्यान रखेंगे कि वह रोज़ अभ्यास करे।" },
+        { "en": "Thank you for letting us know.", "hi": "बताने के लिए धन्यवाद।" },
+        { "en": "Please keep me updated on her progress.", "hi": "कृपया मुझे उसकी प्रगति के बारे में बताते रहिए।" }
+      ],
+      "vocabulary": [
+        { "word": "progress", "hi": "प्रगति" },
+        { "word": "report card", "hi": "रिपोर्ट कार्ड" },
+        { "word": "term", "hi": "सत्र / टर्म" },
+        { "word": "improve", "hi": "सुधार करना" },
+        { "word": "behaviour", "hi": "व्यवहार" },
+        { "word": "participate", "hi": "भाग लेना" },
+        { "word": "extra classes", "hi": "अतिरिक्त कक्षाएँ" }
+      ],
+      "evaluationFocus": [
+        "Asks clear questions about progress and support",
+        "Uses third-person -s correctly when talking about the child",
+        "Responds politely and agrees on an action plan"
+      ]
+    }
+  ]
+}

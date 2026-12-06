@@ -1,0 +1,99 @@
+{
+  "slug": "negotiation",
+  "kind": "lesson",
+  "title": "Negotiation",
+  "hindiTitle": "मोल-भाव और समझौता वार्ता (Negotiation)",
+  "minutes": 30,
+  "intro": {
+    "en": "Negotiate in English with confidence and courtesy: prepare your position, make and respond to offers, use conditional language to trade concessions, say no without damaging the relationship, and close the deal clearly.",
+    "hi": "अंग्रेज़ी में आत्मविश्वास और शिष्टता से negotiate कीजिए: अपनी स्थिति तैयार करना, प्रस्ताव देना और उनका जवाब देना, शर्त वाली भाषा से लेन-देन करना, रिश्ता ख़राब किए बिना 'ना' कहना, और डील को साफ़ शब्दों में पक्का करना।"
+  },
+  "sections": [
+    {
+      "heading": "Preparing and opening",
+      "en": "Know three things before you speak: your ideal outcome, your walk-away point, and your BATNA (Best Alternative To a Negotiated Agreement — what you will do if there is no deal). Open by building rapport and agreeing the agenda, then state your position with a reason.",
+      "hi": "बोलने से पहले तीन चीज़ें तय कर लीजिए: आपका सबसे अच्छा नतीजा, वह सीमा जिसके बाद आप डील छोड़ देंगे, और आपका BATNA — यानी डील न होने पर आपका सबसे अच्छा दूसरा विकल्प। जितना मज़बूत BATNA, उतनी मज़बूत आपकी स्थिति। शुरुआत में थोड़ा तालमेल बनाइए, agenda तय कीजिए, फिर कारण के साथ अपनी स्थिति रखिए।",
+      "table": {
+        "columns": ["Term", "Meaning", "Hindi"],
+        "rows": [
+          ["target", "the outcome you hope for", "लक्ष्य"],
+          ["walk-away point / bottom line", "the worst deal you will accept", "आख़िरी सीमा"],
+          ["BATNA", "your best option if talks fail", "डील न हुई तो सबसे अच्छा विकल्प"],
+          ["concession", "something you give up to reach agreement", "रियायत"],
+          ["leverage", "what gives you power in the negotiation", "दबाव बनाने की ताक़त"],
+          ["deadlock / impasse", "neither side will move", "गतिरोध"]
+        ]
+      },
+      "examples": [
+        { "en": "Thanks for meeting us. Could we start by agreeing what we'd like to settle today — pricing, delivery and the support terms?", "hi": "मिलने के लिए धन्यवाद। क्या हम पहले यह तय कर लें कि आज किन बातों पर सहमति चाहिए — क़ीमत, डिलीवरी और सपोर्ट की शर्तें?", "note": "Agree the agenda" },
+        { "en": "Given the volume we're committing to — around 5,000 licences — we're looking for a price closer to ₹900 per user.", "hi": "हम लगभग 5,000 लाइसेंस की जो मात्रा दे रहे हैं, उसे देखते हुए हम प्रति यूज़र लगभग 900 रुपये की क़ीमत चाहते हैं।", "note": "Position + reason" }
+      ]
+    },
+    {
+      "heading": "Conditional language: trading, not giving",
+      "en": "Never give a concession for free; trade it. The grammar of trading is the conditional: 'If you…, we could…'. Use 'would' and 'could' to make proposals sound flexible rather than final. Use 'provided that' and 'as long as' to attach conditions.",
+      "hi": "कोई भी रियायत मुफ़्त में मत दीजिए — उसके बदले कुछ लीजिए। इस लेन-देन की व्याकरण है conditional: 'If you…, we could…'। 'would' और 'could' से प्रस्ताव लचीला लगता है, अंतिम फ़ैसला नहीं। शर्त जोड़ने के लिए 'provided that' और 'as long as' का इस्तेमाल कीजिए।",
+      "examples": [
+        { "en": "If you could sign a three-year contract, we could reduce the price by 8%.", "hi": "अगर आप तीन साल का कॉन्ट्रैक्ट साइन करें, तो हम क़ीमत 8% कम कर सकते हैं।", "note": "Second conditional = tentative offer" },
+        { "en": "We'd be willing to extend the payment terms to 60 days, provided that the order is confirmed this month.", "hi": "हम भुगतान की अवधि 60 दिन तक बढ़ाने को तैयार हैं, बशर्ते ऑर्डर इसी महीने पक्का हो।" },
+        { "en": "As long as onsite support is included, we can accept the higher licence fee.", "hi": "अगर ऑनसाइट सपोर्ट शामिल हो, तो हम ज़्यादा लाइसेंस फ़ीस मान सकते हैं।" },
+        { "en": "What if we took care of the training, and you covered the data migration?", "hi": "क्या हो अगर ट्रेनिंग हम संभाल लें और डेटा माइग्रेशन आप?", "note": "'What if…' proposes an option without committing" }
+      ],
+      "rules": [
+        { "en": "'We could' sounds open; 'We will' sounds like a commitment. Choose deliberately.", "hi": "'We could' में लचीलापन है; 'We will' वादा है। सोच-समझकर चुनिए।" },
+        { "en": "Make concessions smaller each time — it signals you are near your limit.", "hi": "हर बार रियायत पहले से छोटी रखिए — इससे पता चलता है कि आप अपनी सीमा के क़रीब हैं।" }
+      ]
+    },
+    {
+      "heading": "Responding, probing and saying no",
+      "en": "Ask questions to understand the other side's real interests — the 'why' behind their position. When you must refuse, soften the form but keep the substance clear, and offer an alternative to keep talks alive.",
+      "hi": "सामने वाले की असली ज़रूरत समझने के लिए सवाल पूछिए — उनकी माँग के पीछे का 'क्यों'। अक्सर कोई क़ीमत पर अड़ा दिखता है, पर असली चिंता नक़दी-प्रवाह (cash flow) होती है। जब मना करना हो, तो लहजा नरम रखिए पर बात साफ़, और बातचीत जारी रखने के लिए कोई दूसरा विकल्प दीजिए।",
+      "table": {
+        "columns": ["Function", "Phrases"],
+        "rows": [
+          ["Probing", "What's behind that figure? / What matters most to you here? / How did you arrive at that number?"],
+          ["Buying time", "Let me take that back to my team. / I'll need to check that with finance."],
+          ["Soft no", "I'm afraid that's beyond what we can do. / That would be difficult for us."],
+          ["No + alternative", "We can't move on price, but we could look at the payment schedule."],
+          ["Reframing", "Let's look at this from the total cost over three years, not just year one."],
+          ["Breaking deadlock", "Is there any flexibility on your side if we…? / Let's park this and come back to it."]
+        ]
+      },
+      "examples": [
+        { "en": "I appreciate the offer, but ₹1,200 per user is well above our budget. What's driving that figure?", "hi": "प्रस्ताव के लिए धन्यवाद, पर प्रति यूज़र 1,200 रुपये हमारे बजट से काफ़ी ऊपर है। यह आँकड़ा किस आधार पर है?", "note": "Acknowledge + reject + probe" }
+      ]
+    },
+    {
+      "heading": "Closing the deal",
+      "en": "Many agreements fall apart because each side remembers something different. Summarise every agreed point aloud, confirm what is still open, and put it in writing the same day.",
+      "hi": "कई समझौते इसलिए टूट जाते हैं क्योंकि दोनों पक्षों को अलग-अलग बातें याद रहती हैं। हर तय बिंदु को बोलकर दोहराइए, बताइए कि क्या अभी खुला है, और उसी दिन सब कुछ लिखित में भेज दीजिए।",
+      "examples": [
+        { "en": "So, just to summarise what we've agreed: ₹950 per user, a three-year term, 60-day payment terms, and onsite support for the first six months.", "hi": "तो, जो तय हुआ उसका सार: प्रति यूज़र 950 रुपये, तीन साल की अवधि, 60 दिन में भुगतान, और पहले छह महीने ऑनसाइट सपोर्ट।" },
+        { "en": "The only open point is the penalty clause, which our legal teams will finalise by Friday.", "hi": "सिर्फ़ penalty clause बाक़ी है, जिसे हमारी लीगल टीमें शुक्रवार तक तय कर देंगी।" },
+        { "en": "I'll send a written summary this evening. Could you confirm it by reply?", "hi": "मैं आज शाम लिखित सार भेज दूँगा। क्या आप जवाब देकर उसकी पुष्टि कर देंगे?" },
+        { "en": "I think we've reached a deal that works for both sides. Thank you.", "hi": "मुझे लगता है हम ऐसी डील पर पहुँचे हैं जो दोनों पक्षों के लिए ठीक है। धन्यवाद।" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "rewrite", "prompt": "Turn into a conditional trade: We will give you a 5% discount.", "answer": "If you order 500 units, we could give you a 5% discount.", "accept": ["If you sign for two years, we could give you a 5% discount.", "If you pay upfront, we could give you a 5% discount.", "If you sign a longer contract, we could give you a 5% discount.", "If you increase the order, we could give you a 5% discount.", "If you sign a three-year contract, we could give you a 5% discount."], "explanation": "Attach every concession to something you get in return: If you…, we could…" },
+    { "id": "p2", "type": "answer", "prompt": "What does BATNA stand for?", "answer": "Best Alternative To a Negotiated Agreement", "accept": ["Best Alternative to Negotiated Agreement", "best alternative to a negotiated agreement"], "explanation": "Your best option if no deal is reached." },
+    { "id": "p3", "type": "fill", "prompt": "We can extend the warranty, ___ that you pay within 30 days. (बशर्ते)", "answer": "provided", "accept": ["providing"], "explanation": "Provided that = on condition that." },
+    { "id": "p4", "type": "rewrite", "prompt": "Make it a soft no with an alternative: No, we won't reduce the price.", "answer": "I'm afraid we can't move on price, but we could look at the payment terms.", "accept": ["We can't move on price, but we could look at the payment terms.", "I'm afraid we can't reduce the price, but we could look at the payment terms.", "I'm afraid we can't lower the price, but we could look at the payment terms.", "Unfortunately, we can't reduce the price, but we could look at the payment terms."], "explanation": "Soft form, clear substance, plus an alternative." },
+    { "id": "p5", "type": "translate", "prompt": "मुझे यह अपनी टीम से पूछना होगा।", "answer": "I'll need to check that with my team.", "accept": ["I will need to check that with my team.", "Let me take that back to my team.", "I need to check that with my team.", "I'll have to check that with my team.", "I will have to check this with my team."], "explanation": "A polite way to buy time." },
+    { "id": "p6", "type": "fill", "prompt": "Let's ___ this point for now and come back to it later.", "answer": "park", "accept": [], "explanation": "Park = set aside temporarily." },
+    { "id": "p7", "type": "translate", "prompt": "आप उस आँकड़े पर कैसे पहुँचे?", "answer": "How did you arrive at that figure?", "accept": ["How did you arrive at that number?", "How did you get to that figure?", "How did you get that figure?", "How did you reach that figure?"], "explanation": "A probing question that uncovers reasoning." },
+    { "id": "p8", "type": "fill", "prompt": "Something you give up to reach agreement is a ___.", "answer": "concession", "accept": [], "explanation": "Concession = रियायत." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Which sentence trades a concession instead of giving it away?", "options": ["Okay, we'll lower the price.", "If you commit to two years, we could lower the price.", "Fine, whatever you want.", "We always lower the price."], "answer": 1, "explanation": "Conditional trade: you get something in return.", "explanationHindi": "Conditional में रियायत के बदले कुछ मिलता है।" },
+    { "id": "q2", "question": "Your BATNA is…", "options": ["your opening price", "your best option if there is no deal", "the other side's budget", "the final contract"], "answer": 1, "explanation": "A strong BATNA gives you confidence to walk away.", "explanationHindi": "मज़बूत BATNA से आप ज़रूरत पड़ने पर डील छोड़ सकते हैं।" },
+    { "id": "q3", "question": "Which modal makes a proposal sound tentative and open?", "options": ["must", "will", "could", "shall"], "answer": 2, "explanation": "'Could' signals possibility, not commitment.", "explanationHindi": "'Could' संभावना दिखाता है, पक्का वादा नहीं।" },
+    { "id": "q4", "question": "What is the best response to an unexpectedly high quote?", "options": ["That's ridiculous.", "I appreciate the offer, but it's above our budget. What's driving that figure?", "We accept.", "Goodbye."], "answer": 1, "explanation": "Acknowledge, reject politely and probe for reasons.", "explanationHindi": "धन्यवाद, विनम्र असहमति, और कारण पूछना — अच्छा जवाब।" },
+    { "id": "q5", "question": "Why should concessions get smaller over time?", "options": ["To confuse the other side", "To signal you are approaching your limit", "Because grammar requires it", "To end talks quickly"], "answer": 1, "explanation": "Shrinking concessions communicate your boundary.", "explanationHindi": "घटती रियायतें बताती हैं कि आप अपनी सीमा के पास हैं।" },
+    { "id": "q6", "question": "'Let's park this' means…", "options": ["end the negotiation", "set the issue aside for now", "accept the offer", "go to the car park"], "answer": 1, "explanation": "Park = postpone discussion of one point.", "explanationHindi": "Park = किसी बिंदु को थोड़ी देर के लिए अलग रखना।" },
+    { "id": "q7", "question": "What should you do at the end of a negotiation?", "options": ["Leave quickly before they change their mind", "Summarise all agreed points and confirm them in writing", "Start a new topic", "Assume everyone remembers"], "answer": 1, "explanation": "A spoken and written summary prevents disputes.", "explanationHindi": "बोलकर और लिखकर सार देने से बाद में विवाद नहीं होता।" },
+    { "id": "q8", "question": "Probing questions help you discover…", "options": ["the other side's real interests", "the weather", "your own BATNA", "legal clauses only"], "answer": 0, "explanation": "Interests behind positions open up creative deals.", "explanationHindi": "माँग के पीछे की असली ज़रूरत जानकर बेहतर समाधान मिलता है।" },
+    { "id": "q9", "question": "Which is a good way to break a deadlock?", "options": ["Repeat your demand louder", "Ask: 'Is there any flexibility on your side if we extend the term?'", "Walk out immediately", "Insult their offer"], "answer": 1, "explanation": "Offering a new variable can unlock agreement.", "explanationHindi": "कोई नया विकल्प सामने रखने से गतिरोध टूट सकता है।" }
+  ]
+}

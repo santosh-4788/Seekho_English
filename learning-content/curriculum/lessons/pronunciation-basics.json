@@ -1,0 +1,106 @@
+{
+  "slug": "pronunciation-basics",
+  "kind": "lesson",
+  "title": "Pronunciation Basics",
+  "hindiTitle": "उच्चारण की बुनियादी बातें",
+  "minutes": 15,
+  "intro": {
+    "en": "English is not always spoken the way it is written. Learn silent letters, the sounds of -ed and -s endings, word stress, and some words people often say wrongly.",
+    "hi": "अंग्रेज़ी हमेशा वैसे नहीं बोली जाती जैसे लिखी जाती है। चुप (silent) अक्षर, -ed और -s की आवाज़ें, शब्द पर ज़ोर (stress), और कुछ ऐसे शब्द सीखिए जिन्हें लोग अक्सर ग़लत बोलते हैं।"
+  },
+  "sections": [
+    {
+      "heading": "Silent letters",
+      "en": "Some letters are written but not spoken. They are called silent letters.",
+      "hi": "कुछ अक्षर लिखे जाते हैं पर बोले नहीं जाते। इन्हें silent letters कहते हैं।",
+      "table": {
+        "columns": ["Silent letter", "Words", "Say it like"],
+        "rows": [
+          ["k (before n)", "know, knife, knee", "नो, नाइफ़, नी"],
+          ["w (before r)", "write, wrong, wrist", "राइट, रॉन्ग, रिस्ट"],
+          ["h", "hour, honest", "आवर, ऑनेस्ट"],
+          ["b (after m)", "comb, lamb, thumb", "कोम, लैम, थ़म"],
+          ["t", "listen, castle", "लिसन, कासल"],
+          ["l", "half, talk, walk, could", "हाफ़, टॉक, वॉक, कुड"],
+          ["g (before n)", "sign, foreign", "साइन, फ़ॉरिन"],
+          ["d", "Wednesday", "वेन्ज़डे"]
+        ]
+      }
+    },
+    {
+      "heading": "The -ed ending: three sounds",
+      "en": "Past tense words often end in -ed. It does not always sound like 'एड'. There are three sounds.",
+      "hi": "Past tense के शब्द अक्सर -ed पर ख़त्म होते हैं। इसकी आवाज़ हमेशा 'एड' नहीं होती। इसकी तीन आवाज़ें हैं।",
+      "table": {
+        "columns": ["Sound", "When", "Examples"],
+        "rows": [
+          ["/t/ — ट", "after p, k, f, s, sh, ch sounds", "walked (वॉक्ट), helped (हेल्प्ट), washed (वॉश्ट)"],
+          ["/d/ — ड", "after other sounds and vowels", "played (प्लेड), cleaned (क्लीन्ड), called (कॉल्ड)"],
+          ["/ɪd/ — इड", "only after t or d", "wanted (वॉन्टिड), needed (नीडिड), started"]
+        ]
+      },
+      "rules": [
+        { "en": "Only add the extra 'इड' syllable after t or d. 'walked' is one syllable, not 'walk-ed'.", "hi": "अलग 'इड' सिर्फ़ t या d के बाद आता है। 'walked' एक ही syllable है — 'वॉक-एड' नहीं।" }
+      ]
+    },
+    {
+      "heading": "The -s ending: three sounds",
+      "en": "Plural nouns and some verbs end in -s or -es. This ending also has three sounds.",
+      "hi": "बहुवचन (plural) शब्दों और कुछ verbs के आख़िर में -s या -es लगता है। इसकी भी तीन आवाज़ें हैं।",
+      "table": {
+        "columns": ["Sound", "When", "Examples"],
+        "rows": [
+          ["/s/ — स", "after p, t, k, f sounds", "cats, books, cups"],
+          ["/z/ — ज़", "after other sounds and vowels", "dogs, pens, trees, plays"],
+          ["/ɪz/ — इज़", "after s, z, sh, ch, j sounds", "buses, boxes, dishes, watches, pages"]
+        ]
+      }
+    },
+    {
+      "heading": "Word stress",
+      "en": "In a word with two or more syllables, one syllable is louder and longer. This is called stress. Wrong stress can make a word hard to understand.",
+      "hi": "दो या ज़्यादा हिस्सों (syllables) वाले शब्द में एक हिस्सा ज़ोर से और थोड़ा लंबा बोला जाता है। इसे stress कहते हैं। ग़लत stress से शब्द समझना मुश्किल हो जाता है।",
+      "examples": [
+        { "en": "TEA-cher", "hi": "शिक्षक", "note": "Stress on the first part." },
+        { "en": "HAP-py", "hi": "ख़ुश", "note": "Stress on the first part." },
+        { "en": "a-BOUT", "hi": "के बारे में", "note": "Stress on the second part." },
+        { "en": "to-DAY", "hi": "आज", "note": "Stress on the second part." },
+        { "en": "ho-TEL", "hi": "होटल", "note": "Stress on the second part: ho-TEL." },
+        { "en": "com-PU-ter", "hi": "कंप्यूटर", "note": "Stress on the middle part." }
+      ]
+    },
+    {
+      "heading": "Words people often say wrongly",
+      "en": "These common words are often mispronounced. Say them slowly the right way.",
+      "hi": "ये आम शब्द अक्सर ग़लत बोले जाते हैं। इन्हें धीरे-धीरे सही तरीक़े से बोलिए।",
+      "table": {
+        "columns": ["Word", "Say it like", "Not like"],
+        "rows": [
+          ["vegetable", "वेज-टबल (3 parts)", "वे-जी-टे-बल"],
+          ["comfortable", "कम्फ़-टबल", "कम-फ़ोर-टे-बल"],
+          ["Wednesday", "वेन्ज़-डे", "वेड-नेस-डे"],
+          ["pronunciation", "प्रो-नन-सी-ए-शन", "प्रो-नाउन-सी-ए-शन"],
+          ["develop", "डि-वे-लप", "डे-वे-लप (stress on DE)"],
+          ["women", "विमिन", "वुमेन"]
+        ]
+      }
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "answer", "prompt": "Which letter is silent in 'knife'?", "answer": "k", "accept": ["K", "The k is silent.", "k is silent"], "explanation": "In 'kn' at the start of a word, k is silent: knife = नाइफ़." },
+    { "id": "p2", "type": "answer", "prompt": "Does the -ed in 'wanted' make a /t/, /d/ or /ɪd/ sound?", "answer": "/ɪd/", "accept": ["ɪd", "id", "इड"], "explanation": "After t or d, -ed sounds like 'इड': wan-tid." },
+    { "id": "p3", "type": "answer", "prompt": "Does the -ed in 'walked' make a /t/, /d/ or /ɪd/ sound?", "answer": "/t/", "accept": ["t", "ट"], "explanation": "After a k sound, -ed sounds like /t/: walkt." },
+    { "id": "p4", "type": "answer", "prompt": "Does the -s in 'dogs' sound like /s/, /z/ or /ɪz/?", "answer": "/z/", "accept": ["z", "ज़"], "explanation": "After the g sound, -s sounds like /z/: dogz." },
+    { "id": "p5", "type": "answer", "prompt": "Which letter is silent in 'hour'?", "answer": "h", "accept": ["H", "The h is silent.", "h is silent"], "explanation": "hour is said 'आवर' — the h is silent." },
+    { "id": "p6", "type": "rewrite", "prompt": "Write 'hotel' with the stressed part in capitals.", "answer": "ho-TEL", "accept": ["hoTEL", "ho TEL"], "explanation": "hotel has stress on the second part: ho-TEL." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Which word has a silent 'w'?", "options": ["window", "write", "water", "west"], "answer": 1, "explanation": "In 'write', w is silent: राइट.", "explanationHindi": "write में w नहीं बोला जाता: राइट।" },
+    { "id": "q2", "question": "In which word does -ed sound like /ɪd/ (इड)?", "options": ["played", "helped", "needed", "called"], "answer": 2, "explanation": "needed: -ed comes after d, so it sounds like इड.", "explanationHindi": "needed में -ed, d के बाद है, इसलिए 'इड' बोला जाता है।" },
+    { "id": "q3", "question": "In which word does -es sound like /ɪz/ (इज़)?", "options": ["cats", "pens", "boxes", "cups"], "answer": 2, "explanation": "After an x (ks) sound, -es says इज़: boxes.", "explanationHindi": "boxes में x (क्स) के बाद -es की आवाज़ 'इज़' है।" },
+    { "id": "q4", "question": "How many syllables (parts) do we usually say in 'vegetable'?", "options": ["2", "3", "4", "5"], "answer": 1, "explanation": "We usually say VEJ-tuh-bul — 3 parts.", "explanationHindi": "आमतौर पर इसे तीन हिस्सों में बोलते हैं: वेज-ट-बल।" },
+    { "id": "q5", "question": "Where is the stress in 'today'?", "options": ["TO-day", "to-DAY", "on both parts", "no stress"], "answer": 1, "explanation": "today is stressed on the second part: to-DAY.", "explanationHindi": "today में ज़ोर दूसरे हिस्से पर है: to-DAY।" },
+    { "id": "q6", "question": "How do we say 'Wednesday'?", "options": ["वेड-नेस-डे", "वेन्ज़-डे", "वेड-न-डे", "वेड्स-डे"], "answer": 1, "explanation": "The first d is silent: WENZ-day.", "explanationHindi": "पहला d नहीं बोला जाता: वेन्ज़डे।" },
+    { "id": "q7", "question": "Which word has a silent 'l'?", "options": ["lamp", "milk", "walk", "lion"], "answer": 2, "explanation": "In walk, the l is silent: वॉक.", "explanationHindi": "walk में l नहीं बोला जाता: वॉक।" }
+  ]
+}

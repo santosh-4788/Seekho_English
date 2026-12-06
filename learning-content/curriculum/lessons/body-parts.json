@@ -1,0 +1,90 @@
+{
+  "slug": "body-parts",
+  "kind": "lesson",
+  "title": "Parts of the Body",
+  "hindiTitle": "शरीर के अंग",
+  "minutes": 12,
+  "intro": {
+    "en": "Learn the names of the parts of your body, from head to toe, and how to say when something hurts.",
+    "hi": "सिर से पैर तक शरीर के अंगों के नाम सीखिए, और यह बताना सीखिए कि कहाँ दर्द हो रहा है।"
+  },
+  "sections": [
+    {
+      "heading": "The head and face",
+      "en": "Touch each part of your face as you say its name.",
+      "hi": "हर अंग का नाम बोलते समय उसे छूकर दिखाइए।",
+      "words": [
+        { "en": "head", "hi": "सिर", "example": "I wear a cap on my head." },
+        { "en": "hair", "hi": "बाल", "emoji": "💇", "example": "Her hair is long." },
+        { "en": "face", "hi": "चेहरा", "emoji": "😊", "example": "Wash your face." },
+        { "en": "eye", "hi": "आँख", "emoji": "👁️", "example": "I see with my eyes." },
+        { "en": "ear", "hi": "कान", "emoji": "👂", "example": "I hear with my ears." },
+        { "en": "nose", "hi": "नाक", "emoji": "👃", "example": "I smell with my nose." },
+        { "en": "mouth", "hi": "मुँह", "emoji": "👄", "example": "Open your mouth." },
+        { "en": "lips", "hi": "होंठ", "emoji": "👄", "example": "My lips are dry." },
+        { "en": "tooth / teeth", "hi": "दाँत", "emoji": "🦷", "example": "Brush your teeth every morning." },
+        { "en": "tongue", "hi": "जीभ", "emoji": "👅", "example": "I taste food with my tongue." }
+      ]
+    },
+    {
+      "heading": "The body, arms and legs",
+      "en": "Now learn the bigger parts of the body.",
+      "hi": "अब शरीर के बड़े अंगों के नाम सीखिए।",
+      "words": [
+        { "en": "neck", "hi": "गर्दन", "example": "A giraffe has a long neck." },
+        { "en": "shoulder", "hi": "कंधा", "example": "He carries his bag on his shoulder." },
+        { "en": "arm", "hi": "बाँह / भुजा", "emoji": "💪", "example": "Raise your arms." },
+        { "en": "hand", "hi": "हाथ", "emoji": "✋", "example": "Wash your hands before eating." },
+        { "en": "finger", "hi": "उँगली", "emoji": "👆", "example": "I have ten fingers." },
+        { "en": "stomach", "hi": "पेट", "example": "My stomach is full." },
+        { "en": "back", "hi": "पीठ", "example": "Sit with a straight back." },
+        { "en": "leg", "hi": "टाँग / पैर", "emoji": "🦵", "example": "I run with my legs." },
+        { "en": "knee", "hi": "घुटना", "example": "He hurt his knee." },
+        { "en": "foot / feet", "hi": "पैर (पंजा)", "emoji": "🦶", "example": "Take off your shoes and rest your feet." },
+        { "en": "toe", "hi": "पैर की उँगली", "example": "I have ten toes." }
+      ],
+      "rules": [
+        { "en": "In Hindi 'पैर' can mean leg or foot. In English, leg is from the hip to the ankle; foot is the part you stand on.", "hi": "हिंदी में 'पैर' का मतलब leg भी हो सकता है और foot भी। अंग्रेज़ी में leg पूरी टाँग है; foot नीचे का हिस्सा है जिस पर हम खड़े होते हैं।" },
+        { "en": "Same for हाथ: arm is the long part from the shoulder; hand is at the end, with fingers.", "hi": "हाथ के साथ भी ऐसा है: arm कंधे से नीचे का लंबा हिस्सा है; hand उँगलियों वाला हिस्सा है।" }
+      ]
+    },
+    {
+      "heading": "One and two: special plurals",
+      "en": "Most body words take -s: one eye, two eyes. A few change differently.",
+      "hi": "ज़्यादातर शब्दों में -s लगता है: one eye, two eyes। कुछ शब्द अलग तरह से बदलते हैं।",
+      "table": {
+        "columns": ["One", "Two or more"],
+        "rows": [["eye", "eyes"], ["hand", "hands"], ["tooth", "teeth"], ["foot", "feet"], ["hair (on your head)", "hair (no -s)"]]
+      }
+    },
+    {
+      "heading": "When something hurts",
+      "en": "Use 'I have a …ache' for some parts, or 'My … hurts' for any part.",
+      "hi": "कुछ अंगों के लिए 'I have a …ache' कहते हैं, या किसी भी अंग के लिए 'My … hurts'।",
+      "examples": [
+        { "en": "I have a headache.", "hi": "मेरे सिर में दर्द है।" },
+        { "en": "I have a stomach ache.", "hi": "मेरे पेट में दर्द है।" },
+        { "en": "I have a toothache.", "hi": "मेरे दाँत में दर्द है।" },
+        { "en": "My leg hurts.", "hi": "मेरी टाँग में दर्द हो रहा है।" },
+        { "en": "My eyes hurt.", "hi": "मेरी आँखों में दर्द है।", "note": "eyes (plural) → hurt, without -s." }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "translate", "prompt": "मेरे सिर में दर्द है।", "answer": "I have a headache.", "accept": ["My head hurts.", "I've got a headache.", "My head is hurting."], "explanation": "सिर दर्द = headache." },
+    { "id": "p2", "type": "fill", "prompt": "I hear with my ___. (कान)", "answer": "ears", "accept": ["ear"], "explanation": "कान = ear; we have two ears." },
+    { "id": "p3", "type": "rewrite", "prompt": "Make it plural: one tooth → many ___", "answer": "teeth", "accept": ["many teeth"], "explanation": "tooth → teeth." },
+    { "id": "p4", "type": "answer", "prompt": "How many fingers do you have?", "answer": "I have ten fingers.", "accept": ["ten", "10", "Ten fingers.", "I have 10 fingers."], "explanation": "Most people have ten fingers: five on each hand." },
+    { "id": "p5", "type": "translate", "prompt": "अपने हाथ धोइए।", "answer": "Wash your hands.", "accept": ["Please wash your hands.", "Wash your hands, please."], "explanation": "हाथ = hands (we have two)." },
+    { "id": "p6", "type": "translate", "prompt": "मेरे पेट में दर्द है।", "answer": "I have a stomach ache.", "accept": ["I have a stomachache.", "My stomach hurts.", "I have stomach ache."], "explanation": "पेट = stomach; पेट दर्द = stomach ache." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "What is 'नाक' in English?", "options": ["neck", "nose", "knee", "nail"], "answer": 1, "explanation": "नाक = nose. (neck = गर्दन)", "explanationHindi": "नाक = nose; neck का मतलब गर्दन है।" },
+    { "id": "q2", "question": "We see with our…", "options": ["ears", "eyes", "hands", "teeth"], "answer": 1, "explanation": "We see with our eyes.", "explanationHindi": "हम आँखों से देखते हैं।" },
+    { "id": "q3", "question": "What is the plural of 'foot'?", "options": ["foots", "feets", "feet", "footes"], "answer": 2, "explanation": "foot → feet.", "explanationHindi": "foot का plural feet होता है।" },
+    { "id": "q4", "question": "'घुटना' in English is…", "options": ["knee", "elbow", "toe", "back"], "answer": 0, "explanation": "घुटना = knee (the k is silent).", "explanationHindi": "घुटना = knee (इसमें k नहीं बोला जाता)।" },
+    { "id": "q5", "question": "Choose the correct sentence.", "options": ["I have a headache.", "I am headache.", "My head is ache.", "I have headaches pain."], "answer": 0, "explanation": "We say: I have a headache.", "explanationHindi": "सही वाक्य है: I have a headache।" },
+    { "id": "q6", "question": "Which part do you use to taste food?", "options": ["nose", "tongue", "ear", "finger"], "answer": 1, "explanation": "We taste with the tongue (जीभ).", "explanationHindi": "स्वाद हम जीभ से लेते हैं।" },
+    { "id": "q7", "question": "Which sentence is correct?", "options": ["Her hairs are long.", "Her hair is long.", "Her hair are long.", "Her hairs is long."], "answer": 1, "explanation": "Hair on your head is one mass: hair is (no -s).", "explanationHindi": "सिर के बालों के लिए hair (बिना -s) और is लगता है।" }
+  ]
+}

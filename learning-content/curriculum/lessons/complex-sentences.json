@@ -1,0 +1,96 @@
+{
+  "slug": "complex-sentences",
+  "kind": "lesson",
+  "title": "Complex Sentences",
+  "hindiTitle": "जटिल वाक्य (Complex Sentences)",
+  "minutes": 25,
+  "intro": {
+    "en": "Join ideas the way fluent speakers do: with subordinate clauses of time, reason, contrast, condition and purpose, plus participle clauses that make your writing tighter and more professional.",
+    "hi": "छोटे-छोटे वाक्यों को जोड़कर एक सधा हुआ वाक्य बनाना सीखिए — समय, कारण, विरोध, शर्त और उद्देश्य वाले clauses के साथ। साथ ही participle clauses से अपनी लिखावट को छोटा और ज़्यादा प्रोफ़ेशनल बनाइए।"
+  },
+  "sections": [
+    {
+      "heading": "Main clause + subordinate clause",
+      "en": "A complex sentence has one main (independent) clause and at least one subordinate (dependent) clause. The subordinate clause starts with a subordinator such as although, because, unless, while, once or so that, and cannot stand alone. If the subordinate clause comes first, put a comma after it; if it comes second, you usually don't need one.",
+      "hi": "Complex sentence में एक main clause होता है जो अकेले पूरा अर्थ देता है, और कम से कम एक subordinate clause होता है जो अकेले अधूरा लगता है — जैसे 'Although the server was slow…' सुनकर लगता है कि बात अभी बाकी है। Subordinate clause पहले आए तो उसके बाद comma लगाइए; बाद में आए तो आमतौर पर comma की ज़रूरत नहीं।",
+      "rules": [
+        { "en": "A subordinate clause alone is a fragment: 'Because the client called.' is not a full sentence.", "hi": "Subordinate clause अकेला अधूरा वाक्य है — 'Because the client called.' पूरा वाक्य नहीं है।" },
+        { "en": "Subordinate clause first → comma: 'Once the audit is over, we will release the funds.'", "hi": "Subordinate clause पहले हो तो comma: 'Once the audit is over, …'" },
+        { "en": "Main clause first → usually no comma: 'We will release the funds once the audit is over.'", "hi": "Main clause पहले हो तो आमतौर पर comma नहीं लगता।" },
+        { "en": "Use only one linker per link: not 'Although… but…' and not 'Because… so…'.", "hi": "एक जोड़ के लिए एक ही linker: 'Although… but' या 'Because… so' साथ में नहीं — यह हिंदी के 'हालाँकि… लेकिन' की आदत से आने वाली आम ग़लती है।" }
+      ],
+      "examples": [
+        { "en": "Although the branch was short-staffed, the team cleared every pending claim.", "hi": "हालाँकि ब्रांच में स्टाफ़ कम था, फिर भी टीम ने हर pending claim निपटा दिया।", "note": "No 'but' after 'although'." },
+        { "en": "The release was postponed because the testing team found a critical bug.", "hi": "रिलीज़ टाल दी गई क्योंकि टेस्टिंग टीम को एक गंभीर bug मिला।" },
+        { "en": "Unless the customer submits the KYC documents, we cannot activate the account.", "hi": "जब तक ग्राहक KYC दस्तावेज़ जमा नहीं करता, हम खाता चालू नहीं कर सकते।", "note": "'Unless' already means 'if not' — don't add another 'not'." }
+      ]
+    },
+    {
+      "heading": "Choosing the right subordinator",
+      "en": "Each subordinator carries a precise meaning. Picking the right one is what makes complex sentences sound educated rather than confused.",
+      "hi": "हर subordinator का अपना ख़ास अर्थ है। सही शब्द चुनने से ही वाक्य पढ़ा-लिखा और साफ़ लगता है — ग़लत चुनाव से अर्थ ही बदल जाता है।",
+      "table": {
+        "columns": ["Meaning", "Subordinators", "Example"],
+        "rows": [
+          ["Time", "when, while, as soon as, once, until, before, after", "As soon as the payment is credited, the policy will be issued."],
+          ["Reason", "because, since, as, given that", "Since the client is abroad, we will do the meeting on Teams."],
+          ["Contrast", "although, even though, whereas, while", "Pune met its target, whereas Nagpur fell short."],
+          ["Condition", "if, unless, provided that, as long as, in case", "You can work from home provided that your manager approves."],
+          ["Purpose", "so that, in order that", "We sent a reminder so that no one misses the deadline."],
+          ["Result", "so … that, such … that", "The demo was so smooth that the client signed the same day."]
+        ]
+      },
+      "rules": [
+        { "en": "'In case' means 'as a precaution', not 'if': 'Carry your ID in case security asks for it.'", "hi": "'In case' का मतलब है 'एहतियात के तौर पर' — यह 'if' के बराबर नहीं है।" },
+        { "en": "'Whereas' compares two facts side by side; 'although' shows a surprising contrast.", "hi": "'Whereas' दो तथ्यों की तुलना करता है; 'although' उम्मीद से उल्टी बात दिखाता है।" },
+        { "en": "After time and condition subordinators, use the present for the future: 'when he arrives', not 'when he will arrive'.", "hi": "Time/condition वाले clause में future के लिए भी present tense: 'when he arrives', 'when he will arrive' नहीं।" }
+      ]
+    },
+    {
+      "heading": "Participle and reduced clauses",
+      "en": "When both clauses share the same subject, you can often reduce the subordinate clause to a participle phrase. This is common in reports and formal emails because it saves words.",
+      "hi": "जब दोनों clauses का subject एक ही हो, तो subordinate clause को छोटा करके participle phrase बना सकते हैं। रिपोर्ट और औपचारिक ईमेल में यह बहुत चलता है क्योंकि शब्द कम लगते हैं और वाक्य कसा हुआ लगता है।",
+      "examples": [
+        { "en": "Having reviewed the proposal, the committee approved the budget.", "hi": "प्रस्ताव की समीक्षा करने के बाद कमेटी ने बजट मंज़ूर कर दिया।", "note": "= After the committee had reviewed the proposal…" },
+        { "en": "Not knowing the new process, Ravi submitted the old form.", "hi": "नई प्रक्रिया पता न होने के कारण रवि ने पुराना फ़ॉर्म जमा कर दिया।", "note": "Reason, reduced." },
+        { "en": "Built in 1998, the head office needs major repairs.", "hi": "1998 में बनी हेड ऑफ़िस की इमारत को बड़ी मरम्मत की ज़रूरत है।", "note": "Past participle = passive meaning." },
+        { "en": "While working on the migration, the team discovered duplicate records.", "hi": "माइग्रेशन पर काम करते हुए टीम को डुप्लिकेट रिकॉर्ड मिले।" }
+      ],
+      "rules": [
+        { "en": "Avoid dangling participles: the subject of the main clause must be the one doing the participle action.", "hi": "Dangling participle से बचिए — participle वाला काम main clause का subject ही कर रहा हो।" },
+        { "en": "Wrong: 'Walking into the office, the AC was too cold.' Right: 'Walking into the office, I found the AC too cold.'", "hi": "ग़लत वाक्य में ऐसा लगता है जैसे AC ऑफ़िस में चलकर आया! सही वाक्य में चलने वाला 'I' है।" }
+      ]
+    },
+    {
+      "heading": "Building longer, clear sentences",
+      "en": "Fluent writers combine coordination (and, but, so), subordination and relative clauses — but they keep one main idea per sentence. If a sentence goes beyond about 30 words or has more than two subordinate clauses, split it.",
+      "hi": "अच्छे लेखक and/but/so, subordinate clauses और relative clauses (who, which, that) को मिलाते हैं, लेकिन हर वाक्य में एक ही मुख्य बात रखते हैं। अगर वाक्य 30 शब्दों से लंबा हो जाए या उसमें दो से ज़्यादा subordinate clauses हों, तो उसे तोड़ दीजिए। लंबा वाक्य बुद्धिमानी नहीं, उलझन दिखाता है।",
+      "examples": [
+        { "en": "Simple: The vendor delayed the hardware. We missed the go-live date. The client was unhappy.", "hi": "तीन अलग-अलग छोटे वाक्य — सही हैं, पर टुकड़ों में लगते हैं।" },
+        { "en": "Complex: Because the vendor delayed the hardware, we missed the go-live date, which left the client unhappy.", "hi": "एक जुड़ा हुआ वाक्य — कारण, घटना और नतीजा साफ़ दिखते हैं।", "note": "Reason clause + main clause + non-defining relative clause." },
+        { "en": "Too long: Although the vendor, who had been chosen because they were cheapest, delayed the hardware, which was needed before go-live, which was in March, we…", "hi": "बहुत सारे clauses — पाठक बीच में ही खो जाता है। इसे दो वाक्यों में बाँटिए।" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "fill", "prompt": "___ the network was down, the branch processed payments manually. (हालाँकि)", "answer": "Although", "accept": ["Even though", "Though"], "explanation": "Although/Even though show contrast; no 'but' is needed later." },
+    { "id": "p2", "type": "fill", "prompt": "We cannot process the claim ___ you send the hospital bills. (जब तक … नहीं)", "answer": "unless", "accept": ["until"], "explanation": "'Unless' = if not. 'Until' also works here in the sense of time." },
+    { "id": "p3", "type": "rewrite", "prompt": "Correct the error: Although the meeting was long, but it was useful.", "answer": "Although the meeting was long, it was useful.", "accept": ["The meeting was long, but it was useful.", "Even though the meeting was long, it was useful."], "explanation": "Use either 'although' or 'but', never both." },
+    { "id": "p4", "type": "rewrite", "prompt": "Combine with 'so that': I will share the deck tonight. You can review it before the meeting.", "answer": "I will share the deck tonight so that you can review it before the meeting.", "accept": ["I'll share the deck tonight so that you can review it before the meeting.", "I will share the deck tonight so you can review it before the meeting."], "explanation": "'So that' introduces purpose." },
+    { "id": "p5", "type": "rewrite", "prompt": "Reduce to a participle clause: After she had finished the report, she emailed it to the manager.", "answer": "Having finished the report, she emailed it to the manager.", "accept": ["After finishing the report, she emailed it to the manager."], "explanation": "Same subject → 'Having + past participle' replaces the time clause." },
+    { "id": "p6", "type": "translate", "prompt": "जैसे ही पेमेंट आएगा, मैं आपको बता दूँगा।", "answer": "As soon as the payment comes in, I will let you know.", "accept": ["As soon as the payment comes, I will let you know.", "As soon as the payment comes in, I'll let you know.", "As soon as the payment is received, I will let you know.", "As soon as I receive the payment, I will let you know.", "As soon as the payment arrives, I will let you know.", "As soon as the payment comes, I'll let you know.", "As soon as I receive the payment, I'll let you know."], "explanation": "Present tense after 'as soon as' even for the future: 'comes', not 'will come'." },
+    { "id": "p7", "type": "rewrite", "prompt": "Correct the error: When the auditor will arrive, please call me.", "answer": "When the auditor arrives, please call me.", "accept": ["Please call me when the auditor arrives."], "explanation": "No 'will' in a time clause; use the present simple." },
+    { "id": "p8", "type": "fill", "prompt": "Mumbai exceeded its target, ___ Kolkata missed it by 10%. (जबकि — तुलना)", "answer": "whereas", "accept": ["while"], "explanation": "'Whereas/while' compare two contrasting facts." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Which sentence is correct?", "options": ["Although he was ill, but he came to work.", "Although he was ill, he came to work.", "Although he was ill, so he came to work.", "He was ill, although but he came to work."], "answer": 1, "explanation": "'Although' already shows contrast, so 'but' is not needed.", "explanationHindi": "'Although' के साथ 'but' नहीं लगता — एक ही linker काफ़ी है।" },
+    { "id": "q2", "question": "Choose the best word: Take an umbrella ___ it rains.", "options": ["unless", "in case", "whereas", "so that"], "answer": 1, "explanation": "'In case' = as a precaution against something that might happen.", "explanationHindi": "'In case' एहतियात बताता है — बारिश हो जाए, इसलिए छाता ले लो।" },
+    { "id": "q3", "question": "Which is the correct form? 'I'll call you once the file ___ approved.'", "options": ["will be", "is", "would be", "will have"], "answer": 1, "explanation": "After 'once' (time), use the present for the future.", "explanationHindi": "Time clause ('once') में future के लिए present tense: 'is approved'।" },
+    { "id": "q4", "question": "Which sentence has a dangling participle?", "options": ["Having checked the data, Priya sent the report.", "Reading the contract, I noticed an error.", "Driving to the branch, the tyre burst.", "Tired after the audit, the team went home early."], "answer": 2, "explanation": "The tyre was not driving — the subject doesn't match the participle.", "explanationHindi": "टायर गाड़ी नहीं चला रहा था, इसलिए participle का subject ग़लत है।" },
+    { "id": "q5", "question": "'You may leave early ___ your work is complete.' Pick the best option.", "options": ["provided that", "whereas", "although", "in case"], "answer": 0, "explanation": "'Provided that' = only if (a condition).", "explanationHindi": "'Provided that' यानी 'बशर्ते कि' — एक शर्त।" },
+    { "id": "q6", "question": "Which sentence uses a comma correctly?", "options": ["Because the client was late we started late.", "Because the client was late, we started late.", "We started late, because, the client was late.", "Because, the client was late we started late."], "answer": 1, "explanation": "Subordinate clause first → one comma before the main clause.", "explanationHindi": "Subordinate clause पहले आए तो main clause से पहले एक comma लगता है।" },
+    { "id": "q7", "question": "Choose the best reduced clause for: 'Because he did not know the password, he called IT support.'", "options": ["Not knowing the password, he called IT support.", "Knowing not the password, he called IT support.", "Having not know the password, he called IT support.", "Not known the password, he called IT support."], "answer": 0, "explanation": "Negative participle: 'Not + -ing'.", "explanationHindi": "Negative participle clause 'Not + -ing' से बनता है।" },
+    { "id": "q8", "question": "'The presentation was ___ convincing that the board approved it immediately.'", "options": ["such", "so", "very", "too"], "answer": 1, "explanation": "'So + adjective + that' shows result. 'Such' needs a noun: such a convincing presentation.", "explanationHindi": "Adjective के साथ 'so … that'; noun के साथ 'such … that'।" },
+    { "id": "q9", "question": "Which is the clearest version?", "options": ["The vendor who was late which caused delay because hardware so we missed it.", "Because the vendor delivered the hardware late, we missed the deadline.", "Vendor late, hardware late, deadline missed because.", "Since because the vendor was late, so we missed the deadline."], "answer": 1, "explanation": "One reason clause + one main clause: clear and correct.", "explanationHindi": "एक कारण वाला clause और एक main clause — साफ़ और सही।" }
+  ]
+}

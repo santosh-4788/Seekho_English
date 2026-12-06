@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\EnglishLearning.Domain\EnglishLearning.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Learning content is authored in /learning-content and embedded so the API has no runtime file dependency. -->
+    <EmbeddedResource Include="..\..\learning-content\assessment\placement.json" Link="Content\placement.json" />
+    <!-- Curriculum, Grammar Academy and curated dictionary: imported into the database at start-up when they change. -->
+    <EmbeddedResource Include="..\..\learning-content\grammar\*.json" LogicalName="content/grammar/%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\..\learning-content\curriculum\curriculum.json" LogicalName="content/curriculum/curriculum.json" />
+    <EmbeddedResource Include="..\..\learning-content\curriculum\lessons\*.json" LogicalName="content/lessons/%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\..\learning-content\dictionary\*.json" LogicalName="content/dictionary/%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\..\learning-content\questions\*.json" LogicalName="content/questions/%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\..\learning-content\reading\*.json" LogicalName="content/reading/%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\..\learning-content\speaking\*.json" LogicalName="content/speaking/%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\..\learning-content\listening\*.json" LogicalName="content/listening/%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\..\learning-content\kids\*.json" LogicalName="content/kids/%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\..\learning-content\practice\*.json" LogicalName="content/practice/%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>

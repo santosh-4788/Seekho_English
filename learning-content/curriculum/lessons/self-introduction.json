@@ -1,0 +1,94 @@
+{
+  "slug": "self-introduction",
+  "kind": "lesson",
+  "title": "Introducing Yourself",
+  "hindiTitle": "अपना परिचय देना",
+  "minutes": 14,
+  "intro": {
+    "en": "Learn to tell people your name, age, city, what you do and what you like. At the end, read two model introductions.",
+    "hi": "लोगों को अपना नाम, उम्र, शहर, काम और पसंद बताना सीखिए। आख़िर में दो नमूना परिचय पढ़िए।"
+  },
+  "sections": [
+    {
+      "heading": "Name and age",
+      "en": "Start with your name. Then you can say your age.",
+      "hi": "अपने नाम से शुरू कीजिए। फिर अपनी उम्र बता सकते हैं।",
+      "examples": [
+        { "en": "My name is Arjun.", "hi": "मेरा नाम अर्जुन है।" },
+        { "en": "I am Kavya. / I'm Kavya.", "hi": "मैं काव्या हूँ।" },
+        { "en": "I am nine years old.", "hi": "मैं नौ साल का हूँ।" },
+        { "en": "I am thirty-two.", "hi": "मैं बत्तीस साल का हूँ।", "note": "Adults often just say the number." },
+        { "en": "What is your name? — My name is Sana.", "hi": "आपका नाम क्या है? — मेरा नाम सना है।" },
+        { "en": "How old are you? — I am twelve years old.", "hi": "तुम्हारी उम्र क्या है? — मैं बारह साल का/की हूँ।" }
+      ],
+      "rules": [
+        { "en": "Say 'I am nine years old', not 'I have nine years'.", "hi": "'I am nine years old' कहिए — 'I have nine years' नहीं।" },
+        { "en": "Do not say 'Myself Arjun'. Say 'I am Arjun' or 'My name is Arjun'.", "hi": "'Myself Arjun' मत कहिए — यह ग़लत है। 'I am Arjun' या 'My name is Arjun' कहिए।" }
+      ]
+    },
+    {
+      "heading": "Where you live and where you are from",
+      "en": "Tell people your city or village.",
+      "hi": "लोगों को अपना शहर या गाँव बताइए।",
+      "examples": [
+        { "en": "I live in Bhopal.", "hi": "मैं भोपाल में रहता/रहती हूँ।" },
+        { "en": "I am from Bihar.", "hi": "मैं बिहार से हूँ।", "note": "from = where you were born or grew up" },
+        { "en": "I am from a small village near Nashik.", "hi": "मैं नासिक के पास एक छोटे गाँव से हूँ।" },
+        { "en": "Where do you live? — I live in Chennai.", "hi": "आप कहाँ रहते हैं? — मैं चेन्नई में रहता हूँ।" }
+      ]
+    },
+    {
+      "heading": "Study and work",
+      "en": "Say what class you are in, or what work you do.",
+      "hi": "बताइए आप किस कक्षा में पढ़ते हैं, या क्या काम करते हैं।",
+      "examples": [
+        { "en": "I am in Class 4.", "hi": "मैं चौथी कक्षा में हूँ।" },
+        { "en": "I study at Sunrise Public School.", "hi": "मैं सनराइज़ पब्लिक स्कूल में पढ़ता/पढ़ती हूँ।" },
+        { "en": "I am a college student.", "hi": "मैं कॉलेज का विद्यार्थी हूँ।" },
+        { "en": "I am a nurse. / I am a shopkeeper. / I am an electrician.", "hi": "मैं नर्स हूँ। / मैं दुकानदार हूँ। / मैं बिजली मिस्त्री हूँ।", "note": "Use a / an before the job." },
+        { "en": "I work in a bank.", "hi": "मैं एक बैंक में काम करता/करती हूँ।" },
+        { "en": "I am a homemaker.", "hi": "मैं गृहिणी हूँ।" },
+        { "en": "What do you do? — I am a driver.", "hi": "आप क्या काम करते हैं? — मैं ड्राइवर हूँ।" }
+      ]
+    },
+    {
+      "heading": "Family and hobbies",
+      "en": "Add something about your family and what you like to do in your free time.",
+      "hi": "अपने परिवार के बारे में, और ख़ाली समय में आपको क्या करना पसंद है, यह भी बताइए।",
+      "examples": [
+        { "en": "There are four people in my family.", "hi": "मेरे परिवार में चार लोग हैं।" },
+        { "en": "I have one brother.", "hi": "मेरा एक भाई है।" },
+        { "en": "I like playing cricket.", "hi": "मुझे क्रिकेट खेलना पसंद है।" },
+        { "en": "My hobbies are drawing and singing.", "hi": "मेरे शौक़ ड्रॉइंग करना और गाना हैं।" },
+        { "en": "In my free time, I read books.", "hi": "ख़ाली समय में मैं किताबें पढ़ता/पढ़ती हूँ।" }
+      ]
+    },
+    {
+      "heading": "Two model introductions",
+      "en": "Read these aloud. Then change the details and make your own introduction.",
+      "hi": "इन्हें ज़ोर से पढ़िए। फिर अपनी जानकारी डालकर अपना परिचय बनाइए।",
+      "examples": [
+        { "en": "Hello! My name is Riya. I am eight years old. I live in Indore. I am in Class 3. I have a little brother. I like dancing and drawing. Thank you!", "hi": "नमस्ते! मेरा नाम रिया है। मैं आठ साल की हूँ। मैं इंदौर में रहती हूँ। मैं तीसरी कक्षा में हूँ। मेरा एक छोटा भाई है। मुझे नाचना और ड्रॉइंग करना पसंद है। धन्यवाद!", "note": "A child's introduction" },
+        { "en": "Good morning. I am Suresh Kumar. I am from Patna, but now I live in Delhi. I am thirty-five years old. I work as a sales executive. I am married and I have two children. In my free time, I like watching cricket. I want to improve my English for my job.", "hi": "सुप्रभात। मैं सुरेश कुमार हूँ। मैं पटना से हूँ, पर अब दिल्ली में रहता हूँ। मेरी उम्र पैंतीस साल है। मैं सेल्स एग्ज़ीक्यूटिव का काम करता हूँ। मेरी शादी हो चुकी है और मेरे दो बच्चे हैं। ख़ाली समय में मुझे क्रिकेट देखना पसंद है। मैं अपनी नौकरी के लिए अपनी अंग्रेज़ी सुधारना चाहता हूँ।", "note": "An adult's introduction" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "translate", "prompt": "मेरा नाम प्रिया है।", "answer": "My name is Priya.", "accept": ["I am Priya.", "I'm Priya."], "explanation": "मेरा नाम = my name; है = is." },
+    { "id": "p2", "type": "rewrite", "prompt": "Correct it: Myself Rohan.", "answer": "I am Rohan.", "accept": ["My name is Rohan.", "I'm Rohan."], "explanation": "'Myself Rohan' is not correct English. Say 'I am Rohan'." },
+    { "id": "p3", "type": "rewrite", "prompt": "Correct it: I have ten years.", "answer": "I am ten years old.", "accept": ["I'm ten years old.", "I am ten.", "I'm ten."], "explanation": "For age, use 'I am … years old'." },
+    { "id": "p4", "type": "translate", "prompt": "मैं लखनऊ में रहता हूँ।", "answer": "I live in Lucknow.", "accept": [], "explanation": "रहना = live; शहर के साथ 'in'." },
+    { "id": "p5", "type": "fill", "prompt": "I am ___ engineer. (a / an)", "answer": "an", "accept": [], "explanation": "engineer starts with a vowel sound: an engineer." },
+    { "id": "p6", "type": "translate", "prompt": "मुझे क्रिकेट खेलना पसंद है।", "answer": "I like playing cricket.", "accept": ["I like to play cricket.", "I love playing cricket."], "explanation": "पसंद है = like; खेलना = playing / to play." },
+    { "id": "p7", "type": "answer", "prompt": "What is your name?", "answer": "My name is Aman.", "accept": ["I am Aman.", "My name is Priya.", "I'm Aman."], "explanation": "Answer with 'My name is …' and your own name. Any name is fine." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Which is the correct way to say your name?", "options": ["Myself Rahul.", "I am Rahul.", "Me Rahul.", "Rahul is me name."], "answer": 1, "explanation": "Say 'I am Rahul' or 'My name is Rahul'.", "explanationHindi": "'I am Rahul' या 'My name is Rahul' कहिए; 'Myself Rahul' ग़लत है।" },
+    { "id": "q2", "question": "How do you say your age?", "options": ["I have 20 years.", "I am 20 years old.", "My age 20 years.", "I am 20 years."], "answer": 1, "explanation": "Use 'I am … years old'.", "explanationHindi": "उम्र के लिए 'I am … years old' कहते हैं।" },
+    { "id": "q3", "question": "'What do you do?' asks about your…", "options": ["name", "age", "job / work", "city"], "answer": 2, "explanation": "'What do you do?' means 'What is your job?'.", "explanationHindi": "'What do you do?' का मतलब है 'आप क्या काम करते हैं?'।" },
+    { "id": "q4", "question": "Choose the correct sentence.", "options": ["I am teacher.", "I am a teacher.", "I am an teacher.", "I teacher am."], "answer": 1, "explanation": "Use a/an before a job: a teacher.", "explanationHindi": "काम (job) से पहले a/an लगाते हैं: a teacher।" },
+    { "id": "q5", "question": "Fill in: I live ___ Mumbai.", "options": ["at", "on", "in", "to"], "answer": 2, "explanation": "Use 'in' with a city: in Mumbai.", "explanationHindi": "शहर के साथ 'in' लगता है।" },
+    { "id": "q6", "question": "Which question asks about age?", "options": ["How are you?", "How old are you?", "Where are you from?", "What do you do?"], "answer": 1, "explanation": "'How old are you?' asks your age.", "explanationHindi": "उम्र पूछने के लिए 'How old are you?'।" },
+    { "id": "q7", "question": "Choose the correct sentence.", "options": ["My hobby is read books.", "My hobby is reading books.", "My hobby reading books.", "My hobby are reading."], "answer": 1, "explanation": "Use the -ing form for a hobby: reading books.", "explanationHindi": "शौक़ बताने के लिए -ing वाला रूप: reading books।" }
+  ]
+}

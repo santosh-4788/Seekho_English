@@ -1,0 +1,94 @@
+{
+  "slug": "public-speaking",
+  "kind": "lesson",
+  "title": "Public Speaking",
+  "hindiTitle": "सार्वजनिक भाषण (Public Speaking)",
+  "minutes": 25,
+  "intro": {
+    "en": "Move from presenting information to truly speaking to an audience: open with impact, structure ideas memorably, use rhetorical devices and stories, control your voice and pace, and finish with a line people remember.",
+    "hi": "सिर्फ़ जानकारी देने से आगे बढ़कर श्रोताओं से सच में जुड़ना सीखिए: असरदार शुरुआत, यादगार ढाँचा, अलंकारिक तरीके (rhetorical devices) और कहानियाँ, आवाज़ और रफ़्तार पर नियंत्रण, और ऐसा अंत जो लोगों को याद रहे।"
+  },
+  "sections": [
+    {
+      "heading": "Openings that grab attention",
+      "en": "The first 30 seconds decide whether people listen. Skip 'Good morning, today I'm going to talk about…' as your first line. Start with a striking fact, a short story, a question or a bold statement — then greet and introduce your topic.",
+      "hi": "पहले 30 सेकंड तय करते हैं कि लोग सुनेंगे या फ़ोन देखेंगे। 'Good morning, today I'm going to talk about…' से शुरुआत करना बहुत आम और फीका है। किसी चौंकाने वाले तथ्य, छोटी कहानी, सवाल या दमदार कथन से शुरू कीजिए — अभिवादन और विषय उसके बाद।",
+      "examples": [
+        { "en": "Every eleven seconds, someone in India files a health insurance claim.", "hi": "भारत में हर ग्यारह सेकंड में कोई न कोई हेल्थ इंश्योरेंस क्लेम दर्ज करता है।", "note": "Striking fact (illustrative figure)" },
+        { "en": "Three years ago, I froze in front of forty people at my first sales meet. Today I'm going to tell you what I wish I'd known.", "hi": "तीन साल पहले मैं अपनी पहली सेल्स मीट में चालीस लोगों के सामने जड़ हो गया था। आज मैं आपको वह बताऊँगा जो काश मुझे तब पता होता।", "note": "Personal story" },
+        { "en": "How many of you checked your phone before you got out of bed this morning?", "hi": "आज सुबह बिस्तर से उठने से पहले आपमें से कितने लोगों ने फ़ोन देखा?", "note": "Audience question" },
+        { "en": "Paperwork is the most expensive product our company makes.", "hi": "काग़ज़ी कार्रवाई हमारी कंपनी का सबसे महँगा 'प्रोडक्ट' है।", "note": "Bold statement" }
+      ]
+    },
+    {
+      "heading": "Rhetorical devices",
+      "en": "Speeches are heard once, so speakers use patterns that the ear remembers. The most useful are the rule of three, contrast, repetition and rhetorical questions. Use them sparingly — two or three in a ten-minute talk is plenty.",
+      "hi": "भाषण एक ही बार सुना जाता है, इसलिए वक्ता ऐसे पैटर्न अपनाते हैं जो कान को याद रह जाएँ। सबसे काम के हैं: तीन का नियम (rule of three), विरोधाभास (contrast), दोहराव (repetition) और ऐसे सवाल जिनका जवाब नहीं चाहिए (rhetorical questions)। इन्हें कम मात्रा में इस्तेमाल कीजिए — दस मिनट के भाषण में दो-तीन काफ़ी हैं, ज़्यादा हो तो नाटकीय लगता है।",
+      "table": {
+        "columns": ["Device", "What it is", "Example"],
+        "rows": [
+          ["Rule of three", "Three parallel items feel complete", "We need to be faster, simpler and fairer."],
+          ["Contrast (antithesis)", "Two opposite ideas side by side", "We don't sell policies; we sell peace of mind."],
+          ["Repetition (anaphora)", "Repeating the opening words", "Every customer matters. Every claim matters. Every rupee matters."],
+          ["Rhetorical question", "A question you answer yourself", "So why do customers leave? Not because of price — because of silence."],
+          ["Callback", "Returning to your opening at the end", "Remember those eleven seconds? Let's make every one of them count."]
+        ]
+      },
+      "rules": [
+        { "en": "Keep items in a list grammatically parallel: 'faster, simpler and fairer', not 'faster, simplicity and to be fair'.", "hi": "सूची के शब्द एक ही व्याकरणिक रूप में हों: 'faster, simpler and fairer' — मिला-जुला रूप असर ख़त्म कर देता है।" }
+      ]
+    },
+    {
+      "heading": "Stories and making ideas concrete",
+      "en": "Audiences forget statistics but remember people. Turn data into a story about one person: who they are, what problem they faced, what happened, and what it means. Keep stories short, true and relevant to your point.",
+      "hi": "श्रोता आँकड़े भूल जाते हैं, लोग याद रखते हैं। अपने डेटा को एक व्यक्ति की कहानी में बदलिए: वह कौन है, उसके सामने क्या समस्या थी, क्या हुआ, और इसका क्या मतलब है। कहानी छोटी, सच्ची और आपके मुद्दे से जुड़ी होनी चाहिए।",
+      "examples": [
+        { "en": "Data only: Our average claim settlement time is 19 days.", "hi": "सिर्फ़ आँकड़ा — सही है, पर दिल तक नहीं पहुँचता।" },
+        { "en": "Story: Last March, a school teacher in Nashik waited nineteen days for her husband's claim. For nineteen days she borrowed money from neighbours to pay the hospital. Nineteen days is our average. For her, it was a lifetime.", "hi": "कहानी: पिछले मार्च नासिक की एक स्कूल टीचर ने अपने पति के क्लेम के लिए उन्नीस दिन इंतज़ार किया। उन्नीस दिन वह अस्पताल का बिल भरने के लिए पड़ोसियों से उधार लेती रही। उन्नीस दिन हमारा औसत है। उसके लिए वह पूरी ज़िंदगी जैसा था।", "note": "Same fact, now memorable (illustrative story)" }
+      ],
+      "rules": [
+        { "en": "Use the past simple to narrate and the present to draw the lesson: 'She waited… That is why we must…'.", "hi": "कहानी past simple में सुनाइए और सबक़ present में: 'She waited… That is why we must…'" },
+        { "en": "Change names and details to protect real people's privacy.", "hi": "असली लोगों की निजता के लिए नाम और ब्योरे बदल दीजिए।" }
+      ]
+    },
+    {
+      "heading": "Voice, pace, pauses and closing",
+      "en": "Nervous speakers rush. Slow down to about 130 words a minute, pause before and after key points, and stress the important word in each sentence. Replace fillers ('basically', 'actually', 'so', 'umm') with silence. End with a clear, memorable final line — not 'That's all, thank you'.",
+      "hi": "घबराए हुए वक्ता तेज़ बोलते हैं। रफ़्तार लगभग 130 शब्द प्रति मिनट रखिए, मुख्य बात से पहले और बाद में रुकिए, और हर वाक्य के सबसे अहम शब्द पर ज़ोर दीजिए। 'basically', 'actually', 'umm' जैसे भराव शब्दों की जगह चुप्पी रखिए — छोटी सी चुप्पी आत्मविश्वास दिखाती है। अंत किसी दमदार, यादगार लाइन से कीजिए, 'That's all, thank you' से नहीं।",
+      "table": {
+        "columns": ["Weak ending", "Strong ending"],
+        "rows": [
+          ["That's all from my side.", "Nineteen days is our average. Let's make it nine."],
+          ["So, yeah, that's it. Any questions?", "Faster, simpler, fairer — that's the company I want to work for. I hope you do too."],
+          ["Thank you for bearing with me.", "Next time you file a report, ask yourself: who is waiting for this?"]
+        ]
+      },
+      "rules": [
+        { "en": "Pause for two seconds after your key message; silence gives it weight.", "hi": "मुख्य संदेश के बाद दो सेकंड रुकिए — चुप्पी उसे वज़न देती है।" },
+        { "en": "Make eye contact with individuals in different parts of the room, one thought per person.", "hi": "कमरे के अलग-अलग हिस्सों में बैठे लोगों से आँख मिलाइए — हर विचार एक व्यक्ति की ओर।" },
+        { "en": "Say 'Thank you' after your final line, not instead of it.", "hi": "'Thank you' आख़िरी दमदार लाइन के बाद कहिए, उसकी जगह नहीं।" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "rewrite", "prompt": "Make it parallel (rule of three): Our service should be fast, simplicity and we want it to be fair.", "answer": "Our service should be fast, simple and fair.", "accept": ["Our service should be fast, simple, and fair."], "explanation": "Three adjectives in the same form." },
+    { "id": "p2", "type": "fill", "prompt": "We don't sell policies; we sell ___ of mind.", "answer": "peace", "accept": [], "explanation": "A contrast line; 'peace of mind' is a fixed phrase." },
+    { "id": "p3", "type": "answer", "prompt": "What is the name for repeating the same opening words in successive sentences?", "answer": "anaphora", "accept": ["repetition", "Anaphora"], "explanation": "E.g. Every customer matters. Every claim matters." },
+    { "id": "p4", "type": "rewrite", "prompt": "Write a stronger closing than: That's all from my side, thank you.", "answer": "Nineteen days is our average. Let's make it nine. Thank you.", "accept": ["Let's make every day count. Thank you.", "Let's make it happen. Thank you.", "Faster, simpler, fairer: let's build that company together. Thank you."], "explanation": "End with a memorable message, then say thank you. (Any strong, specific final line is fine — compare yours with the model.)" },
+    { "id": "p5", "type": "fill", "prompt": "Instead of saying 'umm', simply ___. (रुकिए)", "answer": "pause", "accept": ["stop", "pause briefly"], "explanation": "A silent pause sounds more confident than a filler." },
+    { "id": "p6", "type": "translate", "prompt": "आपमें से कितने लोगों ने आज सुबह फ़ोन देखा?", "answer": "How many of you checked your phone this morning?", "accept": ["How many of you checked your phones this morning?", "How many of you looked at your phone this morning?", "How many of you looked at your phones this morning?"], "explanation": "An audience question as an opening." },
+    { "id": "p7", "type": "answer", "prompt": "About how many words per minute is a comfortable speaking pace for a speech?", "answer": "130", "accept": ["about 130", "130 words per minute", "around 130", "120-150", "130 words a minute"], "explanation": "Roughly 120–150; nervous speakers often go far faster." },
+    { "id": "p8", "type": "fill", "prompt": "Audiences forget statistics but remember ___.", "answer": "people", "accept": ["stories"], "explanation": "Turn data into a human story." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Which is the strongest opening line?", "options": ["Good morning, today I will talk about safety.", "Last year, one unlocked laptop cost our branch ₹40 lakh.", "So, umm, let's start.", "I'm not a good speaker, but…"], "answer": 1, "explanation": "A striking, concrete fact grabs attention.", "explanationHindi": "चौंकाने वाला ठोस तथ्य तुरंत ध्यान खींचता है।" },
+    { "id": "q2", "question": "'We don't need more rules; we need better habits.' This is an example of…", "options": ["contrast", "a filler", "a callback", "a statistic"], "answer": 0, "explanation": "Two opposing ideas placed side by side.", "explanationHindi": "दो विरोधी विचार साथ-साथ — यह contrast है।" },
+    { "id": "q3", "question": "Why is the rule of three effective?", "options": ["It makes speeches longer.", "Three parallel items feel complete and are easy to remember.", "It is required by grammar.", "It avoids eye contact."], "answer": 1, "explanation": "The ear finds patterns of three satisfying.", "explanationHindi": "तीन की लय कान को पूरी लगती है और याद रहती है।" },
+    { "id": "q4", "question": "What should replace fillers like 'basically' and 'umm'?", "options": ["Louder fillers", "Short silent pauses", "Jokes", "Reading from slides"], "answer": 1, "explanation": "Silence sounds confident.", "explanationHindi": "छोटी चुप्पी आत्मविश्वास दिखाती है।" },
+    { "id": "q5", "question": "Which ending is most memorable?", "options": ["That's all.", "Sorry for taking your time.", "Every claim is a family waiting. Let's not keep them waiting. Thank you.", "Any questions? No? Okay."], "answer": 2, "explanation": "A clear message, then thanks.", "explanationHindi": "साफ़ संदेश, फिर धन्यवाद — यादगार अंत।" },
+    { "id": "q6", "question": "A 'callback' in a speech is…", "options": ["phoning someone during the talk", "returning to your opening idea at the end", "asking for questions", "repeating every slide"], "answer": 1, "explanation": "It gives the speech a satisfying shape.", "explanationHindi": "शुरुआत की बात पर अंत में लौटना भाषण को पूरा महसूस कराता है।" },
+    { "id": "q7", "question": "Why turn data into a story?", "options": ["Stories are always shorter.", "People remember people more than numbers.", "Data is always wrong.", "To avoid preparing."], "answer": 1, "explanation": "Human stories make abstract figures memorable.", "explanationHindi": "इंसानी कहानियाँ आँकड़ों को यादगार बना देती हैं।" },
+    { "id": "q8", "question": "How many rhetorical devices suit a ten-minute talk?", "options": ["None ever", "Two or three, used carefully", "One in every sentence", "At least twenty"], "answer": 1, "explanation": "Overuse sounds theatrical.", "explanationHindi": "ज़्यादा इस्तेमाल नाटकीय लगता है।" },
+    { "id": "q9", "question": "Which list is grammatically parallel?", "options": ["honest, transparency and to be quick", "honest, transparent and quick", "honesty, transparent and quickly", "to be honest, transparency, quick"], "answer": 1, "explanation": "All three are adjectives.", "explanationHindi": "तीनों शब्द adjective हैं — यही parallel structure है।" }
+  ]
+}

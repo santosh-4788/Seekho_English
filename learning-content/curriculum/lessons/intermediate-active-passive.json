@@ -1,0 +1,12 @@
+{
+  "slug": "intermediate-active-passive",
+  "kind": "grammar",
+  "grammarTopic": "active-passive",
+  "title": "Active and passive voice",
+  "hindiTitle": "कर्तृवाच्य और कर्मवाच्य",
+  "minutes": 20,
+  "intro": {
+    "en": "Change who is in focus: 'Ravi wrote the letter' → 'The letter was written by Ravi.'",
+    "hi": "ध्यान किस पर है, वह बदलिए: रवि ने पत्र लिखा → पत्र रवि द्वारा लिखा गया।"
+  }
+}

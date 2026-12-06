@@ -1,0 +1,274 @@
+{
+  "id": "curriculum-v1",
+  "levels": [
+    {
+      "slug": "absolute-beginner",
+      "title": "Absolute Beginner",
+      "hindiTitle": "बिल्कुल शुरुआत",
+      "cefr": "PreA1",
+      "description": "Letters, sounds and your first English words and sentences.",
+      "hindiDescription": "अक्षर, आवाज़ें और अंग्रेज़ी के पहले शब्द व वाक्य।",
+      "courses": [
+        {
+          "slug": "letters-and-sounds",
+          "title": "Letters & sounds",
+          "hindiTitle": "अक्षर और उच्चारण",
+          "lessons": [
+            "alphabet",
+            "vowels",
+            "consonants",
+            "pronunciation-basics"
+          ],
+          "order": 1
+        },
+        {
+          "slug": "first-words",
+          "title": "First words",
+          "hindiTitle": "पहले शब्द",
+          "lessons": [
+            "numbers",
+            "colours",
+            "days-and-months",
+            "animals",
+            "fruits",
+            "vegetables",
+            "family-members",
+            "body-parts",
+            "common-objects"
+          ],
+          "order": 2
+        },
+        {
+          "slug": "first-sentences",
+          "title": "First sentences",
+          "hindiTitle": "पहले वाक्य",
+          "lessons": [
+            "greetings",
+            "self-introduction",
+            "basic-words",
+            "basic-sentences"
+          ],
+          "order": 3
+        }
+      ],
+      "order": 1
+    },
+    {
+      "slug": "beginner",
+      "title": "Beginner",
+      "hindiTitle": "शुरुआती",
+      "cefr": "A1",
+      "description": "The building blocks of English grammar and simple everyday sentences.",
+      "hindiDescription": "व्याकरण की नींव और रोज़ के आसान वाक्य।",
+      "courses": [
+        {
+          "slug": "building-blocks",
+          "title": "Building blocks",
+          "hindiTitle": "व्याकरण की नींव",
+          "lessons": [
+            "beginner-nouns",
+            "beginner-pronouns",
+            "beginner-verbs",
+            "beginner-adjectives",
+            "beginner-articles",
+            "beginner-helping-verbs"
+          ],
+          "order": 1
+        },
+        {
+          "slug": "everyday-sentences",
+          "title": "Everyday sentences",
+          "hindiTitle": "रोज़ के वाक्य",
+          "lessons": [
+            "basic-tenses",
+            "daily-use-english",
+            "simple-questions",
+            "simple-answers",
+            "sentence-formation"
+          ],
+          "order": 2
+        }
+      ],
+      "order": 2
+    },
+    {
+      "slug": "elementary",
+      "title": "Elementary",
+      "hindiTitle": "प्रारंभिक",
+      "cefr": "A2",
+      "description": "All 12 tenses, connecting words, questions, negatives, reading and writing.",
+      "hindiDescription": "सभी 12 काल, जोड़ने वाले शब्द, प्रश्न, नकारात्मक वाक्य, पढ़ना और लिखना।",
+      "courses": [
+        {
+          "slug": "tenses",
+          "title": "The 12 tenses",
+          "hindiTitle": "12 काल",
+          "lessons": [
+            "elementary-present-tenses",
+            "elementary-past-tenses",
+            "elementary-future-tenses"
+          ],
+          "order": 1
+        },
+        {
+          "slug": "connecting-words",
+          "title": "Connecting words",
+          "hindiTitle": "जोड़ने वाले शब्द",
+          "lessons": [
+            "elementary-prepositions",
+            "elementary-conjunctions",
+            "elementary-modal-verbs"
+          ],
+          "order": 2
+        },
+        {
+          "slug": "making-sentences",
+          "title": "Making sentences",
+          "hindiTitle": "वाक्य बनाना",
+          "lessons": [
+            "negative-sentences",
+            "question-formation",
+            "translation-practice"
+          ],
+          "order": 3
+        },
+        {
+          "slug": "reading-and-writing",
+          "title": "Reading & writing",
+          "hindiTitle": "पढ़ना और लिखना",
+          "lessons": [
+            "reading-comprehension",
+            "writing-exercises"
+          ],
+          "order": 4
+        }
+      ],
+      "order": 3
+    },
+    {
+      "slug": "intermediate",
+      "title": "Intermediate",
+      "hindiTitle": "मध्यम",
+      "cefr": "B1",
+      "description": "Voice, reported speech, conditionals, phrasal verbs, idioms and real conversation.",
+      "hindiDescription": "वाच्य, अप्रत्यक्ष कथन, शर्त वाले वाक्य, phrasal verbs, मुहावरे और असली बातचीत।",
+      "courses": [
+        {
+          "slug": "changing-sentences",
+          "title": "Changing sentences",
+          "hindiTitle": "वाक्य बदलना",
+          "lessons": [
+            "intermediate-active-passive",
+            "intermediate-direct-indirect",
+            "intermediate-conditionals",
+            "sentence-transformation"
+          ],
+          "order": 1
+        },
+        {
+          "slug": "natural-english",
+          "title": "Natural English",
+          "hindiTitle": "स्वाभाविक अंग्रेज़ी",
+          "lessons": [
+            "phrasal-verbs",
+            "idioms",
+            "vocabulary-enhancement"
+          ],
+          "order": 2
+        },
+        {
+          "slug": "speaking-and-stories",
+          "title": "Speaking & stories",
+          "hindiTitle": "बोलना और कहानियाँ",
+          "lessons": [
+            "storytelling",
+            "conversation-practice"
+          ],
+          "order": 3
+        }
+      ],
+      "order": 4
+    },
+    {
+      "slug": "advanced",
+      "title": "Advanced",
+      "hindiTitle": "उन्नत",
+      "cefr": "B2",
+      "description": "Complex sentences and English for work: emails, interviews, presentations and discussions.",
+      "hindiDescription": "जटिल वाक्य और काम की अंग्रेज़ी: ईमेल, इंटरव्यू, प्रेज़ेंटेशन और चर्चा।",
+      "courses": [
+        {
+          "slug": "advanced-grammar",
+          "title": "Advanced grammar",
+          "hindiTitle": "उन्नत व्याकरण",
+          "lessons": [
+            "advanced-relative-clauses",
+            "advanced-gerunds-infinitives",
+            "complex-sentences"
+          ],
+          "order": 1
+        },
+        {
+          "slug": "professional-english",
+          "title": "Professional English",
+          "hindiTitle": "पेशेवर अंग्रेज़ी",
+          "lessons": [
+            "professional-vocabulary",
+            "business-english",
+            "interview-preparation",
+            "email-writing"
+          ],
+          "order": 2
+        },
+        {
+          "slug": "speaking-with-confidence",
+          "title": "Speaking with confidence",
+          "hindiTitle": "आत्मविश्वास से बोलना",
+          "lessons": [
+            "presentation-skills",
+            "debate-and-discussion",
+            "professional-communication"
+          ],
+          "order": 3
+        }
+      ],
+      "order": 5
+    },
+    {
+      "slug": "expert",
+      "title": "Expert",
+      "hindiTitle": "विशेषज्ञ",
+      "cefr": "C1",
+      "description": "Leadership, negotiation, public speaking, advanced writing and natural, fluent conversation (C1–C2).",
+      "hindiDescription": "नेतृत्व, मोलभाव, सार्वजनिक भाषण, उन्नत लेखन और सहज, धाराप्रवाह बातचीत (C1–C2)।",
+      "courses": [
+        {
+          "slug": "leading-with-language",
+          "title": "Leading with language",
+          "hindiTitle": "भाषा से नेतृत्व",
+          "lessons": [
+            "corporate-communication",
+            "leadership-communication",
+            "negotiation",
+            "public-speaking"
+          ],
+          "order": 1
+        },
+        {
+          "slug": "mastery",
+          "title": "Mastery",
+          "hindiTitle": "महारत",
+          "lessons": [
+            "advanced-writing",
+            "academic-english",
+            "advanced-comprehension",
+            "natural-conversation",
+            "expert-sentence-transformation"
+          ],
+          "order": 2
+        }
+      ],
+      "order": 6
+    }
+  ]
+}

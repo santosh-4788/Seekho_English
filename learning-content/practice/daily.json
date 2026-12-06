@@ -1,0 +1,167 @@
+{
+  "id": "daily-v1",
+  "title": "Daily-use sentences",
+  "note": "Everyday sentences for common situations, with natural Hindi meanings.",
+  "categories": [
+    {
+      "id": "morning-routine",
+      "title": "Morning routine",
+      "hindiTitle": "सुबह की दिनचर्या",
+      "icon": "sunrise",
+      "phrases": [
+        { "id": "m1", "en": "I woke up late today.", "hi": "आज मैं देर से उठा।" },
+        { "id": "m2", "en": "Let me brush my teeth first.", "hi": "पहले मुझे दाँत साफ़ करने दो।" },
+        { "id": "m3", "en": "Is there any hot water for a bath?", "hi": "नहाने के लिए गरम पानी है क्या?" },
+        { "id": "m4", "en": "I go for a walk every morning.", "hi": "मैं हर सुबह टहलने जाता हूँ।" },
+        { "id": "m5", "en": "I'll have tea with my breakfast.", "hi": "मैं नाश्ते के साथ चाय लूँगा।" },
+        { "id": "m6", "en": "Hurry up, or we'll miss the bus.", "hi": "जल्दी करो, वरना बस छूट जाएगी।" },
+        { "id": "m7", "en": "Have you seen my keys?", "hi": "क्या तुमने मेरी चाबियाँ देखी हैं?" },
+        { "id": "m8", "en": "I'm leaving now. See you in the evening.", "hi": "मैं अब निकल रहा हूँ। शाम को मिलते हैं।" }
+      ]
+    },
+    {
+      "id": "at-office",
+      "title": "At the office",
+      "hindiTitle": "ऑफ़िस में",
+      "icon": "briefcase",
+      "phrases": [
+        { "id": "o1", "en": "Could you please send me that file?", "hi": "क्या आप मुझे वह फ़ाइल भेज सकते हैं?" },
+        { "id": "o2", "en": "I'll finish this report by five o'clock.", "hi": "मैं यह रिपोर्ट पाँच बजे तक पूरी कर दूँगा।" },
+        { "id": "o3", "en": "The meeting has been postponed to tomorrow.", "hi": "मीटिंग कल तक के लिए टल गई है।" },
+        { "id": "o4", "en": "Can we discuss this after lunch?", "hi": "क्या हम लंच के बाद इस पर बात कर सकते हैं?" },
+        { "id": "o5", "en": "I'm working from home today.", "hi": "आज मैं घर से काम कर रहा हूँ।" },
+        { "id": "o6", "en": "Sorry, I didn't get your point. Could you explain it again?", "hi": "माफ़ कीजिए, मैं आपकी बात नहीं समझा। क्या आप फिर से समझा सकते हैं?" },
+        { "id": "o7", "en": "I need to take half a day's leave tomorrow.", "hi": "मुझे कल आधे दिन की छुट्टी चाहिए।" },
+        { "id": "o8", "en": "Thank you for your help. I really appreciate it.", "hi": "आपकी मदद के लिए धन्यवाद। मैं सच में आभारी हूँ।" }
+      ]
+    },
+    {
+      "id": "phone-calls",
+      "title": "Phone calls",
+      "hindiTitle": "फ़ोन पर बातचीत",
+      "icon": "phone",
+      "phrases": [
+        { "id": "p1", "en": "Hello, may I speak to Mr. Verma, please?", "hi": "हैलो, क्या मैं वर्मा जी से बात कर सकता हूँ?" },
+        { "id": "p2", "en": "Who is calling, please?", "hi": "कौन बोल रहे हैं?" },
+        { "id": "p3", "en": "Please hold the line for a moment.", "hi": "कृपया एक पल लाइन पर रहिए।" },
+        { "id": "p4", "en": "Sorry, the network is weak. I can't hear you clearly.", "hi": "माफ़ कीजिए, नेटवर्क कमज़ोर है। आपकी आवाज़ साफ़ नहीं आ रही।" },
+        { "id": "p5", "en": "Can I call you back in ten minutes?", "hi": "क्या मैं आपको दस मिनट में वापस फ़ोन करूँ?" },
+        { "id": "p6", "en": "He is not available right now. Can I take a message?", "hi": "वे अभी उपलब्ध नहीं हैं। क्या मैं कोई संदेश लिख लूँ?" },
+        { "id": "p7", "en": "Please send me the details on WhatsApp.", "hi": "कृपया मुझे व्हाट्सऐप पर जानकारी भेज दीजिए।" },
+        { "id": "p8", "en": "Thanks for calling. Have a nice day.", "hi": "फ़ोन करने के लिए धन्यवाद। आपका दिन अच्छा हो।" }
+      ]
+    },
+    {
+      "id": "shopping",
+      "title": "Shopping",
+      "hindiTitle": "ख़रीदारी",
+      "icon": "bag",
+      "phrases": [
+        { "id": "s1", "en": "How much does this cost?", "hi": "इसकी कीमत कितनी है?" },
+        { "id": "s2", "en": "Do you have this in a bigger size?", "hi": "क्या यह बड़े साइज़ में है?" },
+        { "id": "s3", "en": "Can I try this on?", "hi": "क्या मैं इसे पहनकर देख सकता हूँ?" },
+        { "id": "s4", "en": "That's too expensive. Can you give me a discount?", "hi": "यह बहुत महँगा है। क्या आप कुछ छूट दे सकते हैं?" },
+        { "id": "s5", "en": "I'll pay by UPI.", "hi": "मैं UPI से पैसे दूँगा।" },
+        { "id": "s6", "en": "Could you please give me a bag?", "hi": "क्या आप मुझे एक थैला दे सकते हैं?" },
+        { "id": "s7", "en": "Can I exchange this if it doesn't fit?", "hi": "अगर यह फ़िट न हो तो क्या मैं इसे बदल सकता हूँ?" },
+        { "id": "s8", "en": "I'm just looking, thank you.", "hi": "मैं बस देख रहा हूँ, धन्यवाद।" }
+      ]
+    },
+    {
+      "id": "travel",
+      "title": "Travel & commute",
+      "hindiTitle": "यात्रा और आना-जाना",
+      "icon": "train",
+      "phrases": [
+        { "id": "t1", "en": "Which platform does the train to Delhi leave from?", "hi": "दिल्ली वाली ट्रेन किस प्लेटफ़ॉर्म से जाती है?" },
+        { "id": "t2", "en": "How long will it take to reach the station?", "hi": "स्टेशन पहुँचने में कितना समय लगेगा?" },
+        { "id": "t3", "en": "Please stop here. This is my stop.", "hi": "कृपया यहीं रोकिए। मुझे यहीं उतरना है।" },
+        { "id": "t4", "en": "Is this seat taken?", "hi": "क्या यह सीट किसी की है?" },
+        { "id": "t5", "en": "The flight is delayed by one hour.", "hi": "फ़्लाइट एक घंटा देर से है।" },
+        { "id": "t6", "en": "Could you tell me the way to the bus stand?", "hi": "क्या आप मुझे बस स्टैंड का रास्ता बता सकते हैं?" },
+        { "id": "t7", "en": "I'd like to book a ticket for tomorrow morning.", "hi": "मैं कल सुबह का एक टिकट बुक करना चाहता हूँ।" },
+        { "id": "t8", "en": "There's a lot of traffic today; I'll be a little late.", "hi": "आज बहुत ट्रैफ़िक है; मुझे थोड़ी देर हो जाएगी।" }
+      ]
+    },
+    {
+      "id": "restaurant",
+      "title": "Restaurant & food",
+      "hindiTitle": "रेस्टोरेंट और खाना",
+      "icon": "utensils",
+      "phrases": [
+        { "id": "r1", "en": "A table for four, please.", "hi": "चार लोगों के लिए एक टेबल, कृपया।" },
+        { "id": "r2", "en": "Can we see the menu, please?", "hi": "क्या हम मेन्यू देख सकते हैं?" },
+        { "id": "r3", "en": "What would you recommend?", "hi": "आप क्या खाने की सलाह देंगे?" },
+        { "id": "r4", "en": "Please make it less spicy.", "hi": "कृपया इसे कम तीखा बनाइए।" },
+        { "id": "r5", "en": "I'm vegetarian. Does this have egg in it?", "hi": "मैं शाकाहारी हूँ। क्या इसमें अंडा है?" },
+        { "id": "r6", "en": "Could we get some more water, please?", "hi": "क्या हमें थोड़ा और पानी मिल सकता है?" },
+        { "id": "r7", "en": "The food was delicious.", "hi": "खाना बहुत स्वादिष्ट था।" },
+        { "id": "r8", "en": "Can we have the bill, please?", "hi": "कृपया बिल ले आइए।" }
+      ]
+    },
+    {
+      "id": "health",
+      "title": "Health & doctor",
+      "hindiTitle": "स्वास्थ्य और डॉक्टर",
+      "icon": "stethoscope",
+      "phrases": [
+        { "id": "h1", "en": "I'm not feeling well today.", "hi": "आज मेरी तबीयत ठीक नहीं है।" },
+        { "id": "h2", "en": "I have had a fever since yesterday.", "hi": "मुझे कल से बुखार है।" },
+        { "id": "h3", "en": "I have a headache and a sore throat.", "hi": "मेरे सिर में दर्द है और गला ख़राब है।" },
+        { "id": "h4", "en": "I'd like to book an appointment with the doctor.", "hi": "मैं डॉक्टर से मिलने का समय लेना चाहता हूँ।" },
+        { "id": "h5", "en": "How many times a day should I take this medicine?", "hi": "यह दवा दिन में कितनी बार लेनी है?" },
+        { "id": "h6", "en": "Should I take it before or after food?", "hi": "इसे खाने से पहले लूँ या बाद में?" },
+        { "id": "h7", "en": "Please take rest and drink plenty of water.", "hi": "कृपया आराम कीजिए और खूब पानी पीजिए।" },
+        { "id": "h8", "en": "I'm feeling much better now, thank you.", "hi": "अब मैं काफ़ी बेहतर महसूस कर रहा हूँ, धन्यवाद।" }
+      ]
+    },
+    {
+      "id": "bank-money",
+      "title": "Bank & money",
+      "hindiTitle": "बैंक और पैसे",
+      "icon": "wallet",
+      "phrases": [
+        { "id": "b1", "en": "I want to open a savings account.", "hi": "मैं एक बचत खाता खोलना चाहता हूँ।" },
+        { "id": "b2", "en": "What documents do I need?", "hi": "मुझे कौन-से दस्तावेज़ चाहिए?" },
+        { "id": "b3", "en": "I'd like to update my mobile number.", "hi": "मैं अपना मोबाइल नंबर बदलवाना चाहता हूँ।" },
+        { "id": "b4", "en": "The money was debited but the payment failed.", "hi": "पैसे कट गए लेकिन पेमेंट नहीं हुआ।" },
+        { "id": "b5", "en": "Never share your OTP with anyone.", "hi": "अपना OTP कभी किसी के साथ साझा मत कीजिए।" },
+        { "id": "b6", "en": "How much is the interest rate on a fixed deposit?", "hi": "फ़िक्स्ड डिपॉज़िट पर ब्याज दर कितनी है?" },
+        { "id": "b7", "en": "Please give me the change in small notes.", "hi": "कृपया छुट्टे छोटे नोटों में दीजिए।" },
+        { "id": "b8", "en": "I need to block my debit card. I've lost it.", "hi": "मुझे अपना डेबिट कार्ड ब्लॉक करवाना है। वह खो गया है।" }
+      ]
+    },
+    {
+      "id": "small-talk",
+      "title": "Small talk & greetings",
+      "hindiTitle": "हल्की-फुल्की बातचीत",
+      "icon": "message",
+      "phrases": [
+        { "id": "k1", "en": "Long time no see! How have you been?", "hi": "बहुत दिनों बाद मिले! कैसे हो?" },
+        { "id": "k2", "en": "Nice to meet you.", "hi": "आपसे मिलकर अच्छा लगा।" },
+        { "id": "k3", "en": "What do you do?", "hi": "आप क्या काम करते हैं?" },
+        { "id": "k4", "en": "The weather is lovely today, isn't it?", "hi": "आज मौसम बहुत अच्छा है, है ना?" },
+        { "id": "k5", "en": "How was your weekend?", "hi": "आपका सप्ताहांत कैसा रहा?" },
+        { "id": "k6", "en": "Congratulations on your new job!", "hi": "नई नौकरी के लिए बधाई हो!" },
+        { "id": "k7", "en": "Let's catch up over coffee sometime.", "hi": "कभी कॉफ़ी पर मिलकर बातें करते हैं।" },
+        { "id": "k8", "en": "Take care. Keep in touch.", "hi": "अपना ध्यान रखना। संपर्क में रहना।" }
+      ]
+    },
+    {
+      "id": "polite-requests",
+      "title": "Polite requests & apologies",
+      "hindiTitle": "विनम्र निवेदन और माफ़ी",
+      "icon": "hand",
+      "phrases": [
+        { "id": "q1", "en": "Excuse me, could you help me, please?", "hi": "माफ़ कीजिए, क्या आप मेरी मदद कर सकते हैं?" },
+        { "id": "q2", "en": "Would you mind closing the window?", "hi": "क्या आप खिड़की बंद कर देंगे?" },
+        { "id": "q3", "en": "I'm sorry for being late.", "hi": "देर से आने के लिए माफ़ी चाहता हूँ।" },
+        { "id": "q4", "en": "It was my mistake. It won't happen again.", "hi": "यह मेरी गलती थी। दोबारा नहीं होगा।" },
+        { "id": "q5", "en": "No problem at all.", "hi": "कोई बात नहीं।" },
+        { "id": "q6", "en": "Could you speak a little slowly, please?", "hi": "क्या आप थोड़ा धीरे बोल सकते हैं?" },
+        { "id": "q7", "en": "May I come in?", "hi": "क्या मैं अंदर आ सकता हूँ?" },
+        { "id": "q8", "en": "Thank you so much for your patience.", "hi": "आपके धैर्य के लिए बहुत-बहुत धन्यवाद।" }
+      ]
+    }
+  ]
+}

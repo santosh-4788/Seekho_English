@@ -1,0 +1,134 @@
+{
+  "slug": "basic-words",
+  "kind": "lesson",
+  "title": "The Most Useful Words",
+  "hindiTitle": "सबसे काम के शब्द",
+  "minutes": 15,
+  "intro": {
+    "en": "With about 40 small words you can say a lot. Learn the words you will use every single day.",
+    "hi": "लगभग 40 छोटे शब्दों से आप बहुत कुछ कह सकते हैं। वो शब्द सीखिए जो आप रोज़ इस्तेमाल करेंगे।"
+  },
+  "sections": [
+    {
+      "heading": "Yes, no and question words",
+      "en": "These words help you answer and ask questions.",
+      "hi": "ये शब्द सवाल पूछने और जवाब देने में मदद करते हैं।",
+      "words": [
+        { "en": "yes", "hi": "हाँ", "emoji": "✅", "example": "Yes, I am ready." },
+        { "en": "no", "hi": "नहीं / ना", "emoji": "❌", "example": "No, thank you." },
+        { "en": "not", "hi": "नहीं (वाक्य के अंदर)", "example": "I am not hungry." },
+        { "en": "what", "hi": "क्या", "example": "What is this?" },
+        { "en": "where", "hi": "कहाँ", "example": "Where is the station?" },
+        { "en": "who", "hi": "कौन", "example": "Who is she?" },
+        { "en": "when", "hi": "कब", "example": "When is your exam?" },
+        { "en": "why", "hi": "क्यों", "example": "Why are you sad?" },
+        { "en": "how", "hi": "कैसे", "example": "How are you?" },
+        { "en": "how much", "hi": "कितना (दाम / मात्रा)", "example": "How much is this shirt?" }
+      ],
+      "rules": [
+        { "en": "Use 'no' alone as an answer. Use 'not' inside a sentence: I am not well.", "hi": "जवाब में अकेला 'no' बोलिए। वाक्य के अंदर 'not' लगाइए: I am not well।" }
+      ]
+    },
+    {
+      "heading": "Pointing words: this, that, here, there",
+      "en": "Use 'this' and 'here' for things near you. Use 'that' and 'there' for things far from you.",
+      "hi": "पास की चीज़ों के लिए 'this' और 'here' इस्तेमाल कीजिए। दूर की चीज़ों के लिए 'that' और 'there'।",
+      "table": {
+        "columns": ["Near (पास)", "Far (दूर)"],
+        "rows": [
+          ["this = यह", "that = वह"],
+          ["these = ये (many)", "those = वे (many)"],
+          ["here = यहाँ", "there = वहाँ"]
+        ]
+      },
+      "examples": [
+        { "en": "This is my bag.", "hi": "यह मेरा बैग है।" },
+        { "en": "That is your bus.", "hi": "वह तुम्हारी बस है।" },
+        { "en": "Come here.", "hi": "यहाँ आओ।" },
+        { "en": "Put it there.", "hi": "उसे वहाँ रख दो।" }
+      ]
+    },
+    {
+      "heading": "People words: I, you, he, she, we, they",
+      "en": "These words are used instead of names.",
+      "hi": "ये शब्द नाम की जगह इस्तेमाल होते हैं।",
+      "words": [
+        { "en": "I / my", "hi": "मैं / मेरा", "example": "I am Raju. My bag is red." },
+        { "en": "you / your", "hi": "तुम, आप / तुम्हारा, आपका", "example": "You are kind. Your house is big." },
+        { "en": "he / his", "hi": "वह (लड़का) / उसका", "example": "He is my friend. His name is Amit." },
+        { "en": "she / her", "hi": "वह (लड़की) / उसका", "example": "She is my sister. Her name is Pooja." },
+        { "en": "we / our", "hi": "हम / हमारा", "example": "We are a team. Our team won." },
+        { "en": "they / their", "hi": "वे / उनका", "example": "They are students. Their school is near." },
+        { "en": "it", "hi": "यह / वह (चीज़ या जानवर)", "example": "It is a cat." }
+      ],
+      "rules": [
+        { "en": "'you' is the same for तू, तुम and आप. Show respect with 'please', 'sir' or 'ma'am'.", "hi": "तू, तुम और आप — तीनों के लिए अंग्रेज़ी में एक ही 'you' है। सम्मान दिखाने के लिए please, sir या ma'am लगाइए।" }
+      ]
+    },
+    {
+      "heading": "Action words you need every day",
+      "en": "These verbs (action words) are used all the time.",
+      "hi": "ये क्रियाएँ (verbs) हर समय काम आती हैं।",
+      "words": [
+        { "en": "want", "hi": "चाहना", "example": "I want tea." },
+        { "en": "need", "hi": "ज़रूरत होना", "example": "I need help." },
+        { "en": "have", "hi": "पास होना", "example": "I have a phone." },
+        { "en": "like", "hi": "पसंद करना", "example": "I like music." },
+        { "en": "go", "hi": "जाना", "emoji": "🚶", "example": "I go to school." },
+        { "en": "come", "hi": "आना", "example": "Come with me." },
+        { "en": "eat", "hi": "खाना", "emoji": "🍽️", "example": "We eat dinner at nine." },
+        { "en": "drink", "hi": "पीना", "emoji": "🥤", "example": "Drink some water." },
+        { "en": "give", "hi": "देना", "example": "Give me the pen." },
+        { "en": "take", "hi": "लेना", "example": "Take this book." },
+        { "en": "see", "hi": "देखना", "emoji": "👀", "example": "I see a bird." },
+        { "en": "know", "hi": "जानना", "example": "I know her." },
+        { "en": "help", "hi": "मदद करना", "emoji": "🤝", "example": "Can you help me?" }
+      ],
+      "rules": [
+        { "en": "want = you wish for it; need = you must have it. 'I want a chocolate' but 'I need medicine'.", "hi": "want = चाहत (मन है); need = ज़रूरत (होना ही चाहिए)। 'I want a chocolate' पर 'I need medicine'।" }
+      ]
+    },
+    {
+      "heading": "Describing words and little helpers",
+      "en": "These words describe things or connect ideas.",
+      "hi": "ये शब्द चीज़ों के बारे में बताते हैं या बातों को जोड़ते हैं।",
+      "table": {
+        "columns": ["English", "Hindi", "Opposite"],
+        "rows": [
+          ["good", "अच्छा", "bad (बुरा)"],
+          ["big", "बड़ा", "small (छोटा)"],
+          ["hot", "गरम", "cold (ठंडा)"],
+          ["new", "नया", "old (पुराना)"],
+          ["more", "और / ज़्यादा", "less (कम)"],
+          ["now", "अभी", "later (बाद में)"],
+          ["and", "और (जोड़ने के लिए)", "—"],
+          ["but", "लेकिन", "—"],
+          ["very", "बहुत", "—"]
+        ]
+      },
+      "examples": [
+        { "en": "The tea is very hot.", "hi": "चाय बहुत गरम है।" },
+        { "en": "I want more rice, please.", "hi": "मुझे और चावल चाहिए, प्लीज़।", "note": "'और' meaning 'more' is 'more', not 'and'." },
+        { "en": "Ravi and Sita are friends.", "hi": "रवि और सीता दोस्त हैं।" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "translate", "prompt": "यह मेरी किताब है।", "answer": "This is my book.", "accept": [], "explanation": "यह = this, मेरी = my, किताब = book." },
+    { "id": "p2", "type": "translate", "prompt": "मुझे मदद चाहिए।", "answer": "I need help.", "accept": ["I want help.", "I need some help."], "explanation": "ज़रूरत = need: I need help." },
+    { "id": "p3", "type": "fill", "prompt": "___ is the bathroom? (कहाँ)", "answer": "Where", "accept": [], "explanation": "कहाँ = where." },
+    { "id": "p4", "type": "fill", "prompt": "She is my sister. ___ name is Pooja.", "answer": "Her", "accept": [], "explanation": "For a girl or woman: her name." },
+    { "id": "p5", "type": "rewrite", "prompt": "Write the opposite word: The room is big.", "answer": "The room is small.", "accept": [], "explanation": "big ↔ small." },
+    { "id": "p6", "type": "translate", "prompt": "यहाँ आओ।", "answer": "Come here.", "accept": ["Please come here.", "Come here, please."], "explanation": "आना = come, यहाँ = here." },
+    { "id": "p7", "type": "translate", "prompt": "मुझे और चाय चाहिए।", "answer": "I want more tea.", "accept": ["I want some more tea.", "I need more tea.", "I would like more tea.", "I want more tea, please."], "explanation": "Here 'और' means more: I want more tea." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "'कहाँ' in English is…", "options": ["what", "where", "when", "who"], "answer": 1, "explanation": "कहाँ = where.", "explanationHindi": "कहाँ = where; कब = when।" },
+    { "id": "q2", "question": "The pen is in your hand. You say…", "options": ["That is my pen.", "This is my pen.", "There is my pen.", "Those is my pen."], "answer": 1, "explanation": "Near you = this.", "explanationHindi": "पास की चीज़ के लिए this।" },
+    { "id": "q3", "question": "Choose the correct sentence.", "options": ["I am no hungry.", "I am not hungry.", "I not am hungry.", "No I am hungry."], "answer": 1, "explanation": "Use 'not' inside a sentence: I am not hungry.", "explanationHindi": "वाक्य के अंदर 'not' लगता है।" },
+    { "id": "q4", "question": "Which word means 'जानना'?", "options": ["know", "now", "no", "need"], "answer": 0, "explanation": "know = जानना. (The k is silent; it sounds like 'no'.)", "explanationHindi": "know = जानना (इसमें k नहीं बोला जाता)।" },
+    { "id": "q5", "question": "Amit is a boy. ___ is my friend.", "options": ["She", "He", "It", "They"], "answer": 1, "explanation": "For a boy or man, use 'he'.", "explanationHindi": "लड़के के लिए 'he' लगता है।" },
+    { "id": "q6", "question": "What is the opposite of 'hot'?", "options": ["new", "cold", "old", "small"], "answer": 1, "explanation": "hot ↔ cold.", "explanationHindi": "गरम का उल्टा ठंडा = cold।" },
+    { "id": "q7", "question": "You are very sick. Which is best?", "options": ["I want a doctor maybe.", "I need a doctor.", "I like a doctor.", "I have a doctor."], "answer": 1, "explanation": "When something is necessary, use 'need'.", "explanationHindi": "जब किसी चीज़ की ज़रूरत हो, तब 'need' कहते हैं।" }
+  ]
+}

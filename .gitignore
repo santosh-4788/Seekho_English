@@ -1,0 +1,37 @@
+# --- Secrets: never commit ---
+.env
+.env.*
+!.env.example
+!**/.env.example
+**/appsettings.Production.json
+**/appsettings.Staging.json
+*.pfx
+*.pem
+*.key
+
+# --- Data: databases, avatars and backups stay on the server ---
+**/App_Data/
+database/backups/*
+!database/backups/README.md
+*.db
+*.db-wal
+*.db-shm
+
+# --- Build output ---
+**/bin/
+**/obj/
+publish/
+frontend/node_modules/
+frontend/dist/
+frontend/dev-dist/
+*.tsbuildinfo
+TestResults/
+
+# --- Editors / OS ---
+.vs/
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.user
+.DS_Store
+Thumbs.db

@@ -1,0 +1,90 @@
+{
+  "slug": "articles",
+  "title": "Articles (a, an, the)",
+  "hindiTitle": "आर्टिकल (a, an, the)",
+  "category": "parts-of-speech",
+  "level": "A1",
+  "order": 6,
+  "summary": "The small words a, an, and the that come before nouns and show whether we mean any one thing or a particular thing.",
+  "hindiExplanation": "Hindi में a, an, the जैसे शब्द नहीं होते, इसलिए हम भारतीयों से इनमें सबसे ज़्यादा गलतियाँ होती हैं। a और an का मतलब है 'कोई एक' — जब हम किसी भी एक चीज़ की बात करें (a pen = कोई एक पेन)। a या an का चुनाव अक्षर (letter) से नहीं, आवाज़ (sound) से होता है: जिस शब्द की शुरुआत स्वर-ध्वनि (अ, आ, इ, ए, ओ जैसी आवाज़) से हो उसके पहले an — an apple, an hour; बाकी के पहले a — a university, a one-rupee coin। the का मतलब है 'वही ख़ास वाला' — जिस चीज़ की बात सुनने वाला पहले से जानता हो, या जो दुनिया में एक ही हो (the sun)। कई जगह कोई article नहीं लगता, जैसे सामान्य बात करते समय (Dogs are loyal, I like music) और ज़्यादातर नामों के पहले।",
+  "definition": "Articles are determiners used before nouns: 'a/an' (indefinite) refer to any one singular countable thing; 'the' (definite) refers to a specific thing that both speaker and listener know.",
+  "rules": [
+    { "en": "Use 'a' or 'an' only with singular countable nouns, when you mean any one, or mention something for the first time: I saw a dog.", "hi": "a/an सिर्फ़ एक गिनी जा सकने वाली चीज़ के साथ, जब 'कोई एक' कहना हो या पहली बार ज़िक्र हो — I saw a dog।" },
+    { "en": "Choose 'a' or 'an' by the first SOUND, not the first letter: an hour, an honest man, an MBA (em-), but a university (yoo-), a European, a one-way street (wun-).", "hi": "a/an अक्षर से नहीं, उच्चारण से तय होता है — hour में h नहीं बोलते, इसलिए an hour; university 'यू' से शुरू होता है, इसलिए a university।" },
+    { "en": "Use 'the' when the listener knows which one you mean: because it was mentioned before, it is clear from the situation, or there is only one (the sun, the moon, the Prime Minister).", "hi": "the तब लगता है जब सुनने वाला जानता हो कि कौन-सी चीज़ — पहले ज़िक्र हुआ हो, सामने हो, या दुनिया में एक ही हो — the sun, the Taj Mahal।" },
+    { "en": "Use 'the' with superlatives and ordinal numbers: the best, the tallest, the first, the second.", "hi": "Superlative और क्रम-संख्या से पहले the — the best player, the first day।" },
+    { "en": "Use 'the' with rivers, seas, oceans, mountain ranges, deserts, and plural or 'union/republic' country names: the Ganga, the Indian Ocean, the Himalayas, the Thar, the USA, the Netherlands.", "hi": "नदियों, समुद्रों, पर्वत-श्रृंखलाओं, रेगिस्तानों और USA/UK जैसे देशों के नाम से पहले the — the Ganga, the Himalayas।" },
+    { "en": "Zero article (no article): with most names of people, cities, and countries; with plural or uncountable nouns used in a general sense (Children love sweets. Milk is healthy); with meals, games, languages, and subjects (have lunch, play cricket, speak Hindi, study maths).", "hi": "कई जगह कोई article नहीं लगता — नामों के साथ (Ravi, Delhi, India), सामान्य बात में (Milk is good), खेल, भाषा, विषय और भोजन के साथ (play cricket, learn English, have lunch)।" },
+    { "en": "No article in fixed phrases like go to school/college/bed/work, go home, at night, by bus/train — when the place is used for its main purpose.", "hi": "go to school, go to bed, go home, by bus, at night — इनमें article नहीं लगता। पर अगर बात इमारत की हो (I went to the school to meet the teacher) तो the लगता है।" }
+  ],
+  "formulas": [
+    { "formula": "a + consonant sound + singular noun", "example": "a car, a university, a one-rupee coin" },
+    { "formula": "an + vowel sound + singular noun", "example": "an egg, an hour, an honest officer" },
+    { "formula": "the + specific / unique / known noun", "example": "the sun, the book on the table" },
+    { "formula": "the + superlative / ordinal", "example": "the best student, the first prize" },
+    { "formula": "(no article) + plural / uncountable noun (general meaning)", "example": "Cats like milk." }
+  ],
+  "examples": {
+    "basic": [
+      { "en": "I have a pen.", "hi": "मेरे पास एक पेन है।" },
+      { "en": "She ate an apple.", "hi": "उसने एक सेब खाया।" },
+      { "en": "The sun rises in the east.", "hi": "सूरज पूरब में उगता है।" },
+      { "en": "Ravi plays cricket.", "hi": "रवि क्रिकेट खेलता है।" },
+      { "en": "Please close the door.", "hi": "कृपया दरवाज़ा बंद कर दीजिए।" }
+    ],
+    "intermediate": [
+      { "en": "I waited for an hour at the bus stop.", "hi": "मैंने बस स्टॉप पर एक घंटा इंतज़ार किया।" },
+      { "en": "My cousin studies at a university in Delhi.", "hi": "मेरा कज़िन दिल्ली की एक यूनिवर्सिटी में पढ़ता है।" },
+      { "en": "I bought a kurta and a dupatta. The kurta is blue.", "hi": "मैंने एक कुर्ता और एक दुपट्टा खरीदा। कुर्ता नीला है।" },
+      { "en": "The Ganga flows through Varanasi.", "hi": "गंगा वाराणसी से होकर बहती है।" }
+    ],
+    "advanced": [
+      { "en": "He is an honest man and a useful member of the team.", "hi": "वह एक ईमानदार आदमी है और टीम का एक काम का सदस्य है।" },
+      { "en": "Life in the Himalayas is very different from life in the plains.", "hi": "हिमालय में जीवन मैदानी इलाक़ों के जीवन से बहुत अलग है।" },
+      { "en": "She went to the hospital to visit her uncle, who is in hospital after an accident.", "hi": "वह अपने चाचा से मिलने अस्पताल गई, जो एक दुर्घटना के बाद अस्पताल में भर्ती हैं।" },
+      { "en": "The rich should help the poor.", "hi": "अमीरों को ग़रीबों की मदद करनी चाहिए।" }
+    ]
+  },
+  "correctIncorrect": [
+    { "incorrect": "I will come in a hour.", "correct": "I will come in an hour.", "why": "The 'h' in 'hour' is silent; the word starts with a vowel sound, so use 'an'.", "whyHindi": "hour में h नहीं बोला जाता — 'आवर' की आवाज़ स्वर से शुरू होती है, इसलिए an hour।" },
+    { "incorrect": "He studies at an university.", "correct": "He studies at a university.", "why": "'University' begins with a 'yoo' sound (a consonant sound), so use 'a'.", "whyHindi": "university 'यू' की आवाज़ से शुरू होता है, जो consonant sound है — इसलिए a।" },
+    { "incorrect": "My father is engineer.", "correct": "My father is an engineer.", "why": "A singular job title needs 'a' or 'an'.", "whyHindi": "पेशा बताते समय a/an लगता है — an engineer, a doctor।" },
+    { "incorrect": "The honesty is the best policy.", "correct": "Honesty is the best policy.", "why": "Abstract nouns used in a general sense take no article.", "whyHindi": "सामान्य अर्थ में गुण/भाव (honesty, love) के पहले the नहीं लगता।" },
+    { "incorrect": "Sun is very hot today.", "correct": "The sun is very hot today.", "why": "There is only one sun, so use 'the'.", "whyHindi": "सूरज एक ही है, इसलिए the sun।" },
+    { "incorrect": "I go to the bed at ten.", "correct": "I go to bed at ten.", "why": "'Go to bed' (to sleep) is a fixed phrase with no article.", "whyHindi": "सोने जाने के अर्थ में go to bed — the नहीं लगता।" }
+  ],
+  "dailyUse": [
+    { "en": "Can I have a glass of water?", "hi": "क्या मुझे एक गिलास पानी मिल सकता है?" },
+    { "en": "The bus is late again.", "hi": "बस फिर से लेट है।" },
+    { "en": "I'll be there in an hour.", "hi": "मैं एक घंटे में वहाँ पहुँच जाऊँगा।" },
+    { "en": "Where is the remote?", "hi": "रिमोट कहाँ है?" },
+    { "en": "Let's have lunch.", "hi": "चलो खाना खा लेते हैं।" }
+  ],
+  "exercises": {
+    "mcq": [
+      { "id": "m1", "question": "'I saw ___ elephant at the zoo.'", "options": ["a", "an", "the", "no article"], "answer": 1, "explanation": "'Elephant' starts with a vowel sound and is mentioned for the first time, so 'an'.", "explanationHindi": "elephant स्वर-ध्वनि से शुरू — an elephant।" },
+      { "id": "m2", "question": "Which is correct?", "options": ["an hour", "a hour", "the a hour", "an hours"], "answer": 0, "explanation": "The h in 'hour' is silent, so it begins with a vowel sound.", "explanationHindi": "hour में h मौन है — an hour।" },
+      { "id": "m3", "question": "Which is correct?", "options": ["an uniform", "a uniform", "an uniforms", "a uniforms"], "answer": 1, "explanation": "'Uniform' starts with a 'yoo' sound, so 'a'. Also 'a' cannot go with a plural.", "explanationHindi": "uniform 'यू' से शुरू — a uniform।" },
+      { "id": "m4", "question": "'___ Taj Mahal is in Agra.'", "options": ["A", "An", "The", "no article"], "answer": 2, "explanation": "It is one famous, specific building, so use 'the'.", "explanationHindi": "ताजमहल एक ख़ास इमारत है — The Taj Mahal।" },
+      { "id": "m5", "question": "'Neha speaks ___ Marathi fluently.'", "options": ["a", "an", "the", "no article"], "answer": 3, "explanation": "Names of languages take no article.", "explanationHindi": "भाषा के नाम से पहले article नहीं लगता।" },
+      { "id": "m6", "question": "'She is ___ best dancer in our school.'", "options": ["a", "an", "the", "no article"], "answer": 2, "explanation": "Superlatives take 'the'.", "explanationHindi": "best (superlative) से पहले the।" },
+      { "id": "m7", "question": "Which needs 'an'?", "options": ["European", "MLA", "one-day match", "useful book"], "answer": 1, "explanation": "MLA is said 'em-el-ay', starting with a vowel sound: an MLA. The others start with 'yoo' or 'wun' sounds.", "explanationHindi": "MLA 'एम' से बोला जाता है — an MLA।" },
+      { "id": "m8", "question": "Choose the correct sentence.", "options": ["I play the cricket every evening.", "I play a cricket every evening.", "I play cricket every evening.", "I play an cricket every evening."], "answer": 2, "explanation": "Names of games take no article.", "explanationHindi": "खेलों के नाम से पहले article नहीं लगता।" }
+    ],
+    "fillBlank": [
+      { "id": "f1", "sentence": "My sister wants to become ___ IAS officer. (a / an)", "answer": "an", "accept": [], "hint": "sound of 'I'", "explanation": "IAS is said 'eye-ay-es', starting with a vowel sound." },
+      { "id": "f2", "sentence": "I found a wallet on the road. ___ wallet had 500 rupees in it. (a / the)", "answer": "The", "accept": [], "hint": "mentioned before", "explanation": "The wallet has already been mentioned, so use 'the'." },
+      { "id": "f3", "sentence": "He gave me ___ one-rupee coin. (a / an)", "answer": "a", "accept": [], "hint": "'one' starts with a 'w' sound", "explanation": "'One' is pronounced 'wun', a consonant sound." },
+      { "id": "f4", "sentence": "___ Himalayas are covered with snow. (a / the)", "answer": "The", "accept": [], "hint": "mountain range", "explanation": "Mountain ranges take 'the'." },
+      { "id": "f5", "sentence": "Ankit is ___ honest boy. (a / an)", "answer": "an", "accept": [], "hint": "silent h", "explanation": "The h in 'honest' is silent, so it begins with a vowel sound." },
+      { "id": "f6", "sentence": "Raju is ___ first student to arrive today. (a / the)", "answer": "the", "accept": [], "hint": "ordinal number", "explanation": "Ordinal numbers like 'first' take 'the'." }
+    ],
+    "correction": [
+      { "id": "c1", "incorrect": "She is a MBA from Pune.", "correct": "She is an MBA from Pune.", "accept": [], "explanation": "MBA is pronounced 'em-bee-ay', which begins with a vowel sound." },
+      { "id": "c2", "incorrect": "My uncle is doctor in Jaipur.", "correct": "My uncle is a doctor in Jaipur.", "accept": [], "explanation": "A singular job title needs 'a'." },
+      { "id": "c3", "incorrect": "Moon looks beautiful tonight.", "correct": "The moon looks beautiful tonight.", "accept": [], "explanation": "There is only one moon, so use 'the'." },
+      { "id": "c4", "incorrect": "We had a lunch at Ravi's house.", "correct": "We had lunch at Ravi's house.", "accept": [], "explanation": "Meals normally take no article." },
+      { "id": "c5", "incorrect": "Yamuna is a holy river.", "correct": "The Yamuna is a holy river.", "accept": [], "explanation": "Names of rivers take 'the'." }
+    ]
+  }
+}

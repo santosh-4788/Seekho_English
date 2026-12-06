@@ -1,0 +1,500 @@
+{
+  "id": "responses-v1",
+  "title": "How to reply",
+  "note": "When someone says something, what should you say back? Each situation gives natural replies, from casual (friends, family) to formal (office, customers), and common mistakes to avoid.",
+  "categories": [
+    {
+      "id": "thanks",
+      "title": "When someone thanks you",
+      "hindiTitle": "जब कोई धन्यवाद कहे",
+      "icon": "smile",
+      "items": [
+        {
+          "id": "thank-you",
+          "situation": "Someone says thank you for your help.",
+          "situationHi": "कोई आपकी मदद के लिए धन्यवाद कहता है।",
+          "theySay": "Thank you so much!",
+          "replies": [
+            { "en": "You're welcome.", "hi": "आपका स्वागत है / कोई बात नहीं।", "tone": "neutral" },
+            { "en": "No problem!", "hi": "कोई बात नहीं!", "tone": "casual" },
+            { "en": "Anytime!", "hi": "कभी भी!", "tone": "casual" },
+            { "en": "It was my pleasure.", "hi": "यह मेरे लिए खुशी की बात थी।", "tone": "formal" }
+          ],
+          "avoid": { "en": "Welcome.", "why": "Saying only 'Welcome' sounds like greeting a guest. Say 'You're welcome.'" }
+        },
+        {
+          "id": "thanks-gift",
+          "situation": "Someone thanks you for a gift.",
+          "situationHi": "कोई उपहार के लिए धन्यवाद कहता है।",
+          "theySay": "Thank you for the lovely gift!",
+          "replies": [
+            { "en": "I'm so glad you like it.", "hi": "मुझे खुशी है कि आपको पसंद आया।", "tone": "neutral" },
+            { "en": "I hope it's useful.", "hi": "उम्मीद है यह काम आएगा।", "tone": "neutral" }
+          ]
+        },
+        {
+          "id": "thanks-work",
+          "situation": "Your manager thanks you for finishing work on time.",
+          "situationHi": "मैनेजर समय पर काम पूरा करने के लिए धन्यवाद देते हैं।",
+          "theySay": "Thanks for getting this done so quickly.",
+          "replies": [
+            { "en": "Happy to help.", "hi": "मदद करके खुशी हुई।", "tone": "neutral" },
+            { "en": "Glad I could help. Let me know if you need anything else.", "hi": "खुशी है कि मैं मदद कर सका। और कुछ चाहिए तो बताइए।", "tone": "formal" }
+          ]
+        },
+        {
+          "id": "thanks-food",
+          "situation": "A guest thanks you for the meal.",
+          "situationHi": "मेहमान खाने के लिए धन्यवाद कहते हैं।",
+          "theySay": "Thank you, the food was wonderful.",
+          "replies": [
+            { "en": "I'm glad you enjoyed it.", "hi": "खुशी है कि आपको अच्छा लगा।", "tone": "neutral" },
+            { "en": "Thank you for coming. Please visit again.", "hi": "आने के लिए धन्यवाद। फिर आइएगा।", "tone": "formal" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sorry",
+      "title": "When someone says sorry",
+      "hindiTitle": "जब कोई माफ़ी माँगे",
+      "icon": "hand",
+      "items": [
+        {
+          "id": "sorry-small",
+          "situation": "Someone apologises for a small mistake, like bumping into you.",
+          "situationHi": "कोई छोटी गलती के लिए माफ़ी माँगता है, जैसे टकरा जाना।",
+          "theySay": "Oh, I'm sorry!",
+          "replies": [
+            { "en": "That's okay.", "hi": "कोई बात नहीं।", "tone": "neutral" },
+            { "en": "No worries.", "hi": "चिंता मत कीजिए।", "tone": "casual" },
+            { "en": "It's all right.", "hi": "ठीक है।", "tone": "neutral" }
+          ],
+          "avoid": { "en": "Mention not.", "why": "'Mention not' is an old-fashioned reply to 'thank you', not to 'sorry'." }
+        },
+        {
+          "id": "sorry-late",
+          "situation": "A colleague apologises for coming late to a meeting.",
+          "situationHi": "सहकर्मी मीटिंग में देर से आने के लिए माफ़ी माँगता है।",
+          "theySay": "Sorry I'm late.",
+          "replies": [
+            { "en": "No problem. We've just started.", "hi": "कोई बात नहीं। हमने अभी शुरू किया है।", "tone": "neutral" },
+            { "en": "That's fine. Please take a seat.", "hi": "ठीक है। कृपया बैठिए।", "tone": "formal" }
+          ]
+        },
+        {
+          "id": "sorry-serious",
+          "situation": "Someone apologises for something that really hurt you.",
+          "situationHi": "कोई ऐसी बात के लिए माफ़ी माँगता है जिससे आपको सच में दुख हुआ।",
+          "theySay": "I'm really sorry about what I said yesterday.",
+          "replies": [
+            { "en": "Thank you for apologising. It means a lot.", "hi": "माफ़ी माँगने के लिए धन्यवाद। यह मेरे लिए मायने रखता है।", "tone": "neutral" },
+            { "en": "I appreciate that. Let's move on.", "hi": "मैं इसकी कद्र करता हूँ। चलो आगे बढ़ते हैं।", "tone": "neutral" }
+          ]
+        },
+        {
+          "id": "sorry-loss",
+          "situation": "Someone hears about a death or loss in your family.",
+          "situationHi": "किसी को आपके परिवार में किसी की मृत्यु या नुकसान का पता चलता है।",
+          "theySay": "I'm so sorry for your loss.",
+          "replies": [
+            { "en": "Thank you. That's very kind of you.", "hi": "धन्यवाद। आप बहुत दयालु हैं।", "tone": "neutral" },
+            { "en": "Thank you for your support.", "hi": "आपके साथ के लिए धन्यवाद।", "tone": "formal" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "greetings",
+      "title": "Greetings & how are you",
+      "hindiTitle": "अभिवादन और हालचाल",
+      "icon": "message",
+      "items": [
+        {
+          "id": "how-are-you",
+          "situation": "Someone asks how you are.",
+          "situationHi": "कोई आपका हालचाल पूछता है।",
+          "theySay": "How are you?",
+          "replies": [
+            { "en": "I'm fine, thank you. And you?", "hi": "मैं ठीक हूँ, धन्यवाद। और आप?", "tone": "neutral" },
+            { "en": "Pretty good, thanks! How about you?", "hi": "बढ़िया, धन्यवाद! आप सुनाइए?", "tone": "casual" },
+            { "en": "Not bad. A bit busy, but good.", "hi": "ठीक-ठाक। थोड़ा व्यस्त हूँ, पर अच्छा हूँ।", "tone": "casual" }
+          ],
+          "avoid": { "en": "I am fine. What about you?", "why": "Not wrong, but always add 'thank you' — it sounds much warmer." }
+        },
+        {
+          "id": "whats-up",
+          "situation": "A friend says 'What's up?'",
+          "situationHi": "दोस्त पूछता है 'What's up?' (क्या चल रहा है?)",
+          "theySay": "Hey, what's up?",
+          "replies": [
+            { "en": "Not much. What about you?", "hi": "कुछ ख़ास नहीं। तुम बताओ?", "tone": "casual" },
+            { "en": "Just finished work. You?", "hi": "अभी काम ख़त्म किया। तुम?", "tone": "casual" }
+          ],
+          "avoid": { "en": "The sky.", "why": "It's a joke some people make, but 'What's up?' simply means 'How are things?'" }
+        },
+        {
+          "id": "nice-to-meet",
+          "situation": "Someone is introduced to you.",
+          "situationHi": "किसी से आपका परिचय कराया जाता है।",
+          "theySay": "Nice to meet you.",
+          "replies": [
+            { "en": "Nice to meet you too.", "hi": "आपसे मिलकर भी अच्छा लगा।", "tone": "neutral" },
+            { "en": "Pleased to meet you as well.", "hi": "आपसे मिलकर मुझे भी प्रसन्नता हुई।", "tone": "formal" }
+          ]
+        },
+        {
+          "id": "long-time",
+          "situation": "You meet an old friend after a long time.",
+          "situationHi": "बहुत समय बाद किसी पुराने दोस्त से मिलते हैं।",
+          "theySay": "Long time no see!",
+          "replies": [
+            { "en": "Yes, it's been ages! How have you been?", "hi": "हाँ, बहुत समय हो गया! कैसे रहे?", "tone": "casual" },
+            { "en": "I know! It's so good to see you.", "hi": "सच में! तुम्हें देखकर बहुत अच्छा लगा।", "tone": "casual" }
+          ]
+        },
+        {
+          "id": "good-night",
+          "situation": "Someone says good night before leaving or sleeping.",
+          "situationHi": "कोई जाते या सोते समय शुभ रात्रि कहता है।",
+          "theySay": "Good night!",
+          "replies": [
+            { "en": "Good night. Sleep well!", "hi": "शुभ रात्रि। अच्छे से सोना!", "tone": "neutral" },
+            { "en": "Good night. See you tomorrow.", "hi": "शुभ रात्रि। कल मिलते हैं।", "tone": "neutral" }
+          ],
+          "avoid": { "en": "Good night (as a greeting when you arrive in the evening)", "why": "'Good night' is only for leaving or sleeping. When you meet someone at night, say 'Good evening'." }
+        }
+      ]
+    },
+    {
+      "id": "compliments",
+      "title": "Compliments & congratulations",
+      "hindiTitle": "तारीफ़ और बधाई",
+      "icon": "party",
+      "items": [
+        {
+          "id": "compliment-dress",
+          "situation": "Someone praises your clothes or looks.",
+          "situationHi": "कोई आपके कपड़ों या रूप की तारीफ़ करता है।",
+          "theySay": "You look great in that shirt!",
+          "replies": [
+            { "en": "Thank you! That's so nice of you.", "hi": "धन्यवाद! आप बहुत अच्छे हैं।", "tone": "neutral" },
+            { "en": "Thanks! I just bought it.", "hi": "धन्यवाद! अभी ही ख़रीदी है।", "tone": "casual" }
+          ],
+          "avoid": { "en": "No, no, it's very old and cheap.", "why": "Rejecting a compliment can sound rude. Simply say 'Thank you'." }
+        },
+        {
+          "id": "compliment-work",
+          "situation": "Your boss praises your presentation.",
+          "situationHi": "बॉस आपकी प्रेज़ेंटेशन की तारीफ़ करते हैं।",
+          "theySay": "Excellent presentation today.",
+          "replies": [
+            { "en": "Thank you. I'm glad it was useful.", "hi": "धन्यवाद। खुशी है कि यह काम की रही।", "tone": "formal" },
+            { "en": "Thank you. The whole team worked hard on it.", "hi": "धन्यवाद। पूरी टीम ने इस पर मेहनत की।", "tone": "formal" }
+          ]
+        },
+        {
+          "id": "congrats",
+          "situation": "Someone congratulates you on a success.",
+          "situationHi": "कोई आपकी सफलता पर बधाई देता है।",
+          "theySay": "Congratulations on your promotion!",
+          "replies": [
+            { "en": "Thank you so much! I'm really excited.", "hi": "बहुत-बहुत धन्यवाद! मैं सच में उत्साहित हूँ।", "tone": "neutral" },
+            { "en": "Thanks! I couldn't have done it without your support.", "hi": "धन्यवाद! आपके साथ के बिना यह संभव नहीं था।", "tone": "neutral" }
+          ]
+        },
+        {
+          "id": "birthday-wish",
+          "situation": "Someone wishes you a happy birthday.",
+          "situationHi": "कोई आपको जन्मदिन की शुभकामना देता है।",
+          "theySay": "Happy birthday! Have a wonderful year ahead.",
+          "replies": [
+            { "en": "Thank you so much for the wishes!", "hi": "शुभकामनाओं के लिए बहुत-बहुत धन्यवाद!", "tone": "neutral" },
+            { "en": "Thanks a lot! That made my day.", "hi": "बहुत धन्यवाद! मेरा दिन बन गया।", "tone": "casual" }
+          ],
+          "avoid": { "en": "Same to you.", "why": "Use 'Same to you' for festival wishes (Happy Diwali!), not for a birthday — it isn't their birthday." }
+        },
+        {
+          "id": "festival-wish",
+          "situation": "Someone wishes you for a festival.",
+          "situationHi": "कोई त्योहार की शुभकामना देता है।",
+          "theySay": "Happy Diwali!",
+          "replies": [
+            { "en": "Happy Diwali to you too!", "hi": "आपको भी दिवाली की शुभकामनाएँ!", "tone": "neutral" },
+            { "en": "Same to you and your family!", "hi": "आपको और आपके परिवार को भी!", "tone": "neutral" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "requests",
+      "title": "Requests: saying yes or no",
+      "hindiTitle": "निवेदन: हाँ या ना कहना",
+      "icon": "hand",
+      "items": [
+        {
+          "id": "can-you-help",
+          "situation": "Someone asks for your help and you agree.",
+          "situationHi": "कोई मदद माँगता है और आप तैयार हैं।",
+          "theySay": "Could you help me with this?",
+          "replies": [
+            { "en": "Sure, what do you need?", "hi": "ज़रूर, क्या चाहिए?", "tone": "neutral" },
+            { "en": "Of course. Give me a minute.", "hi": "बिल्कुल। मुझे एक मिनट दीजिए।", "tone": "neutral" },
+            { "en": "Certainly. I'd be happy to help.", "hi": "निश्चित रूप से। मुझे मदद करके खुशी होगी।", "tone": "formal" }
+          ]
+        },
+        {
+          "id": "decline-politely",
+          "situation": "Someone asks for help but you can't.",
+          "situationHi": "कोई मदद माँगता है पर आप नहीं कर सकते।",
+          "theySay": "Can you finish this for me today?",
+          "replies": [
+            { "en": "I'm sorry, I can't today. I could do it tomorrow morning.", "hi": "माफ़ कीजिए, आज नहीं हो पाएगा। मैं कल सुबह कर सकता हूँ।", "tone": "neutral" },
+            { "en": "I'd like to help, but I'm busy with an urgent task right now.", "hi": "मैं मदद करना चाहता हूँ, पर अभी एक ज़रूरी काम में व्यस्त हूँ।", "tone": "formal" }
+          ],
+          "avoid": { "en": "No.", "why": "A bare 'No' sounds rude. Say sorry, give a short reason, and offer an alternative if you can." }
+        },
+        {
+          "id": "do-you-mind",
+          "situation": "Someone asks 'Do you mind…?' and you are okay with it.",
+          "situationHi": "कोई पूछता है 'Do you mind…?' और आपको कोई आपत्ति नहीं है।",
+          "theySay": "Do you mind if I open the window?",
+          "replies": [
+            { "en": "No, not at all. Go ahead.", "hi": "बिल्कुल नहीं, खोल लीजिए।", "tone": "neutral" },
+            { "en": "Not at all.", "hi": "कोई आपत्ति नहीं।", "tone": "neutral" }
+          ],
+          "avoid": { "en": "Yes. (meaning 'okay')", "why": "'Do you mind?' means 'Is it a problem for you?' So 'Yes' means 'Yes, I mind — please don't!' Say 'No, not at all' to agree." }
+        },
+        {
+          "id": "may-i",
+          "situation": "Someone asks for permission.",
+          "situationHi": "कोई अनुमति माँगता है।",
+          "theySay": "May I borrow your pen?",
+          "replies": [
+            { "en": "Sure, here you go.", "hi": "ज़रूर, यह लीजिए।", "tone": "neutral" },
+            { "en": "Yes, of course.", "hi": "हाँ, बिल्कुल।", "tone": "neutral" }
+          ]
+        },
+        {
+          "id": "invitation-decline",
+          "situation": "You are invited but can't go.",
+          "situationHi": "आपको बुलाया गया है पर आप नहीं जा सकते।",
+          "theySay": "Would you like to come to my party on Saturday?",
+          "replies": [
+            { "en": "I'd love to, but I have a family function that day. Thanks for inviting me!", "hi": "आना चाहता था, पर उस दिन घर में कार्यक्रम है। बुलाने के लिए धन्यवाद!", "tone": "neutral" },
+            { "en": "Thanks for asking! I can't make it this time, but let's meet soon.", "hi": "पूछने के लिए धन्यवाद! इस बार नहीं आ पाऊँगा, पर जल्दी मिलते हैं।", "tone": "casual" }
+          ]
+        },
+        {
+          "id": "invitation-accept",
+          "situation": "You are invited and want to go.",
+          "situationHi": "आपको बुलाया गया है और आप जाना चाहते हैं।",
+          "theySay": "Would you like to join us for dinner?",
+          "replies": [
+            { "en": "I'd love to! What time?", "hi": "ज़रूर! कितने बजे?", "tone": "neutral" },
+            { "en": "That sounds great. Thank you for inviting me.", "hi": "बहुत बढ़िया। बुलाने के लिए धन्यवाद।", "tone": "formal" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "understanding",
+      "title": "When you don't understand",
+      "hindiTitle": "जब बात समझ न आए",
+      "icon": "help",
+      "items": [
+        {
+          "id": "didnt-hear",
+          "situation": "You didn't hear what someone said.",
+          "situationHi": "आपने सामने वाले की बात नहीं सुनी।",
+          "theySay": "(Someone speaks too fast or too softly.)",
+          "replies": [
+            { "en": "Sorry, could you say that again?", "hi": "माफ़ कीजिए, क्या आप फिर से कहेंगे?", "tone": "neutral" },
+            { "en": "Pardon?", "hi": "क्या कहा? (विनम्र)", "tone": "formal" },
+            { "en": "Sorry, I didn't catch that.", "hi": "माफ़ कीजिए, मैं सुन नहीं पाया।", "tone": "neutral" }
+          ],
+          "avoid": { "en": "What?", "why": "'What?' alone can sound rude. Add 'Sorry' or use 'Pardon?'" }
+        },
+        {
+          "id": "didnt-understand",
+          "situation": "You heard but didn't understand.",
+          "situationHi": "सुना पर समझ नहीं आया।",
+          "theySay": "We need to leverage our synergies going forward.",
+          "replies": [
+            { "en": "Sorry, I'm not sure I understand. Could you explain that in another way?", "hi": "माफ़ कीजिए, मैं ठीक से समझा नहीं। क्या आप दूसरे तरीके से समझाएँगे?", "tone": "formal" },
+            { "en": "What do you mean by that?", "hi": "आपका इससे क्या मतलब है?", "tone": "neutral" }
+          ]
+        },
+        {
+          "id": "check-understanding",
+          "situation": "You want to confirm you understood correctly.",
+          "situationHi": "आप पक्का करना चाहते हैं कि आपने सही समझा।",
+          "theySay": "Send the report to the client by Friday.",
+          "replies": [
+            { "en": "Just to confirm — the report goes to the client by Friday, right?", "hi": "पक्का करने के लिए — रिपोर्ट शुक्रवार तक क्लाइंट को भेजनी है, सही?", "tone": "neutral" },
+            { "en": "So, you mean…?", "hi": "यानी आपका मतलब है…?", "tone": "neutral" }
+          ]
+        },
+        {
+          "id": "spell-it",
+          "situation": "You need someone to spell a name or email.",
+          "situationHi": "आपको किसी का नाम या ईमेल की स्पेलिंग चाहिए।",
+          "theySay": "My email is r-a-j-e-e-v at…",
+          "replies": [
+            { "en": "Could you spell that for me, please?", "hi": "क्या आप इसकी स्पेलिंग बताएँगे?", "tone": "neutral" },
+            { "en": "Let me read it back to you: r-a-j-e-e-v. Is that correct?", "hi": "मैं दोहराता हूँ: r-a-j-e-e-v। क्या यह सही है?", "tone": "formal" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opinions",
+      "title": "Agreeing & disagreeing",
+      "hindiTitle": "सहमति और असहमति",
+      "icon": "scale",
+      "items": [
+        {
+          "id": "agree",
+          "situation": "You agree with someone's idea.",
+          "situationHi": "आप किसी के विचार से सहमत हैं।",
+          "theySay": "I think we should start the project next week.",
+          "replies": [
+            { "en": "I agree with you.", "hi": "मैं आपसे सहमत हूँ।", "tone": "neutral" },
+            { "en": "That's a good idea.", "hi": "यह अच्छा विचार है।", "tone": "neutral" },
+            { "en": "Exactly! That's what I was thinking.", "hi": "बिल्कुल! मैं भी यही सोच रहा था।", "tone": "casual" }
+          ],
+          "avoid": { "en": "I am agree.", "why": "'Agree' is a verb, so don't use 'am'. Say 'I agree.'" }
+        },
+        {
+          "id": "disagree-politely",
+          "situation": "You disagree but want to be polite.",
+          "situationHi": "आप असहमत हैं पर विनम्र रहना चाहते हैं।",
+          "theySay": "Let's cancel the training programme.",
+          "replies": [
+            { "en": "I see your point, but I think the training is important.", "hi": "मैं आपकी बात समझता हूँ, पर मुझे लगता है ट्रेनिंग ज़रूरी है।", "tone": "formal" },
+            { "en": "I'm not sure about that. Can we look at other options?", "hi": "मुझे इस पर पक्का भरोसा नहीं। क्या हम दूसरे विकल्प देख सकते हैं?", "tone": "neutral" }
+          ],
+          "avoid": { "en": "You are wrong.", "why": "Too direct; it attacks the person. Talk about the idea, not the person." }
+        },
+        {
+          "id": "partly-agree",
+          "situation": "You agree only partly.",
+          "situationHi": "आप आंशिक रूप से सहमत हैं।",
+          "theySay": "Online classes are better than school.",
+          "replies": [
+            { "en": "You're right in some ways, but I still think meeting in person matters.", "hi": "कुछ हद तक आप सही हैं, पर मुझे लगता है आमने-सामने मिलना भी ज़रूरी है।", "tone": "neutral" },
+            { "en": "That's partly true.", "hi": "यह आंशिक रूप से सच है।", "tone": "neutral" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "office",
+      "title": "Office & customer situations",
+      "hindiTitle": "ऑफ़िस और ग्राहक से जुड़ी स्थितियाँ",
+      "icon": "briefcase",
+      "items": [
+        {
+          "id": "task-assigned",
+          "situation": "Your manager gives you a task.",
+          "situationHi": "मैनेजर आपको कोई काम देते हैं।",
+          "theySay": "Can you prepare the sales summary by tomorrow?",
+          "replies": [
+            { "en": "Sure, I'll have it ready by tomorrow afternoon.", "hi": "ज़रूर, मैं कल दोपहर तक तैयार कर दूँगा।", "tone": "formal" },
+            { "en": "Yes. Which format would you like?", "hi": "हाँ। आप किस फ़ॉर्मेट में चाहेंगे?", "tone": "neutral" }
+          ],
+          "avoid": { "en": "Ok, I will try.", "why": "'I will try' sounds unsure. Give a clear time, or explain honestly if the deadline is difficult." }
+        },
+        {
+          "id": "customer-complaint",
+          "situation": "A customer complains.",
+          "situationHi": "ग्राहक शिकायत करता है।",
+          "theySay": "My order still hasn't arrived!",
+          "replies": [
+            { "en": "I'm really sorry about that. Let me check the status for you right away.", "hi": "इसके लिए मुझे सच में खेद है। मैं अभी आपके लिए स्थिति देखता हूँ।", "tone": "formal" },
+            { "en": "I understand how frustrating that is. May I have your order number, please?", "hi": "मैं समझता हूँ यह कितना परेशान करने वाला है। कृपया अपना ऑर्डर नंबर बताइए।", "tone": "formal" }
+          ]
+        },
+        {
+          "id": "dont-know",
+          "situation": "Someone asks a question you can't answer yet.",
+          "situationHi": "कोई ऐसा सवाल पूछता है जिसका जवाब आपको अभी नहीं पता।",
+          "theySay": "When will the new policy start?",
+          "replies": [
+            { "en": "I'm not sure, but I'll find out and let you know today.", "hi": "मुझे पक्का नहीं पता, पर मैं पता करके आज आपको बताता हूँ।", "tone": "formal" },
+            { "en": "Good question. Let me check and get back to you.", "hi": "अच्छा सवाल है। मैं जाँचकर आपको बताता हूँ।", "tone": "neutral" }
+          ],
+          "avoid": { "en": "I don't know.", "why": "Alone it sounds unhelpful. Add what you will do: 'I'll find out.'" }
+        },
+        {
+          "id": "phone-wrong-number",
+          "situation": "Someone calls the wrong number.",
+          "situationHi": "किसी ने गलत नंबर पर फ़ोन किया।",
+          "theySay": "Hello, is this Mehta Electronics?",
+          "replies": [
+            { "en": "Sorry, I think you have the wrong number.", "hi": "माफ़ कीजिए, शायद आपने गलत नंबर लगाया है।", "tone": "neutral" }
+          ]
+        },
+        {
+          "id": "interrupt",
+          "situation": "You need to interrupt someone politely.",
+          "situationHi": "आपको विनम्रता से किसी की बात बीच में रोकनी है।",
+          "theySay": "(Someone is speaking in a meeting.)",
+          "replies": [
+            { "en": "Sorry to interrupt, but may I add something?", "hi": "बीच में बोलने के लिए माफ़ी, क्या मैं कुछ जोड़ सकता हूँ?", "tone": "formal" },
+            { "en": "Excuse me, could I ask a quick question?", "hi": "माफ़ कीजिए, क्या मैं एक छोटा सवाल पूछ सकता हूँ?", "tone": "formal" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "feelings",
+      "title": "Comforting & caring",
+      "hindiTitle": "सांत्वना और परवाह",
+      "icon": "heart",
+      "items": [
+        {
+          "id": "not-feeling-well",
+          "situation": "Someone tells you they are ill.",
+          "situationHi": "कोई बताता है कि उसकी तबीयत ख़राब है।",
+          "theySay": "I'm not feeling well today.",
+          "replies": [
+            { "en": "Oh no! Please take rest. Get well soon.", "hi": "ओह! कृपया आराम कीजिए। जल्दी ठीक हो जाइए।", "tone": "neutral" },
+            { "en": "I'm sorry to hear that. Do you need anything?", "hi": "यह सुनकर दुख हुआ। आपको कुछ चाहिए?", "tone": "neutral" }
+          ]
+        },
+        {
+          "id": "bad-news",
+          "situation": "Someone shares bad news, like failing an exam.",
+          "situationHi": "कोई बुरी खबर बताता है, जैसे परीक्षा में फ़ेल होना।",
+          "theySay": "I didn't pass the exam.",
+          "replies": [
+            { "en": "I'm sorry to hear that. You'll do better next time.", "hi": "यह सुनकर दुख हुआ। अगली बार तुम बेहतर करोगे।", "tone": "neutral" },
+            { "en": "That's tough. Do you want to talk about it?", "hi": "यह मुश्किल है। क्या तुम इस बारे में बात करना चाहोगे?", "tone": "casual" }
+          ],
+          "avoid": { "en": "I told you to study more.", "why": "Blaming doesn't help when someone is sad. Comfort first; advice can come later." }
+        },
+        {
+          "id": "stressed",
+          "situation": "Someone says they are stressed.",
+          "situationHi": "कोई कहता है कि वह तनाव में है।",
+          "theySay": "I'm so stressed about this deadline.",
+          "replies": [
+            { "en": "That sounds hard. Is there anything I can do to help?", "hi": "यह मुश्किल लग रहा है। क्या मैं कुछ मदद कर सकता हूँ?", "tone": "neutral" },
+            { "en": "Take a short break. We'll figure it out together.", "hi": "थोड़ा ब्रेक ले लो। हम मिलकर हल निकाल लेंगे।", "tone": "casual" }
+          ]
+        },
+        {
+          "id": "good-news",
+          "situation": "Someone shares good news.",
+          "situationHi": "कोई अच्छी खबर सुनाता है।",
+          "theySay": "I got the job!",
+          "replies": [
+            { "en": "That's wonderful news! Congratulations!", "hi": "बहुत बढ़िया खबर है! बधाई हो!", "tone": "neutral" },
+            { "en": "Wow, I'm so happy for you!", "hi": "वाह, मैं तुम्हारे लिए बहुत खुश हूँ!", "tone": "casual" }
+          ]
+        }
+      ]
+    }
+  ]
+}

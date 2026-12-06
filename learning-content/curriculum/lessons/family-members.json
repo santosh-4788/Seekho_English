@@ -1,0 +1,122 @@
+{
+  "slug": "family-members",
+  "kind": "lesson",
+  "title": "Family Members",
+  "hindiTitle": "परिवार के सदस्य",
+  "minutes": 15,
+  "intro": {
+    "en": "Learn the words for your family. Hindi has a different word for almost every relative; English uses fewer words, so we will see how to say them clearly.",
+    "hi": "अपने परिवार के लिए शब्द सीखिए। हिंदी में लगभग हर रिश्तेदार के लिए अलग शब्द है; अंग्रेज़ी में कम शब्द हैं, इसलिए हम देखेंगे कि उन्हें साफ़-साफ़ कैसे बोलें।"
+  },
+  "sections": [
+    {
+      "heading": "My close family",
+      "en": "These are the people in your home.",
+      "hi": "ये वो लोग हैं जो आपके घर में होते हैं।",
+      "words": [
+        { "en": "family", "hi": "परिवार", "emoji": "👪", "example": "I have a big family." },
+        { "en": "father", "hi": "पिता / पापा", "emoji": "👨", "example": "My father is a teacher." },
+        { "en": "mother", "hi": "माँ / मम्मी", "emoji": "👩", "example": "My mother cooks very well." },
+        { "en": "brother", "hi": "भाई", "emoji": "👦", "example": "My brother is ten years old." },
+        { "en": "sister", "hi": "बहन", "emoji": "👧", "example": "My sister goes to college." },
+        { "en": "son", "hi": "बेटा", "emoji": "👦", "example": "Their son plays cricket." },
+        { "en": "daughter", "hi": "बेटी", "emoji": "👧", "example": "Their daughter is a doctor." },
+        { "en": "husband", "hi": "पति", "emoji": "🤵", "example": "Her husband works in a bank." },
+        { "en": "wife", "hi": "पत्नी", "emoji": "👰", "example": "His wife is from Lucknow." },
+        { "en": "baby", "hi": "छोटा बच्चा / शिशु", "emoji": "👶", "example": "The baby is sleeping." }
+      ],
+      "rules": [
+        { "en": "parents = father and mother together.", "hi": "parents = माता-पिता (दोनों साथ में)।" },
+        { "en": "children = sons and daughters. One child, two children.", "hi": "children = बच्चे (बेटे-बेटियाँ)। एक बच्चा = one child।" },
+        { "en": "elder brother = बड़ा भाई; younger sister = छोटी बहन.", "hi": "बड़ा भाई = elder (या older) brother; छोटी बहन = younger sister।" }
+      ]
+    },
+    {
+      "heading": "Grandparents: paternal and maternal",
+      "en": "Paternal means 'from your father's side'. Maternal means 'from your mother's side'. English uses the same word for both sides.",
+      "hi": "Paternal का मतलब है 'पिता की तरफ़ से' और maternal का मतलब है 'माँ की तरफ़ से'। अंग्रेज़ी में दोनों तरफ़ के लिए एक ही शब्द है।",
+      "table": {
+        "columns": ["Hindi", "English", "To be exact"],
+        "rows": [
+          ["दादा", "grandfather", "paternal grandfather (father's father)"],
+          ["दादी", "grandmother", "paternal grandmother (father's mother)"],
+          ["नाना", "grandfather", "maternal grandfather (mother's father)"],
+          ["नानी", "grandmother", "maternal grandmother (mother's mother)"]
+        ]
+      },
+      "examples": [
+        { "en": "My grandmother tells me stories.", "hi": "मेरी दादी/नानी मुझे कहानियाँ सुनाती हैं।", "note": "In daily talk, just say grandmother or granny." },
+        { "en": "My grandparents live in a village.", "hi": "मेरे दादा-दादी गाँव में रहते हैं।", "note": "grandparents = grandfather + grandmother" }
+      ]
+    },
+    {
+      "heading": "Uncles and aunts",
+      "en": "In English, every brother of your parents is an 'uncle', and every sister of your parents is an 'aunt'. Their husbands and wives are also uncle and aunt.",
+      "hi": "अंग्रेज़ी में माता-पिता के हर भाई को 'uncle' और हर बहन को 'aunt' कहते हैं। उनके पति-पत्नी भी uncle और aunt ही कहलाते हैं। चाचा, ताऊ, मामा, फूफा, मौसा — सब uncle हैं!",
+      "table": {
+        "columns": ["Hindi", "English", "Who is it?"],
+        "rows": [
+          ["चाचा / ताऊ", "uncle", "father's brother (younger / elder)"],
+          ["चाची / ताई", "aunt", "wife of father's brother"],
+          ["बुआ", "aunt", "father's sister"],
+          ["फूफा", "uncle", "husband of father's sister"],
+          ["मामा", "uncle", "mother's brother"],
+          ["मामी", "aunt", "wife of mother's brother"],
+          ["मौसी", "aunt", "mother's sister"],
+          ["मौसा", "uncle", "husband of mother's sister"]
+        ]
+      },
+      "rules": [
+        { "en": "To be clear, say whose brother or sister: 'my father's younger brother' (चाचा), 'my mother's brother' (मामा).", "hi": "साफ़ बताना हो तो कहिए किसका भाई/बहन: 'my father's younger brother' (चाचा), 'my mother's brother' (मामा)।" },
+        { "en": "You can also say 'my uncle on my mother's side' or 'my maternal uncle' for मामा.", "hi": "मामा के लिए 'my uncle on my mother's side' या 'my maternal uncle' भी कह सकते हैं।" }
+      ]
+    },
+    {
+      "heading": "Cousins, nephews and nieces",
+      "en": "The children of your uncles and aunts are your cousins. In standard English, 'cousin' is for both boys and girls.",
+      "hi": "आपके चाचा, मामा, बुआ, मौसी के बच्चे आपके cousins हैं। Standard English में 'cousin' लड़के और लड़की दोनों के लिए एक ही शब्द है।",
+      "rules": [
+        { "en": "Say 'my cousin', not 'my cousin brother' or 'my cousin sister'. 'Cousin brother' is used in India, but people from other countries may not understand it — they think a cousin and a brother are two different people.", "hi": "'my cousin' कहिए, 'cousin brother' या 'cousin sister' नहीं। 'Cousin brother' भारत में चलता है, पर बाहर के लोग इसे नहीं समझते — उन्हें लगता है कि cousin और brother दो अलग लोग हैं।" },
+        { "en": "To show it is a boy or a girl, use he/she: 'My cousin Rahul — he lives in Pune.'", "hi": "लड़का है या लड़की, यह he/she से बताइए: 'My cousin Rahul — he lives in Pune.'" },
+        { "en": "nephew = भतीजा / भांजा (son of your brother or sister); niece = भतीजी / भांजी (daughter of your brother or sister).", "hi": "nephew = भतीजा / भांजा; niece = भतीजी / भांजी।" }
+      ],
+      "examples": [
+        { "en": "My cousin Neha is coming to our house.", "hi": "मेरी ममेरी बहन नेहा हमारे घर आ रही है।" },
+        { "en": "I have three cousins.", "hi": "मेरे तीन चचेरे/ममेरे भाई-बहन हैं।" }
+      ]
+    },
+    {
+      "heading": "In-laws",
+      "en": "Relatives by marriage get '-in-law' at the end.",
+      "hi": "शादी से बने रिश्तों के आख़िर में '-in-law' लगता है।",
+      "table": {
+        "columns": ["Hindi", "English"],
+        "rows": [
+          ["सास", "mother-in-law"],
+          ["ससुर", "father-in-law"],
+          ["जीजा / साला / देवर", "brother-in-law"],
+          ["भाभी / साली / ननद", "sister-in-law"],
+          ["बहू", "daughter-in-law"],
+          ["दामाद", "son-in-law"]
+        ]
+      }
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "translate", "prompt": "मेरे पिता डॉक्टर हैं।", "answer": "My father is a doctor.", "accept": ["My dad is a doctor."], "explanation": "पिता = father; use 'a' before a job: a doctor." },
+    { "id": "p2", "type": "answer", "prompt": "What do you call your mother's brother in English?", "answer": "uncle", "accept": ["my uncle", "maternal uncle", "He is my uncle.", "my maternal uncle"], "explanation": "मामा = uncle (maternal uncle)." },
+    { "id": "p3", "type": "rewrite", "prompt": "Correct it: She is my cousin sister.", "answer": "She is my cousin.", "accept": [], "explanation": "In standard English, just say 'cousin' for both boys and girls." },
+    { "id": "p4", "type": "fill", "prompt": "My father's mother is my ___.", "answer": "grandmother", "accept": ["granny", "paternal grandmother", "grandma"], "explanation": "दादी = grandmother (paternal grandmother)." },
+    { "id": "p5", "type": "translate", "prompt": "मेरा एक भाई और दो बहनें हैं।", "answer": "I have one brother and two sisters.", "accept": ["I have a brother and two sisters."], "explanation": "Use 'I have…' for family: one brother, two sisters." },
+    { "id": "p6", "type": "answer", "prompt": "Your sister's son is your ___.", "answer": "nephew", "accept": ["my nephew"], "explanation": "भांजा = nephew." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "What is 'चाचा' in English?", "options": ["grandfather", "uncle", "cousin", "nephew"], "answer": 1, "explanation": "चाचा = uncle (father's brother).", "explanationHindi": "चाचा को अंग्रेज़ी में uncle कहते हैं।" },
+    { "id": "q2", "question": "'Maternal' means…", "options": ["from the father's side", "from the mother's side", "younger", "older"], "answer": 1, "explanation": "maternal = from the mother's side; paternal = from the father's side.", "explanationHindi": "maternal = माँ की तरफ़ से; paternal = पिता की तरफ़ से।" },
+    { "id": "q3", "question": "Which is correct, standard English?", "options": ["He is my cousin brother.", "He is my cousin.", "He is my brother cousin.", "He is my cousins."], "answer": 1, "explanation": "'Cousin' is used for both boys and girls; 'cousin brother' is Indian usage that others may not understand.", "explanationHindi": "Cousin लड़का-लड़की दोनों के लिए है; 'cousin brother' बाहर के लोग नहीं समझते।" },
+    { "id": "q4", "question": "Your mother's sister (मौसी) is your…", "options": ["niece", "aunt", "grandmother", "sister-in-law"], "answer": 1, "explanation": "मौसी = aunt.", "explanationHindi": "मौसी = aunt।" },
+    { "id": "q5", "question": "'सास' in English is…", "options": ["mother-in-law", "grandmother", "aunt", "step-mother"], "answer": 0, "explanation": "सास = mother-in-law.", "explanationHindi": "सास = mother-in-law।" },
+    { "id": "q6", "question": "Your brother's daughter is your…", "options": ["nephew", "cousin", "niece", "aunt"], "answer": 2, "explanation": "भतीजी = niece.", "explanationHindi": "भतीजी = niece, भतीजा = nephew।" },
+    { "id": "q7", "question": "'Parents' means…", "options": ["brothers and sisters", "father and mother", "grandfather and grandmother", "uncles and aunts"], "answer": 1, "explanation": "parents = father and mother.", "explanationHindi": "parents = माता-पिता।" }
+  ]
+}

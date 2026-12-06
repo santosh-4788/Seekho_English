@@ -1,0 +1,124 @@
+{
+  "slug": "phrasal-verbs",
+  "kind": "lesson",
+  "title": "Phrasal Verbs",
+  "hindiTitle": "फ़्रेज़ल वर्ब्स (Phrasal Verbs)",
+  "minutes": 25,
+  "intro": {
+    "en": "A phrasal verb is a verb plus a small word (up, off, out, on…) that together have a new meaning: 'give up' does not mean 'give' + 'up'. Native speakers use them all the time, so learning the common ones will make your English sound natural.",
+    "hi": "Phrasal verb एक verb और एक छोटे शब्द (up, off, out, on आदि) का जोड़ होता है, जिसका मतलब अलग ही बन जाता है — 'give up' का मतलब देना + ऊपर नहीं, बल्कि 'हार मान लेना / छोड़ देना' है। अंग्रेज़ी बोलने वाले इन्हें हर वाक्य में इस्तेमाल करते हैं, इसलिए आम phrasal verbs सीखने से आपकी अंग्रेज़ी स्वाभाविक लगेगी।"
+  },
+  "sections": [
+    {
+      "heading": "What is a phrasal verb?",
+      "en": "Verb + particle = new meaning. Some phrasal verbs take an object (turn on the fan), some don't (the plane took off). Many have a formal one-word equivalent, but the phrasal verb is more common in speech.",
+      "hi": "Verb + particle = नया अर्थ। कुछ phrasal verbs के साथ object आता है (turn on the fan), कुछ के साथ नहीं (The plane took off)। अक्सर इनका एक औपचारिक एक-शब्द वाला रूप भी होता है — जैसे postpone = put off — पर बोलचाल में phrasal verb ज़्यादा चलता है।",
+      "table": {
+        "columns": ["Phrasal verb", "Formal word", "Hindi"],
+        "rows": [
+          ["put off", "postpone", "टालना"],
+          ["find out", "discover", "पता लगाना"],
+          ["go on", "continue", "जारी रखना"],
+          ["call off", "cancel", "रद्द करना"],
+          ["look into", "investigate", "जाँच करना"]
+        ]
+      },
+      "rules": [
+        { "en": "The particle changes the meaning: look after (care for) vs look for (search).", "hi": "छोटा शब्द बदलते ही अर्थ बदल जाता है: look after (देखभाल) और look for (ढूँढना)।" }
+      ]
+    },
+    {
+      "heading": "Phrasal verbs for daily life",
+      "en": "These are used at home and in everyday routines.",
+      "hi": "ये घर और रोज़ के कामों में सबसे ज़्यादा इस्तेमाल होते हैं।",
+      "words": [
+        { "en": "wake up", "hi": "जागना", "example": "I wake up at six every day." },
+        { "en": "get up", "hi": "बिस्तर से उठना", "example": "Get up, you'll miss the bus!" },
+        { "en": "turn on / switch on", "hi": "चालू करना", "example": "Please turn on the geyser." },
+        { "en": "turn off / switch off", "hi": "बंद करना", "example": "Switch off the lights before you leave." },
+        { "en": "put on", "hi": "पहनना", "example": "Put on your sweater; it's cold." },
+        { "en": "take off", "hi": "उतारना / (विमान का) उड़ान भरना", "example": "Take off your shoes inside the temple." },
+        { "en": "look after", "hi": "देखभाल करना", "example": "My aunt looks after my grandmother." },
+        { "en": "look for", "hi": "ढूँढना", "example": "I'm looking for my glasses." },
+        { "en": "clean up", "hi": "साफ़ करना / समेटना", "example": "Let's clean up after the party." },
+        { "en": "eat out", "hi": "बाहर खाना खाना", "example": "We eat out on Sundays." },
+        { "en": "run out of", "hi": "ख़त्म हो जाना", "example": "We have run out of sugar." },
+        { "en": "grow up", "hi": "बड़ा होना", "example": "I grew up in Bhopal." }
+      ]
+    },
+    {
+      "heading": "Phrasal verbs for work and study",
+      "en": "These are common in offices, colleges and meetings.",
+      "hi": "ये ऑफ़िस, कॉलेज और मीटिंग में बहुत सुनाई देते हैं।",
+      "words": [
+        { "en": "fill in / fill out", "hi": "(फ़ॉर्म) भरना", "example": "Please fill in this form." },
+        { "en": "hand in", "hi": "जमा करना", "example": "Hand in your assignment by Friday." },
+        { "en": "carry on", "hi": "जारी रखना", "example": "Carry on with your work." },
+        { "en": "put off", "hi": "टालना", "example": "They put off the meeting till Monday." },
+        { "en": "call off", "hi": "रद्द करना", "example": "The match was called off due to rain." },
+        { "en": "set up", "hi": "शुरू करना / स्थापित करना", "example": "She set up her own bakery." },
+        { "en": "work out", "hi": "हल निकालना / कसरत करना", "example": "We'll work out a solution." },
+        { "en": "figure out", "hi": "समझ पाना / हल ढूँढना", "example": "I can't figure out this formula." },
+        { "en": "go through", "hi": "ध्यान से देखना / पढ़ना", "example": "Please go through the report." },
+        { "en": "point out", "hi": "ध्यान दिलाना", "example": "He pointed out a mistake in the bill." },
+        { "en": "follow up", "hi": "बाद में पूछताछ करना", "example": "I'll follow up with the client tomorrow." },
+        { "en": "back up", "hi": "बैकअप लेना / साथ देना", "example": "Always back up your files." }
+      ]
+    },
+    {
+      "heading": "Phrasal verbs for people and feelings",
+      "en": "These describe relationships, problems and emotions.",
+      "hi": "ये रिश्तों, परेशानियों और भावनाओं के बारे में बात करने में काम आते हैं।",
+      "words": [
+        { "en": "get along (with)", "hi": "अच्छा तालमेल होना", "example": "I get along well with my colleagues." },
+        { "en": "look up to", "hi": "आदर्श मानना", "example": "I look up to my elder sister." },
+        { "en": "let down", "hi": "निराश करना", "example": "Don't let your team down." },
+        { "en": "cheer up", "hi": "हौसला बढ़ाना / ख़ुश करना", "example": "Cheer up! You'll do better next time." },
+        { "en": "calm down", "hi": "शांत होना", "example": "Calm down and tell me what happened." },
+        { "en": "give up", "hi": "हार मानना / छोड़ देना", "example": "Never give up on your dreams." },
+        { "en": "get over", "hi": "(दुख/बीमारी से) उबरना", "example": "She got over her fever quickly." },
+        { "en": "break up", "hi": "रिश्ता तोड़ना", "example": "They broke up last year." },
+        { "en": "turn down", "hi": "ठुकराना / मना करना", "example": "He turned down the job offer." },
+        { "en": "come across", "hi": "अचानक मिल जाना", "example": "I came across an old photo of my school." },
+        { "en": "show off", "hi": "दिखावा करना", "example": "He loves to show off his new bike." },
+        { "en": "count on", "hi": "भरोसा करना", "example": "You can count on me." }
+      ]
+    },
+    {
+      "heading": "Where does the object go?",
+      "en": "Many phrasal verbs are 'separable': the object can go in the middle or at the end. But if the object is a pronoun (it, them, him), it MUST go in the middle. Some verbs (look after, get over, look for) are never separated.",
+      "hi": "कई phrasal verbs के बीच में object आ सकता है: 'turn off the TV' या 'turn the TV off', दोनों सही। पर अगर object कोई pronoun हो (it, them, him), तो वह बीच में ही आएगा: 'turn it off' सही, 'turn off it' ग़लत। कुछ phrasal verbs कभी अलग नहीं होते, जैसे look after, look for, get over।",
+      "table": {
+        "columns": ["Correct", "Also correct", "Wrong"],
+        "rows": [
+          ["Turn off the TV.", "Turn the TV off.", "—"],
+          ["Turn it off.", "—", "Turn off it."],
+          ["Fill in the form.", "Fill the form in.", "—"],
+          ["Fill it in.", "—", "Fill in it."],
+          ["Look after your mother.", "—", "Look your mother after."]
+        ]
+      }
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "fill", "prompt": "The match was ___ off because of rain. (रद्द किया गया)", "answer": "called", "accept": [], "explanation": "call off = cancel." },
+    { "id": "p2", "type": "fill", "prompt": "I'm looking ___ my keys. Have you seen them?", "answer": "for", "accept": [], "explanation": "look for = search." },
+    { "id": "p3", "type": "translate", "prompt": "कभी हार मत मानो।", "answer": "Never give up.", "accept": ["Don't ever give up.", "Never give up!"], "explanation": "हार मानना = give up." },
+    { "id": "p4", "type": "translate", "prompt": "कृपया यह फ़ॉर्म भरिए।", "answer": "Please fill in this form.", "accept": ["Please fill out this form.", "Please fill this form in.", "Please fill this form out.", "Please fill in the form.", "Please fill out the form."], "explanation": "फ़ॉर्म भरना = fill in / fill out." },
+    { "id": "p5", "type": "rewrite", "prompt": "Replace the pronoun: Turn off the fan. → (use 'it')", "answer": "Turn it off.", "accept": ["Switch it off."], "explanation": "Pronoun goes in the middle." },
+    { "id": "p6", "type": "rewrite", "prompt": "Use a phrasal verb for 'postpone': They postponed the wedding.", "answer": "They put off the wedding.", "accept": ["They put the wedding off."], "explanation": "postpone = put off." },
+    { "id": "p7", "type": "fill", "prompt": "We have run out ___ milk. Please buy some.", "answer": "of", "accept": [], "explanation": "run out of = have none left." },
+    { "id": "p8", "type": "translate", "prompt": "मेरी दादी मेरी बेटी की देखभाल करती हैं।", "answer": "My grandmother looks after my daughter.", "accept": ["My grandma looks after my daughter.", "Grandmother looks after my daughter."], "explanation": "देखभाल करना = look after." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "'Give up' means…", "options": ["give a gift", "stop trying", "lift something", "wake up"], "answer": 1, "explanation": "give up = stop trying / quit.", "explanationHindi": "give up = हार मान लेना / छोड़ देना।" },
+    { "id": "q2", "question": "Which is correct?", "options": ["Switch off it.", "Switch it off.", "Off switch it.", "Switch it of."], "answer": 1, "explanation": "Pronoun in the middle.", "explanationHindi": "pronoun बीच में आता है।" },
+    { "id": "q3", "question": "I ___ my old school friend at the station yesterday. (अचानक मिला)", "options": ["came across", "came over", "came out", "came off"], "answer": 0, "explanation": "come across = meet by chance.", "explanationHindi": "come across = अचानक मिल जाना।" },
+    { "id": "q4", "question": "'Look up to' means…", "options": ["search", "admire / respect", "look at the sky", "take care of"], "answer": 1, "explanation": "look up to = admire.", "explanationHindi": "look up to = किसी को आदर्श मानना।" },
+    { "id": "q5", "question": "He ___ the job offer because the salary was low.", "options": ["turned on", "turned down", "turned up", "turned in"], "answer": 1, "explanation": "turn down = refuse.", "explanationHindi": "turn down = ठुकराना।" },
+    { "id": "q6", "question": "The formal word for 'find out' is…", "options": ["discover", "cancel", "continue", "postpone"], "answer": 0, "explanation": "find out = discover.", "explanationHindi": "find out = पता लगाना = discover।" },
+    { "id": "q7", "question": "Please ___ your shoes before entering the kitchen.", "options": ["take off", "put off", "take on", "put up"], "answer": 0, "explanation": "take off clothes/shoes = remove.", "explanationHindi": "जूते उतारना = take off।" },
+    { "id": "q8", "question": "Which phrasal verb means 'to be friendly with'?", "options": ["get over", "get along with", "get up", "get off"], "answer": 1, "explanation": "get along with someone = have a good relationship.", "explanationHindi": "get along with = अच्छा तालमेल होना।" },
+    { "id": "q9", "question": "She ___ her illness in a week.", "options": ["got over", "got up", "got along", "got on"], "answer": 0, "explanation": "get over = recover from.", "explanationHindi": "get over = बीमारी/दुख से उबरना।" }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "slug": "direct-indirect",
+  "title": "Direct and Indirect Speech",
+  "hindiTitle": "प्रत्यक्ष और अप्रत्यक्ष कथन (Direct–Indirect Speech)",
+  "category": "transformation",
+  "level": "B1",
+  "order": 21,
+  "summary": "Direct speech repeats someone's exact words in quotation marks; indirect (reported) speech reports the meaning, usually with tense, pronoun and time-word changes.",
+  "hindiExplanation": "Direct speech में हम किसी की बात को उसके ही शब्दों में, inverted commas के अंदर लिखते हैं — Riya said, \"I am tired.\" Indirect speech में हम वही बात अपने शब्दों में बताते हैं — Riya said that she was tired। अगर reporting verb (said, told, asked) past में है, तो आमतौर पर अंदर का tense एक कदम पीछे चला जाता है (am → was, will → would)। Pronoun बोलने वाले और सुनने वाले के हिसाब से बदलते हैं (I → she), और समय/जगह के शब्द भी बदलते हैं (today → that day, here → there)। सवालों में 'asked' लगता है और वाक्य सवाल नहीं रहता — He asked where I lived। आदेश और निवेदन में told/asked/ordered + to + V1 लगता है।",
+  "definition": "Direct speech quotes the speaker's exact words inside quotation marks. Indirect (reported) speech reports what was said without quotation marks, usually after a reporting verb (say, tell, ask), adjusting tenses, pronouns and time/place words to the new point of view.",
+  "rules": [
+    { "en": "Reporting verb: use 'say' without a listener (He said that…), and 'tell' with a listener (He told me that…). Never 'said me'. For questions use 'asked'; for commands use 'told/ordered/asked + object + to'.", "hi": "सुनने वाले का ज़िक्र न हो तो said (He said that…), हो तो told (He told me that…)। 'said me' गलत है। सवाल के लिए asked, आदेश के लिए told/ordered/asked + व्यक्ति + to।" },
+    { "en": "Backshift when the reporting verb is past: present simple → past simple, present continuous → past continuous, present perfect → past perfect, past simple → past perfect, will → would, can → could, may → might, shall → should.", "hi": "Reporting verb past में हो तो tense एक कदम पीछे — is → was, is doing → was doing, has done → had done, did → had done, will → would, can → could, may → might।" },
+    { "en": "Change pronouns and possessives to match the new speaker: Amit said, \"I love my job.\" → Amit said that he loved his job.", "hi": "Pronoun नए बोलने वाले के हिसाब से बदलें — Amit said, \"I love my job.\" → Amit said that he loved his job।" },
+    { "en": "Change time and place words when the moment has passed: now → then, today → that day, tomorrow → the next day / the following day, yesterday → the day before / the previous day, last week → the previous week, here → there, this → that, ago → before.", "hi": "समय/जगह के शब्द बदलते हैं — now → then, today → that day, tomorrow → the next day, yesterday → the day before, here → there, this → that, ago → before।" },
+    { "en": "Questions: use asked; yes/no questions take if/whether; wh-questions keep the question word; the word order becomes a statement (subject + verb) and there is no question mark. He asked, \"Where do you live?\" → He asked me where I lived.", "hi": "सवाल: asked लगाएँ; हाँ/ना वाले सवाल में if/whether, wh- सवाल में वही wh- शब्द। वाक्य का क्रम सामान्य (subject + verb) हो जाता है और question mark नहीं लगता।" },
+    { "en": "No backshift is needed when the reporting verb is present (She says she is busy), when the statement is still true or a general fact (The teacher said that the earth moves round the sun), or when the original verb is had done / would / could / should / might.", "hi": "Backshift ज़रूरी नहीं जब: reporting verb present हो (She says…), बात आज भी सच हो या सार्वभौमिक तथ्य हो (the earth moves round the sun), या मूल verb पहले से had done / would / could / should / might हो।" }
+  ],
+  "formulas": [
+    { "formula": "Statement: Subject + said (that) / told + listener + (that) + clause with backshift", "example": "He said, \"I am hungry.\" → He said that he was hungry." },
+    { "formula": "Yes/No question: Subject + asked + (listener) + if/whether + subject + verb", "example": "She asked, \"Are you ready?\" → She asked me if I was ready." },
+    { "formula": "Wh- question: Subject + asked + (listener) + wh-word + subject + verb", "example": "He asked, \"When will the train come?\" → He asked when the train would come." },
+    { "formula": "Command/request: Subject + told/asked/ordered + listener + (not) to + V1", "example": "Mom said to me, \"Don't touch the stove.\" → Mom told me not to touch the stove." },
+    { "formula": "Suggestion (Let's): Subject + suggested + that + we/they + should + V1", "example": "He said, \"Let's go to the fair.\" → He suggested that we should go to the fair." }
+  ],
+  "examples": {
+    "basic": [
+      { "en": "Direct: Sita said, \"I am happy.\" → Indirect: Sita said that she was happy.", "hi": "सीता ने कहा, \"मैं खुश हूँ।\" → सीता ने कहा कि वह खुश थी।" },
+      { "en": "Direct: He said, \"I like cricket.\" → Indirect: He said that he liked cricket.", "hi": "उसने कहा, \"मुझे क्रिकेट पसंद है।\" → उसने कहा कि उसे क्रिकेट पसंद था।" },
+      { "en": "Direct: Raj says, \"I am busy.\" → Indirect: Raj says that he is busy.", "hi": "राज कहता है, \"मैं व्यस्त हूँ।\" → राज कहता है कि वह व्यस्त है। (say present है, इसलिए tense नहीं बदला)" },
+      { "en": "Direct: She told me, \"You are late.\" → Indirect: She told me that I was late.", "hi": "उसने मुझसे कहा, \"तुम लेट हो।\" → उसने मुझसे कहा कि मैं लेट था।" }
+    ],
+    "intermediate": [
+      { "en": "Direct: Papa said, \"I will call you tomorrow.\" → Indirect: Papa said that he would call me the next day.", "hi": "पापा ने कहा, \"मैं तुम्हें कल फ़ोन करूँगा।\" → पापा ने कहा कि वे मुझे अगले दिन फ़ोन करेंगे।" },
+      { "en": "Direct: The boy said, \"I have lost my ticket.\" → Indirect: The boy said that he had lost his ticket.", "hi": "लड़के ने कहा, \"मेरा टिकट खो गया है।\" → लड़के ने कहा कि उसका टिकट खो गया था।" },
+      { "en": "Direct: She asked me, \"Do you speak Bengali?\" → Indirect: She asked me if I spoke Bengali.", "hi": "उसने मुझसे पूछा, \"क्या तुम बांग्ला बोलते हो?\" → उसने मुझसे पूछा कि क्या मैं बांग्ला बोलता था।" },
+      { "en": "Direct: The TT asked, \"Where are you going?\" → Indirect: The TT asked where I was going.", "hi": "टीटी ने पूछा, \"तुम कहाँ जा रहे हो?\" → टीटी ने पूछा कि मैं कहाँ जा रहा था।" },
+      { "en": "Direct: The teacher said to us, \"Open your books.\" → Indirect: The teacher told us to open our books.", "hi": "टीचर ने हमसे कहा, \"अपनी किताबें खोलो।\" → टीचर ने हमें अपनी किताबें खोलने को कहा।" }
+    ],
+    "advanced": [
+      { "en": "Direct: Neha said, \"I bought this saree here yesterday.\" → Indirect: Neha said that she had bought that saree there the day before.", "hi": "नेहा ने कहा, \"मैंने यह साड़ी कल यहाँ ख़रीदी।\" → नेहा ने कहा कि उसने वह साड़ी पिछले दिन वहाँ ख़रीदी थी।" },
+      { "en": "Direct: Grandpa said, \"Honesty is the best policy.\" → Indirect: Grandpa said that honesty is the best policy.", "hi": "दादाजी ने कहा, \"ईमानदारी सबसे अच्छी नीति है।\" → दादाजी ने कहा कि ईमानदारी सबसे अच्छी नीति है। (सार्वभौमिक सत्य — tense नहीं बदला)" },
+      { "en": "Direct: The officer said to the guard, \"Don't let anyone in.\" → Indirect: The officer ordered the guard not to let anyone in.", "hi": "अफ़सर ने गार्ड से कहा, \"किसी को अंदर मत आने देना।\" → अफ़सर ने गार्ड को आदेश दिया कि किसी को अंदर न आने दे।" },
+      { "en": "Direct: Meera said, \"Let's celebrate Holi at the farmhouse.\" → Indirect: Meera suggested that we should celebrate Holi at the farmhouse.", "hi": "मीरा ने कहा, \"चलो फ़ार्महाउस पर होली मनाएँ।\" → मीरा ने सुझाव दिया कि हमें फ़ार्महाउस पर होली मनानी चाहिए।" },
+      { "en": "Direct: He said, \"I would help you if I could.\" → Indirect: He said that he would help me if he could.", "hi": "उसने कहा, \"अगर मैं कर पाता तो तुम्हारी मदद करता।\" → उसने कहा कि अगर वह कर पाता तो मेरी मदद करता। (would/could नहीं बदलते)" }
+    ]
+  },
+  "correctIncorrect": [
+    { "incorrect": "He said me that he was ill.", "correct": "He told me that he was ill.", "why": "Use 'tell + listener'; 'say' is not followed directly by a person.", "whyHindi": "सुनने वाले के साथ told लगता है; 'said me' गलत है।" },
+    { "incorrect": "She asked me where do I live.", "correct": "She asked me where I lived.", "why": "Reported questions use statement word order (subject + verb), no do/does, and backshift.", "whyHindi": "Reported question में do/does नहीं लगता और क्रम subject + verb होता है — where I lived।" },
+    { "incorrect": "He asked me that whether I was coming.", "correct": "He asked me whether I was coming.", "why": "Don't use 'that' before if/whether in reported questions.", "whyHindi": "सवाल रिपोर्ट करते समय if/whether से पहले 'that' नहीं लगता।" },
+    { "incorrect": "Mother told me don't go out.", "correct": "Mother told me not to go out.", "why": "Negative commands become 'told + listener + not to + V1'.", "whyHindi": "मना करने वाले आदेश में 'not to + V1' लगता है।" },
+    { "incorrect": "Ravi said that he will come tomorrow. (reported a week later)", "correct": "Ravi said that he would come the next day.", "why": "After a past reporting verb, 'will' becomes 'would', and 'tomorrow' becomes 'the next day' when the time has passed.", "whyHindi": "Past reporting verb के बाद will → would, और समय बीत चुका हो तो tomorrow → the next day।" },
+    { "incorrect": "She asked, \"Are you hungry?\" → She asked if was I hungry.", "correct": "She asked if I was hungry.", "why": "After if/whether, the word order is subject + verb.", "whyHindi": "if/whether के बाद subject पहले, verb बाद में — if I was hungry।" }
+  ],
+  "dailyUse": [
+    { "en": "He said he would be late.", "hi": "उसने कहा था कि वह लेट होगा।" },
+    { "en": "The doctor told me to rest for a week.", "hi": "डॉक्टर ने मुझे एक हफ़्ता आराम करने को कहा।" },
+    { "en": "She asked if the shop was open.", "hi": "उसने पूछा कि क्या दुकान खुली है।" },
+    { "en": "My boss says the client is happy.", "hi": "मेरे बॉस कहते हैं कि क्लाइंट खुश है।" },
+    { "en": "I asked him what time the bus would leave.", "hi": "मैंने उससे पूछा कि बस कितने बजे निकलेगी।" }
+  ],
+  "exercises": {
+    "mcq": [
+      { "id": "m1", "question": "Anil said, \"I am tired.\" → Anil said that ___", "options": ["I am tired.", "he is tired.", "he was tired.", "he has been tired."], "answer": 2, "explanation": "I → he, am → was (backshift after 'said').", "explanationHindi": "I → he, और said past है इसलिए am → was।" },
+      { "id": "m2", "question": "Choose the correct reporting verb: She ___ me that she was leaving.", "options": ["said", "told", "spoke", "talked"], "answer": 1, "explanation": "'Tell' is used with a listener (me).", "explanationHindi": "सुनने वाला (me) है, इसलिए told।" },
+      { "id": "m3", "question": "He said, \"I will help you.\" → He said that he ___ me.", "options": ["will help", "would help", "helped", "had helped"], "answer": 1, "explanation": "will → would.", "explanationHindi": "Will बदलकर would बनता है।" },
+      { "id": "m4", "question": "She asked, \"Where is the post office?\" → She asked ___", "options": ["where is the post office.", "where was the post office.", "where the post office was.", "that where the post office was."], "answer": 2, "explanation": "Reported question: wh-word + subject + verb, with backshift.", "explanationHindi": "Wh-शब्द + subject + verb — where the post office was।" },
+      { "id": "m5", "question": "He asked me, \"Have you eaten?\" → He asked me ___", "options": ["if I had eaten.", "have I eaten.", "that I had eaten.", "if had I eaten."], "answer": 0, "explanation": "Yes/no question → if/whether + subject + verb; present perfect → past perfect.", "explanationHindi": "हाँ/ना सवाल में if + subject + verb; have eaten → had eaten।" },
+      { "id": "m6", "question": "The coach said to the players, \"Don't lose hope.\" → The coach told the players ___", "options": ["don't lose hope.", "not lose hope.", "not to lose hope.", "to not losing hope."], "answer": 2, "explanation": "Negative command → not to + V1.", "explanationHindi": "मना करने वाला आदेश — not to + V1।" },
+      { "id": "m7", "question": "The teacher said, \"Water boils at 100 °C.\" → The teacher said that water ___ at 100 °C.", "options": ["boiled", "boils", "had boiled", "was boiling"], "answer": 1, "explanation": "A scientific fact does not need backshift.", "explanationHindi": "वैज्ञानिक तथ्य है, इसलिए tense नहीं बदलता — boils।" },
+      { "id": "m8", "question": "He said, \"I met her yesterday.\" (reported a week later) → He said that he had met her ___", "options": ["yesterday.", "the day before.", "tomorrow.", "the next day."], "answer": 1, "explanation": "yesterday → the day before / the previous day.", "explanationHindi": "Yesterday बदलकर the day before (या the previous day) बनता है।" },
+      { "id": "m9", "question": "Priya says, \"I am learning French.\" → Priya says that she ___ French.", "options": ["was learning", "is learning", "had learnt", "learnt"], "answer": 1, "explanation": "The reporting verb 'says' is present, so no backshift.", "explanationHindi": "Reporting verb 'says' present है, इसलिए tense वही रहेगा।" }
+    ],
+    "fillBlank": [
+      { "id": "f1", "sentence": "Rohit said, \"I can swim.\" → Rohit said that he ___ swim. (backshift of can)", "answer": "could", "accept": [], "hint": "can → ?", "explanation": "can → could." },
+      { "id": "f2", "sentence": "She said, \"I am cooking.\" → She said that she ___ cooking. (be)", "answer": "was", "accept": [], "hint": "present continuous → past continuous", "explanation": "am cooking → was cooking." },
+      { "id": "f3", "sentence": "He asked me, \"Are you free?\" → He asked me ___ I was free. (a word for yes/no questions, not 'whether')", "answer": "if", "accept": [], "hint": "yes/no question", "explanation": "Yes/no questions are reported with if/whether." },
+      { "id": "f4", "sentence": "Mom said to me, \"Finish your milk.\" → Mom told me ___ my milk. (two words)", "answer": "to finish", "accept": [], "hint": "command", "explanation": "Commands are reported with to + V1." },
+      { "id": "f5", "sentence": "They said, \"We will leave tomorrow.\" → They said that they would leave ___. (time phrase, three words, starts with 'the')", "answer": "the next day", "accept": ["the following day"], "hint": "tomorrow → ?", "explanation": "tomorrow → the next day / the following day." },
+      { "id": "f6", "sentence": "The guide said, \"This fort was built in 1600.\" → The guide said that ___ fort had been built in 1600. (this → ?)", "answer": "that", "accept": ["the"], "hint": "this → ?", "explanation": "'This' usually changes to 'that' (or simply 'the')." }
+    ],
+    "correction": [
+      { "id": "c1", "incorrect": "Rewrite in indirect speech: Kavya said, \"I live in Indore.\"", "correct": "Kavya said that she lived in Indore.", "accept": ["Kavya said she lived in Indore.", "Kavya said that she lives in Indore.", "Kavya said she lives in Indore."], "explanation": "I → she; live → lived. Keeping 'lives' is also acceptable if she still lives there." },
+      { "id": "c2", "incorrect": "Rewrite in indirect speech: The stranger asked me, \"What is your name?\"", "correct": "The stranger asked me what my name was.", "accept": ["The stranger asked what my name was."], "explanation": "Wh-question → wh-word + subject + verb; your → my; is → was." },
+      { "id": "c3", "incorrect": "He asked her where was she going.", "correct": "He asked her where she was going.", "accept": [], "explanation": "Statement word order in reported questions." },
+      { "id": "c4", "incorrect": "Rewrite in indirect speech: The manager said to me, \"Please send the file.\"", "correct": "The manager requested me to send the file.", "accept": ["The manager asked me to send the file.", "The manager told me to send the file."], "explanation": "Polite requests are reported with requested/asked + listener + to + V1; 'please' is dropped." },
+      { "id": "c5", "incorrect": "She said me that the train was late.", "correct": "She told me that the train was late.", "accept": ["She told me the train was late.", "She said to me that the train was late.", "She said that the train was late."], "explanation": "'Say' is not followed directly by a person; use 'told me' or 'said to me'." },
+      { "id": "c6", "incorrect": "Rewrite in indirect speech: Arjun said, \"Let's play chess.\"", "correct": "Arjun suggested that we should play chess.", "accept": ["Arjun suggested playing chess.", "Arjun suggested that we play chess.", "Arjun suggested that they should play chess.", "Arjun suggested that they play chess."], "explanation": "'Let's' is reported with 'suggested that … should + V1' or 'suggested + V-ing'." }
+    ]
+  }
+}

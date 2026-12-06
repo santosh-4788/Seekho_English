@@ -1,0 +1,110 @@
+{
+  "slug": "sentence-formation",
+  "kind": "lesson",
+  "title": "Sentence Formation",
+  "hindiTitle": "वाक्य बनाना (शब्द-क्रम)",
+  "minutes": 18,
+  "intro": {
+    "en": "Hindi puts the verb at the end (Subject–Object–Verb). English puts the verb in the middle (Subject–Verb–Object). Once you master this one difference, your sentences will start sounding correct.",
+    "hi": "हिंदी में क्रिया (verb) वाक्य के अंत में आती है — 'राम सेब खाता है' (Subject–Object–Verb)। अंग्रेज़ी में verb बीच में आता है — 'Ram eats an apple' (Subject–Verb–Object)। बस यह एक फ़र्क समझ लीजिए, आपके वाक्य सही लगने लगेंगे।"
+  },
+  "sections": [
+    {
+      "heading": "SVO: the basic English pattern",
+      "en": "Every simple English sentence follows Subject + Verb + Object. The subject does the action, the verb is the action and the object receives the action.",
+      "hi": "अंग्रेज़ी का हर सीधा वाक्य इस क्रम में चलता है: Subject (करने वाला) + Verb (काम) + Object (जिस पर काम हुआ)। हिंदी में हम पहले object बोलते हैं, फिर verb — अंग्रेज़ी में ठीक उल्टा। इसलिए अनुवाद करते समय verb को उठाकर subject के ठीक बाद रखिए।",
+      "table": {
+        "columns": ["Hindi (S–O–V)", "English (S–V–O)"],
+        "rows": [
+          ["मैं (S) चाय (O) पीता हूँ (V)।", "I (S) drink (V) tea (O)."],
+          ["सीमा (S) गाना (O) गाती है (V)।", "Seema (S) sings (V) a song (O)."],
+          ["बच्चे (S) क्रिकेट (O) खेल रहे हैं (V)।", "The children (S) are playing (V) cricket (O)."],
+          ["पापा ने (S) गाड़ी (O) धोई (V)।", "Dad (S) washed (V) the car (O)."]
+        ]
+      },
+      "rules": [
+        { "en": "Subject first, then verb, then object.", "hi": "पहले subject, फिर verb, फिर object।" },
+        { "en": "Never end an English statement with the main verb when there is an object.", "hi": "जब object हो, तब अंग्रेज़ी वाक्य को verb पर ख़त्म मत कीजिए: 'I tea drink' ग़लत है।" }
+      ]
+    },
+    {
+      "heading": "Adding place and time: SVOPT",
+      "en": "After the object, English usually adds Place, then Time. In Hindi time often comes first, but in English it normally goes at the end (or at the very start for emphasis).",
+      "hi": "Object के बाद अंग्रेज़ी में पहले जगह (Place) और फिर समय (Time) आता है। हिंदी में हम अक्सर समय पहले बोलते हैं ('मैं कल बाज़ार गया'), पर अंग्रेज़ी में सामान्यतः समय सबसे आख़िर में जाता है: I went to the market yesterday। ज़ोर देना हो तो समय को बिल्कुल शुरू में भी रख सकते हैं: Yesterday, I went to the market।",
+      "table": {
+        "columns": ["Subject", "Verb", "Object", "Place", "Time"],
+        "rows": [
+          ["I", "met", "Ravi", "at the station", "yesterday."],
+          ["We", "watch", "movies", "at home", "on Saturdays."],
+          ["She", "will buy", "sweets", "from Haldiram's", "tomorrow."],
+          ["They", "played", "cricket", "in the park", "in the evening."]
+        ]
+      },
+      "examples": [
+        { "en": "My uncle sells clothes in Chandni Chowk.", "hi": "मेरे चाचा चाँदनी चौक में कपड़े बेचते हैं।" },
+        { "en": "Tomorrow we will visit our grandparents.", "hi": "कल हम दादा-दादी से मिलने जाएँगे।", "note": "Time at the start for emphasis." }
+      ]
+    },
+    {
+      "heading": "Sentences with 'be' (no object)",
+      "en": "Some sentences have no action verb. They describe the subject using am/is/are/was/were: Subject + be + complement (adjective, noun or place).",
+      "hi": "कुछ वाक्यों में कोई काम (action) नहीं होता, बस subject के बारे में बताया जाता है — वह कैसा है, क्या है या कहाँ है। ऐसे वाक्यों में am/is/are लगता है: Subject + be + बाकी। हिंदी का 'है' अंग्रेज़ी में बीच में आता है, अंत में नहीं।",
+      "examples": [
+        { "en": "The tea is hot.", "hi": "चाय गरम है।" },
+        { "en": "My sister is a nurse.", "hi": "मेरी बहन नर्स है।" },
+        { "en": "The keys are on the table.", "hi": "चाबियाँ मेज़ पर हैं।" },
+        { "en": "We were very tired.", "hi": "हम बहुत थके हुए थे।" }
+      ],
+      "rules": [
+        { "en": "Do not drop 'is/are': say 'He is ready', not 'He ready'.", "hi": "is/are को छोड़िए मत: He is ready — 'He ready' ग़लत है।" }
+      ]
+    },
+    {
+      "heading": "Adjectives, adverbs and 'there is'",
+      "en": "Adjectives come before the noun (a big house). Adverbs of frequency (always, often, never) come before the main verb but after 'be'. To say something exists, start with 'There is / There are'.",
+      "hi": "विशेषण (adjective) noun से पहले आता है: a big house। always, often, never जैसे शब्द main verb से पहले पर am/is/are के बाद आते हैं: I always walk… पर He is always late। किसी चीज़ के होने को बताने के लिए 'There is / There are' से वाक्य शुरू कीजिए — 'मेज़ पर एक किताब है' = There is a book on the table।",
+      "examples": [
+        { "en": "She always wears a red bindi.", "hi": "वह हमेशा लाल बिंदी लगाती है।" },
+        { "en": "He is never late for office.", "hi": "वह ऑफ़िस कभी लेट नहीं आता।" },
+        { "en": "There is a temple near my house.", "hi": "मेरे घर के पास एक मंदिर है।" },
+        { "en": "There are thirty students in my class.", "hi": "मेरी कक्षा में तीस छात्र हैं।" },
+        { "en": "We bought a beautiful lamp for Diwali.", "hi": "हमने दिवाली के लिए एक सुंदर लैंप ख़रीदा।" }
+      ]
+    },
+    {
+      "heading": "Fix the word order",
+      "en": "These mistakes come from keeping Hindi order. Read the wrong and right versions aloud.",
+      "hi": "ये गलतियाँ हिंदी का क्रम बनाए रखने से होती हैं। ग़लत और सही, दोनों को ज़ोर से पढ़िए ताकि सही क्रम कान में बैठ जाए।",
+      "table": {
+        "columns": ["Wrong", "Right"],
+        "rows": [
+          ["I rice eat.", "I eat rice."],
+          ["Yesterday I to Delhi went.", "I went to Delhi yesterday."],
+          ["She very beautiful is.", "She is very beautiful."],
+          ["On the table a book is.", "There is a book on the table."],
+          ["I go always by bus.", "I always go by bus."]
+        ]
+      }
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "translate", "prompt": "मैं दूध पीता हूँ।", "answer": "I drink milk.", "accept": [], "explanation": "S + V + O: I + drink + milk." },
+    { "id": "p2", "type": "translate", "prompt": "रीना किताब पढ़ रही है।", "answer": "Reena is reading a book.", "accept": ["Reena is reading the book.", "Rina is reading a book.", "Rina is reading the book."], "explanation": "S + is reading + O." },
+    { "id": "p3", "type": "rewrite", "prompt": "Put in the correct order: cricket / play / we / on Sundays", "answer": "We play cricket on Sundays.", "accept": ["On Sundays we play cricket.", "On Sundays, we play cricket."], "explanation": "S + V + O + Time." },
+    { "id": "p4", "type": "rewrite", "prompt": "Correct the order: I to market yesterday went.", "answer": "I went to the market yesterday.", "accept": ["I went to market yesterday.", "Yesterday I went to the market.", "Yesterday, I went to the market."], "explanation": "Verb after the subject; time at the end." },
+    { "id": "p5", "type": "translate", "prompt": "मेरे घर के पास एक पार्क है।", "answer": "There is a park near my house.", "accept": ["There's a park near my house.", "There is a park near my home."], "explanation": "Existence → There is…" },
+    { "id": "p6", "type": "rewrite", "prompt": "Put 'always' in the right place: He comes on time.", "answer": "He always comes on time.", "accept": [], "explanation": "Frequency adverb before the main verb." },
+    { "id": "p7", "type": "translate", "prompt": "चाय ठंडी है।", "answer": "The tea is cold.", "accept": ["Tea is cold."], "explanation": "S + is + adjective." },
+    { "id": "p8", "type": "rewrite", "prompt": "Put in the correct order: sweets / bought / my mother / from the market", "answer": "My mother bought sweets from the market.", "accept": [], "explanation": "S + V + O + Place." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "English basic word order is…", "options": ["Subject–Object–Verb", "Subject–Verb–Object", "Verb–Subject–Object", "Object–Subject–Verb"], "answer": 1, "explanation": "English uses SVO.", "explanationHindi": "अंग्रेज़ी में SVO क्रम होता है।" },
+    { "id": "q2", "question": "Choose the correct sentence.", "options": ["I mangoes like.", "I like mangoes.", "Mangoes I like do.", "Like I mangoes."], "answer": 1, "explanation": "S + V + O.", "explanationHindi": "Subject + verb + object।" },
+    { "id": "q3", "question": "Which is correct?", "options": ["She is always happy.", "She always is happy.", "Always she happy is.", "She happy always is."], "answer": 0, "explanation": "Frequency adverbs come after 'be'.", "explanationHindi": "be (is) के बाद always आता है।" },
+    { "id": "q4", "question": "'कमरे में दो पंखे हैं' in English is…", "options": ["In the room two fans are.", "There are two fans in the room.", "Two fans in the room.", "The room two fans has are."], "answer": 1, "explanation": "Use 'There are' for existence.", "explanationHindi": "किसी चीज़ के होने को बताने के लिए There is/are।" },
+    { "id": "q5", "question": "Where does time usually go in English?", "options": ["Before the verb", "Between subject and verb", "At the end", "After the subject only"], "answer": 2, "explanation": "Time normally goes at the end (or the start for emphasis).", "explanationHindi": "समय आमतौर पर अंत में आता है।" },
+    { "id": "q6", "question": "Which is correct?", "options": ["He ready.", "He is ready.", "He ready is.", "Is he ready."], "answer": 1, "explanation": "Don't drop 'is'.", "explanationHindi": "is छोड़ना नहीं है।" },
+    { "id": "q7", "question": "Choose the correct order.", "options": ["We met at the mall Priya on Sunday.", "We met Priya at the mall on Sunday.", "We on Sunday met Priya at the mall.", "Priya we met on Sunday at the mall."], "answer": 1, "explanation": "S–V–O–Place–Time.", "explanationHindi": "क्रम: Subject–Verb–Object–Place–Time।" },
+    { "id": "q8", "question": "Where does the adjective go?", "options": ["a house big", "a big house", "big a house", "house a big"], "answer": 1, "explanation": "Adjective before the noun.", "explanationHindi": "Adjective noun से पहले आता है।" }
+  ]
+}

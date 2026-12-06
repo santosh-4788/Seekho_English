@@ -1,0 +1,102 @@
+{
+  "slug": "idioms",
+  "kind": "lesson",
+  "title": "Common English Idioms",
+  "hindiTitle": "आम अंग्रेज़ी मुहावरे",
+  "minutes": 25,
+  "intro": {
+    "en": "An idiom is a group of words whose meaning is different from the meaning of each word. 'It's raining cats and dogs' has nothing to do with animals! Learn 28 common idioms, their Hindi equivalents and when they are too informal to use.",
+    "hi": "Idiom (मुहावरा) शब्दों का ऐसा समूह है जिसका अर्थ अलग-अलग शब्दों के अर्थ से बिल्कुल अलग होता है। 'It's raining cats and dogs' का बिल्लियों-कुत्तों से कोई लेना-देना नहीं — इसका मतलब है 'मूसलाधार बारिश'। इस पाठ में 28 आम मुहावरे, उनके हिंदी समानार्थी और यह सीखिए कि कौन-से मुहावरे सिर्फ़ अनौपचारिक बातचीत के लिए हैं।"
+  },
+  "sections": [
+    {
+      "heading": "How to use idioms well",
+      "en": "Idioms make speech colourful, but they must be used exactly as they are — you cannot change the words. Many idioms are informal, so avoid them in formal letters, reports and interviews.",
+      "hi": "मुहावरे बात को रंगीन बनाते हैं, पर इन्हें ज्यों-का-त्यों बोलना होता है — शब्द बदल नहीं सकते: 'a piece of cake' को 'a piece of bread' नहीं कह सकते। बहुत से मुहावरे अनौपचारिक (informal) हैं, इसलिए औपचारिक पत्र, रिपोर्ट या इंटरव्यू में इनसे बचिए। नीचे की तालिकाओं में 'Informal' लिखा है तो समझिए वह दोस्तों और घर की बातचीत के लिए है।",
+      "rules": [
+        { "en": "Do not change the words of an idiom.", "hi": "मुहावरे के शब्द मत बदलिए।" },
+        { "en": "Change only the verb tense and pronoun: 'He let the cat out of the bag.'", "hi": "सिर्फ़ verb का tense और pronoun बदलते हैं: He let the cat out of the bag।" },
+        { "en": "Do not translate Hindi muhavare word for word — find the English equivalent.", "hi": "हिंदी मुहावरों का शब्दशः अनुवाद मत कीजिए, उनका अंग्रेज़ी समानार्थी ढूँढिए।" }
+      ]
+    },
+    {
+      "heading": "Idioms about ease, difficulty and effort",
+      "en": "Use these to talk about tasks, exams and work.",
+      "hi": "ये काम, परीक्षा और मेहनत के बारे में बात करने के लिए हैं।",
+      "table": {
+        "columns": ["Idiom", "Meaning", "Hindi equivalent", "Example", "Register"],
+        "rows": [
+          ["a piece of cake", "very easy", "बाएँ हाथ का खेल", "The maths paper was a piece of cake.", "Informal"],
+          ["burn the midnight oil", "work or study late at night", "रात-रात भर जागकर पढ़ना", "Before the boards, I burnt the midnight oil.", "Neutral"],
+          ["hit the books", "start studying seriously", "पढ़ाई में जुट जाना", "Exams are next week; time to hit the books.", "Informal"],
+          ["easier said than done", "simple to say, hard to do", "कहना आसान, करना मुश्किल", "Saving money in Mumbai is easier said than done.", "Neutral"],
+          ["go the extra mile", "do more than expected", "उम्मीद से बढ़कर मेहनत करना", "Our nurse always goes the extra mile.", "Neutral"],
+          ["cut corners", "do something cheaply or carelessly", "काम में कंजूसी / लापरवाही करना", "The builder cut corners, and the roof leaked.", "Neutral"],
+          ["back to square one", "back to the start after failing", "फिर से शुरुआत पर आ जाना", "The deal failed, so we're back to square one.", "Neutral"]
+        ]
+      }
+    },
+    {
+      "heading": "Idioms about people and feelings",
+      "en": "These describe moods, character and relationships.",
+      "hi": "ये मूड, स्वभाव और रिश्तों को बताने के लिए हैं।",
+      "table": {
+        "columns": ["Idiom", "Meaning", "Hindi equivalent", "Example", "Register"],
+        "rows": [
+          ["over the moon", "extremely happy", "फूले न समाना", "She was over the moon about her selection.", "Informal"],
+          ["feel under the weather", "feel slightly ill", "तबीयत ढीली होना", "I'm feeling under the weather today.", "Neutral"],
+          ["a blessing in disguise", "something bad that turns out good", "जो होता है अच्छे के लिए होता है", "Missing that flight was a blessing in disguise.", "Neutral"],
+          ["break the ice", "start a friendly conversation", "झिझक तोड़ना / बातचीत शुरू करना", "He told a joke to break the ice.", "Neutral"],
+          ["the apple of one's eye", "a very dear person", "आँखों का तारा", "Little Riya is the apple of her grandfather's eye.", "Neutral"],
+          ["see eye to eye", "agree completely", "एक राय होना", "My brother and I don't see eye to eye on politics.", "Neutral"],
+          ["pull someone's leg", "joke with someone, tease", "मज़ाक करना / टाँग खींचना", "Relax, I'm just pulling your leg!", "Informal"],
+          ["cold feet", "nervousness before a big step", "ऐन वक़्त पर घबरा जाना", "He got cold feet before the interview.", "Informal"],
+          ["hot-headed", "easily angry", "गरम मिज़ाज", "Don't be so hot-headed; listen first.", "Neutral"]
+        ]
+      }
+    },
+    {
+      "heading": "Idioms about time, money and situations",
+      "en": "Common in office and family conversations.",
+      "hi": "ये ऑफ़िस और घर की बातचीत में बहुत आम हैं।",
+      "table": {
+        "columns": ["Idiom", "Meaning", "Hindi equivalent", "Example", "Register"],
+        "rows": [
+          ["once in a blue moon", "very rarely", "ईद का चाँद होना", "My cousin visits us once in a blue moon.", "Neutral"],
+          ["in the nick of time", "just in time", "ऐन मौक़े पर", "We reached the platform in the nick of time.", "Neutral"],
+          ["call it a day", "stop working for the day", "आज के लिए काम बंद करना", "It's 8 p.m. Let's call it a day.", "Informal"],
+          ["cost an arm and a leg", "be very expensive", "बहुत महँगा होना / जेब ढीली होना", "That phone costs an arm and a leg.", "Informal"],
+          ["break the bank", "cost too much", "बजट बिगाड़ देना", "A small gift won't break the bank.", "Informal"],
+          ["raining cats and dogs", "raining very heavily", "मूसलाधार बारिश होना", "It was raining cats and dogs in July.", "Informal"],
+          ["let the cat out of the bag", "reveal a secret by mistake", "भेद खोल देना", "Mohan let the cat out of the bag about the surprise party.", "Informal"],
+          ["beat around the bush", "avoid saying something directly", "बात घुमाना", "Stop beating around the bush and tell me.", "Neutral"],
+          ["bite the bullet", "do something unpleasant bravely", "कड़वा घूँट पीना", "I bit the bullet and told my boss the truth.", "Neutral"],
+          ["the ball is in your court", "it's your turn to decide", "अब फ़ैसला तुम्हारे हाथ में है", "We've made our offer; the ball is in your court.", "Neutral"],
+          ["kill two birds with one stone", "do two things with one action", "एक पंथ दो काज", "I visited my aunt and shopped in Lucknow — killed two birds with one stone.", "Neutral"],
+          ["actions speak louder than words", "what you do matters more than what you say", "कथनी से करनी बड़ी", "Don't promise; actions speak louder than words.", "Neutral"]
+        ]
+      }
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "fill", "prompt": "The test was a piece of ___. (बहुत आसान)", "answer": "cake", "accept": [], "explanation": "a piece of cake = very easy." },
+    { "id": "p2", "type": "fill", "prompt": "My uncle visits us once in a ___ moon.", "answer": "blue", "accept": [], "explanation": "once in a blue moon = very rarely." },
+    { "id": "p3", "type": "answer", "prompt": "Which idiom means 'extremely happy'? (over the ___)", "answer": "over the moon", "accept": ["moon"], "explanation": "over the moon = फूले न समाना." },
+    { "id": "p4", "type": "translate", "prompt": "एक पंथ दो काज (English idiom)", "answer": "Kill two birds with one stone.", "accept": ["to kill two birds with one stone"], "explanation": "Equivalent English idiom." },
+    { "id": "p5", "type": "rewrite", "prompt": "Replace with an idiom: Stop avoiding the topic and tell me.", "answer": "Stop beating around the bush and tell me.", "accept": ["Stop beating about the bush and tell me."], "explanation": "beat around/about the bush = avoid the main point." },
+    { "id": "p6", "type": "fill", "prompt": "We caught the train in the nick of ___.", "answer": "time", "accept": [], "explanation": "in the nick of time = just in time." },
+    { "id": "p7", "type": "rewrite", "prompt": "Replace with an idiom: I'm feeling a little ill today.", "answer": "I'm feeling under the weather today.", "accept": ["I am feeling under the weather today.", "I feel under the weather today."], "explanation": "under the weather = slightly ill." },
+    { "id": "p8", "type": "translate", "prompt": "वह अपने दादाजी की आँखों का तारा है।", "answer": "She is the apple of her grandfather's eye.", "accept": ["He is the apple of his grandfather's eye.", "She's the apple of her grandfather's eye.", "He's the apple of his grandfather's eye."], "explanation": "आँखों का तारा = the apple of one's eye." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "'It's raining cats and dogs' means…", "options": ["Animals are falling.", "It's raining very heavily.", "It's drizzling.", "The weather is clear."], "answer": 1, "explanation": "A very heavy rain.", "explanationHindi": "मूसलाधार बारिश हो रही है।" },
+    { "id": "q2", "question": "'Let the cat out of the bag' means…", "options": ["free a pet", "reveal a secret", "go shopping", "be angry"], "answer": 1, "explanation": "Reveal a secret accidentally.", "explanationHindi": "ग़लती से भेद खोल देना।" },
+    { "id": "q3", "question": "Which idiom is best AVOIDED in a formal job interview?", "options": ["go the extra mile", "a piece of cake", "see eye to eye", "a blessing in disguise"], "answer": 1, "explanation": "'A piece of cake' is informal.", "explanationHindi": "'A piece of cake' अनौपचारिक है, इंटरव्यू में इससे बचें।" },
+    { "id": "q4", "question": "'Break the ice' means…", "options": ["make a drink cold", "start a friendly conversation", "break a rule", "end a friendship"], "answer": 1, "explanation": "Make people feel relaxed and start talking.", "explanationHindi": "झिझक तोड़कर बातचीत शुरू करना।" },
+    { "id": "q5", "question": "'This laptop cost me an arm and a leg' means it was…", "options": ["cheap", "very expensive", "broken", "a gift"], "answer": 1, "explanation": "Very expensive.", "explanationHindi": "बहुत महँगा था।" },
+    { "id": "q6", "question": "Hindi 'कथनी से करनी बड़ी' is closest to…", "options": ["Actions speak louder than words.", "Easier said than done.", "Bite the bullet.", "Back to square one."], "answer": 0, "explanation": "Doing matters more than saying.", "explanationHindi": "करना कहने से ज़्यादा मायने रखता है।" },
+    { "id": "q7", "question": "Which sentence uses the idiom correctly?", "options": ["He pulled my leg on the stairs.", "Don't worry, I'm just pulling your leg.", "She pulled the leg of the table.", "Pull your leg to stretch."], "answer": 1, "explanation": "pull someone's leg = tease.", "explanationHindi": "pull someone's leg = मज़ाक करना।" },
+    { "id": "q8", "question": "'We are back to square one' means…", "options": ["We won.", "We must start again.", "We are at home.", "We bought a square table."], "answer": 1, "explanation": "Back at the beginning.", "explanationHindi": "फिर से शुरुआत पर आ गए।" },
+    { "id": "q9", "question": "'Once in a blue moon' means…", "options": ["every night", "very rarely", "on full-moon days", "very often"], "answer": 1, "explanation": "Very rarely.", "explanationHindi": "बहुत कम, कभी-कभार — 'ईद का चाँद'।" }
+  ]
+}

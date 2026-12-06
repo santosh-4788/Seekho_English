@@ -1,0 +1,119 @@
+{
+  "slug": "numbers",
+  "kind": "lesson",
+  "title": "Numbers",
+  "hindiTitle": "संख्याएँ (गिनती)",
+  "minutes": 15,
+  "intro": {
+    "en": "Learn to count in English, from zero to a crore, say prices in rupees, and use words like first, second and third.",
+    "hi": "अंग्रेज़ी में शून्य से करोड़ तक गिनना, रुपयों में दाम बोलना, और first, second, third जैसे शब्द इस्तेमाल करना सीखिए।"
+  },
+  "sections": [
+    {
+      "heading": "0 to 20",
+      "en": "Learn these numbers well. All bigger numbers are built from them.",
+      "hi": "ये संख्याएँ अच्छी तरह याद कीजिए। बड़ी संख्याएँ इन्हीं से बनती हैं।",
+      "table": {
+        "columns": ["Number", "English", "Hindi"],
+        "rows": [
+          ["0", "zero", "शून्य"], ["1", "one", "एक"], ["2", "two", "दो"], ["3", "three", "तीन"],
+          ["4", "four", "चार"], ["5", "five", "पाँच"], ["6", "six", "छह"], ["7", "seven", "सात"],
+          ["8", "eight", "आठ"], ["9", "nine", "नौ"], ["10", "ten", "दस"], ["11", "eleven", "ग्यारह"],
+          ["12", "twelve", "बारह"], ["13", "thirteen", "तेरह"], ["14", "fourteen", "चौदह"], ["15", "fifteen", "पंद्रह"],
+          ["16", "sixteen", "सोलह"], ["17", "seventeen", "सत्रह"], ["18", "eighteen", "अठारह"], ["19", "nineteen", "उन्नीस"],
+          ["20", "twenty", "बीस"]
+        ]
+      },
+      "rules": [
+        { "en": "13–19 end in -teen. Say the stress at the end: thir-TEEN, four-TEEN.", "hi": "13 से 19 तक के शब्द -teen पर ख़त्म होते हैं। ज़ोर आख़िर में दीजिए: thir-TEEN।" }
+      ]
+    },
+    {
+      "heading": "Tens up to 100",
+      "en": "Tens end in -ty. To say numbers in between, join the ten and the one with a hyphen: 21 = twenty-one.",
+      "hi": "दहाइयाँ -ty पर ख़त्म होती हैं। बीच की संख्या बोलने के लिए दहाई और इकाई जोड़िए: 21 = twenty-one (बीस + एक)। हिंदी की तरह हर संख्या का अलग नाम याद नहीं करना पड़ता!",
+      "table": {
+        "columns": ["Number", "English", "Hindi"],
+        "rows": [
+          ["10", "ten", "दस"], ["20", "twenty", "बीस"], ["30", "thirty", "तीस"], ["40", "forty", "चालीस"],
+          ["50", "fifty", "पचास"], ["60", "sixty", "साठ"], ["70", "seventy", "सत्तर"], ["80", "eighty", "अस्सी"],
+          ["90", "ninety", "नब्बे"], ["100", "one hundred", "सौ"]
+        ]
+      },
+      "rules": [
+        { "en": "Spelling trap: forty (not fourty). Stress is at the start: THIR-ty, FOR-ty.", "hi": "स्पेलिंग का ध्यान: forty लिखिए, fourty नहीं। ज़ोर शुरू में: THIR-ty।" },
+        { "en": "Do not mix 13 (thir-TEEN) and 30 (THIR-ty).", "hi": "13 (thir-TEEN) और 30 (THIR-ty) को मत मिलाइए।" }
+      ],
+      "examples": [
+        { "en": "35 = thirty-five", "hi": "पैंतीस" },
+        { "en": "48 = forty-eight", "hi": "अड़तालीस" },
+        { "en": "99 = ninety-nine", "hi": "निन्यानवे" }
+      ]
+    },
+    {
+      "heading": "Big numbers: Indian and international",
+      "en": "In India we use lakh and crore. Most other countries use million and billion. You should know both.",
+      "hi": "भारत में हम लाख और करोड़ इस्तेमाल करते हैं। ज़्यादातर दूसरे देश million और billion इस्तेमाल करते हैं। दोनों जानना ज़रूरी है। कॉमा लगाने का तरीक़ा भी अलग है।",
+      "table": {
+        "columns": ["Number", "Indian system", "International system"],
+        "rows": [
+          ["100", "one hundred (सौ)", "one hundred"],
+          ["1,000", "one thousand (हज़ार)", "one thousand"],
+          ["1,00,000 / 100,000", "one lakh (लाख)", "one hundred thousand"],
+          ["10,00,000 / 1,000,000", "ten lakh (दस लाख)", "one million"],
+          ["1,00,00,000 / 10,000,000", "one crore (करोड़)", "ten million"],
+          ["100,00,00,000 / 1,000,000,000", "one hundred crore (सौ करोड़)", "one billion"]
+        ]
+      },
+      "rules": [
+        { "en": "Say 'and' after hundred in British and Indian English: 250 = two hundred and fifty.", "hi": "ब्रिटिश और भारतीय अंग्रेज़ी में hundred के बाद 'and' बोलते हैं: 250 = two hundred and fifty।" },
+        { "en": "No -s after a number: two hundred, five thousand, three lakh (not two hundreds).", "hi": "संख्या के बाद hundred/thousand/lakh पर -s नहीं लगता: two hundred, five thousand।" }
+      ]
+    },
+    {
+      "heading": "Saying prices",
+      "en": "Say the number, then 'rupees'. 'Rupee' is for one; 'rupees' is for more than one.",
+      "hi": "पहले संख्या बोलिए, फिर 'rupees'। एक के लिए 'rupee', एक से ज़्यादा के लिए 'rupees'।",
+      "examples": [
+        { "en": "₹250 = two hundred and fifty rupees", "hi": "ढाई सौ रुपये" },
+        { "en": "₹1,500 = one thousand five hundred rupees", "hi": "पंद्रह सौ रुपये", "note": "People also say 'fifteen hundred rupees'." },
+        { "en": "₹75,000 = seventy-five thousand rupees", "hi": "पचहत्तर हज़ार रुपये" },
+        { "en": "How much is this? — It is forty rupees.", "hi": "यह कितने का है? — यह चालीस रुपये का है।" }
+      ]
+    },
+    {
+      "heading": "First, second, third… (ordinal numbers)",
+      "en": "Ordinal numbers tell the position or order: first, second, third. We use them for floors, ranks, dates and birthdays.",
+      "hi": "क्रम बताने वाली संख्याएँ (ordinal numbers) बताती हैं कि कौन किस नंबर पर है: पहला, दूसरा, तीसरा। इनका इस्तेमाल मंज़िल, रैंक, तारीख़ और जन्मदिन के लिए होता है।",
+      "table": {
+        "columns": ["Short form", "English", "Hindi"],
+        "rows": [
+          ["1st", "first", "पहला"], ["2nd", "second", "दूसरा"], ["3rd", "third", "तीसरा"], ["4th", "fourth", "चौथा"],
+          ["5th", "fifth", "पाँचवाँ"], ["6th", "sixth", "छठा"], ["7th", "seventh", "सातवाँ"], ["8th", "eighth", "आठवाँ"],
+          ["9th", "ninth", "नौवाँ"], ["10th", "tenth", "दसवाँ"]
+        ]
+      },
+      "examples": [
+        { "en": "I live on the third floor.", "hi": "मैं तीसरी मंज़िल पर रहता हूँ।" },
+        { "en": "She came first in the race.", "hi": "वह दौड़ में पहले नंबर पर आई।" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "translate", "prompt": "पंद्रह", "answer": "fifteen", "accept": ["15"], "explanation": "15 = fifteen." },
+    { "id": "p2", "type": "rewrite", "prompt": "Write in words: 42", "answer": "forty-two", "accept": ["forty two"], "explanation": "40 = forty (no u), + two = forty-two." },
+    { "id": "p3", "type": "rewrite", "prompt": "Say the price in words: ₹350", "answer": "three hundred and fifty rupees", "accept": ["three hundred fifty rupees"], "explanation": "300 = three hundred, + and fifty, + rupees." },
+    { "id": "p4", "type": "answer", "prompt": "How many lakh make one crore? (number)", "answer": "100", "accept": ["one hundred", "a hundred", "hundred", "100 lakh"], "explanation": "100 lakh = 1 crore." },
+    { "id": "p5", "type": "fill", "prompt": "My office is on the ___ floor. (5th)", "answer": "fifth", "accept": [], "explanation": "5th = fifth." },
+    { "id": "p6", "type": "answer", "prompt": "Ten lakh is one ___ in the international system.", "answer": "million", "accept": ["one million"], "explanation": "10,00,000 = 1,000,000 = one million." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "What is 'बारह' in English?", "options": ["twenty", "twelve", "eleven", "two"], "answer": 1, "explanation": "12 = twelve.", "explanationHindi": "बारह = twelve।" },
+    { "id": "q2", "question": "Which spelling is correct for 40?", "options": ["fourty", "forty", "fourthy", "fortty"], "answer": 1, "explanation": "40 is spelled 'forty' — no u.", "explanationHindi": "40 की सही स्पेलिंग forty है — इसमें u नहीं होता।" },
+    { "id": "q3", "question": "One crore is equal to…", "options": ["one million", "ten million", "one billion", "one lakh"], "answer": 1, "explanation": "1 crore = 1,00,00,000 = 10,000,000 = ten million.", "explanationHindi": "एक करोड़ = दस million।" },
+    { "id": "q4", "question": "How do you say ₹600?", "options": ["six hundreds rupees", "six hundred rupee", "six hundred rupees", "sixty hundred rupees"], "answer": 2, "explanation": "No -s on hundred, and 'rupees' for more than one.", "explanationHindi": "hundred पर -s नहीं लगता, और एक से ज़्यादा के लिए rupees।" },
+    { "id": "q5", "question": "What comes after 'second'?", "options": ["three", "third", "thirty", "fourth"], "answer": 1, "explanation": "first, second, third.", "explanationHindi": "पहला, दूसरा, तीसरा = first, second, third।" },
+    { "id": "q6", "question": "Which number is 'thirteen'?", "options": ["30", "3", "13", "33"], "answer": 2, "explanation": "thirteen = 13 (stress on TEEN). thirty = 30.", "explanationHindi": "thirteen = 13 और thirty = 30।" },
+    { "id": "q7", "question": "How do you write 'one lakh' in numbers (Indian style)?", "options": ["10,000", "1,00,000", "10,00,000", "1,000"], "answer": 1, "explanation": "One lakh = 1,00,000 (a hundred thousand).", "explanationHindi": "एक लाख = 1,00,000।" }
+  ]
+}

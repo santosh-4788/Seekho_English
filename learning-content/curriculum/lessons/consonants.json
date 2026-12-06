@@ -1,0 +1,94 @@
+{
+  "slug": "consonants",
+  "kind": "lesson",
+  "title": "Consonants",
+  "hindiTitle": "व्यंजन (Consonants)",
+  "minutes": 13,
+  "intro": {
+    "en": "21 of the 26 letters are consonants. Learn their sounds, and practise the few sounds that Hindi speakers often mix up.",
+    "hi": "26 में से 21 अक्षर consonants (व्यंजन) हैं। इनकी आवाज़ें सीखिए, और उन कुछ आवाज़ों का अभ्यास कीजिए जिन्हें हिंदी बोलने वाले अक्सर मिला देते हैं।"
+  },
+  "sections": [
+    {
+      "heading": "What is a consonant?",
+      "en": "A consonant is a letter whose sound is made when your lips, teeth or tongue stop or squeeze the air. All letters except a, e, i, o, u are consonants.",
+      "hi": "Consonant वह अक्षर है जिसकी आवाज़ बनाते समय होंठ, दाँत या जीभ हवा को रोकते या दबाते हैं — जैसे हिंदी में क, ख, ग। a, e, i, o, u को छोड़कर बाक़ी सब अक्षर consonants हैं।",
+      "table": {
+        "columns": ["Consonant", "Sound (close to)", "Example"],
+        "rows": [
+          ["b", "ब", "bat"], ["c", "क / स", "cat, city"], ["d", "ड", "desk"], ["f", "फ़", "fan"],
+          ["g", "ग / ज", "go, giraffe"], ["h", "ह", "home"], ["j", "ज", "jam"], ["k", "क", "key"],
+          ["l", "ल", "leg"], ["m", "म", "milk"], ["n", "न", "nose"], ["p", "प", "pot"],
+          ["q (qu)", "क्व", "quick"], ["r", "र", "red"], ["s", "स", "sit"], ["t", "ट", "top"],
+          ["v", "व़ (ऊपर के दाँत निचले होंठ पर)", "van"], ["w", "व (होंठ गोल)", "wet"], ["x", "क्स", "six"],
+          ["y", "य", "yes"], ["z", "ज़", "zip"]
+        ]
+      },
+      "rules": [
+        { "en": "c sounds like 'स' before e, i, y (city, ice) and like 'क' in most other places (cat, cup).", "hi": "e, i, y से पहले c की आवाज़ 'स' होती है (city), बाक़ी जगह ज़्यादातर 'क' (cat)।" },
+        { "en": "g often sounds like 'ज' before e, i, y (giraffe, gem), but not always (girl, get).", "hi": "e, i, y से पहले g अक्सर 'ज' बोला जाता है (giraffe), पर हमेशा नहीं (girl, get)।" }
+      ]
+    },
+    {
+      "heading": "Two letters, one sound",
+      "en": "Some pairs of consonants together make one new sound.",
+      "hi": "कुछ consonant जोड़े मिलकर एक नई आवाज़ बनाते हैं।",
+      "table": {
+        "columns": ["Letters", "Sound (close to)", "Examples"],
+        "rows": [
+          ["ch", "च", "chair, lunch"],
+          ["sh", "श", "ship, fish"],
+          ["ph", "फ़", "phone, photo"],
+          ["th", "थ़ / द़ (see below)", "thank, this"],
+          ["ck", "क", "duck, black"],
+          ["ng", "ङ (नाक से)", "sing, king"]
+        ]
+      }
+    },
+    {
+      "heading": "Sounds Hindi speakers mix up",
+      "en": "Hindi has one 'व' sound, but English has two: V and W. English also has Z and two TH sounds that are not in Hindi. Practise them slowly.",
+      "hi": "हिंदी में एक ही 'व' है, पर अंग्रेज़ी में दो हैं: V और W। अंग्रेज़ी में Z और दो तरह की TH आवाज़ें भी हैं जो हिंदी में नहीं हैं। इन्हें धीरे-धीरे अभ्यास कीजिए।",
+      "rules": [
+        { "en": "V: touch your top teeth to your bottom lip and buzz — van, very, voice.", "hi": "V: ऊपर के दाँत निचले होंठ पर रखिए और आवाज़ निकालिए — van, very, voice।" },
+        { "en": "W: make your lips round like a small 'O', with no teeth — water, window, we.", "hi": "W: होंठों को छोटे 'O' की तरह गोल कीजिए, दाँत नहीं छूते — water, window, we।" },
+        { "en": "Z is a buzzing 'ज़', not 'ज': zoo is ज़ू, not जू. Say 'ss' and add voice.", "hi": "Z भनभनाती 'ज़' है, 'ज' नहीं: zoo को 'ज़ू' बोलें, 'जू' नहीं। 'स्स' बोलते हुए गले से आवाज़ जोड़िए।" },
+        { "en": "TH in think, three, thank: put your tongue lightly between your teeth and blow air (no voice). It is not ट or थ.", "hi": "think, three, thank वाली TH: जीभ हल्के से दाँतों के बीच रखिए और बस हवा छोड़िए। यह 'ट' या 'थ' नहीं है।" },
+        { "en": "TH in this, that, mother: same tongue position, but add voice. It is not द.", "hi": "this, that, mother वाली TH: जीभ वैसी ही, पर साथ में आवाज़ भी। यह 'द' नहीं है।" },
+        { "en": "F is 'फ़' (teeth on lip), not 'फ' (lips together): fan, coffee.", "hi": "F की आवाज़ 'फ़' है (दाँत होंठ पर), 'फ' नहीं (दोनों होंठ मिलाकर): fan, coffee।" }
+      ],
+      "examples": [
+        { "en": "very well", "hi": "बहुत अच्छा", "note": "v = teeth on lip; w = round lips." },
+        { "en": "I think there are three.", "hi": "मुझे लगता है कि तीन हैं।", "note": "think, three = no voice; there = with voice." },
+        { "en": "We visit the zoo.", "hi": "हम चिड़ियाघर जाते हैं।", "note": "We (W), visit (V), zoo (Z)." }
+      ]
+    },
+    {
+      "heading": "Do not add an extra vowel",
+      "en": "Some words start with s + consonant: school, station, sport. Say them directly. Do not add a sound before them.",
+      "hi": "कुछ शब्द s + consonant से शुरू होते हैं: school, station, sport। इन्हें सीधा बोलिए — आगे 'इ' मत जोड़िए।",
+      "examples": [
+        { "en": "school", "hi": "स्कूल", "note": "Say 'skool', not 'iskool'." },
+        { "en": "station", "hi": "स्टेशन", "note": "Say 'stay-shun', not 'istation'." },
+        { "en": "speak", "hi": "बोलना", "note": "Say 'speek', not 'ispeak'." }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "answer", "prompt": "How many consonant letters are in English? (Write the number.)", "answer": "21", "accept": ["twenty-one", "twenty one", "There are 21 consonants."], "explanation": "26 letters − 5 vowels = 21 consonants." },
+    { "id": "p2", "type": "fill", "prompt": "The letters 's' and 'h' together make the sound ___ (as in fish). Write it in Hindi.", "answer": "श", "accept": ["sh"], "explanation": "sh = श, as in ship and fish." },
+    { "id": "p3", "type": "translate", "prompt": "पानी", "answer": "water", "accept": [], "explanation": "water starts with W: round your lips." },
+    { "id": "p4", "type": "translate", "prompt": "धन्यवाद", "answer": "thank you", "accept": ["thanks"], "explanation": "thank starts with the TH sound (tongue between teeth, no voice)." },
+    { "id": "p5", "type": "answer", "prompt": "Which letters make the 'फ़' sound in 'phone'?", "answer": "ph", "accept": ["p and h", "p h"], "explanation": "In phone and photo, 'ph' sounds like फ़." },
+    { "id": "p6", "type": "fill", "prompt": "The opposite of 'yes' starts with the consonant ___.", "answer": "n", "accept": ["N"], "explanation": "The opposite of yes is 'no', which starts with n." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Which letter is a consonant?", "options": ["a", "e", "k", "u"], "answer": 2, "explanation": "k is a consonant; a, e, u are vowels.", "explanationHindi": "k व्यंजन है; a, e, u स्वर हैं।" },
+    { "id": "q2", "question": "How do you make the V sound?", "options": ["Round your lips", "Top teeth on bottom lip", "Tongue between teeth", "Close both lips"], "answer": 1, "explanation": "For V, the top teeth touch the bottom lip.", "explanationHindi": "V के लिए ऊपर के दाँत निचले होंठ को छूते हैं।" },
+    { "id": "q3", "question": "Which word starts with the W sound (round lips)?", "options": ["van", "very", "window", "voice"], "answer": 2, "explanation": "window starts with W. The others start with V.", "explanationHindi": "window, W से शुरू होता है; बाक़ी V से।" },
+    { "id": "q4", "question": "How is 'zoo' said correctly?", "options": ["जू", "ज़ू", "सू", "चू"], "answer": 1, "explanation": "Z is a buzzing sound, ज़ (with a dot), not ज.", "explanationHindi": "Z की आवाज़ 'ज़' है (नुक़्ता वाली), 'ज' नहीं।" },
+    { "id": "q5", "question": "What sound does 'ch' make in 'chair'?", "options": ["श", "क", "च", "ज"], "answer": 2, "explanation": "ch in chair sounds like च.", "explanationHindi": "chair में ch की आवाज़ 'च' है।" },
+    { "id": "q6", "question": "For TH in 'three', where does your tongue go?", "options": ["Behind the top teeth, like ट", "Lightly between the teeth", "At the back of the mouth", "It does not move"], "answer": 1, "explanation": "For TH, put the tongue lightly between your teeth and blow air.", "explanationHindi": "TH के लिए जीभ हल्के से दाँतों के बीच रखकर हवा छोड़ते हैं।" },
+    { "id": "q7", "question": "How should you say 'school'?", "options": ["इस्कूल", "स्कूल", "सकूल", "शकूल"], "answer": 1, "explanation": "Say it directly: 'skool'. Do not add 'इ' before it.", "explanationHindi": "सीधे 'स्कूल' बोलिए; आगे 'इ' मत लगाइए।" }
+  ]
+}

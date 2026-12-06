@@ -1,0 +1,96 @@
+{
+  "slug": "sentence-transformation",
+  "title": "Sentence Transformation",
+  "hindiTitle": "वाक्य रूपांतरण (Transformation of Sentences)",
+  "category": "transformation",
+  "level": "C1",
+  "order": 29,
+  "summary": "Rewriting a sentence in a different structure without changing its meaning: degrees of comparison, too…to / so…that, no sooner…than, inversion, affirmative ↔ negative, simple ↔ compound ↔ complex, and voice with narration.",
+  "hindiExplanation": "Sentence transformation का मतलब है एक ही बात को दूसरे ढाँचे में लिखना, बिना अर्थ बदले। यह प्रतियोगी परीक्षाओं (SSC, बैंक, बोर्ड) में बहुत पूछा जाता है और अच्छी लेखन-शैली के लिए भी ज़रूरी है। जैसे 'He is too weak to walk' को 'He is so weak that he cannot walk' लिख सकते हैं; 'Delhi is the largest city' को 'No other city is as large as Delhi' बना सकते हैं। Inversion में ज़ोर देने के लिए helping verb को subject से पहले लाते हैं — 'Never have I seen such a crowd'। सबसे ज़रूरी बात: बदलाव करते समय tense, अर्थ और 'हाँ/ना' का भाव वैसा ही रहना चाहिए — शब्द बदलें, मतलब नहीं।",
+  "definition": "Sentence transformation is changing the form or structure of a sentence (its degree, voice, narration, type or word order) while keeping its meaning exactly the same.",
+  "rules": [
+    { "en": "Degrees of comparison: 'X is the + superlative + of all' = 'X is + comparative + than any other + singular noun' = 'No other + singular noun + is as + positive + as X'.", "hi": "Degree बदलते समय: Superlative (the tallest) = Comparative (taller than any other boy) = Positive (No other boy is as tall as ...)। any other और no other के बाद noun singular आता है।" },
+    { "en": "'Too + adjective + to + verb' has a negative meaning. Change it to 'so + adjective + that + subject + cannot/could not + verb', matching the tense.", "hi": "Too...to का अर्थ नकारात्मक होता है। इसे so...that + can't/couldn't में बदलें और tense का ध्यान रखें — He was too tired to walk = He was so tired that he could not walk।" },
+    { "en": "'As soon as A happened, B happened' = 'No sooner had + subject + V3 + than + past simple' = 'Hardly/Scarcely had + subject + V3 + when + past simple'.", "hi": "As soon as को No sooner had ... than या Hardly had ... when में बदल सकते हैं। ध्यान दें — no sooner के साथ than, hardly/scarcely के साथ when आता है।" },
+    { "en": "After negative or limiting adverbs at the start (Never, Rarely, Seldom, Not only, Hardly, Only then, Under no circumstances), invert the subject and the auxiliary: Never have I seen...", "hi": "Never, Rarely, Seldom, Not only, Hardly, Only then जैसे शब्द वाक्य की शुरुआत में आएँ तो helping verb subject से पहले आ जाता है — Never have I seen such a view।" },
+    { "en": "Affirmative ↔ negative without changing meaning: use opposites or double negatives — 'He is honest' = 'He is not dishonest'; 'Only Ravi passed' = 'None but Ravi passed'; 'Everyone loves Diwali' = 'There is no one who does not love Diwali'.", "hi": "Affirmative को negative में बदलते समय अर्थ नहीं बदलना चाहिए — विलोम शब्द (honest → not dishonest) या दोहरा नकार (No one ... not) इस्तेमाल करें। Only = None but, always = never ... not।" },
+    { "en": "Simple ↔ compound ↔ complex: a phrase (Because of his illness) becomes a coordinate clause (He was ill, so...) or a subordinate clause (Because he was ill, ...). In combined voice-and-narration changes, first change the reported speech correctly, then the voice — or vice versa — but keep the meaning and the time reference.", "hi": "Simple वाक्य के phrase को compound (and/but/so) या complex (because/although/when) clause में बदला जाता है। Voice और narration दोनों बदलने हों तो एक-एक करके बदलें, और समय व अर्थ वही रखें।" }
+  ],
+  "formulas": [
+    { "formula": "Superlative: X is the + -est + N | Comparative: X is + -er than any other + N | Positive: No other N is as + adj + as X", "example": "Mount Everest is the highest peak. → Everest is higher than any other peak. → No other peak is as high as Everest." },
+    { "formula": "too + adj + to + V = so + adj + that + S + cannot/could not + V", "example": "The tea is too hot to drink. → The tea is so hot that I cannot drink it." },
+    { "formula": "No sooner had + S + V3 + than + S + V2", "example": "No sooner had the bell rung than the students ran out." },
+    { "formula": "Negative adverb + auxiliary + S + main verb", "example": "Seldom does Arjun miss a deadline." },
+    { "formula": "Simple (phrase) → Compound (and/but/so) → Complex (because/although/when)", "example": "In spite of being rich, he is humble. → He is rich, but he is humble. → Although he is rich, he is humble." },
+    { "formula": "Direct + active → indirect + passive", "example": "He said, \"I will finish the work.\" → He said that the work would be finished by him." }
+  ],
+  "examples": {
+    "basic": [
+      { "en": "Riya is the tallest girl in the class. = No other girl in the class is as tall as Riya.", "hi": "रिया कक्षा की सबसे लंबी लड़की है। = कक्षा की कोई और लड़की रिया जितनी लंबी नहीं है।" },
+      { "en": "He is too young to vote. = He is so young that he cannot vote.", "hi": "वह वोट देने के लिए बहुत छोटा है। = वह इतना छोटा है कि वोट नहीं दे सकता।" },
+      { "en": "She is always on time. = She is never late.", "hi": "वह हमेशा समय पर आती है। = वह कभी देर नहीं करती।" },
+      { "en": "I remember your birthday. = I do not forget your birthday.", "hi": "मुझे तुम्हारा जन्मदिन याद है। = मैं तुम्हारा जन्मदिन नहीं भूलता।" },
+      { "en": "Only Neha solved the puzzle. = None but Neha solved the puzzle.", "hi": "सिर्फ़ नेहा ने पहेली हल की। = नेहा के अलावा किसी ने पहेली हल नहीं की।" }
+    ],
+    "intermediate": [
+      { "en": "As soon as the train stopped, the passengers rushed out. = No sooner had the train stopped than the passengers rushed out.", "hi": "जैसे ही ट्रेन रुकी, यात्री तेज़ी से बाहर निकल पड़े।" },
+      { "en": "Gold is more precious than iron. = Iron is less precious than gold. = Iron is not as precious as gold.", "hi": "सोना लोहे से ज़्यादा क़ीमती है। = लोहा सोने जितना क़ीमती नहीं है।" },
+      { "en": "Because of the heavy rain, the match was cancelled. = It rained heavily, so the match was cancelled. = The match was cancelled because it rained heavily.", "hi": "भारी बारिश की वजह से मैच रद्द हो गया।" },
+      { "en": "I have never seen such a beautiful sunset. = Never have I seen such a beautiful sunset.", "hi": "मैंने इतना सुंदर सूर्यास्त कभी नहीं देखा।" },
+      { "en": "The box is so heavy that I cannot lift it. = The box is too heavy for me to lift.", "hi": "डिब्बा इतना भारी है कि मैं उसे उठा नहीं सकता।" }
+    ],
+    "advanced": [
+      { "en": "He not only lost his job but also fell ill. = Not only did he lose his job, but he also fell ill.", "hi": "उसकी न सिर्फ़ नौकरी गई, बल्कि वह बीमार भी पड़ गया।" },
+      { "en": "Mumbai is one of the busiest cities in India. = Mumbai is busier than most other cities in India. = Very few cities in India are as busy as Mumbai.", "hi": "मुंबई भारत के सबसे व्यस्त शहरों में से एक है। = भारत में बहुत कम शहर मुंबई जितने व्यस्त हैं।" },
+      { "en": "The manager said to me, \"Complete the report today.\" = The manager told me to complete the report that day. = I was told by the manager to complete the report that day.", "hi": "मैनेजर ने मुझसे कहा कि रिपोर्ट उसी दिन पूरी करूँ। = मुझे मैनेजर ने उसी दिन रिपोर्ट पूरी करने को कहा।" },
+      { "en": "Although she worked hard, she did not get the promotion. = She worked hard, but she did not get the promotion. = Despite working hard, she did not get the promotion.", "hi": "उसने कड़ी मेहनत की, फिर भी उसे प्रमोशन नहीं मिला।" },
+      { "en": "You should not reveal your OTP under any circumstances. = Under no circumstances should you reveal your OTP.", "hi": "किसी भी हालत में अपना OTP किसी को मत बताइए।" },
+      { "en": "If you do not hurry, you will miss the flight. = Unless you hurry, you will miss the flight. = Hurry, or you will miss the flight.", "hi": "जल्दी नहीं करोगे तो फ़्लाइट छूट जाएगी।" }
+    ]
+  },
+  "correctIncorrect": [
+    { "incorrect": "No sooner had he reached the office when it started raining.", "correct": "No sooner had he reached the office than it started raining.", "why": "'No sooner' pairs with 'than'; 'hardly/scarcely' pair with 'when'.", "whyHindi": "No sooner के साथ than आता है; when तो hardly/scarcely के साथ आता है।" },
+    { "incorrect": "Delhi is bigger than any other cities in India.", "correct": "Delhi is bigger than any other city in India.", "why": "'Any other' is followed by a singular noun.", "whyHindi": "any other के बाद noun singular होता है — city, cities नहीं।" },
+    { "incorrect": "He is too clever to be cheated. = He is so clever that he can be cheated.", "correct": "He is too clever to be cheated. = He is so clever that he cannot be cheated.", "why": "'Too ... to' has a negative meaning, so the so...that version needs 'cannot'.", "whyHindi": "too...to का अर्थ नकारात्मक है, इसलिए so...that में cannot लगाना ज़रूरी है।" },
+    { "incorrect": "Never I have seen such a crowd.", "correct": "Never have I seen such a crowd.", "why": "After a negative adverb at the start, put the auxiliary before the subject.", "whyHindi": "Never शुरू में हो तो have पहले आएगा, फिर I।" },
+    { "incorrect": "Hardly had she sat down than the phone rang.", "correct": "Hardly had she sat down when the phone rang.", "why": "'Hardly' pairs with 'when' (or 'before'), not 'than'.", "whyHindi": "Hardly के साथ when आता है, than नहीं।" },
+    { "incorrect": "Not only he sings but also dances.", "correct": "Not only does he sing, but he also dances.", "why": "When 'Not only' begins the sentence, invert with do/does/did. Alternatively: 'He not only sings but also dances.'", "whyHindi": "Not only वाक्य की शुरुआत में हो तो does he sing जैसा उलटा क्रम चाहिए। या लिखें: He not only sings but also dances।" },
+    { "incorrect": "He was too tired to walk. = He was so tired that he cannot walk.", "correct": "He was too tired to walk. = He was so tired that he could not walk.", "why": "Keep the tense consistent: was → could not.", "whyHindi": "Tense मिलाकर रखें — was के साथ could not, cannot नहीं।" }
+  ],
+  "dailyUse": [
+    { "en": "Not only is the food here tasty, it is also cheap.", "hi": "यहाँ का खाना न सिर्फ़ स्वादिष्ट है, बल्कि सस्ता भी है।" },
+    { "en": "The traffic was so bad that we couldn't reach on time.", "hi": "ट्रैफ़िक इतना ख़राब था कि हम समय पर नहीं पहुँच पाए।" },
+    { "en": "No sooner had I logged in than the internet went off.", "hi": "जैसे ही मैंने लॉग इन किया, इंटरनेट चला गया।" },
+    { "en": "Unless you submit the form, we can't process your request.", "hi": "जब तक आप फ़ॉर्म जमा नहीं करते, हम आपका अनुरोध आगे नहीं बढ़ा सकते।" },
+    { "en": "This is too spicy for me to eat.", "hi": "यह मेरे खाने के लिए बहुत तीखा है।" }
+  ],
+  "exercises": {
+    "mcq": [
+      { "id": "m1", "question": "'Lata Mangeshkar was one of the greatest singers of India.' Choose the comparative form.", "options": ["Lata Mangeshkar was greater than any other singer of India.", "Lata Mangeshkar was greater than most other singers of India.", "No other singer of India was as great as Lata Mangeshkar.", "Lata Mangeshkar was greater than all singers of India."], "answer": 1, "explanation": "'One of the greatest' means she was among the best, not the single best, so use 'greater than most other singers'.", "explanationHindi": "'One of the greatest' यानी सबसे महान लोगों में से एक — इसलिए most other singers, any other नहीं।" },
+      { "id": "m2", "question": "'The bag is too heavy for me to carry.' Choose the correct transformation.", "options": ["The bag is so heavy that I can carry it.", "The bag is so heavy that I cannot carry it.", "The bag is very heavy that I cannot carry it.", "The bag is so heavy to carry."], "answer": 1, "explanation": "Too...to has a negative meaning: so ... that I cannot carry it.", "explanationHindi": "too...to = so...that + cannot।" },
+      { "id": "m3", "question": "'As soon as the guests arrived, the music started.' Choose the correct transformation.", "options": ["No sooner the guests arrived than the music started.", "No sooner had the guests arrived than the music started.", "No sooner had the guests arrived when the music started.", "No sooner did the guests arrived than the music started."], "answer": 1, "explanation": "No sooner + had + subject + V3 + than.", "explanationHindi": "No sooner had + subject + V3 + than।" },
+      { "id": "m4", "question": "Choose the correct inversion of 'I have rarely eaten such good biryani.'", "options": ["Rarely I have eaten such good biryani.", "Rarely have I eaten such good biryani.", "Rarely had I ate such good biryani.", "Rarely I had eaten such good biryani."], "answer": 1, "explanation": "Negative adverb + auxiliary + subject.", "explanationHindi": "Rarely के बाद have, फिर I।" },
+      { "id": "m5", "question": "Which is the negative form of 'Everyone loves his country.' without changing the meaning?", "options": ["No one loves his country.", "There is no one who does not love his country.", "Everyone does not love his country.", "No one does not love his country less."], "answer": 1, "explanation": "A double negative (no one ... not) keeps the positive meaning.", "explanationHindi": "दोहरा नकार (no one ... not) सकारात्मक अर्थ बनाए रखता है।" },
+      { "id": "m6", "question": "'In spite of his poverty, he is honest.' Choose the complex sentence.", "options": ["He is poor, but he is honest.", "Though he is poor, he is honest.", "Being poor, he is honest.", "He is poor and honest."], "answer": 1, "explanation": "A complex sentence uses a subordinate clause: Though he is poor, ...", "explanationHindi": "Complex sentence में dependent clause होता है — Though he is poor।" },
+      { "id": "m7", "question": "'She said to me, \"Shut the door.\"' Choose the indirect speech in the passive form.", "options": ["She told me to shut the door.", "She told me that the door was shut.","She told me that the door should be shut.", "She told me to be shut the door."], "answer": 2, "explanation": "For a command in the passive, use 'that ... should be + V3' in indirect speech. Option 1 is correct indirect speech, but it is active.", "explanationHindi": "Passive आदेश के लिए indirect speech में should be + V3 लगाते हैं। पहला विकल्प active है।" },
+      { "id": "m8", "question": "'He is not only a singer but also a dancer.' Choose the correct inversion.", "options": ["Not only he is a singer, but he is also a dancer.", "Not only is he a singer, but he is also a dancer.", "Not only does he a singer, but also a dancer.", "Not only is he a singer, but also is he a dancer."], "answer": 1, "explanation": "Invert 'is he' after 'Not only'; the second clause keeps normal order.", "explanationHindi": "Not only के बाद is he; दूसरा हिस्सा सामान्य क्रम में।" },
+      { "id": "m9", "question": "'Iron is more useful than any other metal.' Choose the positive degree.", "options": ["Iron is as useful as any other metal.", "No other metal is as useful as iron.", "No other metal is more useful as iron.", "Iron is the most useful than metals."], "answer": 1, "explanation": "Positive degree: No other + singular noun + is as + adjective + as.", "explanationHindi": "Positive degree: No other metal is as useful as iron।" }
+    ],
+    "fillBlank": [
+      { "id": "f1", "sentence": "Hardly had we left the house ___ it began to pour. (correct linking word)", "answer": "when", "accept": ["before"], "hint": "hardly … ?", "explanation": "Hardly pairs with 'when' (or 'before')." },
+      { "id": "f2", "sentence": "The question was so difficult that nobody ___ answer it. (could / can — match the tense)", "answer": "could", "accept": [], "hint": "past tense", "explanation": "'Was' is past, so use 'could'." },
+      { "id": "f3", "sentence": "Seldom ___ my father take a day off. (auxiliary, present simple)", "answer": "does", "accept": [], "hint": "inversion", "explanation": "Seldom + does + subject + base verb." },
+      { "id": "f4", "sentence": "No other river in India is as long ___ the Ganga. (comparison word)", "answer": "as", "accept": [], "hint": "positive degree", "explanation": "Positive degree: as … as." },
+      { "id": "f5", "sentence": "___ you work hard, you will not succeed. (= If you do not)", "answer": "Unless", "accept": [], "hint": "one word", "explanation": "Unless = if … not." },
+      { "id": "f6", "sentence": "Not until the results were announced ___ we relax. (auxiliary, past simple)", "answer": "did", "accept": [], "hint": "inversion", "explanation": "'Not until …' at the start triggers inversion in the main clause: did we relax." }
+    ],
+    "correction": [
+      { "id": "c1", "incorrect": "No sooner did I reach the station when the train left.", "correct": "No sooner did I reach the station than the train left.", "accept": ["No sooner had I reached the station than the train left."], "explanation": "No sooner pairs with 'than'." },
+      { "id": "c2", "incorrect": "Sachin was better than any other batsmen of his time.", "correct": "Sachin was better than any other batsman of his time.", "accept": [], "explanation": "'Any other' takes a singular noun." },
+      { "id": "c3", "incorrect": "Under no circumstances you should share your password.", "correct": "Under no circumstances should you share your password.", "accept": [], "explanation": "A negative phrase at the start triggers inversion: should you." },
+      { "id": "c4", "incorrect": "He was too weak that he could not stand.", "correct": "He was so weak that he could not stand.", "accept": ["He was too weak to stand."], "explanation": "Use 'so … that' or 'too … to', not 'too … that'." },
+      { "id": "c5", "incorrect": "Although he was ill, but he attended the meeting.", "correct": "Although he was ill, he attended the meeting.", "accept": ["He was ill, but he attended the meeting.", "Though he was ill, he attended the meeting.", "In spite of being ill, he attended the meeting.", "Despite being ill, he attended the meeting.", "He was ill, but he still attended the meeting."], "explanation": "Use either a complex sentence (Although …) or a compound one (… but …), not both." },
+      { "id": "c6", "incorrect": "Rarely I have seen him angry.", "correct": "Rarely have I seen him angry.", "accept": ["I have rarely seen him angry."], "explanation": "After 'Rarely' at the start, put the auxiliary before the subject." }
+    ]
+  }
+}

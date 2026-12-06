@@ -1,0 +1,93 @@
+{
+  "slug": "animals",
+  "kind": "lesson",
+  "title": "Animals",
+  "hindiTitle": "जानवर",
+  "minutes": 12,
+  "intro": {
+    "en": "Learn the names of animals at home, on the farm, in the jungle and in the sky, and talk about them in simple sentences.",
+    "hi": "घर, खेत, जंगल और आसमान के जानवरों के नाम सीखिए, और उनके बारे में आसान वाक्य बोलिए।"
+  },
+  "sections": [
+    {
+      "heading": "Pets and farm animals",
+      "en": "These animals live with people, at home or on a farm.",
+      "hi": "ये जानवर इंसानों के साथ रहते हैं — घर में या खेत पर।",
+      "words": [
+        { "en": "dog", "hi": "कुत्ता", "emoji": "🐕", "example": "My dog is very friendly." },
+        { "en": "cat", "hi": "बिल्ली", "emoji": "🐈", "example": "The cat drinks milk." },
+        { "en": "cow", "hi": "गाय", "emoji": "🐄", "example": "The cow gives us milk." },
+        { "en": "buffalo", "hi": "भैंस", "emoji": "🐃", "example": "The buffalo is in the field." },
+        { "en": "goat", "hi": "बकरी", "emoji": "🐐", "example": "The goat eats grass." },
+        { "en": "sheep", "hi": "भेड़", "emoji": "🐑", "example": "We get wool from sheep." },
+        { "en": "horse", "hi": "घोड़ा", "emoji": "🐎", "example": "The horse runs fast." },
+        { "en": "hen", "hi": "मुर्ग़ी", "emoji": "🐔", "example": "The hen lays eggs." },
+        { "en": "rabbit", "hi": "ख़रगोश", "emoji": "🐇", "example": "The rabbit has long ears." }
+      ]
+    },
+    {
+      "heading": "Wild animals",
+      "en": "Wild animals live in forests and jungles, not with people.",
+      "hi": "जंगली जानवर जंगलों में रहते हैं, इंसानों के साथ नहीं।",
+      "words": [
+        { "en": "tiger", "hi": "बाघ / शेर", "emoji": "🐅", "example": "The tiger is India's national animal." },
+        { "en": "lion", "hi": "शेर / सिंह", "emoji": "🦁", "example": "Lions live in the Gir forest." },
+        { "en": "elephant", "hi": "हाथी", "emoji": "🐘", "example": "The elephant is very big." },
+        { "en": "monkey", "hi": "बंदर", "emoji": "🐒", "example": "The monkey is on the tree." },
+        { "en": "bear", "hi": "भालू", "emoji": "🐻", "example": "The bear likes honey." },
+        { "en": "camel", "hi": "ऊँट", "emoji": "🐪", "example": "Camels live in the desert." },
+        { "en": "snake", "hi": "साँप", "emoji": "🐍", "example": "The snake has no legs." },
+        { "en": "deer", "hi": "हिरण", "emoji": "🦌", "example": "The deer runs very fast." }
+      ],
+      "rules": [
+        { "en": "In Hindi, people often say 'शेर' for both. In English, a tiger has stripes; a lion does not.", "hi": "हिंदी में लोग दोनों को अक्सर 'शेर' कहते हैं। अंग्रेज़ी में धारियों वाला tiger (बाघ) है, और बिना धारी वाला lion (सिंह)।" }
+      ]
+    },
+    {
+      "heading": "Birds and small creatures",
+      "en": "Birds have wings and most can fly. Some small creatures live in water or in the grass.",
+      "hi": "पक्षियों के पंख होते हैं और ज़्यादातर उड़ सकते हैं। कुछ छोटे जीव पानी या घास में रहते हैं।",
+      "words": [
+        { "en": "peacock", "hi": "मोर", "emoji": "🦚", "example": "The peacock is India's national bird." },
+        { "en": "parrot", "hi": "तोता", "emoji": "🦜", "example": "The parrot is green." },
+        { "en": "duck", "hi": "बत्तख़", "emoji": "🦆", "example": "The duck swims in the pond." },
+        { "en": "fish", "hi": "मछली", "emoji": "🐟", "example": "Fish live in water." },
+        { "en": "frog", "hi": "मेंढक", "emoji": "🐸", "example": "The frog jumps." },
+        { "en": "mouse", "hi": "चूहा", "emoji": "🐁", "example": "A mouse is very small." },
+        { "en": "butterfly", "hi": "तितली", "emoji": "🦋", "example": "The butterfly is beautiful." },
+        { "en": "ant", "hi": "चींटी", "emoji": "🐜", "example": "Ants work hard." }
+      ]
+    },
+    {
+      "heading": "One animal, many animals",
+      "en": "Usually we add -s for more than one: one dog, two dogs. But a few animal words are different.",
+      "hi": "आमतौर पर एक से ज़्यादा के लिए -s लगाते हैं: one dog, two dogs। पर कुछ जानवरों के शब्द अलग हैं।",
+      "table": {
+        "columns": ["One", "Many"],
+        "rows": [["dog", "dogs"], ["monkey", "monkeys"], ["sheep", "sheep"], ["fish", "fish"], ["deer", "deer"], ["mouse", "mice"], ["butterfly", "butterflies"]]
+      },
+      "examples": [
+        { "en": "I can see three sheep.", "hi": "मुझे तीन भेड़ें दिख रही हैं।", "note": "Not 'sheeps'." },
+        { "en": "There are two mice in the kitchen.", "hi": "रसोई में दो चूहे हैं।" },
+        { "en": "Do you have a pet?", "hi": "क्या तुम्हारे पास कोई पालतू जानवर है?", "note": "pet = पालतू जानवर" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "translate", "prompt": "हाथी बहुत बड़ा है।", "answer": "The elephant is very big.", "accept": ["An elephant is very big.", "Elephant is very big.", "The elephant is very large."], "explanation": "हाथी = elephant, बहुत बड़ा = very big." },
+    { "id": "p2", "type": "translate", "prompt": "गाय दूध देती है।", "answer": "The cow gives milk.", "accept": ["A cow gives milk.", "Cows give milk.", "The cow gives us milk."], "explanation": "गाय = cow; with one cow use 'gives'." },
+    { "id": "p3", "type": "fill", "prompt": "The ___ is India's national bird. (मोर)", "answer": "peacock", "accept": [], "explanation": "मोर = peacock." },
+    { "id": "p4", "type": "rewrite", "prompt": "Make it plural: one mouse → two ___", "answer": "mice", "accept": ["two mice"], "explanation": "mouse → mice (not mouses)." },
+    { "id": "p5", "type": "answer", "prompt": "Which animal lives in the desert and has a hump?", "answer": "camel", "accept": ["a camel", "The camel.", "It is a camel.", "A camel lives in the desert."], "explanation": "A camel (ऊँट) lives in the desert." },
+    { "id": "p6", "type": "translate", "prompt": "बंदर पेड़ पर है।", "answer": "The monkey is on the tree.", "accept": ["The monkey is in the tree.", "A monkey is on the tree."], "explanation": "बंदर = monkey, पेड़ पर = on the tree." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "What is 'बिल्ली' in English?", "options": ["dog", "cat", "rat", "cow"], "answer": 1, "explanation": "बिल्ली = cat.", "explanationHindi": "बिल्ली = cat।" },
+    { "id": "q2", "question": "Which animal is India's national animal?", "options": ["lion", "elephant", "tiger", "cow"], "answer": 2, "explanation": "The tiger (बाघ) is India's national animal.", "explanationHindi": "बाघ (tiger) भारत का राष्ट्रीय पशु है।" },
+    { "id": "q3", "question": "Which one is a bird?", "options": ["frog", "parrot", "goat", "snake"], "answer": 1, "explanation": "A parrot is a bird; it has wings.", "explanationHindi": "तोता पक्षी है, उसके पंख होते हैं।" },
+    { "id": "q4", "question": "Choose the correct plural.", "options": ["three sheeps", "three sheep", "three sheepes", "three sheepies"], "answer": 1, "explanation": "sheep stays the same in the plural.", "explanationHindi": "sheep का plural भी sheep ही रहता है।" },
+    { "id": "q5", "question": "'भालू' in English is…", "options": ["bear", "deer", "horse", "buffalo"], "answer": 0, "explanation": "भालू = bear.", "explanationHindi": "भालू = bear।" },
+    { "id": "q6", "question": "Which animal gives us wool?", "options": ["hen", "sheep", "fish", "monkey"], "answer": 1, "explanation": "We get wool (ऊन) from sheep.", "explanationHindi": "ऊन हमें भेड़ से मिलती है।" },
+    { "id": "q7", "question": "What is the plural of 'mouse'?", "options": ["mouses", "mices", "mice", "mouse"], "answer": 2, "explanation": "mouse → mice.", "explanationHindi": "mouse का plural mice होता है।" }
+  ]
+}

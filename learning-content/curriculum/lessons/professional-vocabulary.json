@@ -1,0 +1,112 @@
+{
+  "slug": "professional-vocabulary",
+  "kind": "lesson",
+  "title": "Professional Vocabulary",
+  "hindiTitle": "पेशेवर शब्दावली",
+  "minutes": 25,
+  "intro": {
+    "en": "Upgrade everyday words to precise professional ones, learn the collocations that native speakers use at work, and avoid common Indian-English vocabulary traps.",
+    "hi": "रोज़ के आम शब्दों को सटीक प्रोफ़ेशनल शब्दों में बदलना सीखिए, ऑफ़िस में इस्तेमाल होने वाले सही word-combinations (collocations) सीखिए, और Indian English की कुछ आम शब्द-ग़लतियों से बचिए।"
+  },
+  "sections": [
+    {
+      "heading": "From everyday to professional",
+      "en": "Many everyday verbs, especially phrasal verbs, have a more formal single-word equivalent. Use the formal word in reports, official emails and presentations; the everyday word is fine in chats and casual meetings.",
+      "hi": "बहुत सी रोज़ की क्रियाओं (ख़ासकर phrasal verbs) का एक ज़्यादा औपचारिक एक-शब्द वाला रूप होता है। रिपोर्ट, ऑफ़िशियल ईमेल और प्रेज़ेंटेशन में formal शब्द इस्तेमाल कीजिए; चैट या हल्की-फुल्की मीटिंग में आम शब्द बिल्कुल ठीक है। मक़सद भारी शब्द दिखाना नहीं, सही मौके पर सही शब्द चुनना है।",
+      "table": {
+        "columns": ["Everyday", "Professional", "Example"],
+        "rows": [
+          ["find out", "ascertain / determine", "We need to determine the root cause."],
+          ["look into", "investigate / examine", "The vigilance team will investigate the complaint."],
+          ["set up", "establish", "The bank established a new branch in Indore."],
+          ["go up", "increase / rise", "Claims rose by 12% this quarter."],
+          ["put off", "postpone / defer", "The board deferred the decision to April."],
+          ["get", "obtain / receive", "Please obtain approval from the zonal head."],
+          ["help", "assist / support", "Our team will assist you with the migration."],
+          ["need", "require", "The form requires two signatures."],
+          ["start", "commence / initiate", "The audit will commence on Monday."]
+        ]
+      },
+      "rules": [
+        { "en": "Don't overdo it: 'commence' in a WhatsApp message sounds stiff. Match the word to the setting.", "hi": "ज़रूरत से ज़्यादा formal मत बनिए — WhatsApp पर 'commence' अजीब लगेगा। शब्द को मौके के हिसाब से चुनिए।" },
+        { "en": "Prefer the clear word over the impressive one when both are formal: 'use' is often better than 'utilise'.", "hi": "जब दोनों शब्द formal हों तो साफ़ शब्द चुनिए — 'utilise' से 'use' अक्सर बेहतर है।" }
+      ]
+    },
+    {
+      "heading": "Workplace collocations",
+      "en": "Collocations are word partners that sound natural together. Learners often know the words but pair them wrongly — 'do a decision' instead of 'make a decision'. Learn these chunks as single units.",
+      "hi": "Collocation यानी वो शब्द-जोड़े जो साथ में स्वाभाविक लगते हैं। अक्सर हमें शब्द पता होते हैं पर जोड़ा ग़लत बना देते हैं — जैसे 'do a decision' जबकि सही है 'make a decision'। इन्हें एक साथ, पूरे टुकड़े की तरह याद कीजिए।",
+      "table": {
+        "columns": ["Verb", "Natural partners"],
+        "rows": [
+          ["make", "a decision, a proposal, progress, an effort, a complaint"],
+          ["take", "responsibility, ownership, action, a call (decide), notes"],
+          ["meet", "a deadline, a target, expectations, requirements"],
+          ["raise", "a concern, an issue, a ticket, an invoice, funds"],
+          ["reach", "an agreement, a consensus, a conclusion"],
+          ["submit", "a report, an application, a claim, a proposal"],
+          ["address", "an issue, a concern, a gap"]
+        ]
+      },
+      "examples": [
+        { "en": "We need to take ownership of this escalation.", "hi": "इस escalation की ज़िम्मेदारी हमें खुद लेनी होगी।" },
+        { "en": "Please raise a ticket with the IT helpdesk.", "hi": "कृपया IT हेल्पडेस्क पर टिकट डाल दीजिए।" },
+        { "en": "The team met the deadline despite the holidays.", "hi": "छुट्टियों के बावजूद टीम ने डेडलाइन पूरी कर ली।", "note": "Not 'completed the deadline' or 'achieved the deadline'." }
+      ]
+    },
+    {
+      "heading": "Indian-English vocabulary traps",
+      "en": "Some words are used differently in India than in international business English. Colleagues in Mumbai will understand you, but clients in London or Singapore may be confused. Know both, and choose the international form in global communication.",
+      "hi": "कुछ शब्द भारत में अलग अर्थ में इस्तेमाल होते हैं। मुंबई के साथी आपकी बात समझ जाएँगे, पर लंदन या सिंगापुर का क्लाइंट उलझ सकता है। दोनों रूप जानिए, और विदेशी क्लाइंट से बात करते समय अंतरराष्ट्रीय रूप चुनिए।",
+      "table": {
+        "columns": ["Common in India", "International business English"],
+        "rows": [
+          ["Please do the needful.", "Please take the necessary action. / Could you please …?"],
+          ["I have a doubt.", "I have a question."],
+          ["Kindly revert.", "Please reply. / I look forward to hearing from you."],
+          ["prepone the meeting", "bring the meeting forward"],
+          ["passed out from IIT in 2019", "graduated from IIT in 2019"],
+          ["out of station", "out of town / travelling"],
+          ["I will update you", "I will keep you updated / I will update you on the status"]
+        ]
+      },
+      "rules": [
+        { "en": "'Revert' means 'go back to a previous state'; use 'reply' or 'get back to you' for answering.", "hi": "'Revert' का असली अर्थ है 'पुरानी स्थिति में लौटना'। जवाब देने के लिए 'reply' या 'get back to you' कहिए।" },
+        { "en": "'Doubt' suggests you don't believe something; 'question' means you want information.", "hi": "'Doubt' का मतलब है शक; कुछ पूछना हो तो 'question' कहिए।" }
+      ]
+    },
+    {
+      "heading": "Precise words for numbers and change",
+      "en": "In reviews and reports you constantly describe trends. Precise verbs and adverbs make your analysis sound credible.",
+      "hi": "रिव्यू मीटिंग और रिपोर्ट में हमें बार-बार बढ़त-घटत बतानी पड़ती है। सटीक क्रिया और विशेषण आपकी बात को भरोसेमंद बनाते हैं — 'sales went up a lot' की जगह 'sales rose sharply' कहिए।",
+      "examples": [
+        { "en": "Premium collection rose sharply in Q3.", "hi": "तीसरी तिमाही में प्रीमियम कलेक्शन तेज़ी से बढ़ा।", "note": "sharply / significantly = a big change" },
+        { "en": "Attrition declined marginally after the new policy.", "hi": "नई पॉलिसी के बाद नौकरी छोड़ने की दर थोड़ी सी घटी।", "note": "marginally / slightly = a small change" },
+        { "en": "Loan disbursals remained stable throughout the year.", "hi": "साल भर लोन वितरण स्थिर रहा।" },
+        { "en": "Response time peaked at 48 hours during the outage.", "hi": "आउटेज के दौरान रिस्पॉन्स टाइम अधिकतम 48 घंटे तक पहुँचा।" },
+        { "en": "Revenue fluctuated between ₹40 and ₹55 crore.", "hi": "राजस्व 40 से 55 करोड़ रुपये के बीच ऊपर-नीचे होता रहा।" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "fill", "prompt": "We managed to ___ the deadline despite the system outage.", "answer": "meet", "accept": [], "explanation": "Collocation: meet a deadline." },
+    { "id": "p2", "type": "fill", "prompt": "Please ___ a ticket if the VPN issue continues.", "answer": "raise", "accept": ["log", "create", "open"], "explanation": "Raise/log/open a ticket are all natural." },
+    { "id": "p3", "type": "rewrite", "prompt": "Make it international: I have a doubt about the new leave policy.", "answer": "I have a question about the new leave policy.", "accept": [], "explanation": "Use 'question' when you want information." },
+    { "id": "p4", "type": "rewrite", "prompt": "Make it international: Can we prepone the review to 3 p.m.?", "answer": "Can we bring the review forward to 3 p.m.?", "accept": ["Could we bring the review forward to 3 p.m.?", "Can we move the review up to 3 p.m.?", "Can we move the review to 3 p.m.?", "Could we move the review to 3 p.m.?"], "explanation": "'Bring forward' is the international equivalent of 'prepone'." },
+    { "id": "p5", "type": "fill", "prompt": "The audit will ___ on 1 April. (formal for 'start')", "answer": "commence", "accept": ["begin"], "explanation": "Commence = formal 'start'." },
+    { "id": "p6", "type": "fill", "prompt": "After two hours of discussion, the committee ___ a consensus.", "answer": "reached", "accept": [], "explanation": "Collocation: reach a consensus." },
+    { "id": "p7", "type": "translate", "prompt": "मुझे इस फ़ैसले की ज़िम्मेदारी लेनी चाहिए।", "answer": "I should take responsibility for this decision.", "accept": ["I should take ownership of this decision.", "I must take responsibility for this decision.", "I need to take responsibility for this decision."], "explanation": "Take responsibility/ownership for/of something." },
+    { "id": "p8", "type": "answer", "prompt": "Which single verb is a formal word for 'put off'?", "answer": "postpone", "accept": ["defer"], "explanation": "Postpone or defer = delay to a later time." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Which collocation is correct?", "options": ["do a decision", "make a decision", "take a decision of", "give a decision to make"], "answer": 1, "explanation": "We make a decision (British English also accepts 'take a decision').", "explanationHindi": "Decision के साथ 'make' (या British में 'take') लगता है, 'do' नहीं।" },
+    { "id": "q2", "question": "The most international way to say 'Kindly revert' is…", "options": ["Kindly revert back.", "I look forward to your reply.", "Do the needful and revert.", "Revert me soon."], "answer": 1, "explanation": "'Revert' means return to an earlier state; ask for a reply instead.", "explanationHindi": "'Revert' का अर्थ जवाब देना नहीं है; 'reply' वाला वाक्य सही है।" },
+    { "id": "q3", "question": "'Sales went up a little' — the best professional version is:", "options": ["Sales rose marginally.", "Sales rose sharply.", "Sales peaked.", "Sales fluctuated."], "answer": 0, "explanation": "'Marginally' = by a small amount.", "explanationHindi": "'Marginally' यानी थोड़ा सा — 'a little' का प्रोफ़ेशनल रूप।" },
+    { "id": "q4", "question": "Which word best replaces 'look into' in a formal report?", "options": ["glance", "investigate", "see", "watch"], "answer": 1, "explanation": "'Investigate' = examine carefully to find the facts.", "explanationHindi": "'Look into' का औपचारिक रूप 'investigate' है।" },
+    { "id": "q5", "question": "Choose the natural sentence.", "options": ["She passed out from Delhi University in 2020.", "She graduated from Delhi University in 2020.", "She completed out Delhi University in 2020.", "She finished from Delhi University in 2020."], "answer": 1, "explanation": "Internationally, 'pass out' means to faint. Use 'graduate from'.", "explanationHindi": "विदेश में 'pass out' का मतलब बेहोश होना है; पढ़ाई पूरी करने के लिए 'graduate from' कहिए।" },
+    { "id": "q6", "question": "Which verb goes with 'a concern'?", "options": ["raise", "rise", "arise", "lift"], "answer": 0, "explanation": "'Raise' takes an object: raise a concern. 'Rise' and 'arise' don't take objects.", "explanationHindi": "'Raise' के बाद object आता है — raise a concern। 'Rise' के बाद object नहीं आता।" },
+    { "id": "q7", "question": "Which sentence is too formal for a quick team chat message?", "options": ["Can you check this?", "Could you take a look when you're free?", "Kindly ascertain the veracity of the attached data at your earliest.", "Quick one — is this figure right?"], "answer": 2, "explanation": "Very formal vocabulary in a chat sounds stiff; match register to channel.", "explanationHindi": "चैट में इतने भारी शब्द अजीब लगते हैं — माध्यम के हिसाब से भाषा चुनिए।" },
+    { "id": "q8", "question": "'The project ___ all the client's expectations.' Pick the best verb.", "options": ["met", "did", "made", "reached to"], "answer": 0, "explanation": "Collocation: meet expectations.", "explanationHindi": "Expectations के साथ 'meet' आता है।" },
+    { "id": "q9", "question": "What does 'defer' mean?", "options": ["cancel permanently", "delay to a later time", "approve quickly", "disagree strongly"], "answer": 1, "explanation": "Defer = postpone.", "explanationHindi": "Defer = किसी काम को बाद के लिए टालना।" }
+  ]
+}

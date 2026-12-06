@@ -1,0 +1,93 @@
+{
+  "slug": "modal-verbs",
+  "title": "Modal Verbs",
+  "hindiTitle": "सहायक क्रियाएँ — Modal Verbs (can, must, should…)",
+  "category": "verbs",
+  "level": "A2",
+  "order": 17,
+  "summary": "Helping verbs like can, could, may, might, must, should and would that add ability, permission, possibility, advice or duty to the main verb.",
+  "hindiExplanation": "Modal verbs ऐसे सहायक verb हैं जो मुख्य verb के साथ लगकर उसका 'मूड' बताते हैं — सकना (can), शायद (may/might), चाहिए (should), ज़रूर/ही (must), पड़ना (have to)। Modal के बाद verb की पहली form (V1) आती है, बिना 'to' के — She can sing, न कि She can to sing। Modal के साथ he/she/it होने पर भी -s नहीं लगता — He can swim, न कि He cans swim या He can swims। Negative बनाने के लिए modal के बाद सीधे not लगाते हैं (cannot, should not) और सवाल बनाने के लिए modal को subject से पहले ले आते हैं (Can you help me?)। ध्यान रखें: have to असली modal नहीं है, इसलिए इसके साथ has/does/did लगते हैं — She has to go, Does he have to come?",
+  "definition": "Modal verbs (can, could, may, might, must, shall, should, will, would) are auxiliary verbs used before the base form of a main verb to express ability, permission, possibility, obligation, advice or requests. 'Have to' is a semi-modal with the same kind of meaning.",
+  "rules": [
+    { "en": "After a modal, use the base form of the verb (V1) without 'to': can go, must study, should eat.", "hi": "Modal के बाद verb की पहली form आती है और 'to' नहीं लगता — can go, must study। 'must to study' गलत है।" },
+    { "en": "Modals never take -s, -ing or -ed, and the main verb after them also stays in the base form: He can drive (not He cans drive / He can drives).", "hi": "Modal में कभी -s/-ing/-ed नहीं लगता, और उसके बाद वाला verb भी बिना -s के रहता है — He can drive, न कि He can drives।" },
+    { "en": "Make negatives with modal + not (cannot/can't, should not/shouldn't, must not/mustn't) and questions by putting the modal before the subject: Can you swim? Should I wait?", "hi": "Negative: modal + not (can't, shouldn't)। सवाल: modal को subject से पहले रखें — Can you swim? इसमें do/does नहीं लगता।" },
+    { "en": "Meanings: can = ability/permission (informal); could = past ability or polite request; may = formal permission or possibility; might = weaker possibility; should = advice; must = strong duty or a confident conclusion; would = polite request or imagined result.", "hi": "अर्थ: can = सकना/इजाज़त; could = भूतकाल में सकना या विनम्र निवेदन; may = औपचारिक इजाज़त या शायद; might = कम संभावना वाला शायद; should = सलाह (चाहिए); must = ज़रूरी या पक्का अंदाज़ा; would = विनम्र निवेदन या काल्पनिक नतीजा।" },
+    { "en": "'Have to' shows obligation from outside (rules, boss, situation) and changes with the subject and tense: I have to, she has to, we had to, will have to. It uses do/does/did in questions and negatives.", "hi": "'Have to' बाहरी मजबूरी बताता है (नियम, बॉस, हालात) और subject व tense के हिसाब से बदलता है — has to, had to, will have to। सवाल और negative में do/does/did लगता है — Do you have to go?" },
+    { "en": "'Must not' means 'it is not allowed', but 'don't have to' means 'it is not necessary'. They are very different.", "hi": "'Must not' = मना है (करना ही नहीं है); 'don't have to' = ज़रूरी नहीं है (चाहो तो करो)। दोनों का मतलब बिलकुल अलग है।" }
+  ],
+  "formulas": [
+    { "formula": "Subject + modal + V1 + object", "example": "Riya can speak Tamil." },
+    { "formula": "Subject + modal + not + V1", "example": "You should not skip breakfast." },
+    { "formula": "Modal + subject + V1 + …?", "example": "Could you open the window, please?" },
+    { "formula": "Subject + have/has/had to + V1", "example": "Papa has to catch the 7 a.m. train." },
+    { "formula": "Subject + modal + have + V3 (past guess / regret)", "example": "He must have missed the bus. / You should have told me." }
+  ],
+  "examples": {
+    "basic": [
+      { "en": "I can ride a bicycle.", "hi": "मैं साइकिल चला सकता हूँ।" },
+      { "en": "May I come in, ma'am?", "hi": "मैम, क्या मैं अंदर आ सकता हूँ?" },
+      { "en": "You should drink more water.", "hi": "तुम्हें ज़्यादा पानी पीना चाहिए।" },
+      { "en": "We must wear a helmet on a scooter.", "hi": "स्कूटर पर हमें हेलमेट ज़रूर पहनना चाहिए।" },
+      { "en": "My grandmother cannot read small letters.", "hi": "मेरी दादी छोटे अक्षर नहीं पढ़ सकतीं।" }
+    ],
+    "intermediate": [
+      { "en": "When I was five, I could swim, but I couldn't ride a bike.", "hi": "जब मैं पाँच साल का था, तब मैं तैर सकता था, पर साइकिल नहीं चला सकता था।" },
+      { "en": "It might rain this evening, so take an umbrella.", "hi": "शाम को शायद बारिश हो, इसलिए छाता ले जाओ।" },
+      { "en": "I have to submit the report by Friday.", "hi": "मुझे शुक्रवार तक रिपोर्ट जमा करनी है।" },
+      { "en": "Would you like some tea?", "hi": "क्या आप चाय लेंगे?" },
+      { "en": "You don't have to come to the office on Saturday.", "hi": "तुम्हें शनिवार को ऑफ़िस आने की ज़रूरत नहीं है।" }
+    ],
+    "advanced": [
+      { "en": "The lights are off; they must have left for the wedding already.", "hi": "लाइटें बंद हैं; वे ज़रूर शादी के लिए निकल चुके होंगे।" },
+      { "en": "You should have booked the Tatkal ticket yesterday.", "hi": "तुम्हें कल ही तत्काल टिकट बुक कर लेना चाहिए था।" },
+      { "en": "Passengers must not cross the railway tracks.", "hi": "यात्रियों को रेल की पटरियाँ पार करना मना है।" },
+      { "en": "If I had more time, I would learn the tabla.", "hi": "अगर मेरे पास ज़्यादा समय होता, तो मैं तबला सीखता।" },
+      { "en": "He can't be in Delhi — I saw him in Lucknow an hour ago.", "hi": "वह दिल्ली में हो ही नहीं सकता — मैंने उसे एक घंटे पहले लखनऊ में देखा।" }
+    ]
+  },
+  "correctIncorrect": [
+    { "incorrect": "You must to wear your ID card.", "correct": "You must wear your ID card.", "why": "Modals are followed by the base verb without 'to'.", "whyHindi": "Must के बाद 'to' नहीं लगता — सीधे V1 आता है।" },
+    { "incorrect": "She can speaks English very well.", "correct": "She can speak English very well.", "why": "After a modal the main verb stays in the base form, even with he/she/it.", "whyHindi": "Modal के बाद verb में -s नहीं लगता, चाहे subject she ही क्यों न हो।" },
+    { "incorrect": "Do you can help me?", "correct": "Can you help me?", "why": "Modals make questions themselves; they never take do/does.", "whyHindi": "Modal खुद सवाल बनाता है — do/does की ज़रूरत नहीं।" },
+    { "incorrect": "He musts finish the work today.", "correct": "He has to finish the work today.", "why": "Modals never take -s. Use 'must' (He must finish) or 'has to'.", "whyHindi": "Must में -s कभी नहीं लगता; 'He must finish' या 'He has to finish' कहें।" },
+    { "incorrect": "Yesterday I must go to the bank.", "correct": "Yesterday I had to go to the bank.", "why": "Must has no past form for obligation; use 'had to' for the past.", "whyHindi": "Must का past नहीं होता; बीते समय की मजबूरी के लिए 'had to' लगाएँ।" },
+    { "incorrect": "You must not bring lunch tomorrow; the canteen is open. (meaning: it is not necessary)", "correct": "You don't have to bring lunch tomorrow; the canteen is open.", "why": "'Must not' means it is forbidden; for 'not necessary' use 'don't have to'.", "whyHindi": "'Must not' का मतलब मना है; 'ज़रूरत नहीं' के लिए 'don't have to' लगाएँ।" }
+  ],
+  "dailyUse": [
+    { "en": "Can you call me back in five minutes?", "hi": "क्या तुम पाँच मिनट में मुझे वापस फ़ोन कर सकते हो?" },
+    { "en": "Could you please pass the remote?", "hi": "ज़रा रिमोट पकड़ा दोगे?" },
+    { "en": "I have to leave early today.", "hi": "मुझे आज जल्दी निकलना है।" },
+    { "en": "You should take rest.", "hi": "तुम्हें आराम करना चाहिए।" },
+    { "en": "May I use your charger?", "hi": "क्या मैं आपका चार्जर इस्तेमाल कर सकता हूँ?" },
+    { "en": "It might be late, so don't wait for me.", "hi": "शायद देर हो जाए, तो मेरा इंतज़ार मत करना।" }
+  ],
+  "exercises": {
+    "mcq": [
+      { "id": "m1", "question": "Choose the correct sentence.", "options": ["He can plays cricket.", "He cans play cricket.", "He can play cricket.", "He can to play cricket."], "answer": 2, "explanation": "Modal + base verb, no -s and no 'to': He can play.", "explanationHindi": "Modal के बाद बिना -s और बिना to वाला V1 — He can play।" },
+      { "id": "m2", "question": "Your friend has a bad cough. Which gives advice?", "options": ["You should see a doctor.", "You can't see a doctor.", "You might see a doctor.", "You would see a doctor."], "answer": 0, "explanation": "'Should' is used for advice.", "explanationHindi": "सलाह देने के लिए 'should' (चाहिए) लगाते हैं।" },
+      { "id": "m3", "question": "Smoking is not allowed here. You ___ smoke in the hospital.", "options": ["don't have to", "must not", "needn't", "might not"], "answer": 1, "explanation": "'Must not' means something is forbidden.", "explanationHindi": "मना करने के लिए 'must not' लगता है।" },
+      { "id": "m4", "question": "Tomorrow is a holiday, so we ___ go to school.", "options": ["mustn't", "don't have to", "can't to", "shouldn't to"], "answer": 1, "explanation": "It is not necessary to go, so 'don't have to'. 'Mustn't' would mean going is forbidden.", "explanationHindi": "जाने की ज़रूरत नहीं है — 'don't have to'। 'mustn't' का मतलब होता कि जाना मना है।" },
+      { "id": "m5", "question": "Which is the most polite request?", "options": ["Give me the file.", "Could you give me the file, please?", "You must give me the file.", "You have to give me the file."], "answer": 1, "explanation": "'Could you…, please?' is a polite way to ask for something.", "explanationHindi": "'Could you…, please?' विनम्रता से कुछ माँगने का तरीका है।" },
+      { "id": "m6", "question": "When she was young, she ___ run very fast.", "options": ["can", "could", "may", "must"], "answer": 1, "explanation": "'Could' shows ability in the past.", "explanationHindi": "बीते समय की क्षमता के लिए 'could'।" },
+      { "id": "m7", "question": "Choose the correct question.", "options": ["Does she has to work on Sunday?", "Does she have to work on Sunday?", "Has she to works on Sunday?", "Do she have to work on Sunday?"], "answer": 1, "explanation": "'Have to' uses does in questions, and after does the verb is 'have'.", "explanationHindi": "Have to के सवाल में does लगता है, और does के बाद 'have' ही आता है, has नहीं।" },
+      { "id": "m8", "question": "Rohan's phone is switched off and he isn't answering. He ___ be in the cinema hall.", "options": ["must", "should", "would", "can"], "answer": 0, "explanation": "'Must' here shows a confident guess based on evidence.", "explanationHindi": "सबूत के आधार पर पक्का अंदाज़ा लगाने के लिए 'must' (ज़रूर… होगा)।" },
+      { "id": "m9", "question": "I missed the meeting. I ___ set an alarm.", "options": ["should have", "should", "must", "can have"], "answer": 0, "explanation": "'Should have + V3' shows regret about the past.", "explanationHindi": "बीती गलती पर पछतावे के लिए 'should have + V3' — मुझे अलार्म लगा लेना चाहिए था।" }
+    ],
+    "fillBlank": [
+      { "id": "f1", "sentence": "My little brother ___ count to hundred now. (ability, present)", "answer": "can", "accept": [], "hint": "ability", "explanation": "'Can' shows present ability." },
+      { "id": "f2", "sentence": "Last year I ___ work on Sundays because of the project. (obligation, past)", "answer": "had to", "accept": [], "hint": "past of must", "explanation": "Past obligation is expressed with 'had to'." },
+      { "id": "f3", "sentence": "___ I borrow your pen, sir? (formal permission, starts with M)", "answer": "May", "accept": [], "hint": "formal permission", "explanation": "'May I…?' is a formal way to ask for permission." },
+      { "id": "f4", "sentence": "She can ___ three languages. (speak)", "answer": "speak", "accept": [], "hint": "base form after modal", "explanation": "After a modal, the verb stays in the base form." },
+      { "id": "f5", "sentence": "You ___ eat so much sugar; it's bad for your teeth. (advice, negative, short form)", "answer": "shouldn't", "accept": ["should not"], "hint": "negative advice", "explanation": "Negative advice uses 'should not / shouldn't'." },
+      { "id": "f6", "sentence": "Take a jacket; it ___ get cold later. (possibility, starts with m, not 'may')", "answer": "might", "accept": [], "hint": "possibility", "explanation": "'Might' shows a possibility that is not certain." }
+    ],
+    "correction": [
+      { "id": "c1", "incorrect": "We should to respect our elders.", "correct": "We should respect our elders.", "accept": [], "explanation": "No 'to' after a modal." },
+      { "id": "c2", "incorrect": "Can she cooks biryani?", "correct": "Can she cook biryani?", "accept": [], "explanation": "In a modal question the main verb is in the base form." },
+      { "id": "c3", "incorrect": "He don't have to wear a uniform.", "correct": "He doesn't have to wear a uniform.", "accept": ["He does not have to wear a uniform."], "explanation": "With he/she/it, 'have to' takes 'doesn't' in the negative." },
+      { "id": "c4", "incorrect": "I will can finish it tomorrow.", "correct": "I will be able to finish it tomorrow.", "accept": ["I can finish it tomorrow."], "explanation": "Two modals cannot come together; use 'will be able to' for future ability." },
+      { "id": "c5", "incorrect": "She musted leave early yesterday.", "correct": "She had to leave early yesterday.", "accept": [], "explanation": "Must has no past form; use 'had to'." }
+    ]
+  }
+}

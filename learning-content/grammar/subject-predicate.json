@@ -1,0 +1,93 @@
+{
+  "slug": "subject-predicate",
+  "title": "Subject and Predicate",
+  "hindiTitle": "उद्देश्य और विधेय (Subject & Predicate)",
+  "category": "sentences",
+  "level": "A1",
+  "order": 10,
+  "summary": "Every sentence has two parts: who or what it is about (subject) and what we say about it (predicate).",
+  "hindiExplanation": "हर पूरे वाक्य के दो हिस्से होते हैं। पहला हिस्सा Subject (उद्देश्य) — जिसके बारे में बात हो रही है, जैसे 'Ravi', 'My mother', 'The bus'। दूसरा हिस्सा Predicate (विधेय) — subject के बारे में जो कहा जा रहा है, इसमें verb ज़रूर होता है, जैसे 'plays cricket', 'is late'। Subject ढूँढने के लिए verb से पहले 'कौन?' या 'क्या?' पूछिए — जो जवाब मिले वही subject है। अंग्रेज़ी में subject आमतौर पर verb से पहले आता है, और verb का रूप subject के हिसाब से बदलता है (He plays, They play)। हिंदी में हम कभी-कभी subject छोड़ देते हैं ('आ रहा हूँ'), पर अंग्रेज़ी में subject लिखना ज़रूरी है — 'I am coming'।",
+  "definition": "The subject is the person or thing a sentence is about; the predicate is the rest of the sentence, which contains the verb and tells us something about the subject.",
+  "rules": [
+    { "en": "Every complete English sentence needs a subject and a verb. Do not drop the subject as we often do in Hindi.", "hi": "अंग्रेज़ी के हर पूरे वाक्य में subject और verb दोनों ज़रूरी हैं। हिंदी की तरह 'आ रहा हूँ' जैसा subject छोड़ना नहीं चलता — 'I am coming' कहिए।" },
+    { "en": "To find the subject, ask 'Who?' or 'What?' before the verb.", "hi": "Subject पहचानने के लिए verb से पहले 'कौन?' या 'क्या?' पूछिए। 'Priya sings.' — कौन गाती है? Priya — यही subject है।" },
+    { "en": "The predicate always contains the main verb, and may also have an object, a complement or other details (place, time, manner).", "hi": "Predicate में मुख्य verb हमेशा होता है, साथ में object या जगह/समय/तरीक़ा भी हो सकता है — 'plays cricket in the park every evening'।" },
+    { "en": "The verb must agree with the subject: a singular subject takes a singular verb, a plural subject takes a plural verb.", "hi": "Verb subject के हिसाब से बदलता है — एकवचन subject के साथ 'He plays / She is', बहुवचन के साथ 'They play / They are'।" },
+    { "en": "A subject can be one word (Ravi), a long phrase (The tall boy in the blue shirt) or a pronoun (he, it, they).", "hi": "Subject एक शब्द भी हो सकता है (Ravi), लंबा वाक्यांश भी (The tall boy in the blue shirt), या pronoun (he, it, they)।" },
+    { "en": "In questions the subject usually comes after the helping verb: Is Ravi at home? In commands the subject 'you' is understood: (You) Sit down.", "hi": "सवाल में subject helping verb के बाद आता है — Is Ravi at home? आदेश वाले वाक्य में 'you' छिपा रहता है — (You) Sit down।" },
+    { "en": "When a sentence starts with 'It' or 'There' for weather, time or existence, keep that word — it fills the subject position.", "hi": "मौसम, समय या 'है/हैं' बताने वाले वाक्यों में 'It' या 'There' subject की जगह भरते हैं — It is raining, There is a temple near my house। इन्हें छोड़ा नहीं जाता।" }
+  ],
+  "formulas": [
+    { "formula": "Subject + Verb", "example": "The baby smiled." },
+    { "formula": "Subject + Verb + Object", "example": "Meena cooks dal." },
+    { "formula": "Subject + be + Complement", "example": "My father is a doctor." },
+    { "formula": "Subject + Verb + Object + Place + Time", "example": "We watched a film at the mall yesterday." },
+    { "formula": "Helping verb + Subject + Main verb …? (question)", "example": "Does Ravi play cricket?" },
+    { "formula": "It / There + be + … (dummy subject)", "example": "It is very hot today. / There are five people in my family." }
+  ],
+  "examples": {
+    "basic": [
+      { "en": "Birds fly.", "hi": "पक्षी उड़ते हैं। (Subject: Birds, Predicate: fly)" },
+      { "en": "Anjali is happy.", "hi": "अंजलि खुश है। (Subject: Anjali, Predicate: is happy)" },
+      { "en": "The shop opens at nine.", "hi": "दुकान नौ बजे खुलती है। (Subject: The shop)" },
+      { "en": "We live in Jaipur.", "hi": "हम जयपुर में रहते हैं। (Subject: We)" },
+      { "en": "It is raining.", "hi": "बारिश हो रही है। (Subject: It)" }
+    ],
+    "intermediate": [
+      { "en": "My younger brother wants a new cycle.", "hi": "मेरे छोटे भाई को नई साइकिल चाहिए। (Subject: My younger brother)" },
+      { "en": "The children in the park are flying kites.", "hi": "पार्क में बच्चे पतंग उड़ा रहे हैं। (Subject: The children in the park)" },
+      { "en": "There is a big banyan tree near our school.", "hi": "हमारे स्कूल के पास एक बड़ा बरगद का पेड़ है। (Subject position: There)" },
+      { "en": "Every student has a library card.", "hi": "हर छात्र के पास लाइब्रेरी कार्ड है। (Subject: Every student)" },
+      { "en": "Did your parents enjoy the trip to Goa?", "hi": "क्या तुम्हारे माता-पिता को गोवा की यात्रा में मज़ा आया? (Subject: your parents)" }
+    ],
+    "advanced": [
+      { "en": "The woman who runs the tea stall near the station knows everyone in the area.", "hi": "स्टेशन के पास चाय की दुकान चलाने वाली औरत इलाक़े में सबको जानती है। (Subject: The woman who runs the tea stall near the station)" },
+      { "en": "Learning a new language takes time and patience.", "hi": "नई भाषा सीखने में समय और धैर्य लगता है। (Subject: Learning a new language)" },
+      { "en": "What you said at the meeting surprised everyone.", "hi": "मीटिंग में तुमने जो कहा, उसने सबको हैरान कर दिया। (Subject: What you said at the meeting)" },
+      { "en": "Neither the manager nor his assistants were present at the meeting.", "hi": "न मैनेजर और न ही उसके सहायक मीटिंग में मौजूद थे। (Subject: Neither the manager nor his assistants — verb पास वाले subject 'assistants' से मिलता है)" },
+      { "en": "Under the old bridge lives a family of otters.", "hi": "पुराने पुल के नीचे ऊदबिलावों का एक परिवार रहता है। (Subject verb के बाद आया है: a family of otters)" }
+    ]
+  },
+  "correctIncorrect": [
+    { "incorrect": "Is very hot today.", "correct": "It is very hot today.", "why": "English needs a subject. For weather, use 'It' as the subject.", "whyHindi": "'आज बहुत गर्मी है' में हिंदी में subject नहीं दिखता, पर अंग्रेज़ी में 'It' लगाना ज़रूरी है।" },
+    { "incorrect": "Going to market.", "correct": "I am going to the market.", "why": "A complete sentence needs a subject (I) and a full verb (am going).", "whyHindi": "'बाज़ार जा रहा हूँ' — हिंदी में 'मैं' छोड़ देते हैं, अंग्रेज़ी में 'I am' लिखना ज़रूरी है।" },
+    { "incorrect": "My friends is coming tonight.", "correct": "My friends are coming tonight.", "why": "The subject 'My friends' is plural, so the verb must be plural: are.", "whyHindi": "Subject 'friends' बहुवचन है, इसलिए is नहीं, are लगेगा।" },
+    { "incorrect": "The boy with the red bags are my cousin.", "correct": "The boy with the red bags is my cousin.", "why": "The real subject is 'The boy' (singular), not 'bags'. The phrase 'with the red bags' does not change the verb.", "whyHindi": "असली subject 'The boy' है (एकवचन), 'bags' नहीं — इसलिए is लगेगा।" },
+    { "incorrect": "Are many people in the hall.", "correct": "There are many people in the hall.", "why": "To say something exists, start with 'There is / There are'.", "whyHindi": "'हॉल में बहुत लोग हैं' जैसे वाक्य There are से शुरू होते हैं।" },
+    { "incorrect": "My mother she is a teacher.", "correct": "My mother is a teacher.", "why": "Use the subject only once. 'My mother' and 'she' are the same person.", "whyHindi": "'My mother' और 'she' एक ही व्यक्ति हैं — subject दो बार मत लिखिए।" }
+  ],
+  "dailyUse": [
+    { "en": "I am on my way.", "hi": "मैं रास्ते में हूँ।" },
+    { "en": "The train is late again.", "hi": "ट्रेन फिर से लेट है।" },
+    { "en": "It is too cold today.", "hi": "आज बहुत ठंड है।" },
+    { "en": "There is no water in the bottle.", "hi": "बोतल में पानी नहीं है।" },
+    { "en": "My phone needs charging.", "hi": "मेरे फ़ोन को चार्ज करना है।" }
+  ],
+  "exercises": {
+    "mcq": [
+      { "id": "m1", "question": "What is the subject? 'The old man sat on the bench.'", "options": ["The old man", "sat", "on the bench", "sat on the bench"], "answer": 0, "explanation": "Who sat? The old man — so 'The old man' is the subject.", "explanationHindi": "कौन बैठा? The old man — यही subject है।" },
+      { "id": "m2", "question": "What is the predicate? 'My sister plays the guitar.'", "options": ["My sister", "My", "plays the guitar", "the guitar"], "answer": 2, "explanation": "The predicate is everything said about the subject, starting with the verb: plays the guitar.", "explanationHindi": "Subject के बारे में कही गई बात — 'plays the guitar' — predicate है।" },
+      { "id": "m3", "question": "Choose the complete sentence.", "options": ["Very tired today.", "Am very tired today.", "I am very tired today.", "Tired I today."], "answer": 2, "explanation": "Only 'I am very tired today.' has both a subject (I) and a verb (am).", "explanationHindi": "सिर्फ़ इसी वाक्य में subject (I) और verb (am) दोनों हैं।" },
+      { "id": "m4", "question": "Choose the correct verb: 'The pens on the table ___ mine.'", "options": ["is", "are", "am", "be"], "answer": 1, "explanation": "The subject is 'The pens' (plural), so we use 'are'.", "explanationHindi": "Subject 'The pens' बहुवचन है — are।" },
+      { "id": "m5", "question": "What is the subject? 'Is your father at home?'", "options": ["Is", "your father", "at home", "home"], "answer": 1, "explanation": "In a question, the subject comes after the helping verb: Is + your father.", "explanationHindi": "सवाल में subject helping verb के बाद आता है — your father।" },
+      { "id": "m6", "question": "Fill in: '___ is raining heavily in Mumbai.'", "options": ["There", "It", "This", "He"], "answer": 1, "explanation": "For weather we use 'It' as the subject.", "explanationHindi": "मौसम की बात में subject 'It' होता है।" },
+      { "id": "m7", "question": "What is the subject? 'Reading before bed helps me sleep.'", "options": ["Reading before bed", "me", "sleep", "helps"], "answer": 0, "explanation": "What helps me sleep? Reading before bed — an -ing phrase can be a subject.", "explanationHindi": "क्या मदद करता है? Reading before bed — यह पूरा हिस्सा subject है।" },
+      { "id": "m8", "question": "In 'Close the door.', the subject is…", "options": ["the door", "Close", "you (understood)", "there is no subject"], "answer": 2, "explanation": "In commands, the subject 'you' is not written but understood.", "explanationHindi": "आदेश वाले वाक्य में 'you' छिपा रहता है।" }
+    ],
+    "fillBlank": [
+      { "id": "f1", "sentence": "___ are five fans in our classroom. (There / It)", "answer": "There", "accept": [], "hint": "existence", "explanation": "To say that something exists, use 'There are'." },
+      { "id": "f2", "sentence": "The girls in my class ___ very friendly. (be)", "answer": "are", "accept": [], "hint": "plural subject", "explanation": "The subject 'The girls' is plural, so use 'are'." },
+      { "id": "f3", "sentence": "My uncle ___ in Dubai. (work)", "answer": "works", "accept": [], "hint": "singular subject, present", "explanation": "'My uncle' is singular (he), so the verb takes -s: works." },
+      { "id": "f4", "sentence": "___ is already eight o'clock! (It / There)", "answer": "It", "accept": [], "hint": "time", "explanation": "For time we use 'It' as the subject." },
+      { "id": "f5", "sentence": "The box of sweets ___ on the shelf. (be)", "answer": "is", "accept": [], "hint": "real subject = box", "explanation": "The subject is 'The box' (singular); 'of sweets' does not change the verb." },
+      { "id": "f6", "sentence": "Where ___ your parents live? (do / does)", "answer": "do", "accept": [], "hint": "plural subject in a question", "explanation": "The subject 'your parents' is plural, so the question uses 'do'." }
+    ],
+    "correction": [
+      { "id": "c1", "incorrect": "Is my birthday today.", "correct": "It is my birthday today.", "accept": ["Today is my birthday."], "explanation": "The sentence needs a subject; 'It' fills the subject position." },
+      { "id": "c2", "incorrect": "The students in the hall is waiting.", "correct": "The students in the hall are waiting.", "accept": [], "explanation": "The subject 'The students' is plural, so use 'are'." },
+      { "id": "c3", "incorrect": "My brother he works in a bank.", "correct": "My brother works in a bank.", "accept": [], "explanation": "Do not repeat the subject with a pronoun." },
+      { "id": "c4", "incorrect": "Coming in five minutes.", "correct": "I am coming in five minutes.", "accept": ["I'm coming in five minutes."], "explanation": "Add the subject and the helping verb: I am coming." },
+      { "id": "c5", "incorrect": "Is a post office near the bus stand.", "correct": "There is a post office near the bus stand.", "accept": [], "explanation": "To say that something exists, begin with 'There is'." }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "placement-v1",
+  "title": "Initial English Placement Check",
+  "note": "Platform estimate only. This is not an official CEFR certification.",
+  "passMark": 3,
+  "questions": [
+    { "id": "p1", "level": "PreA1", "prompt": "Which letter comes after 'C'?", "hindiHint": "'C' ke baad kaun sa letter aata hai?", "options": ["B", "D", "E", "F"], "answer": 1, "explanation": "The alphabet order is A, B, C, D… so D comes after C." },
+    { "id": "p2", "level": "PreA1", "prompt": "What colour is the sky on a clear day?", "hindiHint": "Saaf din mein aasmaan kis rang ka hota hai?", "options": ["Green", "Red", "Blue", "Black"], "answer": 2, "explanation": "The sky is blue (neela) on a clear day." },
+    { "id": "p3", "level": "PreA1", "prompt": "Choose the correct greeting for the morning.", "hindiHint": "Subah ke liye sahi abhivaadan chuniye.", "options": ["Good night", "Good morning", "Goodbye", "Good evening"], "answer": 1, "explanation": "We say 'Good morning' before noon." },
+    { "id": "p4", "level": "PreA1", "prompt": "'Seb' in English is…", "hindiHint": "'Seb' ko English mein kya kehte hain?", "options": ["Mango", "Banana", "Apple", "Grapes"], "answer": 2, "explanation": "Seb = Apple." },
+
+    { "id": "p5", "level": "A1", "prompt": "She ___ a teacher.", "hindiHint": "'She' ke saath 'to be' ka kaun sa roop lagega?", "options": ["am", "is", "are", "be"], "answer": 1, "explanation": "He/She/It takes 'is'." },
+    { "id": "p6", "level": "A1", "prompt": "I have ___ umbrella.", "hindiHint": "Vowel sound se pehle kaun sa article lagta hai?", "options": ["a", "an", "the", "—"], "answer": 1, "explanation": "'umbrella' starts with a vowel sound, so we use 'an'." },
+    { "id": "p7", "level": "A1", "prompt": "They ___ football every Sunday.", "hindiHint": "Aadat / routine ke liye Simple Present.", "options": ["plays", "playing", "play", "is play"], "answer": 2, "explanation": "Plural subject 'They' takes the base verb 'play' in Simple Present." },
+    { "id": "p8", "level": "A1", "prompt": "Which is the plural of 'child'?", "hindiHint": "'child' ka bahuvachan.", "options": ["childs", "children", "childes", "childrens"], "answer": 1, "explanation": "'child' has an irregular plural: 'children'." },
+
+    { "id": "p9", "level": "A2", "prompt": "Yesterday I ___ to the market.", "hindiHint": "'Yesterday' = beeta hua samay → Past tense.", "options": ["go", "goes", "went", "gone"], "answer": 2, "explanation": "Simple Past of 'go' is 'went'." },
+    { "id": "p10", "level": "A2", "prompt": "This box is ___ than that one.", "hindiHint": "Do cheezon ki tulna (comparison).", "options": ["heavy", "heavier", "heaviest", "more heavy"], "answer": 1, "explanation": "Comparing two things uses the comparative: heavy → heavier." },
+    { "id": "p11", "level": "A2", "prompt": "Look! It ___ outside.", "hindiHint": "'Look!' = abhi ho raha hai → Present Continuous.", "options": ["rains", "is raining", "rained", "rain"], "answer": 1, "explanation": "An action happening now uses Present Continuous: is raining." },
+    { "id": "p12", "level": "A2", "prompt": "The book is ___ the table.", "hindiHint": "Satah (surface) ke upar ke liye preposition.", "options": ["in", "at", "on", "into"], "answer": 2, "explanation": "'on' is used for something resting on a surface." },
+
+    { "id": "p13", "level": "B1", "prompt": "I ___ here since 2019.", "hindiHint": "'since' ke saath Present Perfect (Continuous).", "options": ["live", "am living", "have lived", "lived"], "answer": 2, "explanation": "An action that started in the past and continues now, with 'since', uses Present Perfect: have lived." },
+    { "id": "p14", "level": "B1", "prompt": "If it rains tomorrow, we ___ at home.", "hindiHint": "First conditional: If + present, will + verb.", "options": ["stay", "will stay", "would stay", "stayed"], "answer": 1, "explanation": "First conditional: If + simple present, will + base verb." },
+    { "id": "p15", "level": "B1", "prompt": "The letter ___ by Ravi yesterday.", "hindiHint": "Passive voice, past tense.", "options": ["wrote", "was written", "is written", "has wrote"], "answer": 1, "explanation": "Simple Past passive: was/were + past participle → was written." },
+    { "id": "p16", "level": "B1", "prompt": "You ___ wear a helmet. It's the law.", "hindiHint": "Kanooni zaroorat (obligation) ke liye modal.", "options": ["might", "must", "could", "would"], "answer": 1, "explanation": "'must' expresses a strong obligation." },
+
+    { "id": "p17", "level": "B2", "prompt": "If I ___ you, I would accept the offer.", "hindiHint": "Second conditional mein 'be' ka roop.", "options": ["am", "was being", "were", "had been"], "answer": 2, "explanation": "In the second conditional we use 'were' for all subjects: If I were you…" },
+    { "id": "p18", "level": "B2", "prompt": "She said that she ___ the report the day before.", "hindiHint": "Indirect speech mein tense ek kadam peeche jaata hai.", "options": ["finishes", "has finished", "had finished", "will finish"], "answer": 2, "explanation": "Reported speech backshifts Simple Past to Past Perfect: had finished." },
+    { "id": "p19", "level": "B2", "prompt": "We need to ___ the meeting until next week.", "hindiHint": "'Taalna' (postpone) ka phrasal verb.", "options": ["put off", "put on", "put up", "put out"], "answer": 0, "explanation": "'put off' means to postpone." },
+    { "id": "p20", "level": "B2", "prompt": "Not only ___ late, but he also forgot the documents.", "hindiHint": "'Not only' se shuru hone par inversion hota hai.", "options": ["he was", "was he", "he is", "is he"], "answer": 1, "explanation": "After a negative adverbial at the start ('Not only'), the auxiliary comes before the subject: was he." }
+  ]
+}

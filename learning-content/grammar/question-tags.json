@@ -1,0 +1,93 @@
+{
+  "slug": "question-tags",
+  "title": "Question Tags",
+  "hindiTitle": "प्रश्नवाचक टैग (Question Tags — है ना?)",
+  "category": "sentences",
+  "level": "B1",
+  "order": 19,
+  "summary": "Short questions added at the end of a sentence (isn't it?, don't you?, can she?) to check information or ask for agreement.",
+  "hindiExplanation": "Question tag वह छोटा सा सवाल है जो वाक्य के आख़िर में लगता है — हिंदी के 'है ना?', 'नहीं क्या?' जैसा। बहुत से भारतीय हर वाक्य के बाद 'isn't it?' या 'no?' लगा देते हैं, जो गलत है। सही नियम: वाक्य positive हो तो tag negative, और वाक्य negative हो तो tag positive। Tag में वाक्य वाला ही helping verb (is, are, can, will, has…) आता है और subject की जगह pronoun (he, she, it, they)। अगर वाक्य में helping verb नहीं है तो do/does/did लगाते हैं — She sings well, doesn't she? कुछ ख़ास tag याद रखें: I am → aren't I?, Let's → shall we?, आदेश वाले वाक्य → will you?",
+  "definition": "A question tag is a short question (auxiliary + pronoun) added to the end of a statement to check information or invite agreement. A positive statement normally takes a negative tag, and a negative statement takes a positive tag.",
+  "rules": [
+    { "en": "Positive statement → negative tag; negative statement → positive tag: You are tired, aren't you? You aren't tired, are you?", "hi": "वाक्य हाँ वाला हो तो tag ना वाला, और वाक्य ना वाला हो तो tag हाँ वाला — You are tired, aren't you? / You aren't tired, are you?" },
+    { "en": "Repeat the auxiliary or modal from the sentence (is, are, was, have, can, will, should…). If there is no auxiliary, use do/does/did according to the tense: He plays chess, doesn't he? They went home, didn't they?", "hi": "Tag में वाक्य का ही helping verb या modal दोहराएँ। Helping verb न हो तो tense के हिसाब से do/does/did — He plays, doesn't he? They went, didn't they?" },
+    { "en": "The tag always uses a pronoun, not a noun: Priya is a doctor, isn't she? 'This/that' become 'it'; 'these/those' become 'they'; 'everyone/somebody' usually become 'they'.", "hi": "Tag में नाम नहीं, pronoun आता है — Priya → she। This/that → it, these/those → they, everyone/somebody → they।" },
+    { "en": "Words like never, hardly, seldom, nobody and nothing make the sentence negative, so the tag is positive: He never lies, does he? Nobody called, did they?", "hi": "Never, hardly, seldom, nobody, nothing वाक्य को negative बना देते हैं, इसलिए tag positive होगा — He never lies, does he?" },
+    { "en": "Special tags: I am → aren't I? | Let's → shall we? | Imperatives (orders/requests) → will you? / won't you? / can you? / could you? | Negative imperative (Don't…) → will you? | There is → isn't there?", "hi": "ख़ास tag: I am → aren't I? (amn't I नहीं) | Let's → shall we? | आदेश/निवेदन → will you? / could you? | Don't… → will you? | There is → isn't there?" },
+    { "en": "Intonation: a falling tone on the tag means you are fairly sure and want agreement; a rising tone means you are not sure and really want an answer.", "hi": "बोलने का लहजा: tag पर आवाज़ नीचे जाए तो आप पक्के हैं और बस हामी चाहते हैं; आवाज़ ऊपर जाए तो आप सच में पूछ रहे हैं क्योंकि पक्का नहीं पता।" }
+  ],
+  "formulas": [
+    { "formula": "Positive statement, + auxiliary + n't + pronoun?", "example": "The train is late, isn't it?" },
+    { "formula": "Negative statement, + auxiliary + pronoun?", "example": "You can't swim, can you?" },
+    { "formula": "Present/past simple statement (no auxiliary), + don't/doesn't/didn't + pronoun?", "example": "Your father works in a bank, doesn't he?" },
+    { "formula": "I am …, aren't I?", "example": "I'm next in the queue, aren't I?" },
+    { "formula": "Let's + V1 …, shall we?", "example": "Let's order some chai, shall we?" },
+    { "formula": "Imperative (V1 / Don't + V1) …, will you?", "example": "Close the door, will you? / Don't be late, will you?" }
+  ],
+  "examples": {
+    "basic": [
+      { "en": "It's hot today, isn't it?", "hi": "आज गर्मी है, है ना?" },
+      { "en": "You are Ankit, aren't you?", "hi": "तुम अंकित हो, है ना?" },
+      { "en": "She can't drive, can she?", "hi": "वह गाड़ी नहीं चला सकती, है ना?" },
+      { "en": "They like samosas, don't they?", "hi": "उन्हें समोसे पसंद हैं, है ना?" },
+      { "en": "He isn't at home, is he?", "hi": "वह घर पर नहीं है, है क्या?" }
+    ],
+    "intermediate": [
+      { "en": "India won the match yesterday, didn't it?", "hi": "कल भारत मैच जीत गया था, है ना?" },
+      { "en": "You have finished your homework, haven't you?", "hi": "तुमने अपना होमवर्क ख़त्म कर लिया है, है ना?" },
+      { "en": "Let's go for a walk after dinner, shall we?", "hi": "खाने के बाद टहलने चलें, क्यों?" },
+      { "en": "There is a bank near the station, isn't there?", "hi": "स्टेशन के पास एक बैंक है, है ना?" },
+      { "en": "Your mother will come for Raksha Bandhan, won't she?", "hi": "तुम्हारी माँ रक्षाबंधन पर आएँगी, है ना?" }
+    ],
+    "advanced": [
+      { "en": "I'm invited to the reception too, aren't I?", "hi": "मुझे भी रिसेप्शन में बुलाया गया है, है ना?" },
+      { "en": "Nobody noticed the mistake, did they?", "hi": "किसी ने गलती पर ध्यान नहीं दिया, है ना?" },
+      { "en": "He hardly ever visits his village, does he?", "hi": "वह अपने गाँव मुश्किल से ही जाता है, है ना?" },
+      { "en": "Don't forget to lock the gate, will you?", "hi": "गेट पर ताला लगाना मत भूलना, ठीक है?" },
+      { "en": "Pass me the pickle, could you?", "hi": "ज़रा अचार देना, दोगे?" }
+    ]
+  },
+  "correctIncorrect": [
+    { "incorrect": "You are coming to the party, isn't it?", "correct": "You are coming to the party, aren't you?", "why": "The tag must use the same auxiliary (are) and the subject pronoun (you); 'isn't it' does not fit every sentence.", "whyHindi": "हर वाक्य पर 'isn't it?' नहीं लगता। Tag में वाक्य का helping verb (are) और pronoun (you) आएगा।" },
+    { "incorrect": "She works in Bengaluru, isn't she?", "correct": "She works in Bengaluru, doesn't she?", "why": "There is no auxiliary in a present simple sentence, so use does/doesn't.", "whyHindi": "Present simple में helping verb नहीं दिखता, इसलिए tag में doesn't लगेगा।" },
+    { "incorrect": "I am right, amn't I?", "correct": "I am right, aren't I?", "why": "The standard tag for 'I am' is 'aren't I?'.", "whyHindi": "'I am' का tag 'aren't I?' होता है; 'amn't I' इस्तेमाल नहीं होता।" },
+    { "incorrect": "He never comes late, doesn't he?", "correct": "He never comes late, does he?", "why": "'Never' makes the sentence negative, so the tag is positive.", "whyHindi": "'Never' वाक्य को negative बनाता है, इसलिए tag positive — does he?" },
+    { "incorrect": "Let's start the meeting, don't we?", "correct": "Let's start the meeting, shall we?", "why": "The tag for 'Let's' is 'shall we?'.", "whyHindi": "'Let's' वाले वाक्य का tag हमेशा 'shall we?' होता है।" },
+    { "incorrect": "Ravi is your cousin, isn't Ravi?", "correct": "Ravi is your cousin, isn't he?", "why": "Tags use pronouns, not names.", "whyHindi": "Tag में नाम नहीं, pronoun (he) आता है।" }
+  ],
+  "dailyUse": [
+    { "en": "Nice weather, isn't it?", "hi": "मौसम अच्छा है, है ना?" },
+    { "en": "You've met my wife, haven't you?", "hi": "आप मेरी पत्नी से मिल चुके हैं, है ना?" },
+    { "en": "The shop closes at nine, doesn't it?", "hi": "दुकान नौ बजे बंद होती है, है ना?" },
+    { "en": "Let's take a selfie, shall we?", "hi": "चलो एक सेल्फ़ी लें, क्यों?" },
+    { "en": "You won't tell anyone, will you?", "hi": "तुम किसी को बताओगे तो नहीं, है ना?" }
+  ],
+  "exercises": {
+    "mcq": [
+      { "id": "m1", "question": "You are from Patna, ___?", "options": ["isn't it", "aren't you", "are you", "don't you"], "answer": 1, "explanation": "Positive sentence with 'are' → negative tag 'aren't you?'.", "explanationHindi": "वाक्य positive और verb 'are' — tag aren't you?" },
+      { "id": "m2", "question": "He doesn't eat meat, ___?", "options": ["does he", "doesn't he", "is he", "isn't it"], "answer": 0, "explanation": "Negative sentence → positive tag with the same auxiliary: does he?", "explanationHindi": "वाक्य negative है, इसलिए tag positive — does he?" },
+      { "id": "m3", "question": "They went to Goa last month, ___?", "options": ["don't they", "weren't they", "didn't they", "did they"], "answer": 2, "explanation": "Past simple with no auxiliary → 'didn't they?'.", "explanationHindi": "Past simple में tag के लिए didn't — didn't they?" },
+      { "id": "m4", "question": "I'm late again, ___?", "options": ["amn't I", "aren't I", "am I not it", "isn't it"], "answer": 1, "explanation": "The tag for 'I am' is 'aren't I?'.", "explanationHindi": "'I am' का tag aren't I?" },
+      { "id": "m5", "question": "Let's play carrom, ___?", "options": ["will we", "don't we", "shall we", "won't you"], "answer": 2, "explanation": "'Let's' takes 'shall we?'.", "explanationHindi": "Let's के साथ shall we?" },
+      { "id": "m6", "question": "Nobody was at home, ___?", "options": ["wasn't it", "were they", "weren't they", "was he"], "answer": 1, "explanation": "'Nobody' makes the sentence negative, so the tag is positive; 'nobody' becomes 'they' (with 'were').", "explanationHindi": "Nobody से वाक्य negative है, इसलिए tag positive; nobody → they — were they?" },
+      { "id": "m7", "question": "Don't make noise in the library, ___?", "options": ["do you", "will you", "don't you", "shall we"], "answer": 1, "explanation": "A negative imperative takes 'will you?'.", "explanationHindi": "Don't… वाले आदेश का tag will you?" },
+      { "id": "m8", "question": "There are enough chairs for everyone, ___?", "options": ["aren't they", "isn't it", "aren't there", "are there"], "answer": 2, "explanation": "With 'there are', the tag repeats 'there': aren't there?", "explanationHindi": "'There are' का tag aren't there? — there ही दोहराया जाता है।" },
+      { "id": "m9", "question": "You're asking because you are not sure. How should your voice go on the tag 'isn't it?'", "options": ["Falling", "Rising", "Silent", "It doesn't matter"], "answer": 1, "explanation": "A rising tone shows a real question; a falling tone just asks for agreement.", "explanationHindi": "सच में पूछना हो तो आवाज़ ऊपर (rising); बस हामी चाहिए तो नीचे (falling)।" }
+    ],
+    "fillBlank": [
+      { "id": "f1", "sentence": "Your brother plays the guitar, ___? (tag)", "answer": "doesn't he", "accept": [], "hint": "present simple, he", "explanation": "Present simple with he → 'doesn't he?'." },
+      { "id": "f2", "sentence": "You can speak Marathi, ___? (tag)", "answer": "can't you", "accept": [], "hint": "modal can", "explanation": "Repeat the modal 'can' in the negative: can't you?" },
+      { "id": "f3", "sentence": "She has never been to Kashmir, ___? (tag)", "answer": "has she", "accept": [], "hint": "never = negative", "explanation": "'Never' makes the sentence negative, so the tag is positive: has she?" },
+      { "id": "f4", "sentence": "This is your seat, ___? (tag)", "answer": "isn't it", "accept": ["is it not"], "hint": "this → it", "explanation": "'This' becomes 'it' in the tag." },
+      { "id": "f5", "sentence": "The guests won't arrive before eight, ___? (tag)", "answer": "will they", "accept": [], "hint": "won't = will not", "explanation": "Negative 'won't' → positive tag 'will they?'." },
+      { "id": "f6", "sentence": "Switch off the fan, ___? (tag for a request, use 'will')", "answer": "will you", "accept": ["won't you"], "hint": "imperative", "explanation": "Imperatives take 'will you?' (or 'won't you?' for a friendly invitation)." }
+    ],
+    "correction": [
+      { "id": "c1", "incorrect": "You like cricket, isn't it?", "correct": "You like cricket, don't you?", "accept": [], "explanation": "Present simple with 'you' → 'don't you?'." },
+      { "id": "c2", "incorrect": "She was at the wedding, isn't she?", "correct": "She was at the wedding, wasn't she?", "accept": [], "explanation": "The tag must keep the same tense: was → wasn't." },
+      { "id": "c3", "incorrect": "Let's have lunch, will we?", "correct": "Let's have lunch, shall we?", "accept": [], "explanation": "The tag for 'Let's' is 'shall we?'." },
+      { "id": "c4", "incorrect": "He seldom complains, doesn't he?", "correct": "He seldom complains, does he?", "accept": [], "explanation": "'Seldom' is negative in meaning, so the tag is positive." },
+      { "id": "c5", "incorrect": "The children have eaten, haven't the children?", "correct": "The children have eaten, haven't they?", "accept": [], "explanation": "Use a pronoun (they) in the tag." }
+    ]
+  }
+}

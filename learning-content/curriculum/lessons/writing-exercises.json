@@ -1,0 +1,87 @@
+{
+  "slug": "writing-exercises",
+  "kind": "lesson",
+  "title": "Writing Exercises",
+  "hindiTitle": "लेखन अभ्यास",
+  "minutes": 20,
+  "intro": {
+    "en": "Move from single sentences to short paragraphs, messages and notices. You will learn connectors that join ideas smoothly and see model texts you can adapt for school, office and family life.",
+    "hi": "अकेले वाक्यों से आगे बढ़कर छोटे पैराग्राफ़, मैसेज और सूचनाएँ लिखना सीखिए। आप जोड़ने वाले शब्द (connectors) सीखेंगे जो विचारों को आपस में आसानी से जोड़ते हैं, और ऐसे नमूने देखेंगे जिन्हें स्कूल, ऑफ़िस और घर के लिए बदलकर इस्तेमाल कर सकते हैं।"
+  },
+  "sections": [
+    {
+      "heading": "Connectors: joining your ideas",
+      "en": "Short, separate sentences sound childish. Connectors show how ideas are related — adding, contrasting, giving reasons, showing results and ordering events.",
+      "hi": "छोटे-छोटे अलग वाक्य बच्चों जैसे लगते हैं। Connectors बताते हैं कि दो बातें आपस में कैसे जुड़ी हैं — कुछ जोड़ना है, उल्टी बात कहनी है, कारण बताना है, नतीजा बताना है या क्रम दिखाना है।",
+      "table": {
+        "columns": ["Purpose", "Connectors", "Example"],
+        "rows": [
+          ["Adding", "and, also, besides, moreover", "The hotel was clean. Moreover, the staff were friendly."],
+          ["Contrast", "but, however, although", "Although it was raining, we went for a walk."],
+          ["Reason", "because, since, as", "I stayed home because I had a fever."],
+          ["Result", "so, therefore, as a result", "The road was blocked, so we took the metro."],
+          ["Order", "first, then, after that, finally", "First, boil the water. Then add the tea leaves."],
+          ["Example", "for example, such as, like", "I enjoy festivals such as Holi and Onam."]
+        ]
+      },
+      "rules": [
+        { "en": "Don't use 'although' and 'but' together: 'Although he is rich, he is simple' (no 'but').", "hi": "Although और but एक साथ नहीं: 'Although he is rich, he is simple' — 'but' नहीं लगेगा। हिंदी के 'हालाँकि… पर' की नक़ल मत कीजिए।" },
+        { "en": "Put a comma after 'However' at the start of a sentence.", "hi": "वाक्य की शुरुआत में However के बाद comma लगाइए।" }
+      ]
+    },
+    {
+      "heading": "From sentences to a paragraph",
+      "en": "A paragraph has one main idea. Start with a topic sentence, add two to four supporting sentences with details, and end with a closing sentence. Use connectors to link them.",
+      "hi": "एक पैराग्राफ़ में एक ही मुख्य बात होती है। पहला वाक्य (topic sentence) बताता है कि पैराग्राफ़ किस बारे में है; फिर दो-चार वाक्य उसकी जानकारी देते हैं; और आख़िरी वाक्य बात को समेटता है। नीचे देखिए कि अलग-अलग वाक्य connectors से कैसे एक पैराग्राफ़ बन जाते हैं।",
+      "examples": [
+        { "en": "Before: My favourite festival is Diwali. We clean the house. We light diyas. We eat sweets. I like it.", "hi": "पहले: छोटे-छोटे टूटे वाक्य, बिना जुड़ाव के।" },
+        { "en": "After: My favourite festival is Diwali. A week before the festival, we clean and decorate the whole house. On the evening of Diwali, we light diyas and visit our neighbours with boxes of sweets. Although the crackers are fun, I now prefer a quiet, green celebration. For me, Diwali is mainly about family and togetherness.", "hi": "बाद में: वही बातें connectors (A week before, On the evening of, Although, For me) से जुड़कर एक सुंदर पैराग्राफ़ बन गईं।", "note": "Topic sentence → details → closing sentence." }
+      ],
+      "rules": [
+        { "en": "One paragraph = one main idea.", "hi": "एक पैराग्राफ़ = एक मुख्य विचार।" },
+        { "en": "Begin with a clear topic sentence.", "hi": "शुरुआत साफ़ topic sentence से कीजिए।" },
+        { "en": "Vary sentence beginnings: don't start every line with 'I' or 'Then'.", "hi": "हर वाक्य I या Then से शुरू मत कीजिए — शुरुआत बदलते रहिए।" }
+      ]
+    },
+    {
+      "heading": "Writing a short message",
+      "en": "Messages to a colleague, teacher or family member should be short and clear: greeting, purpose, details, closing. Here are two models.",
+      "hi": "सहकर्मी, टीचर या घरवालों को मैसेज छोटा और साफ़ होना चाहिए: अभिवादन, मकसद, ज़रूरी जानकारी, और अंत। नीचे दो नमूने हैं।",
+      "examples": [
+        { "en": "Hi Ankit, I'm stuck in traffic near Silk Board and will reach the office by 10:30. Could you please start the client call and share the screen? I'll join as soon as I arrive. Thanks, Deepa", "hi": "सहकर्मी को मैसेज: ट्रैफ़िक में फँसी हूँ, 10:30 तक पहुँचूँगी; क्लाइंट कॉल शुरू कर दो, मैं पहुँचते ही जुड़ जाऊँगी।", "note": "Office message" },
+        { "en": "Dear Ma'am, my son Aarav (Class 6-B) has a high fever, so he will not attend school today and tomorrow. Kindly excuse his absence. I will send the doctor's note on Monday. Regards, Sanjay Mehra", "hi": "टीचर को मैसेज: बेटे को तेज़ बुख़ार है, आज-कल स्कूल नहीं आएगा; सोमवार को डॉक्टर का पर्चा भेज दूँगा।", "note": "Message to a teacher" }
+      ]
+    },
+    {
+      "heading": "Writing a notice",
+      "en": "A notice informs many people at once. It needs a heading, the name of the organisation, the date, the main information (what, when, where, who) and the writer's name and post. Keep it under 60 words.",
+      "hi": "Notice (सूचना) एक साथ बहुत से लोगों को जानकारी देने के लिए होती है। इसमें संस्था का नाम, NOTICE शब्द, तारीख़, शीर्षक, मुख्य जानकारी (क्या, कब, कहाँ, किसके लिए) और लिखने वाले का नाम व पद होना चाहिए। इसे 50-60 शब्दों में रखिए।",
+      "examples": [
+        { "en": "GREEN PARK RESIDENTS' WELFARE ASSOCIATION — NOTICE — 12 March — WATER SUPPLY SHUTDOWN: All residents are informed that the water supply will be stopped on Sunday, 16 March, from 10 a.m. to 4 p.m. for tank cleaning. Please store enough water in advance. We regret the inconvenience. — R. K. Sharma, Secretary", "hi": "सोसाइटी की सूचना: रविवार 16 मार्च को सुबह 10 से शाम 4 बजे तक टंकी की सफ़ाई के लिए पानी बंद रहेगा; पहले से पानी भरकर रखें।" }
+      ],
+      "rules": [
+        { "en": "Use the passive or formal voice: 'Residents are informed…', 'Students are requested…'.", "hi": "औपचारिक भाषा: 'Residents are informed…', 'Students are requested…'।" },
+        { "en": "Answer what, when, where and who in the body.", "hi": "क्या, कब, कहाँ और किसके लिए — ये सब ज़रूर लिखिए।" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "rewrite", "prompt": "Join with 'because': I was late. My bus broke down.", "answer": "I was late because my bus broke down.", "accept": [], "explanation": "Reason → because." },
+    { "id": "p2", "type": "rewrite", "prompt": "Join with 'so': It was raining heavily. The match was cancelled.", "answer": "It was raining heavily, so the match was cancelled.", "accept": ["It was raining heavily so the match was cancelled."], "explanation": "Result → so." },
+    { "id": "p3", "type": "rewrite", "prompt": "Join with 'although' (at the start): She was tired. She finished the work.", "answer": "Although she was tired, she finished the work.", "accept": ["Although she was tired she finished the work."], "explanation": "Although + clause, main clause — no 'but'." },
+    { "id": "p4", "type": "fill", "prompt": "The food was tasty. ___, it was too expensive. (contrast, formal)", "answer": "However", "accept": [], "explanation": "However = contrast, starts a new sentence." },
+    { "id": "p5", "type": "rewrite", "prompt": "Correct the sentence: Although he is rich, but he is very simple.", "answer": "Although he is rich, he is very simple.", "accept": ["He is rich, but he is very simple.", "Although he is rich he is very simple."], "explanation": "Don't use although and but together." },
+    { "id": "p6", "type": "translate", "prompt": "सभी छात्रों को सूचित किया जाता है कि कल स्कूल बंद रहेगा।", "answer": "All students are informed that the school will remain closed tomorrow.", "accept": ["All the students are informed that the school will remain closed tomorrow.", "All students are informed that the school will be closed tomorrow.", "All students are informed that school will remain closed tomorrow.", "All students are informed that school will be closed tomorrow."], "explanation": "Notice style: '… are informed that…'." },
+    { "id": "p7", "type": "fill", "prompt": "___, boil the milk. Then add sugar. (क्रम का पहला शब्द)", "answer": "First", "accept": ["Firstly", "First of all"], "explanation": "Sequence: First → Then → Finally." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Which connector shows a result?", "options": ["because", "although", "therefore", "for example"], "answer": 2, "explanation": "Therefore = as a result.", "explanationHindi": "Therefore नतीजा बताता है (इसलिए)।" },
+    { "id": "q2", "question": "Which sentence is correct?", "options": ["Although it was late, but we waited.", "Although it was late, we waited.", "Although it was late, so we waited.", "It was late, although but we waited."], "answer": 1, "explanation": "Although does not take 'but'.", "explanationHindi": "Although के साथ but नहीं लगता।" },
+    { "id": "q3", "question": "The first sentence of a paragraph, which gives the main idea, is the…", "options": ["closing sentence", "topic sentence", "supporting detail", "connector"], "answer": 1, "explanation": "The topic sentence states the main idea.", "explanationHindi": "पैराग्राफ़ का मुख्य विचार topic sentence बताता है।" },
+    { "id": "q4", "question": "Which is NOT needed in a notice?", "options": ["Date", "Heading", "The writer's name", "A long personal story"], "answer": 3, "explanation": "Notices are short and factual.", "explanationHindi": "Notice छोटी और तथ्य वाली होती है; निजी कहानी नहीं।" },
+    { "id": "q5", "question": "I like sweets ___ jalebi and rasgulla.", "options": ["such as", "however", "therefore", "although"], "answer": 0, "explanation": "'Such as' introduces examples.", "explanationHindi": "उदाहरण देने के लिए such as।" },
+    { "id": "q6", "question": "Choose the best formal notice opening.", "options": ["Hey everyone!", "All employees are informed that…", "Listen guys, …", "I want to say that…"], "answer": 1, "explanation": "Notices use formal language.", "explanationHindi": "Notice में औपचारिक भाषा होती है।" },
+    { "id": "q7", "question": "We missed the train. ___, we took a taxi.", "options": ["Although", "As a result", "Because", "Such as"], "answer": 1, "explanation": "The taxi is the result of missing the train.", "explanationHindi": "ट्रेन छूटने का नतीजा टैक्सी लेना है — As a result।" },
+    { "id": "q8", "question": "What is a good order for a short message?", "options": ["Closing → details → greeting", "Greeting → purpose → details → closing", "Details only", "Purpose → greeting → closing → details"], "answer": 1, "explanation": "Greeting, purpose, details, closing.", "explanationHindi": "अभिवादन, मकसद, जानकारी, फिर अंत।" }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "slug": "email-writing",
+  "kind": "lesson",
+  "title": "Email Writing",
+  "hindiTitle": "ईमेल लिखना",
+  "minutes": 30,
+  "intro": {
+    "en": "Write clear, professional emails that get read and answered: strong subject lines, the right greeting and closing, a logical structure, and the right level of formality. You will study three complete model emails — a leave request, a follow-up and a complaint.",
+    "hi": "ऐसे साफ़ और प्रोफ़ेशनल ईमेल लिखना सीखिए जिन्हें लोग पढ़ें और जवाब दें: असरदार subject line, सही अभिवादन और समापन, तर्कसंगत ढाँचा, और सही स्तर की औपचारिकता। आप तीन पूरे नमूना ईमेल भी पढ़ेंगे — छुट्टी का आवेदन, follow-up और शिकायत।"
+  },
+  "sections": [
+    {
+      "heading": "Structure and subject lines",
+      "en": "A good work email follows a simple shape: subject line → greeting → purpose in the first line → details → clear action or request → closing → signature. The subject line should tell the reader what the email is about and, ideally, what you need — before they open it.",
+      "hi": "अच्छे ऑफ़िस ईमेल का ढाँचा सीधा होता है: subject → अभिवादन → पहली लाइन में मक़सद → ब्योरा → साफ़ अनुरोध या अगला क़दम → समापन → हस्ताक्षर। Subject line ऐसी हो कि पाठक ईमेल खोले बिना समझ जाए कि बात किस बारे में है और आपको उनसे क्या चाहिए। 'Hi', 'Urgent' या ख़ाली subject वाले ईमेल अक्सर अनदेखे रह जाते हैं।",
+      "table": {
+        "columns": ["Weak subject", "Strong subject"],
+        "rows": [
+          ["Leave", "Leave request: 14–16 March (family wedding)"],
+          ["Urgent!!!", "Action needed by 4 p.m.: approve vendor invoice #4471"],
+          ["Regarding the meeting", "Rescheduled: Q3 review moved to Thursday, 11 a.m."],
+          ["Problem", "Complaint: duplicate debit on account ending 2290"],
+          ["Follow up", "Following up: revised quote for group health renewal"]
+        ]
+      },
+      "rules": [
+        { "en": "State your purpose in the first one or two lines — busy readers may stop there.", "hi": "मक़सद पहली एक-दो लाइनों में बता दीजिए — व्यस्त पाठक शायद वहीं तक पढ़े।" },
+        { "en": "One email, one topic. If you have two unrelated requests, send two emails.", "hi": "एक ईमेल में एक ही विषय। दो अलग-अलग अनुरोध हों तो दो ईमेल भेजिए।" },
+        { "en": "Use short paragraphs (2–4 lines) and bullet points for lists or steps.", "hi": "छोटे पैराग्राफ़ (2–4 लाइन) रखिए और सूची या चरणों के लिए bullet points लगाइए।" }
+      ]
+    },
+    {
+      "heading": "Openings, closings and formality",
+      "en": "Your greeting and closing set the tone. Match them to your relationship with the reader: a first email to a client is formal; a reply to a teammate can be friendly. Avoid outdated phrases such as 'Respected Sir' and 'PFA' in international emails.",
+      "hi": "अभिवादन और समापन से ईमेल का लहजा तय होता है। पाठक से आपका रिश्ता देखकर इन्हें चुनिए — क्लाइंट को पहला ईमेल औपचारिक हो, टीम के साथी को जवाब दोस्ताना हो सकता है। 'Respected Sir', 'PFA', 'Please find the attached herewith' जैसे पुराने ढर्रे के वाक्य अंतरराष्ट्रीय ईमेल में पुराने और अटपटे लगते हैं।",
+      "table": {
+        "columns": ["Part", "Formal", "Neutral / informal"],
+        "rows": [
+          ["Greeting", "Dear Ms Rao, / Dear Mr Sharma,", "Hi Kiran, / Hello team,"],
+          ["Opening line", "I am writing to request…", "Just a quick note about…"],
+          ["Reply opening", "Thank you for your email regarding…", "Thanks for getting back to me."],
+          ["Attachment", "Please find attached the signed agreement.", "I've attached the deck."],
+          ["Request", "I would be grateful if you could…", "Could you…?"],
+          ["Closing line", "I look forward to hearing from you.", "Let me know if you have any questions."],
+          ["Sign-off", "Yours sincerely, / Kind regards,", "Best, / Thanks,"]
+        ]
+      },
+      "rules": [
+        { "en": "Use the person's surname with Mr/Ms in formal emails; use 'Ms' when you don't know a woman's marital status.", "hi": "औपचारिक ईमेल में Mr/Ms के साथ surname लगाइए; महिला के लिए 'Ms' सबसे सुरक्षित है।" },
+        { "en": "'Please find attached' is enough — don't add 'herewith' or 'the attached'.", "hi": "'Please find attached' काफ़ी है — 'herewith' जोड़ने की ज़रूरत नहीं।" },
+        { "en": "Never write an important email in all capital letters; it reads as shouting.", "hi": "पूरा ईमेल CAPITAL LETTERS में मत लिखिए — यह चिल्लाने जैसा लगता है।" }
+      ]
+    },
+    {
+      "heading": "Model email 1: Leave request",
+      "en": "A leave request should give dates, reason (briefly), how work will be covered, and a clear request for approval. Read each part of this model.",
+      "hi": "छुट्टी के आवेदन में तारीख़ें, छोटा सा कारण, आपकी ग़ैरमौजूदगी में काम कौन संभालेगा, और मंज़ूरी का साफ़ अनुरोध होना चाहिए। लंबी-चौड़ी भावुक कहानी या 'I beg to state' जैसी स्कूल वाली भाषा की ज़रूरत नहीं। नमूने का हर हिस्सा देखिए।",
+      "examples": [
+        { "en": "Subject: Leave request: 14–16 March (family wedding)", "hi": "विषय में तारीख़ और कारण दोनों हैं।", "note": "Subject" },
+        { "en": "Dear Suresh,", "hi": "अपने मैनेजर को नाम से संबोधित करना आजकल सामान्य है।", "note": "Greeting" },
+        { "en": "I would like to request three days of annual leave from Wednesday 14 March to Friday 16 March to attend my cousin's wedding in Jaipur.", "hi": "पहली ही लाइन में अनुरोध, तारीख़ें और कारण।", "note": "Purpose first" },
+        { "en": "I will complete the March MIS report before I leave, and Pooja has kindly agreed to handle any urgent client queries while I am away. I will also be reachable on my mobile in an emergency.", "hi": "काम की व्यवस्था बताने से मैनेजर की चिंता दूर होती है।", "note": "Handover plan" },
+        { "en": "Could you please approve this request in the HR portal when convenient? Thank you.", "hi": "साफ़ अगला क़दम — पोर्टल पर मंज़ूरी।", "note": "Action" },
+        { "en": "Best regards, / Arjun Mehta / Operations Executive, Claims", "hi": "समापन और पूरा हस्ताक्षर।", "note": "Sign-off" }
+      ]
+    },
+    {
+      "heading": "Model emails 2 and 3: Follow-up and complaint",
+      "en": "A follow-up must be polite but specific: remind, restate the request and give a new deadline. A complaint must be factual and firm, not emotional: what happened, evidence, impact, and the resolution you want.",
+      "hi": "Follow-up ईमेल विनम्र पर ठोस हो: याद दिलाइए, अनुरोध दोहराइए और नई समय-सीमा दीजिए। 'Gentle reminder!!!' बार-बार भेजना ठीक नहीं। शिकायत वाला ईमेल तथ्यों पर आधारित और दृढ़ हो, ग़ुस्से भरा नहीं: क्या हुआ, सबूत, उसका असर, और आप क्या समाधान चाहते हैं।",
+      "examples": [
+        { "en": "Subject: Following up: revised quote for group health renewal", "hi": "Follow-up का विषय — किस चीज़ का follow-up है, साफ़ लिखा है।", "note": "Email 2 — Subject" },
+        { "en": "Dear Mr Kapoor, I hope your week is going well. I'm following up on the revised quote I sent on 4 June for your group health renewal.", "hi": "शिष्ट शुरुआत और पिछले ईमेल का संदर्भ तारीख़ के साथ।", "note": "Email 2 — Reminder with reference" },
+        { "en": "As your current policy expires on 30 June, we would need your confirmation by 20 June to issue the new policy without any break in cover. I'd be happy to walk you through the figures on a short call if that would help.", "hi": "समय-सीमा क्यों ज़रूरी है, यह बताया गया है — दबाव नहीं, कारण। साथ में मदद का प्रस्ताव।", "note": "Email 2 — Reason + new deadline + offer" },
+        { "en": "Kind regards, Neha Iyer, Relationship Manager", "hi": "औपचारिक पर गर्मजोशी भरा समापन।", "note": "Email 2 — Sign-off" },
+        { "en": "Subject: Complaint: duplicate debit of ₹18,450 on account ending 2290", "hi": "शिकायत का विषय — राशि और खाते की पहचान के साथ।", "note": "Email 3 — Subject" },
+        { "en": "Dear Customer Care Team, I am writing to report a duplicate debit on my savings account. On 2 May, ₹18,450 was debited twice for a single EMI payment (transaction references attached).", "hi": "पहली लाइन में शिकायत, फिर तारीख़, राशि और सबूत।", "note": "Email 3 — Facts and evidence" },
+        { "en": "I raised this at your Andheri branch on 5 May (complaint no. 88214), but I have not received an update. As a result, two other payments from this account have bounced.", "hi": "पहले उठाए गए क़दम और नुक़सान का ज़िक्र — बिना ग़ुस्से के।", "note": "Email 3 — Previous action and impact" },
+        { "en": "I would be grateful if you could refund the duplicate amount and waive the bounce charges within seven working days. Please confirm once this has been done. Yours faithfully, Ramesh Pillai", "hi": "साफ़ माँग और समय-सीमा। अनजान टीम को लिखते समय 'Yours faithfully' भी चलता है।", "note": "Email 3 — Resolution wanted" }
+      ],
+      "rules": [
+        { "en": "In a complaint, describe facts and impact, not feelings: 'two payments bounced', not 'your bank is useless'.", "hi": "शिकायत में भावनाएँ नहीं, तथ्य और असर लिखिए।" },
+        { "en": "Always give a reference (date, ticket number, invoice number) so the reader can act immediately.", "hi": "हमेशा कोई संदर्भ दीजिए — तारीख़, टिकट नंबर, इनवॉइस नंबर — ताकि पढ़ने वाला तुरंत कार्रवाई कर सके।" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "rewrite", "prompt": "Make it modern: Please find the attached herewith the invoice.", "answer": "Please find attached the invoice.", "accept": ["Please find the invoice attached.", "I've attached the invoice.", "I have attached the invoice.", "Please find attached the invoice for your reference."], "explanation": "'Herewith' and 'the attached' are redundant." },
+    { "id": "p2", "type": "fill", "prompt": "I look forward to ___ from you. (सुनना)", "answer": "hearing", "accept": [], "explanation": "'Look forward to' is followed by -ing." },
+    { "id": "p3", "type": "rewrite", "prompt": "Write a stronger subject line for: 'Meeting'. (The Q3 review has moved to Thursday at 11 a.m.)", "answer": "Rescheduled: Q3 review moved to Thursday, 11 a.m.", "accept": ["Q3 review moved to Thursday, 11 a.m.", "Q3 review rescheduled to Thursday at 11 a.m.", "Rescheduled: Q3 review on Thursday at 11 a.m.", "Q3 review rescheduled to Thursday, 11 a.m."], "explanation": "Say what changed and when." },
+    { "id": "p4", "type": "translate", "prompt": "मैं 10 से 12 अप्रैल तक की छुट्टी के लिए अनुरोध करना चाहता हूँ।", "answer": "I would like to request leave from 10 to 12 April.", "accept": ["I'd like to request leave from 10 to 12 April.", "I would like to request leave from 10th to 12th April.", "I would like to apply for leave from 10 to 12 April.", "I'd like to request leave from 10th to 12th April.", "I would like to request leave from 10 April to 12 April."], "explanation": "Formal request: I would like to request…" },
+    { "id": "p5", "type": "fill", "prompt": "I would be ___ if you could send the report by Friday. (आभारी)", "answer": "grateful", "accept": [], "explanation": "Formal request: I would be grateful if you could…" },
+    { "id": "p6", "type": "answer", "prompt": "Which formal sign-off is most common in modern business emails: 'Kind regards' or 'Yours obediently'?", "answer": "Kind regards", "accept": ["Kind regards,"], "explanation": "'Yours obediently' is outdated." },
+    { "id": "p7", "type": "rewrite", "prompt": "Make it professional: WHY HAVE YOU NOT REFUNDED MY MONEY YET???", "answer": "I have not yet received my refund. Could you please give me an update?", "accept": ["I have not received my refund yet. Could you please give me an update?", "I haven't received my refund yet. Could you please give me an update?", "I have not yet received my refund. Could you please update me?", "I am still waiting for my refund. Could you please give me an update?"], "explanation": "No capitals or multiple question marks; state the fact and ask for action." },
+    { "id": "p8", "type": "fill", "prompt": "I'm following ___ on the quote I sent last week.", "answer": "up", "accept": [], "explanation": "Follow up on something." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Which subject line is most effective?", "options": ["Hi", "Urgent", "Approval needed by Friday: travel budget for Pune audit", "Regarding"], "answer": 2, "explanation": "It states the action, deadline and topic.", "explanationHindi": "इसमें काम, समय-सीमा और विषय तीनों हैं।" },
+    { "id": "q2", "question": "Where should the purpose of an email appear?", "options": ["In the last paragraph", "In the first one or two lines", "In the signature", "In the P.S."], "answer": 1, "explanation": "Busy readers may read only the opening.", "explanationHindi": "व्यस्त पाठक शायद सिर्फ़ शुरुआत पढ़े, इसलिए मक़सद वहीं लिखिए।" },
+    { "id": "q3", "question": "Which greeting suits a first email to a client named Anita Rao?", "options": ["Hey Anita!!", "Dear Ms Rao,", "Respected Madam ji,", "Yo Anita,"], "answer": 1, "explanation": "Formal and correct: Dear + Ms + surname.", "explanationHindi": "पहले ईमेल में Dear + Ms + surname सबसे उचित है।" },
+    { "id": "q4", "question": "Which sentence is correct?", "options": ["I look forward to hear from you.", "I look forward to hearing from you.", "I am looking forward for your reply.", "Looking forward to hear you."], "answer": 1, "explanation": "'To' here is a preposition, so it takes -ing.", "explanationHindi": "'Look forward to' के बाद verb का -ing रूप आता है।" },
+    { "id": "q5", "question": "A good leave request should include…", "options": ["dates, a brief reason and a handover plan", "a long personal story", "only the word 'Leave'", "a threat to resign"], "answer": 0, "explanation": "Dates, reason and cover make it easy to approve.", "explanationHindi": "तारीख़, कारण और काम की व्यवस्था — इससे मंज़ूरी देना आसान होता है।" },
+    { "id": "q6", "question": "What makes a complaint email effective?", "options": ["Strong emotional language", "Facts, evidence, impact and a specific request", "Writing in capital letters", "Copying the CEO on the first email"], "answer": 1, "explanation": "Clear facts and a clear request get faster action.", "explanationHindi": "साफ़ तथ्य और ठोस माँग से जल्दी कार्रवाई होती है।" },
+    { "id": "q7", "question": "Which closing line is the most formal?", "options": ["Cheers!", "Catch you later.", "I look forward to your response.", "Ping me."], "answer": 2, "explanation": "The others are informal.", "explanationHindi": "बाक़ी विकल्प अनौपचारिक हैं।" },
+    { "id": "q8", "question": "You have two unrelated requests for the same person. What should you do?", "options": ["Put both in one long paragraph.", "Send two separate emails with clear subjects.", "Mention one in the subject and hide the other.", "Call instead and never email."], "answer": 1, "explanation": "One topic per email makes tracking and replies easier.", "explanationHindi": "एक ईमेल में एक विषय रखने से जवाब देना और ट्रैक करना आसान होता है।" },
+    { "id": "q9", "question": "Which follow-up is the most professional?", "options": ["Reminder!!!", "Any update???", "I'm following up on the quote I sent on 4 June. Could you confirm by 20 June so we can avoid a break in cover?", "Why no reply?"], "answer": 2, "explanation": "It references the earlier email, gives a reason and a deadline.", "explanationHindi": "इसमें पिछले ईमेल का संदर्भ, कारण और समय-सीमा तीनों हैं।" }
+  ]
+}

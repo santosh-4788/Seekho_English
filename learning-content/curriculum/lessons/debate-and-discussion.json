@@ -1,0 +1,100 @@
+{
+  "slug": "debate-and-discussion",
+  "kind": "lesson",
+  "title": "Debate and Discussion",
+  "hindiTitle": "वाद-विवाद और चर्चा",
+  "minutes": 25,
+  "intro": {
+    "en": "Take part confidently in meetings, group discussions and debates: give opinions, agree and disagree politely, interrupt without being rude, and hedge when you are not completely sure.",
+    "hi": "मीटिंग, ग्रुप डिस्कशन (GD) और वाद-विवाद में आत्मविश्वास से हिस्सा लीजिए: अपनी राय रखना, विनम्रता से सहमत-असहमत होना, बिना अशिष्ट हुए बीच में बोलना, और जब पूरी तरह पक्का न हों तो बात को नरम (hedge) करना।"
+  },
+  "sections": [
+    {
+      "heading": "Giving opinions",
+      "en": "Vary how you introduce opinions, and match the strength of the phrase to how sure you are. 'I think' is fine, but repeating it ten times sounds weak. Support every opinion with a reason or example.",
+      "hi": "राय रखने के तरीके बदलते रहिए, और वाक्यांश की ताक़त उतनी ही रखिए जितना आप पक्के हैं। 'I think' ठीक है, पर दस बार दोहराने से बात कमज़ोर लगती है। हर राय के साथ एक कारण या उदाहरण दीजिए — GD में यही आपको दूसरों से अलग करता है।",
+      "table": {
+        "columns": ["Strength", "Phrases"],
+        "rows": [
+          ["Strong", "I'm convinced that… / I strongly believe… / There's no doubt that…"],
+          ["Neutral", "In my view… / As I see it… / From my perspective…"],
+          ["Tentative", "I'm inclined to think… / It seems to me that… / I may be wrong, but…"]
+        ]
+      },
+      "examples": [
+        { "en": "In my view, a four-day work week would raise productivity, because people would plan their time more carefully.", "hi": "मेरी राय में चार दिन का वर्क-वीक उत्पादकता बढ़ाएगा, क्योंकि लोग अपने समय की योजना ज़्यादा ध्यान से बनाएँगे।", "note": "Opinion + reason" },
+        { "en": "I'm inclined to think UPI has done more for small traders than any government scheme.", "hi": "मुझे लगता है कि UPI ने छोटे व्यापारियों के लिए किसी भी सरकारी योजना से ज़्यादा किया है।" }
+      ]
+    },
+    {
+      "heading": "Agreeing and disagreeing politely",
+      "en": "In professional English, direct disagreement ('You are wrong') sounds aggressive. Acknowledge the other view first, then add your point. Partial agreement is a powerful tool: it shows you listened.",
+      "hi": "प्रोफ़ेशनल अंग्रेज़ी में सीधे 'You are wrong' कहना आक्रामक लगता है। पहले दूसरे की बात को मान्यता दीजिए, फिर अपना बिंदु रखिए। आंशिक सहमति ('I see your point, but…') बहुत असरदार है — इससे पता चलता है कि आपने ध्यान से सुना। याद रखिए, असहमति विचार से है, व्यक्ति से नहीं।",
+      "table": {
+        "columns": ["Function", "Phrases"],
+        "rows": [
+          ["Full agreement", "I completely agree. / That's exactly what I was thinking. / Absolutely."],
+          ["Partial agreement", "I agree up to a point, but… / That's true to some extent; however…"],
+          ["Polite disagreement", "I see where you're coming from, but… / I'm not sure I agree. / I take your point, but have we considered…?"],
+          ["Strong but polite", "I'm afraid I have to disagree. / I see things quite differently."],
+          ["Avoid", "You are wrong. / That's nonsense. / No, no, no."]
+        ]
+      },
+      "rules": [
+        { "en": "Say 'I agree', not 'I am agree' — 'agree' is a verb.", "hi": "'I agree' सही है, 'I am agree' ग़लत — agree ख़ुद एक verb है।" },
+        { "en": "Disagree with the idea, not the person: 'That approach might be costly', not 'You don't understand costs'.", "hi": "विचार से असहमत होइए, व्यक्ति से नहीं।" }
+      ]
+    },
+    {
+      "heading": "Interrupting and holding the floor",
+      "en": "In a lively discussion you sometimes need to interrupt, and sometimes stop others interrupting you. Do both with short, polite phrases. In group discussions, also bring quieter people in — evaluators notice this.",
+      "hi": "जोशीली चर्चा में कभी-कभी आपको बीच में बोलना पड़ता है, और कभी दूसरों को रोकना पड़ता है ताकि आप अपनी बात पूरी कर सकें। दोनों काम छोटे, विनम्र वाक्यों से कीजिए। GD में चुप बैठे साथियों को बोलने का मौक़ा देना भी अच्छा माना जाता है — evaluators इस पर ध्यान देते हैं।",
+      "examples": [
+        { "en": "Sorry to interrupt, but could I just add something here?", "hi": "माफ़ कीजिए बीच में बोल रहा हूँ, क्या मैं यहाँ कुछ जोड़ सकता हूँ?", "note": "Interrupting" },
+        { "en": "If I could just come in on that point…", "hi": "अगर मैं उस बिंदु पर कुछ कह सकूँ…", "note": "Interrupting" },
+        { "en": "Could I just finish my point? I'll be quick.", "hi": "क्या मैं अपनी बात पूरी कर सकता हूँ? मैं जल्दी ख़त्म करूँगा।", "note": "Holding the floor" },
+        { "en": "Just a moment — let me finish, and then I'd love to hear your view.", "hi": "एक पल — मुझे पूरा करने दीजिए, फिर मैं आपकी राय ज़रूर सुनना चाहूँगा।", "note": "Holding the floor" },
+        { "en": "Kavya, we haven't heard from you yet. What do you think?", "hi": "काव्या, हमने अभी आपकी राय नहीं सुनी। आप क्या सोचती हैं?", "note": "Bringing others in" },
+        { "en": "Going back to what Arun said earlier…", "hi": "अरुण ने पहले जो कहा था, उस पर लौटते हुए…", "note": "Linking to others" }
+      ]
+    },
+    {
+      "heading": "Hedging: softening claims",
+      "en": "Hedging means making a claim less absolute so it is accurate and harder to attack. Use modal verbs (may, might, could), tentative verbs (seem, appear, tend), adverbs (probably, generally, largely) and qualifiers (in most cases, to some extent).",
+      "hi": "Hedging का मतलब है अपने दावे को थोड़ा नरम करना, ताकि वह सटीक रहे और उस पर आसानी से हमला न हो सके। 'All employees hate the new system' कहने पर कोई एक उदाहरण देकर आपकी बात काट देगा; 'Many employees seem unhappy with the new system' ज़्यादा सुरक्षित और सच्चा है। इसके लिए may/might/could, seem/appear/tend, probably/generally और in most cases जैसे शब्द काम आते हैं।",
+      "table": {
+        "columns": ["Absolute (risky)", "Hedged (safer)"],
+        "rows": [
+          ["Remote work reduces productivity.", "Remote work may reduce productivity in some roles."],
+          ["Everyone prefers UPI.", "Most urban users seem to prefer UPI."],
+          ["This will fail.", "There's a real risk this could fail."],
+          ["Young people don't read.", "Young people tend to read less in print."]
+        ]
+      },
+      "rules": [
+        { "en": "Don't over-hedge: 'It might possibly perhaps be…' sounds unsure. One or two hedges per claim is enough.", "hi": "ज़्यादा hedge मत कीजिए — 'might possibly perhaps' कमज़ोर लगता है। एक दावे में एक-दो hedge काफ़ी हैं।" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "rewrite", "prompt": "Correct the error: I am agree with Rohan.", "answer": "I agree with Rohan.", "accept": [], "explanation": "'Agree' is a verb; don't add 'am'." },
+    { "id": "p2", "type": "rewrite", "prompt": "Make it polite: You are wrong about the budget.", "answer": "I'm not sure I agree about the budget.", "accept": ["I'm afraid I don't agree about the budget.", "I see your point, but I see the budget differently.", "I'm afraid I have to disagree about the budget.", "I'm not sure I agree with you about the budget.", "I am not sure I agree about the budget."], "explanation": "Soften disagreement and focus on the idea." },
+    { "id": "p3", "type": "fill", "prompt": "Sorry to ___, but could I add something?", "answer": "interrupt", "accept": [], "explanation": "Sorry to interrupt, but… = polite interruption." },
+    { "id": "p4", "type": "rewrite", "prompt": "Hedge this claim: Online classes are useless.", "answer": "Online classes may be less effective for some students.", "accept": ["Online classes can be less effective for some students.", "Online classes might be less effective for some students.", "Online classes tend to be less effective for some students.", "Online classes may not be very effective for some students."], "explanation": "Use a modal and limit the scope ('some students')." },
+    { "id": "p5", "type": "fill", "prompt": "I agree up to a ___, but the cost is too high.", "answer": "point", "accept": [], "explanation": "Up to a point = partly." },
+    { "id": "p6", "type": "translate", "prompt": "क्या मैं अपनी बात पूरी कर सकता हूँ?", "answer": "Could I just finish my point?", "accept": ["Can I finish my point?", "Could I finish my point?", "May I finish my point?", "Can I just finish my point?", "Could I just finish?", "May I finish?"], "explanation": "Holding the floor politely." },
+    { "id": "p7", "type": "translate", "prompt": "मेरी राय में, यह योजना बहुत महँगी है।", "answer": "In my view, this plan is too expensive.", "accept": ["In my opinion, this plan is too expensive.", "In my view, this plan is very expensive.", "In my opinion, this plan is very expensive.", "As I see it, this plan is too expensive.", "In my view, this scheme is too expensive."], "explanation": "In my view / In my opinion introduces an opinion." },
+    { "id": "p8", "type": "answer", "prompt": "Give a hedging verb that means 'usually do' (e.g. 'Customers ___ to prefer…').", "answer": "tend", "accept": ["tends"], "explanation": "Tend to = usually do." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Which is the most polite way to disagree?", "options": ["That's rubbish.", "You don't know anything.", "I see where you're coming from, but I think the risks are higher.", "No."], "answer": 2, "explanation": "Acknowledge, then give your view.", "explanationHindi": "पहले सामने वाले की बात मानिए, फिर अपनी राय रखिए।" },
+    { "id": "q2", "question": "Choose the correct sentence.", "options": ["I am agree.", "I agree.", "I am agreed with you.", "I agreeing."], "answer": 1, "explanation": "Agree is a verb: I agree.", "explanationHindi": "Agree क्रिया है — 'I agree' सही है।" },
+    { "id": "q3", "question": "What does hedging do?", "options": ["Makes claims more absolute", "Softens claims so they are more accurate", "Ends the discussion", "Changes the topic"], "answer": 1, "explanation": "Hedging limits a claim to what you can defend.", "explanationHindi": "Hedging दावे को उतना ही रखता है जितना आप साबित कर सकें।" },
+    { "id": "q4", "question": "Which is the best hedged version of 'Price is the only reason customers leave'?", "options": ["Price is definitely the only reason.", "Price seems to be one of the main reasons customers leave.", "Price might possibly perhaps maybe matter.", "Customers never leave."], "answer": 1, "explanation": "Accurate and not over-hedged.", "explanationHindi": "यह सटीक है और ज़रूरत से ज़्यादा नरम भी नहीं।" },
+    { "id": "q5", "question": "Someone keeps interrupting you. What do you say?", "options": ["Shut up.", "Could I just finish my point? Then I'd love to hear yours.", "Stop talking.", "Why are you interrupting?"], "answer": 1, "explanation": "Polite, and offers them a turn.", "explanationHindi": "विनम्र तरीका, और सामने वाले को बोलने का मौक़ा देने का वादा भी।" },
+    { "id": "q6", "question": "In a group discussion, which action impresses evaluators most?", "options": ["Speaking the loudest", "Bringing a quiet participant into the discussion", "Never letting others speak", "Repeating the same point"], "answer": 1, "explanation": "It shows leadership and listening.", "explanationHindi": "इससे नेतृत्व और सुनने की क्षमता दिखती है।" },
+    { "id": "q7", "question": "'I agree up to a point' means…", "options": ["I agree completely.", "I partly agree.", "I completely disagree.", "I want to stop."], "answer": 1, "explanation": "Up to a point = partially.", "explanationHindi": "Up to a point = कुछ हद तक।" },
+    { "id": "q8", "question": "Which opinion phrase is the most tentative?", "options": ["There's no doubt that…", "I'm convinced that…", "I may be wrong, but…", "Clearly…"], "answer": 2, "explanation": "It signals uncertainty.", "explanationHindi": "इससे पता चलता है कि आप पूरी तरह पक्के नहीं हैं।" },
+    { "id": "q9", "question": "Which phrase connects your point to a colleague's earlier comment?", "options": ["Going back to what Meera said…", "Sorry, I'm late.", "Let me stop you there.", "Anyway, forget that."], "answer": 0, "explanation": "Linking to others shows active listening.", "explanationHindi": "दूसरों की बात से जोड़ना ध्यान से सुनने का सबूत है।" }
+  ]
+}

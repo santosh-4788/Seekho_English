@@ -1,0 +1,120 @@
+{
+  "slug": "basic-tenses",
+  "kind": "lesson",
+  "title": "Basic Tenses: Present, Past and Future",
+  "hindiTitle": "मूल काल: वर्तमान, भूत और भविष्य",
+  "minutes": 18,
+  "intro": {
+    "en": "A tense tells us WHEN an action happens. In this lesson you will learn the three simple tenses — simple present, simple past and simple future — and see them side by side so you never mix them up.",
+    "hi": "Tense (काल) बताता है कि काम कब होता है। इस पाठ में आप तीन सबसे ज़रूरी simple tenses सीखेंगे — simple present, simple past और simple future — और तीनों को एक साथ तुलना करके देखेंगे, ताकि आगे कभी गड़बड़ न हो।"
+  },
+  "sections": [
+    {
+      "heading": "Simple present — habits and facts",
+      "en": "Use the simple present for things you do regularly (habits), things that are always true (facts) and fixed timetables. With he, she, it or one person's name, add -s or -es to the verb.",
+      "hi": "Simple present का इस्तेमाल रोज़ की आदतों, हमेशा सच रहने वाली बातों और तय समय-सारणी (जैसे ट्रेन का टाइम) के लिए होता है। हिंदी में इसे 'ता है / ती है / ते हैं' वाला काल समझिए। ध्यान रखिए — he, she, it या किसी एक व्यक्ति के नाम के साथ verb में -s या -es लगता है। यही वह जगह है जहाँ हम सबसे ज़्यादा गलती करते हैं।",
+      "rules": [
+        { "en": "I / you / we / they + base verb: I drink tea every morning.", "hi": "I, you, we, they के साथ verb जैसा है वैसा: I drink tea. (मैं चाय पीता हूँ।)" },
+        { "en": "He / she / it / one name + verb + s/es: Rahul plays cricket.", "hi": "He, she, it या एक नाम के साथ verb में s/es: Rahul plays cricket. (राहुल क्रिकेट खेलता है।)" },
+        { "en": "Verbs ending in -o, -sh, -ch, -ss, -x take -es: goes, washes, watches, misses, fixes.", "hi": "जिन verbs के आखिर में -o, -sh, -ch, -ss, -x हो, उनमें -es लगता है: goes, watches।" },
+        { "en": "Consonant + y becomes -ies: study → studies, cry → cries.", "hi": "अगर y से पहले consonant हो तो y हटाकर -ies: study → studies।" }
+      ],
+      "examples": [
+        { "en": "My father reads the newspaper every morning.", "hi": "मेरे पापा रोज़ सुबह अख़बार पढ़ते हैं।" },
+        { "en": "The sun rises in the east.", "hi": "सूरज पूरब में उगता है।", "note": "A fact — always true." },
+        { "en": "The Rajdhani leaves at 4:30 p.m.", "hi": "राजधानी शाम 4:30 बजे छूटती है।", "note": "Timetables also use simple present." },
+        { "en": "We go to the temple on Tuesdays.", "hi": "हम मंगलवार को मंदिर जाते हैं।" }
+      ]
+    },
+    {
+      "heading": "Simple past — finished actions",
+      "en": "Use the simple past for actions that started and finished in the past, often with words like yesterday, last week, in 2019 or ago. The verb takes its second form (V2). Regular verbs add -ed; irregular verbs have their own forms that you must learn.",
+      "hi": "Simple past उन कामों के लिए है जो बीते समय में हो चुके और ख़त्म हो गए — जैसे yesterday (कल), last week (पिछले हफ़्ते), two years ago (दो साल पहले)। हिंदी में 'आया, गया, खाया, देखा' वाला रूप। Verb की दूसरी form (V2) लगती है। अच्छी बात यह है कि past में सभी subjects के साथ verb एक जैसा रहता है — he, I, they, सबके साथ went।",
+      "rules": [
+        { "en": "Regular verbs: add -ed (work → worked, play → played, watch → watched).", "hi": "Regular verbs में -ed जोड़िए: work → worked।" },
+        { "en": "Irregular verbs change form: go → went, eat → ate, buy → bought, see → saw.", "hi": "Irregular verbs का रूप बदल जाता है: go → went, eat → ate — इन्हें याद करना पड़ता है।" },
+        { "en": "The same V2 form is used with every subject: I went, she went, they went.", "hi": "हर subject के साथ V2 एक जैसा: I went, she went, they went।" }
+      ],
+      "examples": [
+        { "en": "We watched the India–Australia match yesterday.", "hi": "हमने कल भारत-ऑस्ट्रेलिया का मैच देखा।" },
+        { "en": "Priya bought a new phone last month.", "hi": "प्रिया ने पिछले महीने नया फ़ोन ख़रीदा।" },
+        { "en": "I missed the 8:15 local this morning.", "hi": "आज सुबह मेरी 8:15 की लोकल छूट गई।" },
+        { "en": "My grandparents came home for Diwali.", "hi": "दादा-दादी दिवाली पर घर आए।" }
+      ]
+    },
+    {
+      "heading": "Simple future — will",
+      "en": "Use 'will + base verb' for things that will happen later, for promises and for quick decisions you make while speaking. The verb never takes -s after will. In speech, 'I will' usually becomes 'I'll'.",
+      "hi": "आगे होने वाले काम, वादे और बोलते-बोलते लिया गया फ़ैसला — इन सबके लिए 'will + verb का पहला रूप' लगता है। हिंदी में 'गा / गी / गे' वाला रूप। Will के बाद verb में कभी -s नहीं लगता: He will go सही है, He will goes ग़लत। बोलचाल में I will को अक्सर I'll कहते हैं।",
+      "rules": [
+        { "en": "Subject + will + V1: She will call you tonight.", "hi": "Subject + will + V1: She will call you tonight. (वह आज रात तुम्हें फ़ोन करेगी।)" },
+        { "en": "No -s after will: He will come (not 'He will comes').", "hi": "Will के बाद -s नहीं: He will come।" },
+        { "en": "Short forms: I'll, you'll, he'll, she'll, we'll, they'll.", "hi": "छोटे रूप: I'll, you'll, he'll, we'll आदि बोलचाल में आम हैं।" }
+      ],
+      "examples": [
+        { "en": "I will send the report by evening.", "hi": "मैं शाम तक रिपोर्ट भेज दूँगा।", "note": "A promise at the office." },
+        { "en": "It will rain tomorrow.", "hi": "कल बारिश होगी।" },
+        { "en": "Don't worry, I'll pick up the vegetables.", "hi": "चिंता मत करो, सब्ज़ी मैं ले आऊँगा।", "note": "A quick decision." },
+        { "en": "They will reach Jaipur by noon.", "hi": "वे दोपहर तक जयपुर पहुँच जाएँगे।" }
+      ]
+    },
+    {
+      "heading": "The three tenses side by side",
+      "en": "Compare the same verb across the three tenses. Notice the time words — they are the biggest clue to which tense you need.",
+      "hi": "एक ही verb को तीनों काल में देखिए। समय बताने वाले शब्दों पर ध्यान दीजिए — every day, yesterday, tomorrow जैसे शब्द ही बताते हैं कि कौन-सा tense लगेगा। अनुवाद करते समय पहले यही ढूँढिए।",
+      "table": {
+        "columns": ["Point", "Simple present", "Simple past", "Simple future"],
+        "rows": [
+          ["Formula", "Subject + V1 (s/es)", "Subject + V2", "Subject + will + V1"],
+          ["Hindi feel", "ता / ती / ते है", "या / ई / ए", "गा / गी / गे"],
+          ["I", "I eat rice.", "I ate rice.", "I will eat rice."],
+          ["She", "She eats rice.", "She ate rice.", "She will eat rice."],
+          ["They", "They go to school.", "They went to school.", "They will go to school."],
+          ["Time words", "every day, always, usually, on Sundays", "yesterday, last year, ago, in 2020", "tomorrow, next week, soon, tonight"]
+        ]
+      },
+      "examples": [
+        { "en": "Amit works in Pune. Last year he worked in Delhi. Next year he will work in Bengaluru.", "hi": "अमित पुणे में काम करता है। पिछले साल वह दिल्ली में काम करता था। अगले साल वह बेंगलुरु में काम करेगा।" }
+      ]
+    },
+    {
+      "heading": "Common mistakes Hindi speakers make",
+      "en": "These errors come from translating Hindi word for word. Learn the correct pattern once and you will stop making them.",
+      "hi": "ये गलतियाँ हिंदी से शब्द-दर-शब्द अनुवाद करने से होती हैं। सही पैटर्न एक बार समझ लीजिए, फिर ये गलती नहीं होगी।",
+      "table": {
+        "columns": ["Wrong", "Right", "Why"],
+        "rows": [
+          ["She go to office.", "She goes to the office.", "she + verb + s"],
+          ["I am go to school daily.", "I go to school daily.", "No 'am' in simple present with a main verb"],
+          ["Yesterday I go to market.", "Yesterday I went to the market.", "yesterday = past, use V2"],
+          ["He will comes tomorrow.", "He will come tomorrow.", "No -s after will"],
+          ["I goed home.", "I went home.", "go is irregular: went"]
+        ]
+      },
+      "rules": [
+        { "en": "Do not put am/is/are before a main verb in the simple present.", "hi": "Simple present में main verb से पहले am/is/are मत लगाइए — 'मैं जाता हूँ' का 'हूँ' अंग्रेज़ी में अलग से नहीं आता।" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "translate", "prompt": "वह रोज़ ऑफ़िस जाती है।", "answer": "She goes to the office every day.", "accept": ["She goes to office every day.", "She goes to the office daily.", "She goes to office daily.", "She goes to work every day."], "explanation": "Habit → simple present; she + goes." },
+    { "id": "p2", "type": "translate", "prompt": "हमने कल मैच देखा।", "answer": "We watched the match yesterday.", "accept": ["Yesterday we watched the match.", "We saw the match yesterday."], "explanation": "Yesterday → simple past: watched." },
+    { "id": "p3", "type": "translate", "prompt": "मैं कल तुम्हें फ़ोन करूँगा।", "answer": "I will call you tomorrow.", "accept": ["I'll call you tomorrow.", "I will phone you tomorrow.", "I'll phone you tomorrow."], "explanation": "Future → will + call. Here कल means tomorrow." },
+    { "id": "p4", "type": "fill", "prompt": "My brother ___ (study) in Class 10.", "answer": "studies", "accept": [], "explanation": "He/she + consonant + y → -ies: studies." },
+    { "id": "p5", "type": "fill", "prompt": "Last Sunday we ___ (go) to Juhu beach.", "answer": "went", "accept": [], "explanation": "Last Sunday → past; go is irregular → went." },
+    { "id": "p6", "type": "rewrite", "prompt": "Change to simple past: She eats breakfast at eight.", "answer": "She ate breakfast at eight.", "accept": ["She ate breakfast at 8."], "explanation": "eat → ate." },
+    { "id": "p7", "type": "rewrite", "prompt": "Change to simple future: They play cricket.", "answer": "They will play cricket.", "accept": ["They'll play cricket."], "explanation": "will + V1: will play." },
+    { "id": "p8", "type": "answer", "prompt": "Which tense is this? 'The train leaves at 6 a.m.' (present / past / future)", "answer": "present", "accept": ["simple present", "Simple present tense", "present tense"], "explanation": "Timetables use the simple present." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Choose the correct sentence.", "options": ["He play football.", "He plays football.", "He is play football.", "He playing football."], "answer": 1, "explanation": "He + verb + s in the simple present.", "explanationHindi": "He के साथ simple present में verb में s लगता है: plays।" },
+    { "id": "q2", "question": "Yesterday I ___ a new shirt.", "options": ["buy", "buys", "bought", "will buy"], "answer": 2, "explanation": "Yesterday → past. buy → bought.", "explanationHindi": "Yesterday से पता चलता है कि past है; buy का V2 bought।" },
+    { "id": "q3", "question": "Which sentence is in the simple future?", "options": ["I will help you.", "I helped you.", "I help you.", "I am helping you."], "answer": 0, "explanation": "will + V1 = simple future.", "explanationHindi": "Will + verb = भविष्य काल।" },
+    { "id": "q4", "question": "Which is correct?", "options": ["She will goes.", "She will go.", "She will went.", "She wills go."], "answer": 1, "explanation": "After will, use the base verb with no -s.", "explanationHindi": "Will के बाद verb का पहला रूप, बिना s।" },
+    { "id": "q5", "question": "What is the past form of 'see'?", "options": ["seed", "seen", "saw", "sees"], "answer": 2, "explanation": "see → saw (V2) → seen (V3).", "explanationHindi": "see का V2 saw है; seen V3 है।" },
+    { "id": "q6", "question": "Which time word goes with the simple present?", "options": ["yesterday", "every day", "next month", "last night"], "answer": 1, "explanation": "'Every day' shows a habit.", "explanationHindi": "Every day आदत दिखाता है, इसलिए simple present।" },
+    { "id": "q7", "question": "'मैं रोज़ चाय पीता हूँ' in English is…", "options": ["I am drink tea daily.", "I drinking tea daily.", "I drink tea daily.", "I drank tea daily."], "answer": 2, "explanation": "No 'am' with a main verb in the simple present.", "explanationHindi": "'हूँ' के लिए am नहीं लगेगा; सिर्फ़ I drink।" },
+    { "id": "q8", "question": "My mother ___ dinner at 9 p.m. every night.", "options": ["cook", "cooks", "cooked", "will cooks"], "answer": 1, "explanation": "Habit + 'my mother' (she) → cooks.", "explanationHindi": "रोज़ की आदत और my mother = she, इसलिए cooks।" },
+    { "id": "q9", "question": "Which sentence is wrong?", "options": ["They went home.", "He went home.", "I goed home.", "We went home."], "answer": 2, "explanation": "go is irregular: went, never 'goed'.", "explanationHindi": "Go irregular है, उसका past went है, goed नहीं।" }
+  ]
+}

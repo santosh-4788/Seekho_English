@@ -1,0 +1,97 @@
+{
+  "slug": "singular-plural",
+  "title": "Singular and Plural",
+  "hindiTitle": "एकवचन और बहुवचन (Singular & Plural)",
+  "category": "usage",
+  "level": "A1",
+  "order": 11,
+  "summary": "How to change one thing (singular) into more than one (plural): -s, -es, -ies, -ves, irregular and special plurals.",
+  "hindiExplanation": "Singular यानी एकवचन — एक चीज़ (one book); Plural यानी बहुवचन — एक से ज़्यादा (two books)। ज़्यादातर शब्दों में बस -s लगता है, पर s, sh, ch, x, z से ख़त्म होने वाले शब्दों में -es लगता है (bus → buses)। व्यंजन + y वाले शब्दों में y हटाकर -ies लगता है (baby → babies), और कई f/fe वाले शब्द -ves बन जाते हैं (leaf → leaves)। कुछ शब्दों का plural बिल्कुल अलग होता है (man → men, child → children), और कुछ का रूप बदलता ही नहीं (sheep, deer)। ध्यान रखें — scissors, trousers, glasses जैसी चीज़ें हमेशा plural मानी जाती हैं, और 'one of the' के बाद हमेशा plural noun आता है।",
+  "definition": "A singular noun names one person or thing; a plural noun names more than one. Most plurals add -s or -es, but some change their spelling or do not change at all.",
+  "rules": [
+    { "en": "Most nouns add -s: book → books, car → cars, idea → ideas.", "hi": "ज़्यादातर शब्दों में सिर्फ़ -s लगता है — book → books, car → cars।" },
+    { "en": "Nouns ending in -s, -ss, -sh, -ch, -x or -z add -es: bus → buses, dish → dishes, watch → watches, box → boxes.", "hi": "s, ss, sh, ch, x, z से ख़त्म होने वाले शब्दों में -es लगता है, क्योंकि बोलने में एक अलग 'इज़' की आवाज़ आती है — box → boxes।" },
+    { "en": "Consonant + y: change y to -ies (city → cities, baby → babies). Vowel + y: just add -s (boy → boys, day → days, key → keys).", "hi": "y से पहले व्यंजन हो तो y हटाकर -ies (city → cities); y से पहले a, e, i, o, u हो तो सिर्फ़ -s (boy → boys, key → keys)।" },
+    { "en": "Many nouns ending in -f or -fe change to -ves: leaf → leaves, knife → knives, wife → wives, half → halves. Some just add -s: roof → roofs, chief → chiefs, belief → beliefs.", "hi": "कई f/fe वाले शब्द -ves बनते हैं (leaf → leaves, knife → knives), पर कुछ में सिर्फ़ -s लगता है (roof → roofs, chief → chiefs)।" },
+    { "en": "Some nouns ending in -o add -es (potato → potatoes, tomato → tomatoes, hero → heroes); others add -s (photo → photos, piano → pianos, radio → radios).", "hi": "o वाले कुछ शब्दों में -es लगता है (potato → potatoes, tomato → tomatoes), और कुछ में -s (photo → photos, radio → radios)। इन्हें याद करना पड़ता है।" },
+    { "en": "Irregular plurals must be learnt: man → men, woman → women, child → children, foot → feet, tooth → teeth, mouse → mice, person → people.", "hi": "कुछ शब्दों के plural बिल्कुल अलग होते हैं — man → men, child → children, foot → feet, tooth → teeth, person → people। इन्हें याद करना होगा।" },
+    { "en": "Some nouns have the same form in singular and plural: sheep, deer, fish (usually), aircraft, series, species.", "hi": "कुछ शब्दों का singular और plural एक जैसा रहता है — one sheep, ten sheep; one deer, two deer।" },
+    { "en": "Some nouns are always plural and take a plural verb: scissors, trousers, jeans, pants, glasses (spectacles), shorts, pyjamas. To count them, say 'a pair of': a pair of scissors.", "hi": "Scissors, trousers, jeans, glasses (चश्मा) जैसे शब्द हमेशा plural होते हैं — My jeans are new। गिनती के लिए 'a pair of' कहते हैं — two pairs of jeans।" },
+    { "en": "After 'one of the / one of my', always use a plural noun, but the verb is singular because the subject is 'one': One of my friends lives in Pune.", "hi": "'One of the / one of my' के बाद noun हमेशा plural आता है (one of my friends), पर verb एकवचन होता है क्योंकि असली subject 'one' है — One of my friends lives in Pune।" }
+  ],
+  "formulas": [
+    { "formula": "Noun + s", "example": "pen → pens, girl → girls" },
+    { "formula": "Noun ending in s/sh/ch/x/z + es", "example": "class → classes, bench → benches" },
+    { "formula": "Consonant + y → ies", "example": "lady → ladies, story → stories" },
+    { "formula": "f / fe → ves", "example": "wolf → wolves, life → lives" },
+    { "formula": "a pair of + always-plural noun", "example": "a pair of scissors, two pairs of trousers" },
+    { "formula": "One of the / my + plural noun + singular verb", "example": "One of the boys is absent today." }
+  ],
+  "examples": {
+    "basic": [
+      { "en": "I have two cats.", "hi": "मेरे पास दो बिल्लियाँ हैं।" },
+      { "en": "These boxes are heavy.", "hi": "ये डिब्बे भारी हैं।" },
+      { "en": "The babies are sleeping.", "hi": "बच्चे सो रहे हैं।" },
+      { "en": "Wash your feet before bed.", "hi": "सोने से पहले अपने पैर धो लो।" },
+      { "en": "My glasses are on the table.", "hi": "मेरा चश्मा मेज़ पर है।" }
+    ],
+    "intermediate": [
+      { "en": "Five men and three women are waiting outside.", "hi": "बाहर पाँच आदमी और तीन औरतें इंतज़ार कर रहे हैं।" },
+      { "en": "We bought two kilos of tomatoes and potatoes.", "hi": "हमने दो किलो टमाटर और आलू ख़रीदे।" },
+      { "en": "The autumn leaves cover the ground.", "hi": "पतझड़ के पत्तों से ज़मीन ढकी है।" },
+      { "en": "I saw some deer in the national park.", "hi": "मैंने नेशनल पार्क में कुछ हिरण देखे।" },
+      { "en": "One of my cousins works in Bengaluru.", "hi": "मेरे एक cousin बेंगलुरु में काम करते हैं।" }
+    ],
+    "advanced": [
+      { "en": "These scissors are too blunt to cut the cloth.", "hi": "यह कैंची इतनी कुंद है कि कपड़ा नहीं कट रहा।" },
+      { "en": "The firefighters saved the lives of twelve people.", "hi": "दमकल कर्मियों ने बारह लोगों की जान बचाई।" },
+      { "en": "One of the most famous monuments in India is the Taj Mahal.", "hi": "भारत के सबसे मशहूर स्मारकों में से एक ताजमहल है।" },
+      { "en": "Many species of birds visit Bharatpur every winter.", "hi": "हर सर्दी में पक्षियों की कई प्रजातियाँ भरतपुर आती हैं।" },
+      { "en": "The police are investigating the case.", "hi": "पुलिस इस मामले की जाँच कर रही है। ('police' हमेशा plural verb लेता है)" }
+    ]
+  },
+  "correctIncorrect": [
+    { "incorrect": "There are many childs in the park.", "correct": "There are many children in the park.", "why": "Child has an irregular plural: children.", "whyHindi": "Child का plural children होता है, childs नहीं।" },
+    { "incorrect": "He is one of my best friend.", "correct": "He is one of my best friends.", "why": "After 'one of my', the noun must be plural.", "whyHindi": "'One of my' के बाद noun हमेशा plural होता है — friends।" },
+    { "incorrect": "My trouser is torn.", "correct": "My trousers are torn.", "why": "Trousers is always plural and takes a plural verb.", "whyHindi": "Trousers हमेशा plural है — 'my trousers are' कहते हैं, भले ही पैंट एक ही हो।" },
+    { "incorrect": "I clicked many photoes in Manali.", "correct": "I clicked many photos in Manali.", "why": "Photo takes only -s: photos.", "whyHindi": "Photo का plural photos होता है, photoes नहीं।" },
+    { "incorrect": "She has two babys.", "correct": "She has two babies.", "why": "Consonant + y changes to -ies: baby → babies.", "whyHindi": "Baby में y से पहले व्यंजन (b) है, इसलिए babies बनेगा।" },
+    { "incorrect": "One of my friends are a doctor.", "correct": "One of my friends is a doctor.", "why": "The subject is 'one', so the verb is singular, even though 'friends' is plural.", "whyHindi": "असली subject 'one' (एक) है, इसलिए verb is होगा, are नहीं।" },
+    { "incorrect": "I have two pair of jeans.", "correct": "I have two pairs of jeans.", "why": "When there is more than one pair, 'pair' itself becomes plural.", "whyHindi": "दो जोड़ी हैं, इसलिए 'pairs' लिखिए।" }
+  ],
+  "dailyUse": [
+    { "en": "Where are my keys?", "hi": "मेरी चाबियाँ कहाँ हैं?" },
+    { "en": "Give me two cups of tea, please.", "hi": "दो कप चाय दीजिए, प्लीज़।" },
+    { "en": "My jeans are in the wash.", "hi": "मेरी जींस धुलने गई है।" },
+    { "en": "How many people are coming to the party?", "hi": "पार्टी में कितने लोग आ रहे हैं?" },
+    { "en": "Brush your teeth before you sleep.", "hi": "सोने से पहले दाँत ब्रश करो।" }
+  ],
+  "exercises": {
+    "mcq": [
+      { "id": "m1", "question": "Plural of 'church'?", "options": ["churchs", "churches", "churchies", "church"], "answer": 1, "explanation": "Nouns ending in -ch add -es: churches.", "explanationHindi": "ch से ख़त्म होने वाले शब्दों में -es लगता है।" },
+      { "id": "m2", "question": "Plural of 'key'?", "options": ["keies", "kies", "keys", "keyes"], "answer": 2, "explanation": "Vowel + y just adds -s: keys.", "explanationHindi": "y से पहले vowel (e) है — सिर्फ़ -s लगेगा।" },
+      { "id": "m3", "question": "Plural of 'wife'?", "options": ["wifes", "wives", "wifies", "wive"], "answer": 1, "explanation": "Wife changes -fe to -ves: wives.", "explanationHindi": "Wife → wives (fe → ves)।" },
+      { "id": "m4", "question": "Plural of 'tooth'?", "options": ["tooths", "toothes", "teeth", "teeths"], "answer": 2, "explanation": "Tooth has an irregular plural: teeth.", "explanationHindi": "Tooth का plural teeth होता है।" },
+      { "id": "m5", "question": "Choose the correct sentence.", "options": ["These scissors is sharp.", "This scissors are sharp.", "These scissors are sharp.", "This scissor is sharp."], "answer": 2, "explanation": "Scissors is always plural: these scissors are.", "explanationHindi": "Scissors हमेशा plural — these… are।" },
+      { "id": "m6", "question": "Mumbai is one of the biggest ___ in India.", "options": ["city", "cities", "citys", "cityes"], "answer": 1, "explanation": "After 'one of the', use a plural noun: cities.", "explanationHindi": "'One of the' के बाद plural noun — cities।" },
+      { "id": "m7", "question": "Which noun has the same form in singular and plural?", "options": ["goat", "sheep", "cow", "horse"], "answer": 1, "explanation": "One sheep, ten sheep — the form does not change.", "explanationHindi": "Sheep का plural भी sheep ही है।" },
+      { "id": "m8", "question": "One of my neighbours ___ a new car.", "options": ["have bought", "has bought", "are buying", "were buying"], "answer": 1, "explanation": "The subject is 'one', so the verb is singular: has bought.", "explanationHindi": "Subject 'one' है — इसलिए has।" }
+    ],
+    "fillBlank": [
+      { "id": "f1", "sentence": "The ___ are playing in the garden. (child)", "answer": "children", "accept": [], "hint": "irregular plural", "explanation": "Child → children." },
+      { "id": "f2", "sentence": "Please wash these ___ . (dish)", "answer": "dishes", "accept": [], "hint": "-sh ending", "explanation": "Nouns ending in -sh add -es." },
+      { "id": "f3", "sentence": "Diwali is one of my favourite ___ . (festival)", "answer": "festivals", "accept": [], "hint": "one of my + plural", "explanation": "After 'one of my', the noun is plural." },
+      { "id": "f4", "sentence": "Cut the apple into two ___ . (half)", "answer": "halves", "accept": [], "hint": "-f ending", "explanation": "Half → halves (f changes to ves)." },
+      { "id": "f5", "sentence": "There are many ___ in this library. (dictionary)", "answer": "dictionaries", "accept": [], "hint": "consonant + y", "explanation": "Consonant + y → -ies: dictionaries." },
+      { "id": "f6", "sentence": "My new jeans ___ too tight. (be)", "answer": "are", "accept": [], "hint": "always plural", "explanation": "Jeans is always plural, so use 'are'." }
+    ],
+    "correction": [
+      { "id": "c1", "incorrect": "I bought three kilo of tomatos.", "correct": "I bought three kilos of tomatoes.", "accept": [], "explanation": "Three needs a plural (kilos), and tomato takes -es: tomatoes." },
+      { "id": "c2", "incorrect": "The mans are repairing the road.", "correct": "The men are repairing the road.", "accept": [], "explanation": "Man → men is an irregular plural." },
+      { "id": "c3", "incorrect": "She is one of the best student in the class.", "correct": "She is one of the best students in the class.", "accept": [], "explanation": "After 'one of the', use a plural noun." },
+      { "id": "c4", "incorrect": "Where is my spectacles?", "correct": "Where are my spectacles?", "accept": [], "explanation": "Spectacles is always plural, so use 'are'." },
+      { "id": "c5", "incorrect": "We saw many deers at the zoo.", "correct": "We saw many deer at the zoo.", "accept": [], "explanation": "Deer has the same form in singular and plural." },
+      { "id": "c6", "incorrect": "The knifes are in the drawer.", "correct": "The knives are in the drawer.", "accept": [], "explanation": "Knife → knives (fe changes to ves)." }
+    ]
+  }
+}

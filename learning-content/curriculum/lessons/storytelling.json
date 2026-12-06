@@ -1,0 +1,92 @@
+{
+  "slug": "storytelling",
+  "kind": "lesson",
+  "title": "Storytelling in English",
+  "hindiTitle": "अंग्रेज़ी में कहानी सुनाना",
+  "minutes": 22,
+  "intro": {
+    "en": "Whether you are describing a funny incident at work or a trip with friends, you are telling a story. Learn a simple story structure, the past tenses that stories need, and linking words that keep listeners interested.",
+    "hi": "चाहे ऑफ़िस का कोई मज़ेदार किस्सा हो या दोस्तों के साथ घूमने की बात — आप कहानी ही सुना रहे होते हैं। इस पाठ में कहानी का आसान ढाँचा, कहानी में लगने वाले past tenses और ऐसे जोड़ने वाले शब्द सीखिए जो सुनने वाले की दिलचस्पी बनाए रखें।"
+  },
+  "sections": [
+    {
+      "heading": "The shape of a story",
+      "en": "Most good stories follow five steps: Setting (who, where, when), Beginning (normal situation), Problem (something goes wrong or changes), Climax (the most exciting moment) and Ending (how it was solved and how people felt).",
+      "hi": "ज़्यादातर अच्छी कहानियाँ पाँच हिस्सों में चलती हैं: (1) Setting — कौन, कहाँ, कब; (2) शुरुआत — सब सामान्य चल रहा था; (3) समस्या — कुछ गड़बड़ हुई; (4) चरम (climax) — सबसे रोमांचक पल; (5) अंत — समस्या कैसे सुलझी और सबको कैसा लगा। यह ढाँचा याद रखेंगे तो आपकी बात बिखरेगी नहीं।",
+      "table": {
+        "columns": ["Part", "Question it answers", "Useful start"],
+        "rows": [
+          ["Setting", "Who? Where? When?", "Last winter, my family and I…"],
+          ["Beginning", "What was normal?", "Everything was going well until…"],
+          ["Problem", "What went wrong?", "Suddenly, …"],
+          ["Climax", "What was the most exciting moment?", "Just then, …"],
+          ["Ending", "How did it end? How did you feel?", "In the end, … / Looking back, …"]
+        ]
+      }
+    },
+    {
+      "heading": "Past tenses for stories",
+      "en": "Stories mostly use three past tenses. Simple past moves the story forward (main events). Past continuous sets the background (what was happening). Past perfect goes further back (what had already happened before).",
+      "hi": "कहानी में मुख्य रूप से तीन past tenses चलते हैं। Simple past कहानी को आगे बढ़ाता है (मुख्य घटनाएँ)। Past continuous पृष्ठभूमि बनाता है (उस समय क्या चल रहा था)। Past perfect और पीछे ले जाता है (जो उससे पहले ही हो चुका था)। हिंदी बोलने वाले अक्सर कहानी में present tense मिला देते हैं — 'Then he comes and says…' — लिखते समय इससे बचिए।",
+      "table": {
+        "columns": ["Tense", "Use in a story", "Example"],
+        "rows": [
+          ["Simple past", "main events, one after another", "We reached the station and ran to the platform."],
+          ["Past continuous", "background action", "It was raining and people were pushing everywhere."],
+          ["Past perfect", "an earlier event", "The train had already left."]
+        ]
+      },
+      "examples": [
+        { "en": "I was cooking dinner when the lights went off.", "hi": "मैं खाना बना रही थी, तभी बिजली चली गई।", "note": "Background (was cooking) + sudden event (went off)." },
+        { "en": "When we reached the hall, the show had already started.", "hi": "जब हम हॉल पहुँचे, शो पहले ही शुरू हो चुका था।" }
+      ]
+    },
+    {
+      "heading": "Linking words for stories",
+      "en": "Time and sequence words guide the listener through the story. Surprise words create excitement.",
+      "hi": "समय और क्रम बताने वाले शब्द सुनने वाले को कहानी में साथ लेकर चलते हैं, और अचानक वाले शब्द रोमांच पैदा करते हैं।",
+      "words": [
+        { "en": "once / one day", "hi": "एक बार / एक दिन", "example": "One day, a stranger knocked at our door." },
+        { "en": "at first", "hi": "शुरू में", "example": "At first, nobody believed him." },
+        { "en": "then / after that", "hi": "फिर / उसके बाद", "example": "Then we called the police." },
+        { "en": "meanwhile", "hi": "इसी बीच", "example": "Meanwhile, my brother was searching the market." },
+        { "en": "suddenly", "hi": "अचानक", "example": "Suddenly, the bus stopped." },
+        { "en": "just then", "hi": "ठीक उसी समय", "example": "Just then, the phone rang." },
+        { "en": "unfortunately", "hi": "दुर्भाग्य से", "example": "Unfortunately, it started to rain." },
+        { "en": "luckily", "hi": "सौभाग्य से / किस्मत से", "example": "Luckily, a kind auto driver helped us." },
+        { "en": "eventually", "hi": "आख़िरकार (काफ़ी समय बाद)", "example": "Eventually, we found the right address." },
+        { "en": "in the end", "hi": "अंत में", "example": "In the end, everyone laughed about it." }
+      ]
+    },
+    {
+      "heading": "Model story: The wrong wedding",
+      "en": "Last December, my cousin Nikhil and I drove to Jaipur for a friend's wedding. We had never been to the venue before, so we were following the map on my phone. It was already dark, and the streets were full of lights and music, because it was the peak wedding season.\n\nAt about eight o'clock, we reached a huge garden decorated with marigolds. A band was playing loudly at the gate. Nikhil said, 'This must be it!' We walked in, greeted a few smiling uncles and headed straight for the food counter. The paneer tikka was excellent.\n\nThen I looked at the stage. The bride and groom were complete strangers. I checked my phone and my face went red: our friend's wedding was in another garden, two kilometres away. Just then, an elderly man came up to us and asked, 'Are you from the groom's side or the bride's side?'\n\nNikhil, who never panics, smiled and said, 'Uncle, we are from the food side!' The man laughed so much that he insisted we finish our dinner. Eventually, we reached the right wedding, a little late and very full. Looking back, it was the funniest night of the year.",
+      "hi": "सारांश: पिछले दिसंबर लेखक और उसका कज़िन निखिल एक दोस्त की शादी के लिए जयपुर गए। अंधेरे में, फ़ोन का नक्शा देखते हुए, वे गेंदे के फूलों से सजे एक बड़े बाग़ में पहुँच गए और सीधे खाने के काउंटर पर चले गए। फिर स्टेज पर देखा तो दूल्हा-दुल्हन बिल्कुल अनजान थे — असली शादी दो किलोमीटर दूर दूसरे बाग़ में थी। तभी एक बुज़ुर्ग ने पूछा कि आप लड़के वालों की तरफ़ से हैं या लड़की वालों की। निखिल ने मुस्कुराकर कहा, 'अंकल, हम खाने वालों की तरफ़ से हैं!' बुज़ुर्ग इतना हँसे कि खाना पूरा करके जाने को कहा। आख़िरकार वे सही शादी में पहुँचे — थोड़ी देर से, पर पेट भरकर। ध्यान दीजिए कहानी में setting, समस्या, climax और अंत कैसे आए, और simple past, past continuous व past perfect कहाँ-कहाँ इस्तेमाल हुए।",
+      "rules": [
+        { "en": "Notice: setting (Last December…), problem (strangers on stage), climax (the uncle's question), ending (Eventually… Looking back…).", "hi": "ढाँचा देखिए: setting (Last December…), समस्या (स्टेज पर अनजान लोग), climax (अंकल का सवाल), अंत (Eventually… Looking back…)।" },
+        { "en": "Notice the tenses: 'had never been' (past perfect), 'were following' (past continuous), 'reached' (simple past).", "hi": "Tenses देखिए: had never been (past perfect), were following (past continuous), reached (simple past)।" }
+      ]
+    }
+  ],
+  "practice": [
+    { "id": "p1", "type": "fill", "prompt": "I ___ (watch) TV when the doorbell rang.", "answer": "was watching", "accept": [], "explanation": "Background action → past continuous." },
+    { "id": "p2", "type": "fill", "prompt": "When we reached the cinema, the film ___ (start). Use the past perfect.", "answer": "had started", "accept": ["had already started"], "explanation": "Earlier action → past perfect: had + V3." },
+    { "id": "p3", "type": "translate", "prompt": "अचानक बिजली चली गई।", "answer": "Suddenly, the lights went off.", "accept": ["Suddenly the lights went off.", "Suddenly, the power went off.", "Suddenly the power went off.", "Suddenly, the electricity went off.", "Suddenly the electricity went off.", "Suddenly, there was a power cut.", "Suddenly there was a power cut."], "explanation": "Suddenly + simple past." },
+    { "id": "p4", "type": "rewrite", "prompt": "Change the storytelling tense to past: Then he comes and says hello.", "answer": "Then he came and said hello.", "accept": [], "explanation": "Stories use simple past for main events." },
+    { "id": "p5", "type": "answer", "prompt": "Model story: Where did the narrator and Nikhil go for the wedding?", "answer": "Jaipur", "accept": ["To Jaipur.", "They went to Jaipur.", "They drove to Jaipur."], "explanation": "'…drove to Jaipur for a friend's wedding.'" },
+    { "id": "p6", "type": "answer", "prompt": "Model story: What did Nikhil say when the man asked which side they were from?", "answer": "We are from the food side!", "accept": ["Uncle, we are from the food side!", "From the food side.", "the food side", "We're from the food side!"], "explanation": "His funny reply was the climax." },
+    { "id": "p7", "type": "fill", "prompt": "We searched for hours. ___, we found the right house. (आख़िरकार)", "answer": "Eventually", "accept": ["Finally", "In the end", "At last"], "explanation": "Eventually = after a long time." },
+    { "id": "p8", "type": "translate", "prompt": "जब मैं स्टेशन पहुँचा, ट्रेन जा चुकी थी।", "answer": "When I reached the station, the train had left.", "accept": ["When I reached the station, the train had already left.", "The train had left when I reached the station.", "The train had already left when I reached the station.", "When I got to the station, the train had left.", "When I got to the station, the train had already left."], "explanation": "Earlier event → past perfect." }
+  ],
+  "quiz": [
+    { "id": "q1", "question": "Which tense moves the main events of a story forward?", "options": ["Simple past", "Present continuous", "Future perfect", "Simple present"], "answer": 0, "explanation": "Main events use the simple past.", "explanationHindi": "मुख्य घटनाएँ simple past में।" },
+    { "id": "q2", "question": "'It ___ heavily when we left the house.'", "options": ["rains", "was raining", "has rained", "will rain"], "answer": 1, "explanation": "Background → past continuous.", "explanationHindi": "पृष्ठभूमि के लिए past continuous।" },
+    { "id": "q3", "question": "Which part of a story tells who, where and when?", "options": ["Climax", "Setting", "Ending", "Problem"], "answer": 1, "explanation": "The setting introduces people, place and time.", "explanationHindi": "Setting में पात्र, जगह और समय आते हैं।" },
+    { "id": "q4", "question": "In the model story, why did they go to the wrong garden?", "options": ["Their car broke down.", "They followed the music and lights and didn't check the address.", "Their friend gave the wrong address.", "They wanted free food."], "answer": 1, "explanation": "It was wedding season; they assumed the first decorated garden was right.", "explanationHindi": "शादी का मौसम था; उन्होंने पता ठीक से जाँचे बिना पहला सजा बाग़ सही मान लिया।" },
+    { "id": "q5", "question": "Which linking word shows something happening at the same time elsewhere?", "options": ["meanwhile", "eventually", "at first", "luckily"], "answer": 0, "explanation": "meanwhile = at the same time.", "explanationHindi": "meanwhile = इसी बीच।" },
+    { "id": "q6", "question": "'She ___ the movie before, so she knew the ending.'", "options": ["has seen", "had seen", "was seeing", "sees"], "answer": 1, "explanation": "Earlier past event → past perfect.", "explanationHindi": "पहले हो चुकी बात के लिए past perfect।" },
+    { "id": "q7", "question": "What is the climax of a story?", "options": ["The title", "The most exciting moment", "The list of characters", "The moral"], "answer": 1, "explanation": "The climax is the high point.", "explanationHindi": "Climax कहानी का सबसे रोमांचक पल है।" },
+    { "id": "q8", "question": "Which sentence is a good story opening?", "options": ["Last summer, my grandfather and I went fishing in Kerala.", "Fishing is good.", "I will go fishing.", "Do you like fishing?"], "answer": 0, "explanation": "It gives time, people and place.", "explanationHindi": "इसमें समय, लोग और जगह — तीनों हैं।" },
+    { "id": "q9", "question": "'Luckily' is used to show…", "options": ["something bad", "something good that happened by chance", "a time sequence", "a contrast"], "answer": 1, "explanation": "luckily = fortunately.", "explanationHindi": "luckily = किस्मत से कुछ अच्छा हुआ।" }
+  ]
+}
