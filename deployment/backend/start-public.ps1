@@ -30,7 +30,7 @@ if (-not (Get-Command cloudflared -ErrorAction SilentlyContinue)) {
 # Secret signing key, created once, kept out of git (App_Data is ignored).
 $keyFile = Join-Path $api 'App_Data\jwt.key'
 if (-not (Test-Path $keyFile)) {
-  $bytes = New-Object byte[] 48; [Security.Cryptography.RandomNumberGenerator]::Fill($bytes)
+  $bytes = New-Object byte[] 48; [Security.Cryptography.RandomNumberGenerator]::Create().GetBytes($bytes)
   [Convert]::ToBase64String($bytes) | Set-Content -NoNewline -Encoding ascii $keyFile
 }
 
