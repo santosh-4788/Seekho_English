@@ -11,7 +11,7 @@ describe('new kids activities', () => {
   it('accept scores and count for stars and missions', async () => {
     const reg = await (await localFetch('/api/auth/register', { method: 'POST', headers: {}, body: JSON.stringify({ userName: 'parent', displayName: 'P', password: 'Family-2026' }) })).json()
     const auth = { Authorization: `Bearer local.${reg.user.id}` }
-    const slugs = ['kids-draw', 'kids-colouring', 'kids-trace', 'kids-bubble-pop', 'kids-odd-one-out', 'kids-first-letter', 'kids-counting']
+    const slugs = ['kids-draw', 'kids-colouring', 'kids-trace', 'kids-bubble-pop', 'kids-odd-one-out', 'kids-first-letter', 'kids-counting', 'kids-tables', 'kids-count-write']
     const ops = slugs.map((game) => {
       const id = crypto.randomUUID()
       return { operationId: id, type: 'game.score', clientTime: new Date().toISOString(), payload: { id, game, level: 1, score: 100, maxScore: 100, correct: 1, total: 1, durationSeconds: 30, context: 'test' } }
@@ -19,6 +19,17 @@ describe('new kids activities', () => {
     const push = await (await localFetch('/api/sync/push', { method: 'POST', headers: auth, body: JSON.stringify({ operations: ops }) })).json()
     expect(push.results.map((r: { outcome: string }) => r.outcome)).toEqual(slugs.map(() => 'applied'))
     const today = await (await localFetch('/api/kids/today', { method: 'GET', headers: auth })).json()
-    expect(today.totalStars).toBe(21)
+    expect(today.totalStars).toBe(27)
+  })
+})
+
+describe('numbers 1 to 100', () => {
+  it('has English words and Hindi for every number', async () => {
+    const { numberWord, hindiNumber } = await import('../pages/kids/NumberPages')
+    expect([1, 13, 20, 21, 45, 99, 100].map(numberWord)).toEqual(['one', 'thirteen', 'twenty', 'twenty-one', 'forty-five', 'ninety-nine', 'one hundred'])
+    const hindi = Array.from({ length: 100 }, (_, i) => hindiNumber(i + 1))
+    expect(hindi.every(Boolean)).toBe(true)
+    expect(new Set(hindi).size).toBe(100)
+    expect([hindiNumber(1), hindiNumber(50), hindiNumber(79), hindiNumber(100)]).toEqual(['एक', 'पचास', 'उन्यासी', 'सौ'])
   })
 })

@@ -24,7 +24,7 @@ export const MORE_KIDS_GAMES = Object.keys(TITLES)
 
 interface Q { prompt: string; speak: string; show?: React.ReactNode; options: { key: string; label: React.ReactNode }[]; answer: string }
 const LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('')
-const pictureThemes = (c: KidsContent) => c.themes.filter((t) => !['alphabet', 'numbers', 'colours'].includes(t.slug))
+const pictureThemes = (c: KidsContent) => c.themes.filter((t) => !['alphabet', 'numbers', 'colours'].includes(t.slug) && t.pictureGames !== false)
 
 function buildQuestions(game: string, c: KidsContent, young: boolean): Q[] {
   const n = young ? 5 : 8

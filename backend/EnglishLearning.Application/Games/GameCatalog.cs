@@ -43,6 +43,8 @@ public static class GameCatalog
         new("kids-odd-one-out", 110, "Odd One Out", "अलग कौन है?", "Find the picture that does not belong.", "kids", "kids", 3, "pictures", 1000),
         new("kids-first-letter", 111, "First Letter", "पहला अक्षर", "Which letter does the word start with?", "kids", "kids", 3, "pictures", 1000),
         new("kids-counting", 112, "Count and Tap", "गिनो और चुनो", "Count the pictures and tap the number.", "kids", "kids", 3, "pictures", 1000),
+        new("kids-tables", 113, "Tables", "पहाड़े", "Learn and practise multiplication tables 1 to 20.", "kids", "kids", 3, "pictures", 1000),
+        new("kids-count-write", 114, "Count and Write", "गिनो और लिखो", "Count the pictures and write the number.", "kids", "kids", 3, "pictures", 1000),
     ];
 
     public static GameDef? Find(string slug) => All.FirstOrDefault(g => g.Slug == slug);

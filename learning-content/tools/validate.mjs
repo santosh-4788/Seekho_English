@@ -330,11 +330,13 @@ if (existsSync(kidsPath)) {
     check(f, str(t.slug) && SLUG.test(t.slug) && !themeSlugs.has(t.slug), `${w}: unique slug`); themeSlugs.add(t.slug)
     check(f, str(t.title) && HINDI.test(t.hindiTitle ?? '') && EMOJI.test(t.emoji ?? '') && AGES.includes(t.ages), `${w}: title, hindiTitle, emoji, ages`)
     check(f, arr(t.items, 10), `${w}: at least 10 items`)
+    check(f, t.pictureGames === undefined || typeof t.pictureGames === 'boolean', `${w}: pictureGames must be true/false`)
     const words = new Set()
     for (const [j, it] of (t.items ?? []).entries()) {
       check(f, str(it.word) && !words.has(it.word.toLowerCase()), `${w}.items[${j}]: unique word`); words.add((it.word ?? '').toLowerCase())
       check(f, EMOJI.test(it.emoji ?? '') && [...(it.emoji ?? '')].length <= 4, `${w}.items[${j}] "${it.word}": one emoji`)
       check(f, HINDI.test(it.hindi ?? '') && str(it.sentence) && !HINDI.test(it.sentence), `${w}.items[${j}] "${it.word}": hindi + English sentence`)
+      check(f, it.color === undefined || /^#[0-9a-f]{6}$/i.test(it.color), `${w}.items[${j}] "${it.word}": color must be #rrggbb`)
     }
   }
   const storySlugs = new Set()

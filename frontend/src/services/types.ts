@@ -269,7 +269,7 @@ export interface GamePicture { word: string; emoji: string; hindi: string; sente
 export interface KidStory { slug: string; title: string; hindiTitle: string; ages: string; emoji: string; pages: { emoji: string; text: string; hindi: string }[]; questions: { question: string; options: string[]; answer: number }[] }
 export interface GameData { game: string; level: number; from: CefrLevel; to: CefrLevel; seed: number; words: GameWord[]; questions: Question[]; pictures: GamePicture[]; stories: KidStory[] }
 export interface KidLine { en: string; hi: string }
-export interface KidTheme { slug: string; title: string; hindiTitle: string; emoji: string; ages: string; items: { word: string; emoji: string; hindi: string; sentence: string }[] }
+export interface KidTheme { slug: string; title: string; hindiTitle: string; emoji: string; ages: string; items: { word: string; emoji: string; hindi: string; sentence: string; color?: string }[]; pictureGames?: boolean }
 export interface KidsContent { mascot: { name: string; hindiName: string; kind: string; greetings: KidLine[]; praise: KidLine[]; encourage: KidLine[] }; themes: KidTheme[]; stories: KidStory[]; stickers: { slug: string; emoji: string; name: string; stars: number }[] }
 export interface KidMission { key: string; title: string; hindiTitle: string; emoji: string; link: string; target: number; progress: number; done: boolean }
 export interface KidsToday { date: string; totalStars: number; todayStars: number; missions: KidMission[]; unlockedStickers: string[]; learnedThemes: string[]; finishedStories: string[] }

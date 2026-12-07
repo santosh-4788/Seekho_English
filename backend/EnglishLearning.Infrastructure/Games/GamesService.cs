@@ -95,8 +95,9 @@ public class GamesService(AppDbContext db, ActivityService activity, QuizService
                 words = await WordsAsync(from, to, g.Feeds, rng, ct);
                 break;
             case "pictures":
-                var themes = Kids().Themes.Where(t => theme is null || t.Slug == theme).ToList();
-                if (themes.Count == 0) themes = Kids().Themes.ToList();
+                var playable = Kids().Themes.Where(t => t.PictureGames).ToList();   // learn-only themes (states, cities, days) have no distinct pictures
+                var themes = playable.Where(t => theme is null || t.Slug == theme).ToList();
+                if (themes.Count == 0) themes = playable;
                 pictures = themes.SelectMany(t => t.Items.Select(i => new GamePictureDto(i.Word, i.Emoji, i.Hindi, i.Sentence, t.Slug)))
                     .Where(p => theme is not null || p.Theme != "alphabet").OrderBy(_ => rng.Next()).Take(40).ToList();
                 break;

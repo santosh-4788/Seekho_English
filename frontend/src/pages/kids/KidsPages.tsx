@@ -22,6 +22,13 @@ import { Stars } from '../games/GamePages'
 const CONTENT = '/api/kids/content'
 export const pick = (lines: KidLine[]) => lines[Math.floor(Math.random() * Math.max(1, lines.length))] ?? { en: 'Well done!', hi: 'शाबाश!' }
 
+/** A picture: the emoji, or a real colour swatch for colour words. */
+export function Pic({ item, className }: { item: { emoji: string; color?: string; word: string }; className?: string }) {
+  if (item.color) return <span className={cx('inline-block aspect-square h-[1em] rounded-full border-4 border-white align-middle shadow-md', className)} style={{ background: item.color }} aria-hidden />
+  return <span className={className} aria-hidden>{item.emoji}</span>
+}
+export const playableThemes = (c: KidsContent) => c.themes.filter((t) => t.slug !== 'alphabet' && t.pictureGames !== false)
+
 export function useKids() {
   const content = useCachedApi<KidsContent>(CONTENT)
   return content
@@ -158,6 +165,21 @@ export function KidsHomePage() {
           </section>
 
           <section className="mt-6">
+            <h2 className="mb-2 text-xl font-extrabold">Numbers and tables <span className="text-base font-normal" lang="hi">· गिनती और पहाड़े</span></h2>
+            <div className="grid grid-cols-3 gap-3">
+              {[
+                { to: '/kids/numbers', emoji: '💯', title: '1 to 100' },
+                { to: '/kids/tables', emoji: '✖️', title: 'Tables' },
+                { to: '/kids/count-write', emoji: '📝', title: 'Count and write' },
+              ].map((g) => (
+                <Link key={g.to} to={g.to} className="flex flex-col items-center rounded-3xl bg-gradient-to-br from-sky-400 to-cyan-500 p-4 text-white shadow transition hover:scale-105">
+                  <span className="text-5xl">{g.emoji}</span><span className="mt-1 text-center text-lg font-extrabold">{g.title}</span>
+                </Link>
+              ))}
+            </div>
+          </section>
+
+          <section className="mt-6">
             <h2 className="mb-2 text-xl font-extrabold">Play <span className="text-base font-normal" lang="hi">· खेलो</span></h2>
             <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
               {[
@@ -207,7 +229,7 @@ export function KidsThemePage() {
         <motion.button key={index} onClick={() => void say(`${item.word}. ${item.sentence}`, { slow: true })}
           initial={{ scale: 0.6, opacity: 0, rotate: -8 }} animate={{ scale: 1, opacity: 1, rotate: 0 }} exit={{ scale: 0.6, opacity: 0 }}
           className="mx-auto flex w-full max-w-md flex-col items-center rounded-[2.5rem] bg-white p-8 shadow-xl dark:bg-slate-800" aria-label={`${item.word}. Tap to hear it again`}>
-          <motion.span className="text-[9rem] leading-none" animate={{ y: [0, -8, 0] }} transition={{ repeat: Infinity, duration: 2 }}>{item.emoji}</motion.span>
+          <motion.span className="text-[9rem] leading-none" animate={{ y: [0, -8, 0] }} transition={{ repeat: Infinity, duration: 2 }}><Pic item={item} /></motion.span>
           <span className="mt-4 text-5xl font-extrabold">{item.word}</span>
           <span className="mt-1 text-2xl" lang="hi">{item.hindi}</span>
           <span className="mt-3 text-lg text-slate-500">{item.sentence}</span>
@@ -223,7 +245,7 @@ export function KidsThemePage() {
               className="flex h-16 items-center gap-2 rounded-full bg-emerald-500 px-6 text-xl font-bold text-white shadow"><Check className="h-6 w-6" />I learned them!</button>}
       </div>
       <div className="mt-4 flex flex-wrap justify-center gap-2">{theme.items.map((it, i) => (
-        <button key={it.word} onClick={() => go(i)} className={cx('h-12 w-12 rounded-2xl text-2xl', i === index ? 'bg-amber-300' : seen.has(i) ? 'bg-white dark:bg-slate-700' : 'bg-white/50 dark:bg-slate-800')} aria-label={it.word}>{it.emoji}</button>
+        <button key={it.word} onClick={() => go(i)} className={cx('h-12 w-12 rounded-2xl text-2xl', i === index ? 'bg-amber-300' : seen.has(i) ? 'bg-white dark:bg-slate-700' : 'bg-white/50 dark:bg-slate-800')} aria-label={it.word}><Pic item={it} /></button>
       ))}</div>
     </KidsShell>
   )
@@ -254,7 +276,7 @@ export function KidsPlayPage() {
       <KidsShell title={titles[game]}>
         <p className="mb-3 text-center text-xl font-bold">Choose pictures to play with <span className="block text-base font-normal" lang="hi">किन चित्रों से खेलना है?</span></p>
         <div className="grid grid-cols-3 gap-3 sm:grid-cols-4">
-          {content.data.themes.filter((t) => t.slug !== 'alphabet').map((t) => (
+          {playableThemes(content.data).map((t) => (
             <button key={t.slug} onClick={() => { setThemeSlug(t.slug); rec.restart() }} className="flex flex-col items-center rounded-3xl bg-white p-4 shadow hover:scale-105 dark:bg-slate-800"><span className="text-5xl">{t.emoji}</span><span className="mt-1 font-bold">{t.title}</span></button>
           ))}
         </div>
@@ -305,7 +327,7 @@ function PictureQuiz({ theme, young, content, onFinish }: { theme: KidTheme; you
         {r.options.map((o) => (
           <motion.button key={o.word} whileTap={{ scale: 0.9 }} onClick={() => choose(o.word)}
             className={cx('flex aspect-square items-center justify-center rounded-[2rem] bg-white text-7xl shadow-lg ring-4 dark:bg-slate-800', picked && o.word === r.item.word ? 'ring-emerald-400' : picked === o.word ? 'ring-rose-400' : 'ring-transparent')}
-            aria-label={o.word}>{o.emoji}</motion.button>
+            aria-label={o.word}><Pic item={o} /></motion.button>
         ))}
       </div>
       <p className="mt-4 text-lg font-bold">{i + 1} / {rounds.length}</p>
@@ -345,7 +367,7 @@ function DragDrop({ theme, young, onFinish }: { theme: KidTheme; young: boolean;
             onDragOver={(e) => e.preventDefault()} onDrop={(e) => { e.preventDefault(); drop(it.word, e.dataTransfer.getData('text/plain')) }}
             onClick={() => drop(it.word, selected)} role="button" aria-label={`Picture ${placed[it.word] ? it.word : ''}`}
             className={cx('flex flex-col items-center rounded-[2rem] border-4 border-dashed p-4 text-center', placed[it.word] ? 'border-emerald-400 bg-emerald-50 dark:bg-emerald-900/30' : 'border-slate-300 bg-white dark:border-slate-600 dark:bg-slate-800')}>
-            <span className="text-7xl">{it.emoji}</span>
+            <Pic item={it} className="text-7xl" />
             <span className="mt-2 h-8 text-xl font-extrabold text-emerald-700 dark:text-emerald-300">{placed[it.word] ?? ''}</span>
           </motion.div>
         ))}

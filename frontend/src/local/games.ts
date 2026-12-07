@@ -56,6 +56,8 @@ export const GAMES: GameDef[] = [
   g('kids-odd-one-out', 110, 'Odd One Out', 'अलग कौन है?', 'Find the picture that does not belong.', 'kids', 'kids', 3, 'pictures', 1000),
   g('kids-first-letter', 111, 'First Letter', 'पहला अक्षर', 'Which letter does the word start with?', 'kids', 'kids', 3, 'pictures', 1000),
   g('kids-counting', 112, 'Count and Tap', 'गिनो और चुनो', 'Count the pictures and tap the number.', 'kids', 'kids', 3, 'pictures', 1000),
+  g('kids-tables', 113, 'Tables', 'पहाड़े', 'Learn and practise multiplication tables 1 to 20.', 'kids', 'kids', 3, 'pictures', 1000),
+  g('kids-count-write', 114, 'Count and Write', 'गिनो और लिखो', 'Count the pictures and write the number.', 'kids', 'kids', 3, 'pictures', 1000),
 ]
 export const findGame = (slug: string) => GAMES.find((x) => x.slug === slug)
 export const isKids = (slug: string) => slug.startsWith('kids-')
@@ -193,8 +195,9 @@ async function gameData(slug: string, rawLevel: number, theme: string | null): P
       break
     case 'pictures': {
       const k = await kids()
-      let themes = k.themes.filter((th) => theme == null || th.slug === theme)
-      if (themes.length === 0) themes = k.themes
+      const playable = k.themes.filter((th) => (th as { pictureGames?: boolean }).pictureGames !== false)
+      let themes = playable.filter((th) => theme == null || th.slug === theme)
+      if (themes.length === 0) themes = playable
       pictures = orderRandom(themes.flatMap((th) => th.items.map((i) => ({ word: i.word, emoji: i.emoji, hindi: i.hindi, sentence: i.sentence, theme: th.slug })))
         .filter((p) => theme != null || p.theme !== 'alphabet'), rng).slice(0, 40)
       break

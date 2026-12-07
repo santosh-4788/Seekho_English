@@ -47,6 +47,9 @@ const KidsColourPage = lazy(() => import('./pages/kids/CreativePages').then((m) 
 const KidsDrawingsPage = lazy(() => import('./pages/kids/CreativePages').then((m) => ({ default: m.KidsDrawingsPage })))
 const KidsTracePage = lazy(() => import('./pages/kids/CreativePages').then((m) => ({ default: m.KidsTracePage })))
 const MoreKidsGamePage = lazy(() => import('./pages/kids/MoreKidsGames').then((m) => ({ default: m.MoreKidsGamePage })))
+const KidsNumbersPage = lazy(() => import('./pages/kids/NumberPages').then((m) => ({ default: m.KidsNumbersPage })))
+const KidsTablesPage = lazy(() => import('./pages/kids/NumberPages').then((m) => ({ default: m.KidsTablesPage })))
+const KidsCountWritePage = lazy(() => import('./pages/kids/NumberPages').then((m) => ({ default: m.KidsCountWritePage })))
 const KidsRewardsPage = lazy(() => import('./pages/kids/KidsPages').then((m) => ({ default: m.KidsRewardsPage })))
 const NewsPage = lazy(() => import('./pages/phase6/Phase6Pages').then((m) => ({ default: m.NewsPage })))
 const NewsArticlePage = lazy(() => import('./pages/phase6/Phase6Pages').then((m) => ({ default: m.NewsArticlePage })))
@@ -121,6 +124,9 @@ function Routed() {
           <Route path="kids/drawings" element={<KidsDrawingsPage />} />
           <Route path="kids/trace" element={<KidsTracePage />} />
           <Route path="kids/game/:game" element={<MoreKidsGamePage />} />
+          <Route path="kids/numbers" element={<KidsNumbersPage />} />
+          <Route path="kids/tables" element={<KidsTablesPage />} />
+          <Route path="kids/count-write" element={<KidsCountWritePage />} />
           <Route path="vocabulary" element={<VocabularyPage />} />
           <Route path="learn" element={<LearnPage />} />
           <Route path="learn/:slug" element={<LessonPage />} />

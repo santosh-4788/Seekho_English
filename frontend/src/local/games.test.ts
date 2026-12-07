@@ -115,7 +115,7 @@ describe('local games module', () => {
 
     as(childId)
     const content = await get<KidsContent>('/api/kids/content')
-    expect(content.themes).toHaveLength(9)
+    expect(content.themes).toHaveLength(13)
     expect(content.stories.length).toBeGreaterThanOrEqual(6)
     expect(content.mascot.name).toBe('Mitthu')
     const before = await get<KidsToday>('/api/kids/today')
