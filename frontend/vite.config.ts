@@ -64,6 +64,10 @@ export default defineConfig({
       },
     }),
   ],
+  build: {
+    // Older phones still in family use: iPhones on iOS 14+ and Android Chrome 87+. Newer syntax is rewritten for them.
+    target: ['es2020', 'safari14', 'chrome87', 'edge88', 'firefox78'],
+  },
   test: {
     environment: 'node',
     // Several tests build the whole question bank / content in memory; allow time on busy machines and CI runners.

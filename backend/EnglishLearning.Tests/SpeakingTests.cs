@@ -30,6 +30,10 @@ public class SpeakingUnitTests
     [InlineData("This is more better.", "This is better.", "MORE_COMPARATIVE")]
     [InlineData("I am having a car.", "I have a car.", "HAVING_POSSESSION")]
     [InlineData("Myself Rahul from Pune.", "My name is Rahul from Pune.", "MYSELF_NAME")]
+    [InlineData("Yesterday I go to the market.", "Yesterday I went to the market.", "PAST_TIME_BASE")]
+    [InlineData("Two days ago she eat pizza.", "Two days ago she ate pizza.", "PAST_TIME_BASE")]
+    [InlineData("Last week, he goes to Delhi.", "Last week, he went to Delhi.", "PAST_TIME_BASE")]
+    [InlineData("He make it go faster.", "He makes it go faster.", "THIRD_PERSON_S")]
     public void Basic_grammar_finds_and_fixes_common_mistakes(string input, string expected, string rule)
     {
         var issues = BasicGrammar.Check(input);
@@ -49,6 +53,10 @@ public class SpeakingUnitTests
     [InlineData("I have lived here for two years, since 2020.")]
     [InlineData("I agree. It is better now.")]
     [InlineData("I am sorry, I am tired and I am having lunch.")]
+    [InlineData("Yesterday I went to the market.")]
+    [InlineData("Last week she didn't come.")]
+    [InlineData("Yesterday I could go there.")]
+    [InlineData("Let it go, let her study.")]
     public void Basic_grammar_does_not_flag_correct_sentences(string input) => Assert.Empty(BasicGrammar.Check(input));
 
     [Fact]

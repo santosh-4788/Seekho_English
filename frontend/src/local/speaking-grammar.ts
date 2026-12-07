@@ -37,6 +37,14 @@ const PastToBase: Record<string, string> = {
   made: 'make', bought: 'buy', told: 'tell', said: 'say', got: 'get', did: 'do', had: 'have',
   knew: 'know', thought: 'think', brought: 'bring', sent: 'send', left: 'leave', met: 'meet',
 }
+const PastOf: Record<string, string> = {
+  go: 'went', goes: 'went', come: 'came', comes: 'came', eat: 'ate', eats: 'ate', see: 'saw', sees: 'saw',
+  buy: 'bought', buys: 'bought', meet: 'met', meets: 'met', have: 'had', has: 'had', do: 'did', does: 'did',
+  make: 'made', makes: 'made', take: 'took', takes: 'took', get: 'got', gets: 'got', write: 'wrote', writes: 'wrote',
+  tell: 'told', tells: 'told', give: 'gave', gives: 'gave', leave: 'left', leaves: 'left', play: 'played', plays: 'played',
+  watch: 'watched', watches: 'watched', visit: 'visited', visits: 'visited', call: 'called', calls: 'called',
+  work: 'worked', works: 'worked', study: 'studied', studies: 'studied',
+}
 const Uncountable: Record<string, string> = {
   informations: 'information', advices: 'advice', furnitures: 'furniture', luggages: 'luggage',
   equipments: 'equipment', knowledges: 'knowledge', feedbacks: 'feedback', homeworks: 'homework', sceneries: 'scenery',
@@ -46,10 +54,13 @@ const isUpper = (ch: string) => ch !== ch.toLowerCase() && ch === ch.toUpperCase
 const keep = (original: string, replacement: string) =>
   isUpper(original[0]) ? replacement[0].toUpperCase() + replacement.slice(1) : replacement
 
-interface Rule { id: string; pattern: RegExp; fix: (m: RegExpExecArray) => string; message: string; hindi: string; category?: string }
+interface Rule { id: string; pattern: RegExp; fix: (m: RegExpExecArray) => string; message: string; hindi: string; category?: string; skip?: (m: RegExpExecArray) => boolean }
 
-// RegexOptions.IgnoreCase | CultureInvariant → 'gi'. JS supports the variable-length lookbehind used by THIRD_PERSON_S.
+// RegexOptions.IgnoreCase | CultureInvariant → 'gi'. No lookbehind here: Safari before 16.4 (older iPhones) cannot
+// parse it (a syntax error that would stop the whole app loading), so THIRD_PERSON_S checks the text before the
+// match with HELPER_BEFORE instead — the same test as C#'s (?<!\b(?:can|…)\s+).
 const O = 'gi'
+const HELPER_BEFORE = /\b(?:can|will|shall|should|must|may|might|could|would|did|does|didn't|doesn't|to|let|make|help|why|how|when|where|what)\s+$/i
 const R = (source: string, flags = O) => new RegExp(source, flags)
 
 const RULES: Rule[] = [
@@ -60,8 +71,11 @@ const RULES: Rule[] = [
   { id: 'DONT_3RD', pattern: R(String.raw`\b(he|she|it)\s+(don't|do not)\b`),
     fix: (m) => `${m[1]} ${m[2].toLowerCase() === "don't" ? "doesn't" : 'does not'}`,
     message: "With he, she and it use doesn't (does not).", hindi: "he, she, it के साथ doesn't (does not) आता है, don't नहीं।" },
-  { id: 'THIRD_PERSON_S', pattern: R(String.raw`(?<!\b(?:can|will|shall|should|must|may|might|could|would|did|does|didn't|doesn't|to|let|make|help|why|how|when|where|what)\s+)\b(he|she|it)\s+(go|do|have|want|like|need|know|work|live|come|play|eat|watch|study|teach|say|make|take|get|think)\b`),
-    fix: (m) => `${m[1]} ${look(ThirdPerson, m[2])}`,
+  { id: 'PAST_TIME_BASE', pattern: R(String.raw`\b((?:yesterday|last\s+(?:night|week|month|year|sunday|monday|tuesday|wednesday|thursday|friday|saturday)|(?:a|one|two|three|four|five|six|seven|few|many|\d+)\s+(?:days?|weeks?|months?|years?)\s+ago),?\s+(?:I|you|we|they|he|she|it))\s+(go|goes|come|comes|eat|eats|see|sees|buy|buys|meet|meets|have|has|do|does|make|makes|take|takes|get|gets|write|writes|tell|tells|give|gives|leave|leaves|play|plays|watch|watches|visit|visits|call|calls|work|works|study|studies)\b`),
+    fix: (m) => `${m[1]} ${look(PastOf, m[2])}`,
+    message: 'This happened in the past (yesterday, last week, … ago), so use the past tense (I went).', hindi: 'बीते समय (yesterday, last week, … ago) की बात के लिए क्रिया का past रूप लगाइए (I went)।' },
+  { id: 'THIRD_PERSON_S', pattern: R(String.raw`\b(he|she|it)\s+(go|do|have|want|like|need|know|work|live|come|play|eat|watch|study|teach|say|make|take|get|think)\b`),
+    skip: (m) => HELPER_BEFORE.test(m.input.slice(0, m.index)), fix: (m) => `${m[1]} ${look(ThirdPerson, m[2])}`,
     message: 'In the present simple, he/she/it takes -s or -es (he goes, she has).', hindi: 'Present simple में he/she/it के साथ क्रिया में -s/-es लगता है (he goes, she has)।' },
   { id: 'DID_PAST', pattern: R(String.raw`\b(did(?:n't|\s+not)?(?:\s+(?:I|you|he|she|it|we|they))?)\s+(went|ate|came|saw|wrote|took|gave|made|bought|told|said|got|did|had|knew|thought|brought|sent|left|met)\b`),
     fix: (m) => `${m[1]} ${look(PastToBase, m[2])}`,
@@ -110,6 +124,7 @@ export function basicCheck(text: string): GrammarIssue[] {
     let m: RegExpExecArray | null
     while ((m = re.exec(text)) !== null) {
       if (m[0].length === 0) { re.lastIndex++; continue }
+      if (r.skip?.(m)) continue
       const start = m.index, len = m[0].length
       if (issues.some((i) => start < i.offset + i.length && i.offset < start + len)) continue
       issues.push({ offset: start, length: len, message: r.message, messageHindi: r.hindi, replacements: [r.fix(m)], category: r.category ?? 'GRAMMAR', ruleId: r.id })

@@ -120,17 +120,17 @@ export function AppLayout() {
 
       <div className="lg:pl-64 print:!pl-0">
         {/* Top bar */}
-        <header className="print:hidden sticky top-0 z-20 flex h-14 items-center justify-between gap-3 border-b border-slate-200/60 bg-white/70 px-4 backdrop-blur-xl dark:border-slate-800 dark:bg-slate-950/70 sm:px-6">
-          <div className="flex items-center gap-2 lg:hidden">
-            <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" className="h-8 w-8 rounded-lg shadow-sm" />
-            <span className="bg-gradient-to-r from-brand-700 to-amber-600 bg-clip-text font-bold text-transparent dark:from-brand-300 dark:to-amber-300">Seekho English</span>
+        <header className="print:hidden sticky top-0 z-20 flex h-[calc(3.5rem+env(safe-area-inset-top))] items-center justify-between gap-2 pt-[env(safe-area-inset-top)] sm:gap-3 border-b border-slate-200/60 bg-white/70 px-4 backdrop-blur-xl dark:border-slate-800 dark:bg-slate-950/70 sm:px-6">
+          <div className="flex min-w-0 items-center gap-2 lg:hidden">
+            <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" className="h-8 w-8 shrink-0 rounded-lg shadow-sm" />
+            <span className="truncate whitespace-nowrap bg-gradient-to-r from-brand-700 to-amber-600 bg-clip-text font-bold text-transparent dark:from-brand-300 dark:to-amber-300">Seekho English</span>
           </div>
           <div className="hidden items-center gap-2 text-sm lg:flex">
             {current && <><span className={cx('flex h-7 w-7 items-center justify-center rounded-lg', TONE[current.group ?? ''])}><current.icon className="h-4 w-4" /></span>
               <span className="font-semibold text-slate-700 dark:text-slate-200">{current.label}</span>
               {current.group && <span className="text-slate-400">· {current.group}</span>}</>}
           </div>
-          <div className="flex items-center gap-2">
+          <div className="flex shrink-0 items-center gap-1 sm:gap-2">
             <SyncIndicator />
             <button onClick={() => setTheme(nextTheme[theme])} className="rounded-full p-2 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800" aria-label={`Theme: ${theme}. Switch to ${nextTheme[theme]}`} title={`Theme: ${theme}`}>
               <ThemeIcon className="h-5 w-5" />

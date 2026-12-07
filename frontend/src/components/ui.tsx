@@ -49,7 +49,7 @@ export function Field({ label, hint, error, children, htmlFor }: { label: string
   )
 }
 
-const inputBase = 'w-full rounded-xl border-0 bg-white px-3.5 py-2.5 text-sm text-slate-900 ring-1 ring-slate-200 placeholder:text-slate-400 focus:ring-2 focus:ring-brand-500 focus:outline-none dark:bg-slate-800 dark:text-slate-100 dark:ring-slate-700'
+const inputBase = 'w-full rounded-xl border-0 bg-white px-3.5 py-2.5 text-base sm:text-sm text-slate-900 ring-1 ring-slate-200 placeholder:text-slate-400 focus:ring-2 focus:ring-brand-500 focus:outline-none dark:bg-slate-800 dark:text-slate-100 dark:ring-slate-700'
 
 export const Input = forwardRef<HTMLInputElement, InputHTMLAttributes<HTMLInputElement>>(({ className, ...rest }, ref) => (
   <input ref={ref} className={cx(inputBase, className)} {...rest} />

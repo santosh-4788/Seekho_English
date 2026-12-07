@@ -24,12 +24,12 @@ export function SyncIndicator({ compact }: { compact?: boolean }) {
 
   return (
     <button onClick={() => engine.syncNow()} title={detail} aria-label={`${label}. ${detail}`}
-      className={cx('inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-medium ring-1 transition',
+      className={cx('inline-flex shrink-0 items-center gap-1.5 rounded-full px-2.5 py-1.5 sm:px-3 text-xs font-medium ring-1 transition',
         offline ? 'bg-amber-50 text-amber-800 ring-amber-200 dark:bg-amber-900/30 dark:text-amber-200 dark:ring-amber-800'
           : s.pending > 0 ? 'bg-brand-50 text-brand-700 ring-brand-200 dark:bg-brand-900/30 dark:text-brand-200 dark:ring-brand-800'
             : 'bg-emerald-50 text-emerald-700 ring-emerald-200 dark:bg-emerald-900/30 dark:text-emerald-200 dark:ring-emerald-800')}>
       <Icon className={cx('h-3.5 w-3.5', s.syncing && 'animate-spin')} />
-      {!compact && <span>{label}</span>}
+      {!compact && <span className={cx(!offline && !s.syncing && s.pending === 0 && 'hidden sm:inline')}>{label}</span>}
       {!compact && <span className="hidden text-[11px] opacity-70 lg:inline">· {ago(s.lastSyncAt)}</span>}
     </button>
   )

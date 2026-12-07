@@ -51,10 +51,10 @@ export function KidsShell({ children, back = '/kids', title }: { children: React
   return (
     <div className="-mx-4 -mt-6 min-h-[80vh] bg-gradient-to-b from-sky-100 via-amber-50 to-emerald-100 px-4 pb-10 pt-4 dark:from-slate-900 dark:via-slate-900 dark:to-slate-950 sm:-mx-6 sm:px-6">
       <div className="mx-auto max-w-4xl">
-        <div className="mb-4 flex items-center justify-between">
-          {back ? <Link to={back} className="inline-flex h-12 items-center gap-2 rounded-full bg-white px-4 text-lg font-bold shadow dark:bg-slate-800"><ArrowLeft className="h-6 w-6" />Back</Link> : <span />}
-          {title && <h1 className="text-2xl font-extrabold text-slate-800 dark:text-slate-100">{title}</h1>}
-          <Link to="/kids" className="inline-flex h-12 w-12 items-center justify-center rounded-full bg-white shadow dark:bg-slate-800" aria-label="Kids home"><Home className="h-6 w-6" /></Link>
+        <div className="mb-4 flex items-center justify-between gap-2">
+          {back ? <Link to={back} className="inline-flex h-12 shrink-0 items-center gap-1.5 rounded-full bg-white px-3 text-lg font-bold shadow sm:gap-2 sm:px-4 dark:bg-slate-800"><ArrowLeft className="h-6 w-6" />Back</Link> : <span />}
+          {title && <h1 className="min-w-0 flex-1 truncate text-center text-xl font-extrabold text-slate-800 dark:text-slate-100 sm:text-2xl">{title}</h1>}
+          <Link to="/kids" className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-white shadow dark:bg-slate-800" aria-label="Kids home"><Home className="h-6 w-6" /></Link>
         </div>
         {children}
       </div>

@@ -33,6 +33,15 @@ public static partial class BasicGrammar
         ["made"] = "make", ["bought"] = "buy", ["told"] = "tell", ["said"] = "say", ["got"] = "get", ["did"] = "do", ["had"] = "have",
         ["knew"] = "know", ["thought"] = "think", ["brought"] = "bring", ["sent"] = "send", ["left"] = "leave", ["met"] = "meet",
     };
+    private static readonly Dictionary<string, string> PastOf = new(StringComparer.OrdinalIgnoreCase)
+    {
+        ["go"] = "went", ["goes"] = "went", ["come"] = "came", ["comes"] = "came", ["eat"] = "ate", ["eats"] = "ate", ["see"] = "saw", ["sees"] = "saw",
+        ["buy"] = "bought", ["buys"] = "bought", ["meet"] = "met", ["meets"] = "met", ["have"] = "had", ["has"] = "had", ["do"] = "did", ["does"] = "did",
+        ["make"] = "made", ["makes"] = "made", ["take"] = "took", ["takes"] = "took", ["get"] = "got", ["gets"] = "got", ["write"] = "wrote", ["writes"] = "wrote",
+        ["tell"] = "told", ["tells"] = "told", ["give"] = "gave", ["gives"] = "gave", ["leave"] = "left", ["leaves"] = "left", ["play"] = "played", ["plays"] = "played",
+        ["watch"] = "watched", ["watches"] = "watched", ["visit"] = "visited", ["visits"] = "visited", ["call"] = "called", ["calls"] = "called",
+        ["work"] = "worked", ["works"] = "worked", ["study"] = "studied", ["studies"] = "studied",
+    };
     private static readonly Dictionary<string, string> Uncountable = new(StringComparer.OrdinalIgnoreCase)
     {
         ["informations"] = "information", ["advices"] = "advice", ["furnitures"] = "furniture", ["luggages"] = "luggage",
@@ -54,6 +63,8 @@ public static partial class BasicGrammar
             "am/is/are के बाद क्रिया में -ing लगाइए (I am going); रोज़ की आदत के लिए am/is/are हटा दीजिए (I go)।"),
         new("DONT_3RD", DontThird(), m => $"{m.Groups[1].Value} {(m.Groups[2].Value.Equals("don't", StringComparison.OrdinalIgnoreCase) ? "doesn't" : "does not")}",
             "With he, she and it use doesn't (does not).", "he, she, it के साथ doesn't (does not) आता है, don't नहीं।"),
+        new("PAST_TIME_BASE", PastTime(), m => $"{m.Groups[1].Value} {PastOf[m.Groups[2].Value]}",
+            "This happened in the past (yesterday, last week, … ago), so use the past tense (I went).", "बीते समय (yesterday, last week, … ago) की बात के लिए क्रिया का past रूप लगाइए (I went)।"),
         new("THIRD_PERSON_S", ThirdS(), m => $"{m.Groups[1].Value} {ThirdPerson[m.Groups[2].Value]}",
             "In the present simple, he/she/it takes -s or -es (he goes, she has).", "Present simple में he/she/it के साथ क्रिया में -s/-es लगता है (he goes, she has)।"),
         new("DID_PAST", DidPast(), m => $"{m.Groups[1].Value} {PastToBase[m.Groups[2].Value]}",
@@ -102,6 +113,7 @@ public static partial class BasicGrammar
     private const RegexOptions O = RegexOptions.IgnoreCase | RegexOptions.CultureInvariant;
     [GeneratedRegex(@"\b(I|you|we|they|he|she|it)\s+(am|is|are)\s+(go|come|eat|work|play|read|write|do|make|take|study|live|watch|run|sleep|sit|wait|talk|speak|learn|teach|drive|cook|help|try|leave|walk|sing|dance|call|visit|travel|buy|send|look|think)\b", O)] private static partial Regex BeBase();
     [GeneratedRegex(@"\b(he|she|it)\s+(don't|do not)\b", O)] private static partial Regex DontThird();
+    [GeneratedRegex(@"\b((?:yesterday|last\s+(?:night|week|month|year|sunday|monday|tuesday|wednesday|thursday|friday|saturday)|(?:a|one|two|three|four|five|six|seven|few|many|\d+)\s+(?:days?|weeks?|months?|years?)\s+ago),?\s+(?:I|you|we|they|he|she|it))\s+(go|goes|come|comes|eat|eats|see|sees|buy|buys|meet|meets|have|has|do|does|make|makes|take|takes|get|gets|write|writes|tell|tells|give|gives|leave|leaves|play|plays|watch|watches|visit|visits|call|calls|work|works|study|studies)\b", O)] private static partial Regex PastTime();
     [GeneratedRegex(@"(?<!\b(?:can|will|shall|should|must|may|might|could|would|did|does|didn't|doesn't|to|let|make|help|why|how|when|where|what)\s+)\b(he|she|it)\s+(go|do|have|want|like|need|know|work|live|come|play|eat|watch|study|teach|say|make|take|get|think)\b", O)] private static partial Regex ThirdS();
     [GeneratedRegex(@"\b(did(?:n't|\s+not)?(?:\s+(?:I|you|he|she|it|we|they))?)\s+(went|ate|came|saw|wrote|took|gave|made|bought|told|said|got|did|had|knew|thought|brought|sent|left|met)\b", O)] private static partial Regex DidPast();
     [GeneratedRegex(@"\bI\s+am\s+agree\b", O)] private static partial Regex AmAgree();

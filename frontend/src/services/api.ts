@@ -76,6 +76,13 @@ let refreshing: Promise<AuthResponse | null> | null = null
 export function refreshSession(): Promise<AuthResponse | null> {
   if (refreshing) return refreshing
   const run = async (): Promise<AuthResponse | null> => {
+    // GitHub version with nobody signed in on this device: show the sign-in form at once instead of first downloading
+    // the in-browser server (slow on a phone's first visit). It is fetched in the background for the sign-in itself.
+    if (LOCAL_MODE && !localStorage.getItem('seekho-local-session')) {
+      applyAuth(null)
+      setTimeout(() => { void import('../local') }, 0)
+      return null
+    }
     try {
       const res = LOCAL_MODE
         ? await localFetch('/api/auth/refresh', { method: 'POST', headers: { ...CSRF_HEADER } })

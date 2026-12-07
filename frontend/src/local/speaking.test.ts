@@ -28,6 +28,10 @@ describe('basic grammar', () => {
     ['This is more better.', 'This is better.', 'MORE_COMPARATIVE'],
     ['I am having a car.', 'I have a car.', 'HAVING_POSSESSION'],
     ['Myself Rahul from Pune.', 'My name is Rahul from Pune.', 'MYSELF_NAME'],
+    ['Yesterday I go to the market.', 'Yesterday I went to the market.', 'PAST_TIME_BASE'],
+    ['Two days ago she eat pizza.', 'Two days ago she ate pizza.', 'PAST_TIME_BASE'],
+    ['Last week, he goes to Delhi.', 'Last week, he went to Delhi.', 'PAST_TIME_BASE'],
+    ['He make it go faster.', 'He makes it go faster.', 'THIRD_PERSON_S'],
   ])('fixes "%s"', (input, expected, rule) => {
     const issues = basicCheck(input)
     const hits = issues.filter((i) => i.ruleId === rule)
@@ -40,6 +44,7 @@ describe('basic grammar', () => {
     'I am going to the office.', 'Does he go to school?', 'Can she have tea now?', 'Why does he work so late?',
     'He goes there every day and she has a car.', 'I am reading a book about an hour of history.', 'We discussed the plan at a university.',
     'I have lived here for two years, since 2020.', 'I agree. It is better now.', 'I am sorry, I am tired and I am having lunch.',
+    'Yesterday I went to the market.', "Last week she didn't come.", 'Yesterday I could go there.', 'Let it go, let her study.',
   ])('stays silent on "%s"', (input) => expect(basicCheck(input)).toEqual([]))
 
   it('word diff, transcript tidying and fillers', () => {
