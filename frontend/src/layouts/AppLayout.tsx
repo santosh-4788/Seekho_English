@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { NavLink, Outlet, useLocation } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
-import { ArrowRightLeft, Baby, Briefcase, Newspaper, PenLine, BookA, BookMarked, Gamepad2, Gift, BookText, Brain, Headphones, Mic2, CalendarCheck, ClipboardCheck, Dumbbell, GraduationCap, LayoutDashboard, Menu, LogOut, Moon, Shield, Sun, UserRound, Users, Monitor, WifiOff, Trophy, Gauge } from 'lucide-react'
+import { ArrowRightLeft, Baby, Briefcase, Newspaper, PenLine, BookA, BookMarked, Gamepad2, Gift, BookText, Brain, Headphones, Mic2, CalendarCheck, ClipboardCheck, Dumbbell, GraduationCap, LayoutDashboard, Menu, LogOut, Moon, Shield, Sun, UserRound, Users, Monitor, WifiOff, Trophy, Gauge, Palette } from 'lucide-react'
 import { useAuth } from '../context/AuthContext'
 import { useTheme } from '../context/ThemeContext'
 import { Avatar } from '../components/Avatar'
@@ -25,6 +25,7 @@ export function AppLayout() {
   const nav: NavItem[] = isChild ? [
     { to: '/', label: 'Kids Zone', icon: Baby },
     { to: '/games', label: 'Games', icon: Gamepad2 },
+    { to: '/kids/draw', label: 'Draw & trace', icon: Palette },
     { to: '/kids/rewards', label: 'Stickers', icon: Gift },
     { to: '/speak', label: 'Speaking', icon: Mic2 },
     { to: '/dashboard', label: 'My progress', icon: LayoutDashboard },
@@ -50,6 +51,7 @@ export function AppLayout() {
     { to: '/assessment', label: 'Fluency check', icon: Gauge, group: 'Goals & fun' },
     { to: '/games', label: 'Games', icon: Gamepad2, group: 'Goals & fun' },
     { to: '/kids', label: 'Kids Zone', icon: Baby, group: 'Goals & fun' },
+    { to: '/kids/draw', label: 'Draw & trace', icon: Palette, group: 'Goals & fun' },
     ...(isParent ? [{ to: '/children', label: 'My children', icon: Users, group: 'Account' }] : []),
     ...(isAdmin && !offline ? [{ to: '/admin', label: 'Admin', icon: Shield, group: 'Account' }] : []),
     { to: '/profile', label: 'Profile', icon: UserRound, group: 'Account' },
@@ -95,7 +97,7 @@ export function AppLayout() {
           {nav.map((n, i) => (
             <div key={n.to}>
               {grouped(nav, i) && <p className="px-3 pb-1 pt-4 text-[11px] font-semibold uppercase tracking-wider text-slate-400">{n.group}</p>}
-              <NavLink to={n.to} end={n.to === '/'}
+              <NavLink to={n.to} end={n.to === '/' || n.to === '/kids'}
                 className={({ isActive }) => cx('group relative flex items-center gap-3 rounded-xl px-2 py-1.5 text-sm font-medium transition',
                   isActive ? 'bg-gradient-to-r from-brand-600 to-cyan-600 text-white shadow-md shadow-brand-600/25' : 'text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800')}>
                 {({ isActive }) => (<>
@@ -156,7 +158,7 @@ export function AppLayout() {
       <nav className="print:hidden safe-bottom fixed inset-x-0 bottom-0 z-30 border-t border-slate-200 bg-white/90 backdrop-blur dark:border-slate-800 dark:bg-slate-950/90 lg:hidden" aria-label="Main">
         <div className="mx-auto flex max-w-lg justify-around">
           {primary.map((n) => (
-            <NavLink key={n.to} to={n.to} end={n.to === '/'}
+            <NavLink key={n.to} to={n.to} end={n.to === '/' || n.to === '/kids'}
               className={({ isActive }) => cx('flex min-w-16 flex-1 flex-col items-center gap-0.5 py-2 text-[11px] font-medium',
                 isActive ? 'text-brand-600 dark:text-brand-300' : 'text-slate-500 dark:text-slate-400')}>
               {({ isActive }) => (<>
