@@ -18,6 +18,8 @@
     <EmbeddedResource Include="..\..\learning-content\listening\*.json" LogicalName="content/listening/%(Filename)%(Extension)" />
     <EmbeddedResource Include="..\..\learning-content\kids\*.json" LogicalName="content/kids/%(Filename)%(Extension)" />
     <EmbeddedResource Include="..\..\learning-content\practice\*.json" LogicalName="content/practice/%(Filename)%(Extension)" />
+    <!-- My Learning Journey: its own prefix so the content importer (content/...) never sees it. -->
+    <EmbeddedResource Include="..\..\learning-content\journey\*.json" LogicalName="journey/%(Filename)%(Extension)" />
   </ItemGroup>
 
   <PropertyGroup>

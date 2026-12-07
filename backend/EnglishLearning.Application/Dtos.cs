@@ -89,7 +89,8 @@ public record DashboardDto(
     IReadOnlyList<ActivityDto> RecentActivity, PlacementSummaryDto? LatestPlacement,
     int RevisionDue = 0, int DailyPracticeDone = 0, int DailyPracticeTotal = 0,
     int SpeakingSessions = 0, int ReadingDone = 0, int WritingDone = 0, int? GrammarAccuracy = null, int AchievementsEarned = 0,
-    IReadOnlyList<RecommendationDto>? RecommendedLessons = null);
+    IReadOnlyList<RecommendationDto>? RecommendedLessons = null,
+    Learning.JourneyDashboardDto? Journey = null);
 
 public record PlacementSummaryDto(int Score, int MaxScore, CefrLevel RecommendedLevel, DateTime TakenAt);
 

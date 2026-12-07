@@ -10,10 +10,11 @@ import { DashboardView } from './DashboardPage'
 import { ContentTab } from './AdminContentTab'
 import { QuestionsTab } from './AdminQuestionsTab'
 import { NewsTab } from './AdminNewsTab'
+import { JourneyTab } from './AdminJourneyTab'
 import { LOCAL_MODE } from '../services/api'
 import { AdminStatsTab } from './phase7/Phase7Pages'
 
-type Tab = 'stats' | 'users' | 'requests' | 'content' | 'questions' | 'news' | 'audit' | 'settings'
+type Tab = 'journey' | 'stats' | 'users' | 'requests' | 'content' | 'questions' | 'news' | 'audit' | 'settings'
 
 /** Readable temporary password, e.g. "Mango-Tiger-47". The user must change it at first sign-in. */
 function tempPassword() {
@@ -31,8 +32,8 @@ export function AdminPage() {
   useEffect(loadRequests, [loadRequests])
 
   // GitHub version: accounts live on this device; content, questions and news are built into the site.
-  const allTabs: [Tab, string][] = [['users', 'Users'], ['stats', 'Statistics'], ['requests', `Password requests${requests.length ? ` (${requests.length})` : ''}`], ['content', 'Content'], ['questions', 'Questions'], ['news', 'News'], ['audit', 'Activity log'], ['settings', 'Settings']]
-  const tabs = LOCAL_MODE ? allTabs.filter(([k]) => ['users', 'stats', 'audit', 'settings'].includes(k)) : allTabs
+  const allTabs: [Tab, string][] = [['users', 'Users'], ['stats', 'Statistics'], ['requests', `Password requests${requests.length ? ` (${requests.length})` : ''}`], ['journey', 'Learning journey'], ['content', 'Content'], ['questions', 'Questions'], ['news', 'News'], ['audit', 'Activity log'], ['settings', 'Settings']]
+  const tabs = LOCAL_MODE ? allTabs.filter(([k]) => ['users', 'stats', 'journey', 'audit', 'settings'].includes(k)) : allTabs
   return (
     <div>
       <PageHeader title="Administration" subtitle="Manage accounts, roles, password resets and portal settings." />
@@ -45,6 +46,7 @@ export function AdminPage() {
       {tab === 'users' && <UsersTab onChanged={loadRequests} />}
       {tab === 'stats' && <AdminStatsTab />}
       {tab === 'requests' && <RequestsTab requests={requests} onChanged={loadRequests} />}
+      {tab === 'journey' && <JourneyTab />}
       {tab === 'content' && <ContentTab />}
       {tab === 'questions' && <QuestionsTab />}
       {tab === 'news' && <NewsTab />}

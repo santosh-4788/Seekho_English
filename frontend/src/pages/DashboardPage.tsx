@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
-import { Award, BookMarked, BookOpen, Brain, CalendarCheck, Flame, Gauge, GraduationCap, Mic2, PenLine, Sparkles, Star, Target, Trophy, ClipboardCheck } from 'lucide-react'
+import { Award, BookMarked, BookOpen, Brain, CalendarCheck, Flame, Gauge, GraduationCap, Mic2, PenLine, PlayCircle, Route, Sparkles, Star, Target, Trophy, ClipboardCheck } from 'lucide-react'
 import { useAuth } from '../context/AuthContext'
 import { api, ApiError } from '../services/api'
 import { LEVEL_LABEL, levelShort, type Dashboard } from '../services/types'
@@ -17,6 +17,7 @@ const ACTIVITY_LABEL: Record<string, string> = {
   'speaking.session': 'Speaking practice',
   'pronunciation.practice': 'Pronunciation practice',
   'game.play': 'Played a game',
+  'journey.session': 'Completed a journey session',
 }
 
 function greeting() {
@@ -32,6 +33,8 @@ export function DashboardView({ data, hindi, readOnly }: { data: Dashboard; hind
 
   return (
     <div className="space-y-6">
+      {data.journey && <JourneyBlock j={data.journey} hindi={hindi} readOnly={readOnly} />}
+
       {/* Hero */}
       <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-brand-800 via-brand-600 to-cyan-600 p-6 text-white shadow-lg shadow-brand-700/25 sm:p-8">
         <div className="relative z-10 flex flex-wrap items-center justify-between gap-6">
@@ -63,6 +66,7 @@ export function DashboardView({ data, hindi, readOnly }: { data: Dashboard; hind
         </div>
         <Sparkles className="absolute -right-6 -top-6 h-40 w-40 text-white/10" />
       </div>
+
 
       {!readOnly && (
         <div className="grid gap-3 sm:grid-cols-2">
@@ -253,5 +257,35 @@ export function DashboardPage() {
         <DashboardView data={data} hindi={hindi} />
       )}
     </div>
+  )
+}
+
+/** My Learning Journey on the dashboard: where the learner is and one big Continue button. */
+function JourneyBlock({ j, hindi, readOnly }: { j: NonNullable<Dashboard['journey']>; hindi: boolean; readOnly?: boolean }) {
+  const cur = j.current
+  return (
+    <Card className="ring-2 ring-brand-200 dark:ring-brand-800">
+      <div className="flex flex-wrap items-center justify-between gap-4">
+        <div className="min-w-0 flex-1 basis-60">
+          <p className="flex items-center gap-1.5 text-sm font-semibold text-brand-600"><Route className="h-4 w-4" />My Learning Journey{hindi && <span className="font-normal text-slate-500" lang="hi"> · मेरी सीखने की यात्रा</span>}</p>
+          {cur ? (
+            <>
+              <p className="mt-1 text-lg font-bold">Session {cur.number}: {cur.title}</p>
+              <p className="text-sm text-slate-500">Level {cur.level} · {j.levelTitle}{j.chapterTitle ? ` · ${j.chapterTitle}` : ''}</p>
+            </>
+          ) : <p className="mt-1 font-semibold">{j.completed > 0 ? 'Every ready session is complete — great work!' : 'New sessions are coming soon.'}</p>}
+          <div className="mt-2 flex items-center gap-2">
+            <div className="h-2 flex-1 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800"><div className="h-full rounded-full bg-emerald-500" style={{ width: `${j.percent}%` }} /></div>
+            <span className="text-xs tabular-nums text-slate-500">{j.completed}/{j.totalAll} sessions</span>
+          </div>
+          {j.lastScore !== null && <p className="mt-1 text-xs text-slate-500">Last test score: {j.lastScore}%</p>}
+        </div>
+        {!readOnly && (
+          <Link to={cur ? `/journey/session/${cur.id}` : '/journey'} className="inline-flex h-12 items-center gap-2 rounded-xl bg-brand-600 px-5 font-semibold text-white shadow hover:bg-brand-700">
+            <PlayCircle className="h-5 w-5" />{cur ? (j.completed === 0 && cur.attempts === 0 ? 'Start learning' : 'Continue learning') : 'Open my journey'}
+          </Link>
+        )}
+      </div>
+    </Card>
   )
 }

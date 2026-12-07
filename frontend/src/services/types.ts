@@ -81,6 +81,8 @@ export interface Dashboard {
   grammarAccuracy: number | null
   achievementsEarned: number
   recommendedLessons: Recommendation[] | null
+  /** My Learning Journey summary (GitHub version; absent from older servers). */
+  journey?: JourneyDashboard
 }
 
 export interface PlacementQuestion { id: string; level: CefrLevel; prompt: string; hindiHint: string | null; options: string[] }
@@ -298,3 +300,39 @@ export interface Leaderboard { period: string; optedIn: boolean; canOptIn: boole
 export interface Certificate { key: string; title: string; description: string; earnedOn: string; code: string; name: string }
 export interface Report { period: string; from: string; to: string; xp: number; previousXp: number; activeDays: number; minutes: number; lessonsCompleted: number; quizzesTaken: number; accuracyPercent: number; previousAccuracyPercent: number | null; skills: { skill: string; answered: number; percent: number }[]; wordsSaved: number; speakingSessions: number; writingPieces: number; readingDone: number; listeningDone: number; gamesPlayed: number; dailyPracticeDays: number; achievementsEarned: Achievement[]; daily: DailyXpPoint[] }
 export interface AdminUserStats { id: string; displayName: string; role: string; lastActive: string | null; xpThisWeek: number; totalXp: number; streak: number; lessons: number; quizzes: number; accuracy: number | null; speakingSessions: number; games: number; words: number }
+
+// ------------------------------------------------------------------ My Learning Journey (Level → Chapter → Session)
+export type JourneyStatus = 'completed' | 'current' | 'available' | 'locked' | 'coming-soon'
+export interface JourneyFill { id: string; sentence: string; answer: string; accept?: string[]; hint?: string; explanation: string }
+export interface JourneyBuild { id: string; words: string[]; answer: string; accept?: string[]; explanation: string }
+export interface JourneyTranslate { id: string; hi: string; answer: string; accept?: string[]; explanation: string }
+export interface JourneyMistake { wrong: string; right: string; en: string; hi: string }
+export interface JourneySession {
+  id: string; number: number; kind: 'session' | 'assessment'; title: string; hindiTitle: string; minutes?: number
+  objective?: EnHi; explanation?: EnHi; rules?: EnHi[]; formula?: EnHi[]; sections?: LessonSection[]; examples?: EnHi[]
+  mistakes?: JourneyMistake[]; fill?: JourneyFill[]; mcq?: Mcq[]; build?: JourneyBuild[]; translate?: JourneyTranslate[]
+  speak?: EnHi[]; test: Mcq[]; summary?: EnHi[]; related?: { lessons?: string[]; grammar?: string[] }
+}
+export interface JourneyCard {
+  id: string; number: number; title: string; hindiTitle: string; kind: 'session' | 'assessment'; minutes: number | null
+  ready: boolean; status: JourneyStatus; bestScore: number | null; attempts: number; bookmarked: boolean; markedRevision: boolean
+  level: number; chapterId: string
+}
+export interface JourneyChapter { id: string; title: string; hindiTitle: string; sessions: JourneyCard[] }
+export interface JourneyLevel { level: number; slug: string; title: string; hindiTitle: string; cefr: string; description: string; hindiDescription: string; chapters: JourneyChapter[]; completed: number; total: number; ready: number }
+export interface JourneyOverview {
+  passMark: number; requirePractice: boolean; unlockAll: boolean
+  levels: JourneyLevel[]; current: JourneyCard | null; completed: number; totalReady: number; totalAll: number; percent: number
+  pending: number; locked: number; recentScores: { id: string; number: number; title: string; percent: number; passed: boolean; at: string }[]
+}
+export interface JourneyAttempt { id: string; sessionId: string; score: number; max: number; percent: number; passed: boolean; at: string; wrong: { id: string; question: string; picked: string | null; answer: string }[] }
+export interface JourneyProgress { learnedAt: string | null; practiceDoneAt: string | null; practiceCorrect: number | null; practiceTotal: number | null; bestScore: number | null; passedAt: string | null; attempts: JourneyAttempt[] }
+export interface JourneySessionView {
+  session: JourneySession; card: JourneyCard; progress: JourneyProgress; passMark: number; requirePractice: boolean
+  level: { level: number; title: string; hindiTitle: string }; chapter: { id: string; title: string; hindiTitle: string }
+  prev: JourneyCard | null; next: JourneyCard | null
+}
+export interface JourneyAttemptResult { attempt: JourneyAttempt; passed: boolean; completed: boolean; passMark: number; results: { id: string; picked: number | null; correct: boolean }[]; next: JourneyCard | null }
+export interface JourneySettings { passMark: number; requirePractice: boolean; unlockAll: boolean }
+export interface JourneyUserProgress { userId: string; displayName: string; role: string; completed: number; current: { number: number; title: string } | null; lastAt: string | null; averageBest: number | null; attempts: number }
+export interface JourneyDashboard { current: JourneyCard | null; levelTitle: string | null; chapterTitle: string | null; completed: number; totalReady: number; totalAll: number; percent: number; lastScore: number | null }

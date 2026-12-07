@@ -357,10 +357,68 @@ if (existsSync(kidsPath)) {
   check(f, st.every((x, i) => i === 0 || x.stars >= st[i - 1].stars), 'stickers: sorted by stars')
 }
 
+// ---------------------------------------------------------------- My Learning Journey (journey/outline.json + level-<n>.json)
+const journeyDir = join(ROOT, 'journey')
+let journeyReady = 0, journeyAll = 0
+const outlinePath = join(journeyDir, 'outline.json')
+if (existsSync(outlinePath)) {
+  const f = 'journey/outline.json'
+  const o = load(outlinePath)
+  const outlineSessions = new Map()
+  ;(o?.levels ?? []).forEach((l, li) => {
+    check(f, l.level === li + 1 && str(l.title) && HINDI.test(l.hindiTitle ?? '') && LEVELS.includes(l.cefr) && str(l.description) && HINDI.test(l.hindiDescription ?? ''), `levels[${li}]: level number, titles, cefr, descriptions`)
+    for (const c of l.chapters ?? []) {
+      check(f, str(c.id) && str(c.title) && HINDI.test(c.hindiTitle ?? '') && arr(c.sessions, 1), `chapter ${c.id}: id, titles, sessions`)
+      for (const s of c.sessions ?? []) {
+        journeyAll++
+        check(f, s.id === `s${String(s.number).padStart(3, '0')}` && !outlineSessions.has(s.id), `session ${s.id}: id must be s + 3-digit number, unique`)
+        check(f, str(s.title) && HINDI.test(s.hindiTitle ?? ''), `session ${s.id}: title and hindiTitle`)
+        outlineSessions.set(s.id, { ...s, level: l.level, chapter: c.id })
+      }
+    }
+  })
+  const numbers = [...outlineSessions.values()].map((s) => s.number)
+  check(f, numbers.every((n, i) => n === i + 1), 'sessions must be numbered 1, 2, 3 … in order')
+  for (const path of list(journeyDir).filter((p) => /level-\d+\.json$/.test(p))) {
+    if (!wanted(path)) continue
+    const lf = `journey/${basename(path)}`
+    const lv = load(path)
+    if (!lv) continue
+    check(lf, Number.isInteger(lv.level) && basename(path) === `level-${lv.level}.json`, 'file name must match "level"')
+    for (const c of lv.chapters ?? []) for (const s of c.sessions ?? []) {
+      const w = `session ${s.id}`
+      const o2 = outlineSessions.get(s.id)
+      check(lf, !!o2 && o2.number === s.number && o2.chapter === c.id && o2.level === lv.level, `${w}: must match outline.json (id, number, chapter, level)`)
+      check(lf, str(s.title) && HINDI.test(s.hindiTitle ?? ''), `${w}: title and hindiTitle`)
+      const kind = s.kind ?? 'session'
+      check(lf, kind === 'session' || kind === 'assessment', `${w}: kind`)
+      check(lf, arr(s.test, kind === 'assessment' ? 15 : 8), `${w}: test needs ${kind === 'assessment' ? 15 : 8}+ questions`)
+      ;(s.test ?? []).forEach((q, i) => { mcq(lf, `${w} test[${i}]`, q); check(lf, HINDI.test(q.explanationHindi ?? ''), `${w} test[${i}]: explanationHindi`) })
+      const allIds = ['fill', 'mcq', 'build', 'translate', 'test'].flatMap((k) => (s[k] ?? []).map((x) => x.id))
+      check(lf, unique(allIds), `${w}: exercise ids must be unique within the session`)
+      if (kind === 'session') {
+        enHi(lf, `${w}.objective`, s.objective ?? {}); enHi(lf, `${w}.explanation`, s.explanation ?? {})
+        check(lf, arr(s.examples, 10), `${w}: at least 10 examples`)
+        for (const k of ['rules', 'mistakes', 'fill', 'mcq', 'build', 'translate', 'speak', 'summary']) check(lf, arr(s[k], 1), `${w}: ${k} must not be empty`)
+        ;[...(s.rules ?? []), ...(s.examples ?? []), ...(s.speak ?? []), ...(s.summary ?? []), ...(s.formula ?? [])].forEach((x, i) => check(lf, str(x?.en) && HINDI.test(x?.hi ?? ''), `${w}: an en/hi item (#${i + 1}) needs English and Hindi`))
+        ;(s.mistakes ?? []).forEach((m, i) => check(lf, str(m.wrong) && str(m.right) && str(m.en) && HINDI.test(m.hi ?? ''), `${w} mistakes[${i}]`))
+        ;(s.fill ?? []).forEach((x) => check(lf, str(x.sentence) && x.sentence.split('___').length === 2 && str(x.answer) && str(x.explanation), `${w} fill ${x.id}: one ___, answer, explanation`))
+        ;(s.mcq ?? []).forEach((q, i) => mcq(lf, `${w} mcq[${i}]`, q))
+        const bag = (xs) => xs.map((x) => x.toLowerCase()).sort().join(' ')
+        ;(s.build ?? []).forEach((x) => check(lf, arr(x.words, 2) && str(x.answer) && bag(x.words) === bag(x.answer.split(/\s+/)) && str(x.explanation), `${w} build ${x.id}: words must be the answer's words`))
+        ;(s.translate ?? []).forEach((x) => check(lf, HINDI.test(x.hi ?? '') && str(x.answer) && str(x.explanation), `${w} translate ${x.id}: hi, answer, explanation`))
+        for (const slug of s.related?.lessons ?? []) check(lf, existsSync(join(lessonDir, `${slug}.json`)), `${w}: related lesson "${slug}" does not exist`)
+        for (const slug of s.related?.grammar ?? []) check(lf, grammarSlugs.has(slug), `${w}: related grammar topic "${slug}" does not exist`)
+      }
+      journeyReady++
+    }
+  }
+}
+
 for (const w of warnings) console.warn(`warn  ${w}`)
 if (errors.length) {
   for (const e of errors) console.error(`error ${e}`)
   console.error(`\n${errors.length} problem(s) found.`)
   process.exit(1)
 }
-console.log(`OK — ${grammarSlugs.size} grammar topics, ${list(lessonDir).length} lesson files (${listed.size} listed), ${seen.size} dictionary entries, ${questionCount} bank questions, ${passageSlugs.size} reading passages, ${scenarioCount} speaking scenarios, ${pronunciationItems} pronunciation items, ${listeningCount} listening exercises, ${kidThemes} kids themes, ${kidStories} kids stories.`)
+console.log(`OK — ${grammarSlugs.size} grammar topics, ${list(lessonDir).length} lesson files (${listed.size} listed), ${seen.size} dictionary entries, ${questionCount} bank questions, ${passageSlugs.size} reading passages, ${scenarioCount} speaking scenarios, ${pronunciationItems} pronunciation items, ${listeningCount} listening exercises, ${kidThemes} kids themes, ${kidStories} kids stories, journey ${journeyReady} of ${journeyAll} sessions written.`)

@@ -9,16 +9,22 @@ export const TABLES = [
   'users', 'profiles', 'activity', 'streaks', 'syncState', 'syncOps', 'vocab', 'progress', 'quizAttempts', 'quizResponses',
   'favourites', 'lookups', 'revision', 'dailyPractice', 'speakingSessions', 'speakingMessages', 'speakingAssessments',
   'pronunciation', 'gameScores', 'achievements', 'writing', 'assessments', 'goals', 'parentLinks', 'audit', 'kv',
+  // version 2 (My Learning Journey): new tables only — existing tables and rows are never touched by an upgrade.
+  'journey', 'journeyAttempts',
 ] as const
 export type TableName = (typeof TABLES)[number]
 export interface Row { id: string; userId?: string; [k: string]: unknown }
 
 const DB_NAME = 'seekho-local-server'
+/** Raise by one whenever TABLES gains a table (1 = original, 2 = journey). */
+const DB_VERSION = 2
 let dbp: Promise<IDBPDatabase> | null = null
 function db() {
-  dbp ??= openDB(DB_NAME, 1, {
+  dbp ??= openDB(DB_NAME, DB_VERSION, {
     upgrade(d) {
+      // Additive upgrades: create whichever tables this device does not have yet.
       for (const t of TABLES) {
+        if (d.objectStoreNames.contains(t)) continue
         const s = d.createObjectStore(t, { keyPath: 'id' })
         s.createIndex('userId', 'userId')
       }

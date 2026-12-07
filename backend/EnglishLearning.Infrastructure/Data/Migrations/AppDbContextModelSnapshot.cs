@@ -704,6 +704,123 @@ namespace EnglishLearning.Infrastructure.Data.Migrations
                     b.ToTable("GrammarTopics");
                 });
 
+            modelBuilder.Entity("EnglishLearning.Domain.Entities.JourneyAttempt", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("TEXT");
+
+                    b.Property<DateTime>("At")
+                        .HasColumnType("TEXT");
+
+                    b.Property<int>("MaxScore")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<bool>("Passed")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<int>("Percent")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<int>("Score")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<string>("SessionId")
+                        .IsRequired()
+                        .HasMaxLength(8)
+                        .HasColumnType("TEXT");
+
+                    b.Property<Guid>("UserId")
+                        .HasColumnType("TEXT");
+
+                    b.Property<string>("WrongJson")
+                        .IsRequired()
+                        .HasMaxLength(20000)
+                        .HasColumnType("TEXT");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("UserId", "SessionId");
+
+                    b.ToTable("JourneyAttempts");
+                });
+
+            modelBuilder.Entity("EnglishLearning.Domain.Entities.JourneyLevelOverride", b =>
+                {
+                    b.Property<int>("Level")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<string>("Json")
+                        .IsRequired()
+                        .HasMaxLength(2000000)
+                        .HasColumnType("TEXT");
+
+                    b.Property<DateTime>("SavedAt")
+                        .HasColumnType("TEXT");
+
+                    b.Property<Guid>("SavedBy")
+                        .HasColumnType("TEXT");
+
+                    b.HasKey("Level");
+
+                    b.ToTable("JourneyLevelOverrides");
+                });
+
+            modelBuilder.Entity("EnglishLearning.Domain.Entities.JourneyProgress", b =>
+                {
+                    b.Property<long>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("INTEGER");
+
+                    b.Property<int>("Attempts")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<int?>("BestScore")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<bool>("Bookmarked")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<int?>("LastScore")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<DateTime?>("LearnedAt")
+                        .HasColumnType("TEXT");
+
+                    b.Property<bool>("MarkedRevision")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<DateTime?>("PassedAt")
+                        .HasColumnType("TEXT");
+
+                    b.Property<int?>("PracticeCorrect")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<DateTime?>("PracticeDoneAt")
+                        .HasColumnType("TEXT");
+
+                    b.Property<int?>("PracticeTotal")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<string>("SessionId")
+                        .IsRequired()
+                        .HasMaxLength(8)
+                        .HasColumnType("TEXT");
+
+                    b.Property<DateTime>("UpdatedAt")
+                        .HasColumnType("TEXT");
+
+                    b.Property<Guid>("UserId")
+                        .HasColumnType("TEXT");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("UserId", "SessionId")
+                        .IsUnique();
+
+                    b.ToTable("JourneyProgress");
+                });
+
             modelBuilder.Entity("EnglishLearning.Domain.Entities.LearningGame", b =>
                 {
                     b.Property<string>("Slug")
@@ -2199,6 +2316,28 @@ namespace EnglishLearning.Infrastructure.Data.Migrations
                 });
 
             modelBuilder.Entity("EnglishLearning.Domain.Entities.GameScore", b =>
+                {
+                    b.HasOne("EnglishLearning.Domain.Entities.AppUser", "User")
+                        .WithMany()
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("User");
+                });
+
+            modelBuilder.Entity("EnglishLearning.Domain.Entities.JourneyAttempt", b =>
+                {
+                    b.HasOne("EnglishLearning.Domain.Entities.AppUser", "User")
+                        .WithMany()
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("User");
+                });
+
+            modelBuilder.Entity("EnglishLearning.Domain.Entities.JourneyProgress", b =>
                 {
                     b.HasOne("EnglishLearning.Domain.Entities.AppUser", "User")
                         .WithMany()

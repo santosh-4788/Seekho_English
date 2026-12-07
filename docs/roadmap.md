@@ -102,6 +102,14 @@ Details: `docs/progress-and-challenges.md`.
 - [x] Cross-device acceptance matrix and spec §39 status: `docs/acceptance-status.md`
 - [x] User guide (`docs/user-guide.md`), admin guide (`docs/admin-guide.md`), updated README, API, architecture, deployment and testing documents
 
+## Enhancement plan (2026-12-07): session-wise learning journey and more — see `docs/journey.md`
+- [x] E2 — My Learning Journey engine: Level → Chapter → Session, 80 % pass mark, unlocking, retries, revision/bookmarks, dashboard Continue learning, admin rules/progress/content editor; Level 1 (sessions 1–10) with full content; roadmap of all 8 levels (103 sessions)
+- [ ] E3 — Levels 2–4 content (basic grammar, small sentences, sentence formation)
+- [ ] E4 — Levels 5–8 content (12 tenses, daily conversation, speaking & listening, advanced English)
+- [ ] E5 — Practical features: conversation partner levels, vocabulary revision 1/3/7/15, daily writing, stories, shadow speaking, thinking mode, picture description, diary, mistake history
+- [ ] E6 — Personalisation and games: 9 new games, learning coach, skill scorecard, family competition, parent goals, calendar
+- [ ] E7 — Final regression, mobile, offline and deployment checks
+
 ## Requirement adjustments (explained, per the spec's instruction)
 | Spec item | Decision | Why |
 |---|---|---|

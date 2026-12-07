@@ -52,6 +52,9 @@ public class AppDbContext(DbContextOptions<AppDbContext> options) : IdentityDbCo
     public DbSet<NewsArticle> NewsArticles => Set<NewsArticle>();
     public DbSet<WritingSubmission> WritingSubmissions => Set<WritingSubmission>();
     public DbSet<UserChallenge> LearningGoals => Set<UserChallenge>();
+    public DbSet<JourneyProgress> JourneyProgress => Set<JourneyProgress>();
+    public DbSet<JourneyAttempt> JourneyAttempts => Set<JourneyAttempt>();
+    public DbSet<JourneyLevelOverride> JourneyLevelOverrides => Set<JourneyLevelOverride>();
 
     protected override void OnModelCreating(ModelBuilder b)
     {
@@ -449,6 +452,22 @@ public class AppDbContext(DbContextOptions<AppDbContext> options) : IdentityDbCo
             e.Property(x => x.GrammarSource).HasMaxLength(20);
             e.HasOne(x => x.User).WithMany().HasForeignKey(x => x.UserId).OnDelete(DeleteBehavior.Cascade);
         });
+
+        // ---------------- My Learning Journey ----------------
+        b.Entity<JourneyProgress>(e =>
+        {
+            e.HasIndex(x => new { x.UserId, x.SessionId }).IsUnique();
+            e.Property(x => x.SessionId).HasMaxLength(8).IsRequired();
+            e.HasOne(x => x.User).WithMany().HasForeignKey(x => x.UserId).OnDelete(DeleteBehavior.Cascade);
+        });
+        b.Entity<JourneyAttempt>(e =>
+        {
+            e.HasIndex(x => new { x.UserId, x.SessionId });
+            e.Property(x => x.SessionId).HasMaxLength(8).IsRequired();
+            e.Property(x => x.WrongJson).HasMaxLength(20000);
+            e.HasOne(x => x.User).WithMany().HasForeignKey(x => x.UserId).OnDelete(DeleteBehavior.Cascade);
+        });
+        b.Entity<JourneyLevelOverride>(e => { e.HasKey(x => x.Level); e.Property(x => x.Level).ValueGeneratedNever(); e.Property(x => x.Json).HasMaxLength(2_000_000); });
 
         // ---------------- Phase 7: challenge programmes ----------------
         b.Entity<UserChallenge>(e =>

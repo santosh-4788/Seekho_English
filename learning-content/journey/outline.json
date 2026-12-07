@@ -1,0 +1,184 @@
+{
+  "passMark": 80,
+  "levels": [
+    {
+      "level": 1, "slug": "english-fundamentals", "title": "English Fundamentals", "hindiTitle": "अंग्रेज़ी की नींव", "cefr": "PreA1",
+      "description": "Letters, sounds, first words and simple greetings.", "hindiDescription": "अक्षर, आवाज़ें, पहले शब्द और आसान अभिवादन।",
+      "chapters": [
+        { "id": "l1-c1", "title": "Getting Started", "hindiTitle": "शुरुआत", "sessions": [
+          { "id": "s001", "number": 1, "title": "Understanding English – Introduction", "hindiTitle": "अंग्रेज़ी को समझना – परिचय" },
+          { "id": "s002", "number": 2, "title": "English Alphabet", "hindiTitle": "अंग्रेज़ी वर्णमाला" },
+          { "id": "s003", "number": 3, "title": "Vowels and Consonants", "hindiTitle": "स्वर और व्यंजन" },
+          { "id": "s004", "number": 4, "title": "Basic English Sounds", "hindiTitle": "अंग्रेज़ी की बुनियादी आवाज़ें" } ] },
+        { "id": "l1-c2", "title": "First Words", "hindiTitle": "पहले शब्द", "sessions": [
+          { "id": "s005", "number": 5, "title": "Common English Words", "hindiTitle": "आम अंग्रेज़ी शब्द" },
+          { "id": "s006", "number": 6, "title": "Names of Common Objects", "hindiTitle": "आम चीज़ों के नाम" },
+          { "id": "s007", "number": 7, "title": "Common Action Words", "hindiTitle": "आम क्रिया शब्द" } ] },
+        { "id": "l1-c3", "title": "Talking to People", "hindiTitle": "लोगों से बात करना", "sessions": [
+          { "id": "s008", "number": 8, "title": "Basic Greetings", "hindiTitle": "बुनियादी अभिवादन" },
+          { "id": "s009", "number": 9, "title": "Everyday English Expressions", "hindiTitle": "रोज़ की अंग्रेज़ी अभिव्यक्तियाँ" } ] },
+        { "id": "l1-c4", "title": "Level 1 Test", "hindiTitle": "लेवल 1 की परीक्षा", "sessions": [
+          { "id": "s010", "number": 10, "title": "Level 1 Assessment", "hindiTitle": "लेवल 1 मूल्यांकन", "kind": "assessment" } ] }
+      ]
+    },
+    {
+      "level": 2, "slug": "basic-grammar", "title": "Basic Grammar", "hindiTitle": "बुनियादी व्याकरण", "cefr": "PreA1",
+      "description": "The parts of speech and the small helping words every sentence needs.", "hindiDescription": "शब्दों के भेद और वे छोटे सहायक शब्द जो हर वाक्य में चाहिए।",
+      "chapters": [
+        { "id": "l2-c1", "title": "Words and Their Jobs", "hindiTitle": "शब्द और उनके काम", "sessions": [
+          { "id": "s011", "number": 11, "title": "Understanding Grammar", "hindiTitle": "व्याकरण को समझना" },
+          { "id": "s012", "number": 12, "title": "Nouns – Naming Words", "hindiTitle": "संज्ञा – नाम बताने वाले शब्द" },
+          { "id": "s013", "number": 13, "title": "Common and Proper Nouns", "hindiTitle": "जातिवाचक और व्यक्तिवाचक संज्ञा" },
+          { "id": "s014", "number": 14, "title": "Pronouns", "hindiTitle": "सर्वनाम" },
+          { "id": "s015", "number": 15, "title": "Verbs – Action Words", "hindiTitle": "क्रिया – काम बताने वाले शब्द" },
+          { "id": "s016", "number": 16, "title": "Adjectives", "hindiTitle": "विशेषण" },
+          { "id": "s017", "number": 17, "title": "Adverbs", "hindiTitle": "क्रिया-विशेषण" },
+          { "id": "s018", "number": 18, "title": "Articles – A, An, The", "hindiTitle": "आर्टिकल – a, an, the" },
+          { "id": "s019", "number": 19, "title": "Singular and Plural", "hindiTitle": "एकवचन और बहुवचन" },
+          { "id": "s020", "number": 20, "title": "Conjunctions", "hindiTitle": "योजक शब्द" } ] },
+        { "id": "l2-c2", "title": "Small Helping Words", "hindiTitle": "छोटे सहायक शब्द", "sessions": [
+          { "id": "s021", "number": 21, "title": "Is, Am, Are", "hindiTitle": "is, am, are का प्रयोग" },
+          { "id": "s022", "number": 22, "title": "Was and Were", "hindiTitle": "was और were" },
+          { "id": "s023", "number": 23, "title": "Has, Have, Had", "hindiTitle": "has, have, had का प्रयोग" },
+          { "id": "s024", "number": 24, "title": "This, That, These, Those", "hindiTitle": "this, that, these, those का प्रयोग" },
+          { "id": "s025", "number": 25, "title": "Prepositions", "hindiTitle": "संबंध-सूचक शब्द (प्रिपोज़िशन)" },
+          { "id": "s026", "number": 26, "title": "Helping Verbs", "hindiTitle": "सहायक क्रियाएँ" } ] },
+        { "id": "l2-c3", "title": "Practice and Test", "hindiTitle": "अभ्यास और परीक्षा", "sessions": [
+          { "id": "s027", "number": 27, "title": "Basic Grammar Revision", "hindiTitle": "बुनियादी व्याकरण का दोहराव" },
+          { "id": "s028", "number": 28, "title": "Grammar Practice", "hindiTitle": "व्याकरण अभ्यास" },
+          { "id": "s029", "number": 29, "title": "Sentence Correction", "hindiTitle": "वाक्य सुधार" },
+          { "id": "s030", "number": 30, "title": "Level 2 Assessment", "hindiTitle": "लेवल 2 मूल्यांकन", "kind": "assessment" } ] }
+      ]
+    },
+    {
+      "level": 3, "slug": "small-sentences", "title": "Small English Sentences", "hindiTitle": "छोटे अंग्रेज़ी वाक्य", "cefr": "A1",
+      "description": "Say short, correct sentences about yourself and the people and things around you.", "hindiDescription": "अपने और आसपास के लोगों व चीज़ों के बारे में छोटे, सही वाक्य बोलिए।",
+      "chapters": [
+        { "id": "l3-c1", "title": "My First Sentences", "hindiTitle": "मेरे पहले वाक्य", "sessions": [
+          { "id": "s031", "number": 31, "title": "Understanding Simple Sentences", "hindiTitle": "सरल वाक्यों को समझना" },
+          { "id": "s032", "number": 32, "title": "I Am a Student", "hindiTitle": "मैं एक छात्र हूँ" },
+          { "id": "s033", "number": 33, "title": "This Is My Book", "hindiTitle": "यह मेरी किताब है" },
+          { "id": "s034", "number": 34, "title": "He Is My Brother", "hindiTitle": "वह मेरा भाई है" },
+          { "id": "s035", "number": 35, "title": "I Have a Car", "hindiTitle": "मेरे पास एक कार है" } ] },
+        { "id": "l3-c2", "title": "Likes, Habits and Feelings", "hindiTitle": "पसंद, आदतें और भावनाएँ", "sessions": [
+          { "id": "s036", "number": 36, "title": "I Like Tea", "hindiTitle": "मुझे चाय पसंद है" },
+          { "id": "s037", "number": 37, "title": "She Goes to School", "hindiTitle": "वह स्कूल जाती है" },
+          { "id": "s038", "number": 38, "title": "We Are Happy", "hindiTitle": "हम खुश हैं" },
+          { "id": "s039", "number": 39, "title": "Daily-Use Small Sentences", "hindiTitle": "रोज़ के छोटे वाक्य" } ] },
+        { "id": "l3-c3", "title": "Level 3 Test", "hindiTitle": "लेवल 3 की परीक्षा", "sessions": [
+          { "id": "s040", "number": 40, "title": "Level 3 Assessment", "hindiTitle": "लेवल 3 मूल्यांकन", "kind": "assessment" } ] }
+      ]
+    },
+    {
+      "level": 4, "slug": "sentence-formation", "title": "Sentence Formation", "hindiTitle": "वाक्य बनाना", "cefr": "A1",
+      "description": "Build positive and negative sentences and ask every kind of question.", "hindiDescription": "सकारात्मक और नकारात्मक वाक्य बनाइए और हर तरह के सवाल पूछिए।",
+      "chapters": [
+        { "id": "l4-c1", "title": "Building Blocks", "hindiTitle": "वाक्य की ईंटें", "sessions": [
+          { "id": "s041", "number": 41, "title": "Subject, Verb and Object", "hindiTitle": "कर्ता, क्रिया और कर्म" },
+          { "id": "s042", "number": 42, "title": "Basic Sentence Structure", "hindiTitle": "वाक्य की बुनियादी बनावट" },
+          { "id": "s043", "number": 43, "title": "Positive Sentences", "hindiTitle": "सकारात्मक वाक्य" } ] },
+        { "id": "l4-c2", "title": "Negatives and Questions", "hindiTitle": "नकारात्मक वाक्य और सवाल", "sessions": [
+          { "id": "s044", "number": 44, "title": "Negative Sentences", "hindiTitle": "नकारात्मक वाक्य" },
+          { "id": "s045", "number": 45, "title": "Interrogative Sentences", "hindiTitle": "प्रश्नवाचक वाक्य" },
+          { "id": "s046", "number": 46, "title": "Yes/No Questions", "hindiTitle": "हाँ/ना वाले सवाल" },
+          { "id": "s047", "number": 47, "title": "WH Questions", "hindiTitle": "WH वाले सवाल" },
+          { "id": "s048", "number": 48, "title": "Question Words", "hindiTitle": "प्रश्नवाचक शब्द" },
+          { "id": "s049", "number": 49, "title": "Short Answers", "hindiTitle": "छोटे जवाब" } ] },
+        { "id": "l4-c3", "title": "Practice and Test", "hindiTitle": "अभ्यास और परीक्षा", "sessions": [
+          { "id": "s050", "number": 50, "title": "Sentence Correction", "hindiTitle": "वाक्य सुधार" },
+          { "id": "s051", "number": 51, "title": "Sentence Formation Practice", "hindiTitle": "वाक्य बनाने का अभ्यास" },
+          { "id": "s052", "number": 52, "title": "Level 4 Assessment", "hindiTitle": "लेवल 4 मूल्यांकन", "kind": "assessment" } ] }
+      ]
+    },
+    {
+      "level": 5, "slug": "tenses", "title": "Tenses", "hindiTitle": "काल (टेंस)", "cefr": "A2",
+      "description": "All 12 tenses, one at a time, with formulas, Hindi meanings and translation practice.", "hindiDescription": "सभी 12 काल, एक-एक करके — सूत्र, हिंदी अर्थ और अनुवाद अभ्यास के साथ।",
+      "chapters": [
+        { "id": "l5-c1", "title": "Present Tenses", "hindiTitle": "वर्तमान काल", "sessions": [
+          { "id": "s053", "number": 53, "title": "Present Simple", "hindiTitle": "सामान्य वर्तमान काल" },
+          { "id": "s054", "number": 54, "title": "Present Continuous", "hindiTitle": "अपूर्ण वर्तमान काल" },
+          { "id": "s055", "number": 55, "title": "Present Perfect", "hindiTitle": "पूर्ण वर्तमान काल" },
+          { "id": "s056", "number": 56, "title": "Present Perfect Continuous", "hindiTitle": "पूर्ण निरंतर वर्तमान काल" } ] },
+        { "id": "l5-c2", "title": "Past Tenses", "hindiTitle": "भूतकाल", "sessions": [
+          { "id": "s057", "number": 57, "title": "Past Simple", "hindiTitle": "सामान्य भूतकाल" },
+          { "id": "s058", "number": 58, "title": "Past Continuous", "hindiTitle": "अपूर्ण भूतकाल" },
+          { "id": "s059", "number": 59, "title": "Past Perfect", "hindiTitle": "पूर्ण भूतकाल" },
+          { "id": "s060", "number": 60, "title": "Past Perfect Continuous", "hindiTitle": "पूर्ण निरंतर भूतकाल" } ] },
+        { "id": "l5-c3", "title": "Future Tenses", "hindiTitle": "भविष्य काल", "sessions": [
+          { "id": "s061", "number": 61, "title": "Future Simple", "hindiTitle": "सामान्य भविष्य काल" },
+          { "id": "s062", "number": 62, "title": "Future Continuous", "hindiTitle": "अपूर्ण भविष्य काल" },
+          { "id": "s063", "number": 63, "title": "Future Perfect", "hindiTitle": "पूर्ण भविष्य काल" },
+          { "id": "s064", "number": 64, "title": "Future Perfect Continuous", "hindiTitle": "पूर्ण निरंतर भविष्य काल" } ] },
+        { "id": "l5-c4", "title": "Level 5 Test", "hindiTitle": "लेवल 5 की परीक्षा", "sessions": [
+          { "id": "s065", "number": 65, "title": "Level 5 Assessment", "hindiTitle": "लेवल 5 मूल्यांकन", "kind": "assessment" } ] }
+      ]
+    },
+    {
+      "level": 6, "slug": "daily-conversation", "title": "Daily Conversation", "hindiTitle": "रोज़ की बातचीत", "cefr": "A2",
+      "description": "Talk confidently at home, school, work, shops, restaurants and on the phone.", "hindiDescription": "घर, स्कूल, दफ़्तर, दुकान, रेस्टोरेंट और फ़ोन पर आत्मविश्वास से बात कीजिए।",
+      "chapters": [
+        { "id": "l6-c1", "title": "Me and My People", "hindiTitle": "मैं और मेरे लोग", "sessions": [
+          { "id": "s066", "number": 66, "title": "Self Introduction", "hindiTitle": "अपना परिचय" },
+          { "id": "s067", "number": 67, "title": "Family Conversations", "hindiTitle": "परिवार में बातचीत" },
+          { "id": "s068", "number": 68, "title": "Friends Conversations", "hindiTitle": "दोस्तों से बातचीत" },
+          { "id": "s069", "number": 69, "title": "School Conversations", "hindiTitle": "स्कूल में बातचीत" } ] },
+        { "id": "l6-c2", "title": "Out and About", "hindiTitle": "बाहर की दुनिया", "sessions": [
+          { "id": "s070", "number": 70, "title": "Office Conversations", "hindiTitle": "दफ़्तर में बातचीत" },
+          { "id": "s071", "number": 71, "title": "Shopping Conversations", "hindiTitle": "ख़रीदारी की बातचीत" },
+          { "id": "s072", "number": 72, "title": "Restaurant Conversations", "hindiTitle": "रेस्टोरेंट में बातचीत" },
+          { "id": "s073", "number": 73, "title": "Travel Conversations", "hindiTitle": "यात्रा की बातचीत" },
+          { "id": "s074", "number": 74, "title": "Telephone Conversations", "hindiTitle": "फ़ोन पर बातचीत" },
+          { "id": "s075", "number": 75, "title": "Asking for Directions", "hindiTitle": "रास्ता पूछना" } ] },
+        { "id": "l6-c3", "title": "Sharing Ideas", "hindiTitle": "अपनी बात कहना", "sessions": [
+          { "id": "s076", "number": 76, "title": "Expressing Opinions", "hindiTitle": "राय देना" },
+          { "id": "s077", "number": 77, "title": "Daily Routine", "hindiTitle": "दिनचर्या" },
+          { "id": "s078", "number": 78, "title": "Past Experiences", "hindiTitle": "पुराने अनुभव" },
+          { "id": "s079", "number": 79, "title": "Future Plans", "hindiTitle": "आगे की योजनाएँ" } ] },
+        { "id": "l6-c4", "title": "Level 6 Test", "hindiTitle": "लेवल 6 की परीक्षा", "sessions": [
+          { "id": "s080", "number": 80, "title": "Level 6 Assessment", "hindiTitle": "लेवल 6 मूल्यांकन", "kind": "assessment" } ] }
+      ]
+    },
+    {
+      "level": 7, "slug": "speaking-and-listening", "title": "Speaking and Listening", "hindiTitle": "बोलना और सुनना", "cefr": "B1",
+      "description": "Clear pronunciation, careful listening and fluent speaking.", "hindiDescription": "साफ़ उच्चारण, ध्यान से सुनना और धाराप्रवाह बोलना।",
+      "chapters": [
+        { "id": "l7-c1", "title": "Listen and Speak", "hindiTitle": "सुनिए और बोलिए", "sessions": [
+          { "id": "s081", "number": 81, "title": "Pronunciation", "hindiTitle": "उच्चारण" },
+          { "id": "s082", "number": 82, "title": "Shadow Speaking", "hindiTitle": "शैडो स्पीकिंग (सुनकर साथ बोलना)" },
+          { "id": "s083", "number": 83, "title": "Listening Comprehension", "hindiTitle": "सुनकर समझना" },
+          { "id": "s084", "number": 84, "title": "Picture Description", "hindiTitle": "चित्र का वर्णन" } ] },
+        { "id": "l7-c2", "title": "Fluency", "hindiTitle": "धाराप्रवाह बोलना", "sessions": [
+          { "id": "s085", "number": 85, "title": "Storytelling", "hindiTitle": "कहानी सुनाना" },
+          { "id": "s086", "number": 86, "title": "Daily Speaking Challenges", "hindiTitle": "रोज़ की बोलने की चुनौतियाँ" },
+          { "id": "s087", "number": 87, "title": "English Thinking Practice", "hindiTitle": "अंग्रेज़ी में सोचने का अभ्यास" },
+          { "id": "s088", "number": 88, "title": "Conversation Practice", "hindiTitle": "बातचीत का अभ्यास" },
+          { "id": "s089", "number": 89, "title": "Fluency Development", "hindiTitle": "धाराप्रवाह का विकास" } ] },
+        { "id": "l7-c3", "title": "Level 7 Test", "hindiTitle": "लेवल 7 की परीक्षा", "sessions": [
+          { "id": "s090", "number": 90, "title": "Level 7 Assessment", "hindiTitle": "लेवल 7 मूल्यांकन", "kind": "assessment" } ] }
+      ]
+    },
+    {
+      "level": 8, "slug": "advanced-english", "title": "Advanced English", "hindiTitle": "उन्नत अंग्रेज़ी", "cefr": "B2",
+      "description": "Advanced grammar, expressions and professional communication.", "hindiDescription": "उन्नत व्याकरण, मुहावरे और पेशेवर संवाद।",
+      "chapters": [
+        { "id": "l8-c1", "title": "Advanced Grammar", "hindiTitle": "उन्नत व्याकरण", "sessions": [
+          { "id": "s091", "number": 91, "title": "Modal Verbs", "hindiTitle": "मोडल क्रियाएँ" },
+          { "id": "s092", "number": 92, "title": "Active and Passive Voice", "hindiTitle": "कर्तृवाच्य और कर्मवाच्य" },
+          { "id": "s093", "number": 93, "title": "Direct and Indirect Speech", "hindiTitle": "प्रत्यक्ष और अप्रत्यक्ष कथन" },
+          { "id": "s094", "number": 94, "title": "Conditional Sentences", "hindiTitle": "शर्त वाले वाक्य" },
+          { "id": "s095", "number": 95, "title": "Complex Sentences", "hindiTitle": "मिश्र वाक्य" } ] },
+        { "id": "l8-c2", "title": "Expressions and Vocabulary", "hindiTitle": "मुहावरे और शब्दावली", "sessions": [
+          { "id": "s096", "number": 96, "title": "Phrasal Verbs", "hindiTitle": "फ़्रेज़ल वर्ब" },
+          { "id": "s097", "number": 97, "title": "Idioms", "hindiTitle": "मुहावरे" },
+          { "id": "s098", "number": 98, "title": "Advanced Vocabulary", "hindiTitle": "उन्नत शब्दावली" } ] },
+        { "id": "l8-c3", "title": "Professional English", "hindiTitle": "पेशेवर अंग्रेज़ी", "sessions": [
+          { "id": "s099", "number": 99, "title": "Professional English", "hindiTitle": "पेशेवर अंग्रेज़ी" },
+          { "id": "s100", "number": 100, "title": "Business Communication", "hindiTitle": "व्यावसायिक संवाद" },
+          { "id": "s101", "number": 101, "title": "Advanced Writing", "hindiTitle": "उन्नत लेखन" },
+          { "id": "s102", "number": 102, "title": "Advanced Speaking", "hindiTitle": "उन्नत बोलचाल" } ] },
+        { "id": "l8-c4", "title": "Level 8 Test", "hindiTitle": "लेवल 8 की परीक्षा", "sessions": [
+          { "id": "s103", "number": 103, "title": "Level 8 Assessment", "hindiTitle": "लेवल 8 मूल्यांकन", "kind": "assessment" } ] }
+      ]
+    }
+  ]
+}

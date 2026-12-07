@@ -53,6 +53,7 @@ public static class DependencyInjection
         services.AddScoped<ActivityService>();
         services.AddScoped<SyncService>();
         services.AddScoped<DashboardService>();
+        services.AddScoped<JourneyService>();
         services.AddScoped<AdminService>();
         services.AddScoped<Practice.QuestionBank>();
         services.AddScoped<Practice.RevisionService>();

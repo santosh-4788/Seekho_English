@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { NavLink, Outlet, useLocation } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
-import { ArrowRightLeft, Baby, Briefcase, Newspaper, PenLine, BookA, BookMarked, Gamepad2, Gift, BookText, Brain, Headphones, Mic2, CalendarCheck, ClipboardCheck, Dumbbell, GraduationCap, LayoutDashboard, Menu, LogOut, Moon, Shield, Sun, UserRound, Users, Monitor, WifiOff, Trophy, Gauge, Palette } from 'lucide-react'
+import { ArrowRightLeft, Baby, Briefcase, Newspaper, PenLine, BookA, BookMarked, Gamepad2, Gift, BookText, Brain, Headphones, Mic2, CalendarCheck, ClipboardCheck, Dumbbell, GraduationCap, LayoutDashboard, Menu, LogOut, Moon, Shield, Sun, UserRound, Users, Monitor, WifiOff, Trophy, Gauge, Palette, Route } from 'lucide-react'
 import { useAuth } from '../context/AuthContext'
 import { useTheme } from '../context/ThemeContext'
 import { Avatar } from '../components/Avatar'
@@ -9,7 +9,7 @@ import { SyncIndicator } from '../components/SyncIndicator'
 import { Button, Modal, cx } from '../components/ui'
 import type { ThemePreference } from '../services/types'
 
-interface NavItem { to: string; label: string; icon: typeof Baby; group?: string }
+interface NavItem { to: string; label: string; icon: typeof Baby; group?: string; short?: string }
 
 export function AppLayout() {
   const { user, logout, isAdmin, offline, engine } = useAuth()
@@ -28,11 +28,13 @@ export function AppLayout() {
     { to: '/kids/draw', label: 'Draw & trace', icon: Palette },
     { to: '/kids/rewards', label: 'Stickers', icon: Gift },
     { to: '/speak', label: 'Speaking', icon: Mic2 },
+    { to: '/journey', label: 'My Learning Journey', short: 'Journey', icon: Route },
     { to: '/dashboard', label: 'My progress', icon: LayoutDashboard },
     { to: '/challenges', label: 'Challenges', icon: Trophy },
     { to: '/profile', label: 'Profile', icon: UserRound },
   ] : [
     { to: '/', label: 'Dashboard', icon: LayoutDashboard, group: '' },
+    { to: '/journey', label: 'My Learning Journey', short: 'Journey', icon: Route, group: 'Learn' },
     { to: '/learn', label: 'Learn', icon: GraduationCap, group: 'Learn' },
     { to: '/grammar', label: 'Grammar', icon: BookText, group: 'Learn' },
     { to: '/dictionary', label: 'Dictionary', icon: BookA, group: 'Learn' },
@@ -69,7 +71,7 @@ export function AppLayout() {
   const grouped = (items: NavItem[], i: number) => (items[i].group ?? '') !== (items[i - 1]?.group ?? '') && items[i].group
 
   // Phone bottom bar: four main destinations plus "More" for the rest.
-  const PRIMARY = isChild ? ['/', '/games', '/kids/rewards', '/speak'] : ['/', '/learn', '/daily', '/dictionary']
+  const PRIMARY = isChild ? ['/', '/games', '/kids/rewards', '/speak'] : ['/', '/journey', '/daily', '/dictionary']
   const primary = nav.filter((n) => PRIMARY.includes(n.to))
   const secondary = nav.filter((n) => !PRIMARY.includes(n.to))
 
@@ -163,7 +165,7 @@ export function AppLayout() {
                 isActive ? 'text-brand-600 dark:text-brand-300' : 'text-slate-500 dark:text-slate-400')}>
               {({ isActive }) => (<>
                 <span className={cx('flex h-8 w-12 items-center justify-center rounded-full transition', isActive && 'bg-brand-100 dark:bg-brand-900/50')}><n.icon className="h-5 w-5" /></span>
-                {n.label}
+                {n.short ?? n.label}
               </>)}
             </NavLink>
           ))}

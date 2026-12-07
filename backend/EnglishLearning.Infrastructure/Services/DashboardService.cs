@@ -7,7 +7,7 @@ using Microsoft.EntityFrameworkCore;
 namespace EnglishLearning.Infrastructure.Services;
 
 /// <summary>Every number here is computed from the user's own rows; nothing is sample data.</summary>
-public class DashboardService(AppDbContext db, UserMapper mapper, Practice.DailyPracticeService dailyPractice)
+public class DashboardService(AppDbContext db, UserMapper mapper, Practice.DailyPracticeService dailyPractice, JourneyService journey)
 {
     public async Task<DashboardDto?> GetAsync(Guid userId, CancellationToken ct)
     {
@@ -63,6 +63,7 @@ public class DashboardService(AppDbContext db, UserMapper mapper, Practice.Daily
             StreakCalculator.Effective(state, today), state.Longest, state.LastActive,
             completedLessons, vocabCount, favCount, quizzes.Count, quizAvg, series, weak, recent, placement,
             revisionDue, dailyDone, dailyTotal, speakingSessions, readingDone, writingDone, grammarAccuracy, achievementsEarned,
-            await Content.LessonRecommender.NextAsync(db, userId, profile.CurrentLevel, 3, "next in your course", ct));
+            await Content.LessonRecommender.NextAsync(db, userId, profile.CurrentLevel, 3, "next in your course", ct),
+            await journey.DashboardAsync(userId, ct));
     }
 }

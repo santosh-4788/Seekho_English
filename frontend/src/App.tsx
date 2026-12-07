@@ -23,6 +23,8 @@ const PhrasesPage = lazy(() => import('./pages/practice/PhrasesPage').then((m) =
 const RepliesPage = lazy(() => import('./pages/practice/RepliesPage').then((m) => ({ default: m.RepliesPage })))
 const LearnPage = lazy(() => import('./pages/learn/LearnPages').then((m) => ({ default: m.LearnPage })))
 const LessonPage = lazy(() => import('./pages/learn/LearnPages').then((m) => ({ default: m.LessonPage })))
+const JourneyPage = lazy(() => import('./pages/journey/JourneyPages').then((m) => ({ default: m.JourneyPage })))
+const JourneySessionPage = lazy(() => import('./pages/journey/JourneyPages').then((m) => ({ default: m.JourneySessionPage })))
 const GrammarListPage = lazy(() => import('./pages/learn/GrammarPages').then((m) => ({ default: m.GrammarListPage })))
 const GrammarTopicPage = lazy(() => import('./pages/learn/GrammarPages').then((m) => ({ default: m.GrammarTopicPage })))
 const DictionaryPage = lazy(() => import('./pages/learn/DictionaryPages').then((m) => ({ default: m.DictionaryPage })))
@@ -128,6 +130,8 @@ function Routed() {
           <Route path="kids/tables" element={<KidsTablesPage />} />
           <Route path="kids/count-write" element={<KidsCountWritePage />} />
           <Route path="vocabulary" element={<VocabularyPage />} />
+          <Route path="journey" element={<JourneyPage />} />
+          <Route path="journey/session/:id" element={<JourneySessionPage />} />
           <Route path="learn" element={<LearnPage />} />
           <Route path="learn/:slug" element={<LessonPage />} />
           <Route path="speak" element={<SpeakingHubPage />} />
