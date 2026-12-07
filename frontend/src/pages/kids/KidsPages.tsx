@@ -198,6 +198,13 @@ export function KidsHomePage() {
                 { to: '/kids/game/kids-odd-one-out', emoji: '🔍', title: 'Odd one out' },
                 { to: '/kids/game/kids-first-letter', emoji: '🔤', title: 'First letter' },
                 { to: '/kids/game/kids-counting', emoji: '🔢', title: 'Count and tap' },
+                { to: '/kids/game/kids-colour-match', emoji: '🎨', title: 'Colour match' },
+                { to: '/kids/game/kids-shape-hunt', emoji: '🔷', title: 'Shape hunt' },
+                { to: '/kids/game/kids-animal-sounds', emoji: '🐮', title: 'Animal sounds' },
+                { to: '/kids/game/kids-missing-letter', emoji: '🔡', title: 'Missing letter' },
+                { to: '/kids/game/kids-spell-it', emoji: '🧩', title: 'Spell it' },
+                { to: '/kids/game/kids-memory', emoji: '🃏', title: 'Memory pairs' },
+                { to: '/kids/game/kids-what-next', emoji: '➡️', title: 'What comes next?' },
                 ...(!young ? [{ to: '/games', emoji: '🎮', title: 'More games' }] : []),
               ].map((g) => (
                 <Link key={g.to} to={g.to} className="flex flex-col items-center rounded-3xl bg-gradient-to-br from-violet-400 to-pink-400 p-4 text-white shadow transition hover:scale-105">

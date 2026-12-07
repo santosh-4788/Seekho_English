@@ -19,7 +19,7 @@ export const GAME_EMOJI: Record<string, string> = {
   'grammar-battle': '⚔️', 'vocabulary-challenge': '📘', 'fill-blanks-race': '🏁', 'memory-cards': '🃏', 'synonym-antonym': '⚖️',
   'word-search': '🔍', 'daily-english-challenge': '📅', 'listening-guess': '👂', 'complete-the-sentence': '✍️', 'cartoon-story-quiz': '🦜',
   'correct-the-sentence': '🩹', 'missing-word': '🧩', 'sentence-rearrangement': '🔁', 'vocabulary-speed-test': '⚡', 'grammar-treasure-hunt': '🗺️',
-  'kids-cards': '🖼️', 'kids-picture-quiz': '❓', 'kids-matching': '🧩', 'kids-drag-drop': '✋', 'kids-story': '📖', 'kids-draw': '🖌️', 'kids-colouring': '🖍️', 'kids-trace': '✏️', 'kids-bubble-pop': '🫧', 'kids-odd-one-out': '🔍', 'kids-first-letter': '🔤', 'kids-counting': '🔢', 'kids-tables': '✖️', 'kids-count-write': '📝',
+  'kids-cards': '🖼️', 'kids-picture-quiz': '❓', 'kids-matching': '🧩', 'kids-drag-drop': '✋', 'kids-story': '📖', 'kids-draw': '🖌️', 'kids-colouring': '🖍️', 'kids-trace': '✏️', 'kids-bubble-pop': '🫧', 'kids-odd-one-out': '🔍', 'kids-first-letter': '🔤', 'kids-counting': '🔢', 'kids-tables': '✖️', 'kids-count-write': '📝', 'kids-colour-match': '🎨', 'kids-shape-hunt': '🔷', 'kids-animal-sounds': '🐮', 'kids-missing-letter': '🔡', 'kids-spell-it': '🧩', 'kids-memory': '🃏', 'kids-what-next': '➡️',
 }
 
 export function Stars({ n, size = 'h-4 w-4' }: { n: number; size?: string }) {

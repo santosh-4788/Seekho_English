@@ -58,6 +58,13 @@ export const GAMES: GameDef[] = [
   g('kids-counting', 112, 'Count and Tap', 'गिनो और चुनो', 'Count the pictures and tap the number.', 'kids', 'kids', 3, 'pictures', 1000),
   g('kids-tables', 113, 'Tables', 'पहाड़े', 'Learn and practise multiplication tables 1 to 20.', 'kids', 'kids', 3, 'pictures', 1000),
   g('kids-count-write', 114, 'Count and Write', 'गिनो और लिखो', 'Count the pictures and write the number.', 'kids', 'kids', 3, 'pictures', 1000),
+  g('kids-colour-match', 115, 'Colour Match', 'रंग पहचानो', 'Tap the colour you hear.', 'kids', 'kids', 3, 'pictures', 1000),
+  g('kids-shape-hunt', 116, 'Shape Hunt', 'आकार खोजो', 'Find the shape you hear.', 'kids', 'kids', 3, 'pictures', 1000),
+  g('kids-animal-sounds', 117, 'Animal Sounds', 'जानवरों की आवाज़', 'Which animal makes this sound?', 'kids', 'kids', 3, 'pictures', 1000),
+  g('kids-missing-letter', 118, 'Missing Letter', 'छूटा अक्षर', 'Find the letter missing from the word.', 'kids', 'kids', 3, 'pictures', 1000),
+  g('kids-spell-it', 119, 'Spell It', 'शब्द बनाओ', 'Tap the letters to spell the picture word.', 'kids', 'kids', 3, 'pictures', 1000),
+  g('kids-memory', 120, 'Memory Pairs', 'जोड़ी याद करो', 'Turn the cards and find matching pairs.', 'kids', 'kids', 3, 'pictures', 1000),
+  g('kids-what-next', 121, 'What Comes Next?', 'आगे क्या आएगा?', 'Find what comes next: days, months, numbers and letters.', 'kids', 'kids', 3, 'pictures', 1000),
 ]
 export const findGame = (slug: string) => GAMES.find((x) => x.slug === slug)
 export const isKids = (slug: string) => slug.startsWith('kids-')
