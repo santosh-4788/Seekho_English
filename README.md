@@ -8,6 +8,20 @@ across phone, tablet, laptop and desktop.
 * **Backend:** ASP.NET Core 9 Web API + EF Core + **SQLite**, self-hosted on an always-on machine
 * **No paid APIs, subscriptions or mandatory third-party services** — see `docs/dependency-register.md`
 
+## Live site — GitHub only, no server
+**https://santosh-4788.github.io/Seekho_English/** runs entirely in the browser (`VITE_LOCAL_MODE=true`, code in
+`frontend/src/local/`): every feature works from GitHub Pages with no server, no PC and no paid service.
+* Accounts and progress are stored **on each device**. The first person to open the site on a device creates an account
+  there and becomes that device's admin (Admin → Users to add family members). Profile → *Move to another device*
+  saves/imports a backup file.
+* Dictionary: 280 curated entries + 129,725 words from FreeDict, Open English WordNet and Wiktionary
+  (`frontend/public/dict`, rebuilt with `tools/build-dictionary.py`; licences in `frontend/public/dict/SOURCES.md`).
+* News: the Pages workflow fetches headlines every 3 hours from the feeds switched on in `news/feeds.json`.
+* Not available without a server: AI tutor/translation (Ollama), private speech recognition (Vosk), server voices (Piper),
+  sharing progress between devices automatically.
+
+The ASP.NET Core backend below remains available for a self-hosted, multi-device setup.
+
 ## Status
 **All 8 phases are complete** (6 December 2026). Remaining acceptance checks need your real devices, GitHub
 repository and public server — see `docs/acceptance-status.md`.
