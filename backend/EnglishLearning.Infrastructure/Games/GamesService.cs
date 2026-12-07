@@ -99,7 +99,9 @@ public class GamesService(AppDbContext db, ActivityService activity, QuizService
                 var themes = playable.Where(t => theme is null || t.Slug == theme).ToList();
                 if (themes.Count == 0) themes = playable;
                 pictures = themes.SelectMany(t => t.Items.Select(i => new GamePictureDto(i.Word, i.Emoji, i.Hindi, i.Sentence, t.Slug)))
-                    .Where(p => theme is not null || p.Theme != "alphabet").OrderBy(_ => rng.Next()).Take(40).ToList();
+                    .Where(p => theme is not null || p.Theme != "alphabet").OrderBy(_ => rng.Next())
+                    .DistinctBy(p => p.Emoji)   // one item per picture: some items share a look-alike emoji
+                    .Take(40).ToList();
                 break;
             case "stories":
                 var ages = level == 1 ? "4-7" : "8-12";

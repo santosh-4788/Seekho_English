@@ -590,6 +590,171 @@
       ]
     },
     {
+      "slug": "birds",
+      "title": "Birds",
+      "hindiTitle": "पक्षी",
+      "emoji": "🐦",
+      "ages": "4-12",
+      "items": [
+        {
+          "word": "sparrow",
+          "emoji": "🐦",
+          "hindi": "गौरैया",
+          "sentence": "The sparrow is small and brown."
+        },
+        {
+          "word": "crow",
+          "emoji": "🐦‍⬛",
+          "hindi": "कौआ",
+          "sentence": "The crow says caw caw."
+        },
+        {
+          "word": "pigeon",
+          "emoji": "🕊️",
+          "hindi": "कबूतर",
+          "sentence": "The pigeon sits on the roof."
+        },
+        {
+          "word": "parrot",
+          "emoji": "🦜",
+          "hindi": "तोता",
+          "sentence": "The parrot can talk."
+        },
+        {
+          "word": "peacock",
+          "emoji": "🦚",
+          "hindi": "मोर",
+          "sentence": "The peacock is our national bird."
+        },
+        {
+          "word": "owl",
+          "emoji": "🦉",
+          "hindi": "उल्लू",
+          "sentence": "The owl can see at night."
+        },
+        {
+          "word": "eagle",
+          "emoji": "🦅",
+          "hindi": "गरुड़",
+          "sentence": "The eagle has strong wings."
+        },
+        {
+          "word": "duck",
+          "emoji": "🦆",
+          "hindi": "बत्तख",
+          "sentence": "The duck swims in the pond."
+        },
+        {
+          "word": "hen",
+          "emoji": "🐔",
+          "hindi": "मुर्गी",
+          "sentence": "The hen lays eggs."
+        },
+        {
+          "word": "rooster",
+          "emoji": "🐓",
+          "hindi": "मुर्गा",
+          "sentence": "The rooster crows in the morning."
+        },
+        {
+          "word": "chick",
+          "emoji": "🐥",
+          "hindi": "चूज़ा",
+          "sentence": "The chick is yellow and small."
+        },
+        {
+          "word": "swan",
+          "emoji": "🦢",
+          "hindi": "हंस",
+          "sentence": "The swan is white and graceful."
+        },
+        {
+          "word": "flamingo",
+          "emoji": "🦩",
+          "hindi": "राजहंस",
+          "sentence": "The flamingo stands on one leg."
+        },
+        {
+          "word": "penguin",
+          "emoji": "🐧",
+          "hindi": "पेंगुइन",
+          "sentence": "The penguin cannot fly."
+        },
+        {
+          "word": "turkey",
+          "emoji": "🦃",
+          "hindi": "टर्की",
+          "sentence": "The turkey is a big bird."
+        },
+        {
+          "word": "goose",
+          "emoji": "🪿",
+          "hindi": "कलहंस",
+          "sentence": "The goose says honk honk."
+        },
+        {
+          "word": "dodo",
+          "emoji": "🦤",
+          "hindi": "डोडो",
+          "sentence": "The dodo lived long ago."
+        },
+        {
+          "word": "cuckoo",
+          "emoji": "🐦‍⬛",
+          "hindi": "कोयल",
+          "sentence": "The cuckoo sings a sweet song."
+        },
+        {
+          "word": "myna",
+          "emoji": "🐦",
+          "hindi": "मैना",
+          "sentence": "The myna can copy sounds."
+        },
+        {
+          "word": "kingfisher",
+          "emoji": "🐦",
+          "hindi": "किलकिला",
+          "sentence": "The kingfisher catches fish."
+        },
+        {
+          "word": "woodpecker",
+          "emoji": "🐦",
+          "hindi": "कठफोड़वा",
+          "sentence": "The woodpecker taps on trees."
+        },
+        {
+          "word": "vulture",
+          "emoji": "🦅",
+          "hindi": "गिद्ध",
+          "sentence": "The vulture flies very high."
+        },
+        {
+          "word": "crane",
+          "emoji": "🦩",
+          "hindi": "सारस",
+          "sentence": "The crane has long legs."
+        },
+        {
+          "word": "bulbul",
+          "emoji": "🐦",
+          "hindi": "बुलबुल",
+          "sentence": "The bulbul sings in the garden."
+        },
+        {
+          "word": "ostrich",
+          "emoji": "🐦",
+          "hindi": "शुतुरमुर्ग",
+          "sentence": "The ostrich is the biggest bird."
+        },
+        {
+          "word": "hummingbird",
+          "emoji": "🐦",
+          "hindi": "हमिंगबर्ड",
+          "sentence": "The hummingbird is very tiny."
+        }
+      ]
+    },
+    {
       "slug": "fruits",
       "title": "Fruits",
       "hindiTitle": "फल",
@@ -691,6 +856,156 @@
           "emoji": "🫐",
           "hindi": "ब्लूबेरी",
           "sentence": "Blueberries are small and blue."
+        },
+        {
+          "word": "green apple",
+          "emoji": "🍏",
+          "hindi": "हरा सेब",
+          "sentence": "The green apple is sour."
+        },
+        {
+          "word": "papaya",
+          "emoji": "🍈",
+          "hindi": "पपीता",
+          "sentence": "Papaya is good for the stomach."
+        },
+        {
+          "word": "guava",
+          "emoji": "🍐",
+          "hindi": "अमरूद",
+          "sentence": "The guava is green outside."
+        },
+        {
+          "word": "pomegranate",
+          "emoji": "🍎",
+          "hindi": "अनार",
+          "sentence": "A pomegranate has many red seeds."
+        },
+        {
+          "word": "chikoo",
+          "emoji": "🥔",
+          "hindi": "चीकू",
+          "sentence": "Chikoo is brown and sweet."
+        },
+        {
+          "word": "jackfruit",
+          "emoji": "🍈",
+          "hindi": "कटहल",
+          "sentence": "The jackfruit is very big."
+        },
+        {
+          "word": "custard apple",
+          "emoji": "🍏",
+          "hindi": "शरीफ़ा",
+          "sentence": "The custard apple is soft inside."
+        },
+        {
+          "word": "lychee",
+          "emoji": "🍒",
+          "hindi": "लीची",
+          "sentence": "Lychee is juicy and white inside."
+        },
+        {
+          "word": "fig",
+          "emoji": "🫐",
+          "hindi": "अंजीर",
+          "sentence": "Dry figs are healthy."
+        },
+        {
+          "word": "dates",
+          "emoji": "🌴",
+          "hindi": "खजूर",
+          "sentence": "Dates grow on palm trees."
+        },
+        {
+          "word": "plum",
+          "emoji": "🍑",
+          "hindi": "आलूबुखारा",
+          "sentence": "The plum is purple."
+        },
+        {
+          "word": "apricot",
+          "emoji": "🍑",
+          "hindi": "खुबानी",
+          "sentence": "The apricot is orange."
+        },
+        {
+          "word": "avocado",
+          "emoji": "🥑",
+          "hindi": "एवोकाडो",
+          "sentence": "The avocado has a big seed."
+        },
+        {
+          "word": "jamun",
+          "emoji": "🫐",
+          "hindi": "जामुन",
+          "sentence": "Jamun makes my tongue purple."
+        },
+        {
+          "word": "amla",
+          "emoji": "🟢",
+          "hindi": "आँवला",
+          "sentence": "Amla is sour and healthy."
+        },
+        {
+          "word": "tamarind",
+          "emoji": "🫘",
+          "hindi": "इमली",
+          "sentence": "Tamarind is very sour."
+        },
+        {
+          "word": "raspberry",
+          "emoji": "🍓",
+          "hindi": "रसभरी",
+          "sentence": "The raspberry is red and soft."
+        },
+        {
+          "word": "blackberry",
+          "emoji": "🫐",
+          "hindi": "ब्लैकबेरी",
+          "sentence": "The blackberry is dark purple."
+        },
+        {
+          "word": "mulberry",
+          "emoji": "🫐",
+          "hindi": "शहतूत",
+          "sentence": "Mulberries grow on a tree."
+        },
+        {
+          "word": "dragon fruit",
+          "emoji": "🐉",
+          "hindi": "ड्रैगन फ्रूट",
+          "sentence": "The dragon fruit is pink outside."
+        },
+        {
+          "word": "star fruit",
+          "emoji": "⭐",
+          "hindi": "कमरख",
+          "sentence": "A slice of star fruit looks like a star."
+        },
+        {
+          "word": "sugarcane",
+          "emoji": "🎋",
+          "hindi": "गन्ना",
+          "sentence": "We drink sugarcane juice in summer."
+        },
+        {
+          "word": "grapefruit",
+          "emoji": "🍊",
+          "hindi": "चकोतरा",
+          "sentence": "The grapefruit is bigger than an orange."
+        },
+        {
+          "word": "sweet lime",
+          "emoji": "🍋",
+          "hindi": "मौसंबी",
+          "sentence": "Sweet lime juice is tasty."
+        },
+        {
+          "word": "wood apple",
+          "emoji": "🥥",
+          "hindi": "बेल",
+          "sentence": "The wood apple has a hard shell."
         }
       ]
     },
@@ -796,6 +1111,162 @@
           "emoji": "🥬",
           "hindi": "पालक",
           "sentence": "Spinach makes us strong."
+        },
+        {
+          "word": "cauliflower",
+          "emoji": "🥦",
+          "hindi": "फूलगोभी",
+          "sentence": "The cauliflower is white."
+        },
+        {
+          "word": "cabbage",
+          "emoji": "🥬",
+          "hindi": "पत्तागोभी",
+          "sentence": "The cabbage has many leaves."
+        },
+        {
+          "word": "pumpkin",
+          "emoji": "🎃",
+          "hindi": "कद्दू",
+          "sentence": "The pumpkin is big and orange."
+        },
+        {
+          "word": "radish",
+          "emoji": "🥕",
+          "hindi": "मूली",
+          "sentence": "The radish is white."
+        },
+        {
+          "word": "beetroot",
+          "emoji": "🍠",
+          "hindi": "चुकंदर",
+          "sentence": "Beetroot is dark red inside."
+        },
+        {
+          "word": "bottle gourd",
+          "emoji": "🥒",
+          "hindi": "लौकी",
+          "sentence": "Bottle gourd is long and green."
+        },
+        {
+          "word": "bitter gourd",
+          "emoji": "🥒",
+          "hindi": "करेला",
+          "sentence": "Bitter gourd tastes bitter."
+        },
+        {
+          "word": "ridge gourd",
+          "emoji": "🥒",
+          "hindi": "तोरई",
+          "sentence": "We cook ridge gourd for lunch."
+        },
+        {
+          "word": "lady finger",
+          "emoji": "🌶️",
+          "hindi": "भिंडी",
+          "sentence": "Lady finger is also called okra."
+        },
+        {
+          "word": "beans",
+          "emoji": "🫘",
+          "hindi": "सेम",
+          "sentence": "Green beans are good for us."
+        },
+        {
+          "word": "coriander",
+          "emoji": "🌿",
+          "hindi": "धनिया",
+          "sentence": "Coriander leaves smell fresh."
+        },
+        {
+          "word": "mint",
+          "emoji": "🌿",
+          "hindi": "पुदीना",
+          "sentence": "Mint leaves are cool."
+        },
+        {
+          "word": "fenugreek",
+          "emoji": "🍃",
+          "hindi": "मेथी",
+          "sentence": "Fenugreek leaves are a little bitter."
+        },
+        {
+          "word": "lettuce",
+          "emoji": "🥬",
+          "hindi": "सलाद पत्ता",
+          "sentence": "Lettuce goes in a salad."
+        },
+        {
+          "word": "turnip",
+          "emoji": "🧅",
+          "hindi": "शलजम",
+          "sentence": "The turnip is white and purple."
+        },
+        {
+          "word": "spring onion",
+          "emoji": "🧅",
+          "hindi": "हरा प्याज़",
+          "sentence": "Spring onion has green leaves."
+        },
+        {
+          "word": "yam",
+          "emoji": "🍠",
+          "hindi": "जिमीकंद",
+          "sentence": "Yam grows under the ground."
+        },
+        {
+          "word": "colocasia",
+          "emoji": "🥔",
+          "hindi": "अरबी",
+          "sentence": "Colocasia is cooked as a curry."
+        },
+        {
+          "word": "round gourd",
+          "emoji": "🟢",
+          "hindi": "टिंडा",
+          "sentence": "Round gourd is small and green."
+        },
+        {
+          "word": "raw banana",
+          "emoji": "🍌",
+          "hindi": "कच्चा केला",
+          "sentence": "We make chips from raw banana."
+        },
+        {
+          "word": "cluster beans",
+          "emoji": "🫛",
+          "hindi": "ग्वार फली",
+          "sentence": "Cluster beans are thin and green."
+        },
+        {
+          "word": "curry leaves",
+          "emoji": "🍃",
+          "hindi": "करी पत्ता",
+          "sentence": "Curry leaves make food tasty."
+        },
+        {
+          "word": "drumstick",
+          "emoji": "🥢",
+          "hindi": "सहजन",
+          "sentence": "Drumsticks go in sambar."
+        },
+        {
+          "word": "olive",
+          "emoji": "🫒",
+          "hindi": "जैतून",
+          "sentence": "Olives are small and green."
+        },
+        {
+          "word": "zucchini",
+          "emoji": "🥒",
+          "hindi": "ज़ुकीनी",
+          "sentence": "Zucchini looks like a cucumber."
+        },
+        {
+          "word": "green chilli",
+          "emoji": "🌶️",
+          "hindi": "हरी मिर्च",
+          "sentence": "Green chilli is very hot."
         }
       ]
     },
@@ -1512,6 +1983,138 @@
           "emoji": "💮",
           "hindi": "ऑर्किड",
           "sentence": "The orchid is a beautiful flower."
+        },
+        {
+          "word": "dahlia",
+          "emoji": "🌺",
+          "hindi": "डहलिया",
+          "sentence": "The dahlia has many petals."
+        },
+        {
+          "word": "chrysanthemum",
+          "emoji": "🏵️",
+          "hindi": "गुलदाउदी",
+          "sentence": "Chrysanthemums bloom in winter."
+        },
+        {
+          "word": "lilac",
+          "emoji": "🪻",
+          "hindi": "बकाइन",
+          "sentence": "Lilac flowers are light purple."
+        },
+        {
+          "word": "poppy",
+          "emoji": "🌺",
+          "hindi": "पोस्ता",
+          "sentence": "The poppy is bright red."
+        },
+        {
+          "word": "daffodil",
+          "emoji": "🌼",
+          "hindi": "नरगिस",
+          "sentence": "The daffodil is yellow."
+        },
+        {
+          "word": "magnolia",
+          "emoji": "🌸",
+          "hindi": "मैगनोलिया",
+          "sentence": "The magnolia is big and white."
+        },
+        {
+          "word": "periwinkle",
+          "emoji": "🌸",
+          "hindi": "सदाबहार",
+          "sentence": "Periwinkle flowers bloom all year."
+        },
+        {
+          "word": "bougainvillea",
+          "emoji": "🌺",
+          "hindi": "बोगनवेलिया",
+          "sentence": "Bougainvillea grows on walls."
+        },
+        {
+          "word": "tuberose",
+          "emoji": "🤍",
+          "hindi": "रजनीगंधा",
+          "sentence": "Tuberose smells sweet at night."
+        },
+        {
+          "word": "night jasmine",
+          "emoji": "🤍",
+          "hindi": "हरसिंगार",
+          "sentence": "Night jasmine flowers fall in the morning."
+        },
+        {
+          "word": "frangipani",
+          "emoji": "🌼",
+          "hindi": "चंपा",
+          "sentence": "Frangipani flowers are white and yellow."
+        },
+        {
+          "word": "gulmohar",
+          "emoji": "🌺",
+          "hindi": "गुलमोहर",
+          "sentence": "The gulmohar tree has red flowers."
+        },
+        {
+          "word": "oleander",
+          "emoji": "🌸",
+          "hindi": "कनेर",
+          "sentence": "Oleander flowers are pink."
+        },
+        {
+          "word": "iris",
+          "emoji": "🪻",
+          "hindi": "आइरिस",
+          "sentence": "The iris is blue and purple."
+        },
+        {
+          "word": "carnation",
+          "emoji": "💐",
+          "hindi": "कार्नेशन",
+          "sentence": "We give carnations as a gift."
+        },
+        {
+          "word": "pansy",
+          "emoji": "🌸",
+          "hindi": "पैंज़ी",
+          "sentence": "The pansy has a little face."
+        },
+        {
+          "word": "bluebell",
+          "emoji": "🔔",
+          "hindi": "ब्लूबेल",
+          "sentence": "Bluebells look like little bells."
+        },
+        {
+          "word": "cosmos",
+          "emoji": "🌼",
+          "hindi": "कॉसमॉस",
+          "sentence": "Cosmos flowers sway in the wind."
+        },
+        {
+          "word": "zinnia",
+          "emoji": "🌺",
+          "hindi": "ज़िनिया",
+          "sentence": "Zinnias come in many colours."
+        },
+        {
+          "word": "gerbera",
+          "emoji": "🌼",
+          "hindi": "जरबेरा",
+          "sentence": "The gerbera looks like a big daisy."
+        },
+        {
+          "word": "petunia",
+          "emoji": "🌸",
+          "hindi": "पेटूनिया",
+          "sentence": "Petunias grow in pots."
+        },
+        {
+          "word": "aster",
+          "emoji": "🌼",
+          "hindi": "एस्टर",
+          "sentence": "Asters look like little stars."
         }
       ]
     },

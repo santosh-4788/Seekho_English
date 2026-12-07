@@ -198,8 +198,9 @@ async function gameData(slug: string, rawLevel: number, theme: string | null): P
       const playable = k.themes.filter((th) => (th as { pictureGames?: boolean }).pictureGames !== false)
       let themes = playable.filter((th) => theme == null || th.slug === theme)
       if (themes.length === 0) themes = playable
+      const seenPic = new Set<string>()   // one item per picture: look-alike emojis are shared by some items
       pictures = orderRandom(themes.flatMap((th) => th.items.map((i) => ({ word: i.word, emoji: i.emoji, hindi: i.hindi, sentence: i.sentence, theme: th.slug })))
-        .filter((p) => theme != null || p.theme !== 'alphabet'), rng).slice(0, 40)
+        .filter((p) => theme != null || p.theme !== 'alphabet'), rng).filter((p) => !seenPic.has(p.emoji) && !!seenPic.add(p.emoji)).slice(0, 40)
       break
     }
     case 'stories': {

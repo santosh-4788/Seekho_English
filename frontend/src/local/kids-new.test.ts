@@ -33,3 +33,15 @@ describe('numbers 1 to 100', () => {
     expect([hindiNumber(1), hindiNumber(50), hindiNumber(79), hindiNumber(100)]).toEqual(['एक', 'पचास', 'उन्यासी', 'सौ'])
   })
 })
+
+describe('picture games', () => {
+  it('never show two items with the same picture', async () => {
+    const reg = await (await localFetch('/api/auth/login', { method: 'POST', headers: {}, body: JSON.stringify({ userName: 'parent', password: 'Family-2026' }) })).json()
+    const auth = { Authorization: `Bearer local.${reg.user.id}` }
+    for (const game of ['picture-matching', 'word-search']) for (const level of [1, 3, 5]) {
+      const data = await (await localFetch(`/api/games/${game}/data?level=${level}`, { method: 'GET', headers: auth })).json()
+      const emojis = data.pictures.map((p: { emoji: string }) => p.emoji)
+      expect(new Set(emojis).size, `${game} level ${level}`).toBe(emojis.length)
+    }
+  })
+})

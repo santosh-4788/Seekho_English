@@ -27,7 +27,12 @@ export function Pic({ item, className }: { item: { emoji: string; color?: string
   if (item.color) return <span className={cx('inline-block aspect-square h-[1em] rounded-full border-4 border-white align-middle shadow-md', className)} style={{ background: item.color }} aria-hidden />
   return <span className={className} aria-hidden>{item.emoji}</span>
 }
-export const playableThemes = (c: KidsContent) => c.themes.filter((t) => t.slug !== 'alphabet' && t.pictureGames !== false)
+/** Picture games use one item per picture, so two answers never look the same (some items share a look-alike emoji). */
+export const uniquePictures = <T extends { emoji: string; color?: string }>(items: T[]) => {
+  const seen = new Set<string>()
+  return items.filter((i) => { const k = i.color ?? i.emoji; if (seen.has(k)) return false; seen.add(k); return true })
+}
+export const playableThemes = (c: KidsContent) => c.themes.filter((t) => t.slug !== 'alphabet' && t.pictureGames !== false).map((t) => ({ ...t, items: uniquePictures(t.items) }))
 
 export function useKids() {
   const content = useCachedApi<KidsContent>(CONTENT)
@@ -265,7 +270,7 @@ export function KidsPlayPage() {
   const [result, setResult] = useState<RoundResult | null>(null)
   const level = young ? 1 : 2
   const rec = useRecorder(game, level)
-  const theme = content.data?.themes.find((t) => t.slug === themeSlug) ?? null
+  const theme = useMemo(() => { const t = content.data?.themes.find((x) => x.slug === themeSlug); return t ? { ...t, items: uniquePictures(t.items) } : null }, [content.data, themeSlug])
   const titles: Record<string, string> = { 'kids-picture-quiz': 'Picture quiz', 'kids-matching': 'Matching', 'kids-drag-drop': 'Drag and drop' }
 
   if (content.error) return <KidsShell><ErrorState message={content.error} /></KidsShell>
