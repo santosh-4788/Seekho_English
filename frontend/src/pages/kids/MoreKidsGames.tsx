@@ -7,7 +7,7 @@ import { say } from '../../features/speech/speech'
 import type { KidsContent, KidTheme } from '../../services/types'
 import { ErrorState, Skeleton, cx } from '../../components/ui'
 import { Mascot, SpeechBubble } from '../../components/Mascot'
-import { Finish, KidsShell, useKids, useRecorder, useYoung } from './KidsPages'
+import { Finish, KidsShell, Pic, uniquePictures, useKids, useRecorder, useYoung } from './KidsPages'
 
 /*
  * More Kids Zone games: Bubble Pop (letters), Odd One Out, First Letter and Count and Tap.
@@ -24,7 +24,7 @@ export const MORE_KIDS_GAMES = Object.keys(TITLES)
 
 interface Q { prompt: string; speak: string; show?: React.ReactNode; options: { key: string; label: React.ReactNode }[]; answer: string }
 const LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('')
-const pictureThemes = (c: KidsContent) => c.themes.filter((t) => !['alphabet', 'numbers', 'colours'].includes(t.slug) && t.pictureGames !== false)
+const pictureThemes = (c: KidsContent) => c.themes.filter((t) => !['alphabet', 'numbers', 'colours'].includes(t.slug) && t.pictureGames !== false).map((t) => ({ ...t, items: uniquePictures(t.items) }))
 
 function buildQuestions(game: string, c: KidsContent, young: boolean): Q[] {
   const n = young ? 5 : 8
@@ -44,7 +44,7 @@ function buildQuestions(game: string, c: KidsContent, young: boolean): Q[] {
       const opts = shuffled([...same, odd])
       return {
         prompt: `Which one is not in “${a.title}”?`, speak: `Which one is not ${a.title.toLowerCase()}?`, answer: odd.word,
-        options: opts.map((i) => ({ key: i.word, label: <><span className="block text-6xl">{i.emoji}</span><span className="text-lg font-bold">{i.word}</span></> })),
+        options: opts.map((i) => ({ key: i.word, label: <><Pic item={i} className="block text-6xl" /><span className="text-lg font-bold">{i.word}</span></> })),
       }
     })
   }
@@ -54,7 +54,7 @@ function buildQuestions(game: string, c: KidsContent, young: boolean): Q[] {
       const L = i.word[0].toUpperCase()
       return {
         prompt: 'Which letter does it start with?', speak: `${i.word}. Which letter does ${i.word} start with?`, answer: L,
-        show: <div className="flex flex-col items-center"><span className="text-8xl">{i.emoji}</span><span className="mt-1 text-2xl font-extrabold">{young ? i.word : '_' + i.word.slice(1)}</span><span className="text-base" lang="hi">{i.hindi}</span></div>,
+        show: <div className="flex flex-col items-center"><Pic item={i} className="text-8xl" /><span className="mt-1 text-2xl font-extrabold">{young ? i.word : '_' + i.word.slice(1)}</span><span className="text-base" lang="hi">{i.hindi}</span></div>,
         options: choices(L, LETTERS, optCount).map((o) => ({ key: o, label: <span className="text-5xl font-extrabold">{o}</span> })),
       }
     })
@@ -67,7 +67,7 @@ function buildQuestions(game: string, c: KidsContent, young: boolean): Q[] {
     const opts = choices(String(count), Array.from({ length: max }, (_, k) => String(k + 1)), optCount)
     return {
       prompt: `How many ${i.word}${count === 1 ? '' : 's'}?`, speak: `How many ${i.word}s can you count?`, answer: String(count),
-      show: <div className="flex max-w-md flex-wrap justify-center gap-2 text-5xl">{Array.from({ length: count }, (_, k) => <motion.span key={k} initial={{ scale: 0 }} animate={{ scale: 1 }} transition={{ delay: k * 0.08 }}>{i.emoji}</motion.span>)}</div>,
+      show: <div className="flex max-w-md flex-wrap justify-center gap-2 text-5xl">{Array.from({ length: count }, (_, k) => <motion.span key={k} initial={{ scale: 0 }} animate={{ scale: 1 }} transition={{ delay: k * 0.08 }}><Pic item={i} /></motion.span>)}</div>,
       options: opts.map((o) => ({ key: o, label: <span className="text-5xl font-extrabold">{o}</span> })),
     }
   })

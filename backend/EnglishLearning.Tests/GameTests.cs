@@ -103,7 +103,7 @@ public class GameTests : IDisposable
     {
         var child = await Learner("munni", "Child");
         var content = await child.GetJsonAsync<KidsContentDto>("/api/kids/content");
-        Assert.Equal(14, content.Themes.Count);
+        Assert.Equal(16, content.Themes.Count);
         Assert.True(content.Stories.Count >= 6);
         Assert.Equal("Mitthu", content.Mascot.Name);
 

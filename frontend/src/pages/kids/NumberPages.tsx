@@ -4,7 +4,7 @@ import { choices, shuffled, type RoundResult } from '../../features/games/games'
 import { say } from '../../features/speech/speech'
 import { ErrorState, Skeleton, cx } from '../../components/ui'
 import { Mascot, SpeechBubble } from '../../components/Mascot'
-import { Finish, KidsShell, playableThemes, useKids, useRecorder, useYoung } from './KidsPages'
+import { Finish, KidsShell, Pic, playableThemes, useKids, useRecorder, useYoung } from './KidsPages'
 
 /*
  * Kids Zone numbers corner: 1 to 100 (digits, English words, Hindi), multiplication tables 1–20 with practice,
@@ -151,7 +151,7 @@ export function KidsCountWritePage() {
   )
 }
 
-function CountWrite({ items, max, onFinish }: { items: { word: string; emoji: string }[]; max: number; onFinish: (r: RoundResult) => void }) {
+function CountWrite({ items, max, onFinish }: { items: { word: string; emoji: string; color?: string; shape?: string }[]; max: number; onFinish: (r: RoundResult) => void }) {
   const counts = useMemo(() => items.map(() => 1 + Math.floor(Math.random() * max)), [items, max])
   const [i, setI] = useState(0)
   const [typed, setTyped] = useState('')
@@ -181,7 +181,7 @@ function CountWrite({ items, max, onFinish }: { items: { word: string; emoji: st
       </div>
       <p className="font-bold text-slate-500">{i + 1} / {items.length}</p>
       <div className="flex max-w-xl flex-wrap justify-center gap-2 rounded-3xl bg-white p-5 text-5xl shadow dark:bg-slate-800">
-        {Array.from({ length: count }, (_, k) => <span key={k}>{item.emoji}</span>)}
+        {Array.from({ length: count }, (_, k) => <Pic key={k} item={item} />)}
       </div>
       <div className={cx('flex h-20 min-w-40 items-center justify-center rounded-3xl border-4 bg-white px-6 text-6xl font-extrabold dark:bg-slate-800',
         checked === null ? 'border-dashed border-slate-300' : checked ? 'border-emerald-400' : 'border-rose-400')}>

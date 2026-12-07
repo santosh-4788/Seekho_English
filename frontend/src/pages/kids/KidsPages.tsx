@@ -7,7 +7,8 @@ import { useToast } from '../../context/ToastContext'
 import { api } from '../../services/api'
 import { useCachedApi } from '../../features/learn/offline'
 import { choices, shuffled, starsFor, submitScore, type RoundResult } from '../../features/games/games'
-import { say, stopSaying } from '../../features/speech/speech'
+import { say, sayHindi, stopSaying } from '../../features/speech/speech'
+import { ShapeIcon } from './ShapeIcon'
 import type { GameData, KidLine, KidsContent, KidsToday, KidTheme } from '../../services/types'
 import { ErrorState, Skeleton, cx } from '../../components/ui'
 import { Mascot, SpeechBubble } from '../../components/Mascot'
@@ -23,14 +24,15 @@ const CONTENT = '/api/kids/content'
 export const pick = (lines: KidLine[]) => lines[Math.floor(Math.random() * Math.max(1, lines.length))] ?? { en: 'Well done!', hi: 'शाबाश!' }
 
 /** A picture: the emoji, or a real colour swatch for colour words. */
-export function Pic({ item, className }: { item: { emoji: string; color?: string; word: string }; className?: string }) {
+export function Pic({ item, className }: { item: { emoji: string; color?: string; shape?: string; word: string }; className?: string }) {
+  if (item.shape) return <span className={className} aria-hidden><ShapeIcon shape={item.shape} /></span>
   if (item.color) return <span className={cx('inline-block aspect-square h-[1em] rounded-full border-4 border-white align-middle shadow-md', className)} style={{ background: item.color }} aria-hidden />
   return <span className={className} aria-hidden>{item.emoji}</span>
 }
 /** Picture games use one item per picture, so two answers never look the same (some items share a look-alike emoji). */
-export const uniquePictures = <T extends { emoji: string; color?: string }>(items: T[]) => {
+export const uniquePictures = <T extends { emoji: string; color?: string; shape?: string }>(items: T[]) => {
   const seen = new Set<string>()
-  return items.filter((i) => { const k = i.color ?? i.emoji; if (seen.has(k)) return false; seen.add(k); return true })
+  return items.filter((i) => { const k = i.color ?? i.shape ?? i.emoji; if (seen.has(k)) return false; seen.add(k); return true })
 }
 export const playableThemes = (c: KidsContent) => c.themes.filter((t) => t.slug !== 'alphabet' && t.pictureGames !== false).map((t) => ({ ...t, items: uniquePictures(t.items) }))
 
@@ -221,6 +223,7 @@ export function KidsThemePage() {
   const [index, setIndex] = useState(0)
   const [seen, setSeen] = useState<Set<number>>(new Set([0]))
   const [done, setDone] = useState<RoundResult | null>(null)
+  const [list, setList] = useState(false)
   const rec = useRecorder('kids-cards')
   const item = theme?.items[index]
   useEffect(() => { if (item) void say(`${item.word}. ${item.sentence}`, { slow: true }) }, [item])
@@ -228,19 +231,46 @@ export function KidsThemePage() {
   if (!theme || !item) return <KidsShell><Skeleton className="h-64" /></KidsShell>
   if (done) return <KidsShell><Finish game="kids-cards" result={done} content={content.data!} onAgain={() => { setDone(null); setIndex(0); setSeen(new Set([0])) }} /></KidsShell>
   const go = (i: number) => { setIndex(i); setSeen(new Set([...seen, i])) }
+  const toggle = (
+    <div className="mb-4 flex justify-center gap-2">
+      <button onClick={() => setList(false)} className={cx('h-11 rounded-full px-5 text-lg font-bold shadow', !list ? 'bg-brand-600 text-white' : 'bg-white dark:bg-slate-800')}>Cards</button>
+      <button onClick={() => setList(true)} className={cx('h-11 rounded-full px-5 text-lg font-bold shadow', list ? 'bg-brand-600 text-white' : 'bg-white dark:bg-slate-800')}>See all · सब देखो</button>
+    </div>
+  )
+  if (list) return (
+    <KidsShell title={theme.title}>
+      <p className="-mt-2 mb-2 text-center text-lg" lang="hi">{theme.hindiTitle}</p>
+      {toggle}
+      <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
+        {theme.items.map((it, i) => (
+          <button key={it.word} onClick={() => { void say(it.word).then(() => sayHindi(it.hindi)) ; if (!seen.has(i)) setSeen(new Set([...seen, i])) }}
+            className="flex flex-col items-center rounded-3xl bg-white p-3 text-center shadow transition hover:scale-105 dark:bg-slate-800">
+            <Pic item={it} className="text-5xl" />
+            <span className="mt-1 text-lg font-extrabold capitalize leading-tight">{it.word}</span>
+            <span className="text-xl font-bold text-brand-700 dark:text-brand-300" lang="hi">{it.hindi}</span>
+          </button>
+        ))}
+      </div>
+      <p className="mt-3 text-center text-sm text-slate-500">Tap a picture to hear it in English and Hindi · अंग्रेज़ी और हिंदी में सुनो</p>
+    </KidsShell>
+  )
   return (
     <KidsShell title={theme.title}>
+      {toggle}
       <AnimatePresence mode="wait">
         <motion.button key={index} onClick={() => void say(`${item.word}. ${item.sentence}`, { slow: true })}
           initial={{ scale: 0.6, opacity: 0, rotate: -8 }} animate={{ scale: 1, opacity: 1, rotate: 0 }} exit={{ scale: 0.6, opacity: 0 }}
           className="mx-auto flex w-full max-w-md flex-col items-center rounded-[2.5rem] bg-white p-8 shadow-xl dark:bg-slate-800" aria-label={`${item.word}. Tap to hear it again`}>
           <motion.span className="text-[9rem] leading-none" animate={{ y: [0, -8, 0] }} transition={{ repeat: Infinity, duration: 2 }}><Pic item={item} /></motion.span>
           <span className="mt-4 text-5xl font-extrabold">{item.word}</span>
-          <span className="mt-1 text-2xl" lang="hi">{item.hindi}</span>
+          <span className="mt-1 text-3xl font-bold text-brand-700 dark:text-brand-300" lang="hi">{item.hindi}</span>
           <span className="mt-3 text-lg text-slate-500">{item.sentence}</span>
           <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-brand-600"><Volume2 className="h-4 w-4" />Tap to listen</span>
         </motion.button>
       </AnimatePresence>
+      <div className="mt-3 flex justify-center">
+        <button onClick={() => void sayHindi(item.hindi)} className="flex h-12 items-center gap-2 rounded-full bg-amber-400 px-5 text-lg font-bold text-white shadow"><Volume2 className="h-5 w-5" /><span lang="hi">सुनो</span> (Hindi)</button>
+      </div>
       <div className="mt-6 flex items-center justify-center gap-4">
         <button disabled={index === 0} onClick={() => go(index - 1)} className="h-16 w-16 rounded-full bg-white text-3xl shadow disabled:opacity-40 dark:bg-slate-800" aria-label="Previous">◀</button>
         <span className="text-lg font-bold">{index + 1} / {theme.items.length}</span>

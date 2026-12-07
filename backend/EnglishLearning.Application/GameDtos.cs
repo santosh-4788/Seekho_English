@@ -21,7 +21,7 @@ public record GameDataDto(string Game, int Level, CefrLevel From, CefrLevel To, 
 // ---------- Kids Zone ----------
 public record KidMascotLineDto(string En, string Hi);
 public record KidMascotDto(string Name, string HindiName, string Kind, IReadOnlyList<KidMascotLineDto> Greetings, IReadOnlyList<KidMascotLineDto> Praise, IReadOnlyList<KidMascotLineDto> Encourage);
-public record KidThemeItemDto(string Word, string Emoji, string Hindi, string Sentence, string? Color = null);
+public record KidThemeItemDto(string Word, string Emoji, string Hindi, string Sentence, string? Color = null, string? Shape = null);
 public record KidThemeDto(string Slug, string Title, string HindiTitle, string Emoji, string Ages, IReadOnlyList<KidThemeItemDto> Items, bool PictureGames = true);
 public record KidStickerDto(string Slug, string Emoji, string Name, int Stars);
 public record KidsContentDto(KidMascotDto Mascot, IReadOnlyList<KidThemeDto> Themes, IReadOnlyList<KidStoryDto> Stories, IReadOnlyList<KidStickerDto> Stickers);

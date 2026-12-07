@@ -1462,6 +1462,155 @@
       ]
     },
     {
+      "slug": "shapes",
+      "title": "Shapes",
+      "hindiTitle": "आकार",
+      "emoji": "🔷",
+      "ages": "4-12",
+      "items": [
+        {
+          "word": "circle",
+          "emoji": "⭕",
+          "hindi": "वृत्त",
+          "sentence": "A wheel is a circle.",
+          "shape": "circle"
+        },
+        {
+          "word": "square",
+          "emoji": "🟩",
+          "hindi": "वर्ग",
+          "sentence": "A square has four equal sides.",
+          "shape": "square"
+        },
+        {
+          "word": "triangle",
+          "emoji": "🔺",
+          "hindi": "त्रिभुज",
+          "sentence": "A triangle has three sides.",
+          "shape": "triangle"
+        },
+        {
+          "word": "rectangle",
+          "emoji": "📱",
+          "hindi": "आयत",
+          "sentence": "A door is a rectangle.",
+          "shape": "rectangle"
+        },
+        {
+          "word": "oval",
+          "emoji": "🥚",
+          "hindi": "अंडाकार",
+          "sentence": "An egg is an oval.",
+          "shape": "oval"
+        },
+        {
+          "word": "star",
+          "emoji": "⭐",
+          "hindi": "तारा",
+          "sentence": "A star has five points.",
+          "shape": "star"
+        },
+        {
+          "word": "heart",
+          "emoji": "❤️",
+          "hindi": "दिल",
+          "sentence": "I draw a heart for my mother.",
+          "shape": "heart"
+        },
+        {
+          "word": "diamond",
+          "emoji": "🔷",
+          "hindi": "समचतुर्भुज",
+          "sentence": "A kite looks like a diamond.",
+          "shape": "diamond"
+        },
+        {
+          "word": "pentagon",
+          "emoji": "🛑",
+          "hindi": "पंचभुज",
+          "sentence": "A pentagon has five sides.",
+          "shape": "pentagon"
+        },
+        {
+          "word": "hexagon",
+          "emoji": "🍯",
+          "hindi": "षट्भुज",
+          "sentence": "A honeycomb has hexagons.",
+          "shape": "hexagon"
+        },
+        {
+          "word": "octagon",
+          "emoji": "🚫",
+          "hindi": "अष्टभुज",
+          "sentence": "A stop sign is an octagon.",
+          "shape": "octagon"
+        },
+        {
+          "word": "semicircle",
+          "emoji": "🌈",
+          "hindi": "अर्धवृत्त",
+          "sentence": "Half a circle is a semicircle.",
+          "shape": "semicircle"
+        },
+        {
+          "word": "crescent",
+          "emoji": "🌙",
+          "hindi": "अर्धचंद्र",
+          "sentence": "The moon looks like a crescent.",
+          "shape": "crescent"
+        },
+        {
+          "word": "trapezium",
+          "emoji": "🪣",
+          "hindi": "समलंब",
+          "sentence": "A trapezium has two parallel sides.",
+          "shape": "trapezium"
+        },
+        {
+          "word": "cross",
+          "emoji": "➕",
+          "hindi": "क्रॉस",
+          "sentence": "A plus sign is a cross.",
+          "shape": "cross"
+        },
+        {
+          "word": "arrow",
+          "emoji": "➡️",
+          "hindi": "तीर",
+          "sentence": "The arrow shows the way.",
+          "shape": "arrow"
+        },
+        {
+          "word": "cube",
+          "emoji": "🧊",
+          "hindi": "घन",
+          "sentence": "A dice is a cube.",
+          "shape": "cube"
+        },
+        {
+          "word": "sphere",
+          "emoji": "⚽",
+          "hindi": "गोला",
+          "sentence": "A ball is a sphere.",
+          "shape": "sphere"
+        },
+        {
+          "word": "cylinder",
+          "emoji": "🥫",
+          "hindi": "बेलन",
+          "sentence": "A tin is a cylinder.",
+          "shape": "cylinder"
+        },
+        {
+          "word": "cone",
+          "emoji": "🍦",
+          "hindi": "शंकु",
+          "sentence": "An ice cream cone is a cone.",
+          "shape": "cone"
+        }
+      ]
+    },
+    {
       "slug": "numbers",
       "title": "Numbers",
       "hindiTitle": "गिनती",
@@ -1902,6 +2051,183 @@
           "emoji": "📱",
           "hindi": "फ़ोन",
           "sentence": "Mama's phone is ringing."
+        }
+      ]
+    },
+    {
+      "slug": "vehicles",
+      "title": "Vehicles",
+      "hindiTitle": "वाहन",
+      "emoji": "🚗",
+      "ages": "4-12",
+      "items": [
+        {
+          "word": "car",
+          "emoji": "🚗",
+          "hindi": "कार",
+          "sentence": "The car is red."
+        },
+        {
+          "word": "bus",
+          "emoji": "🚌",
+          "hindi": "बस",
+          "sentence": "We go to school by bus."
+        },
+        {
+          "word": "school bus",
+          "emoji": "🚍",
+          "hindi": "स्कूल बस",
+          "sentence": "The school bus is yellow."
+        },
+        {
+          "word": "truck",
+          "emoji": "🚚",
+          "hindi": "ट्रक",
+          "sentence": "The truck carries goods."
+        },
+        {
+          "word": "bicycle",
+          "emoji": "🚲",
+          "hindi": "साइकिल",
+          "sentence": "I ride my bicycle in the park."
+        },
+        {
+          "word": "motorcycle",
+          "emoji": "🏍️",
+          "hindi": "मोटरसाइकिल",
+          "sentence": "The motorcycle is fast."
+        },
+        {
+          "word": "scooter",
+          "emoji": "🛵",
+          "hindi": "स्कूटर",
+          "sentence": "Papa goes to work on a scooter."
+        },
+        {
+          "word": "auto rickshaw",
+          "emoji": "🛺",
+          "hindi": "ऑटो रिक्शा",
+          "sentence": "The auto rickshaw has three wheels."
+        },
+        {
+          "word": "train",
+          "emoji": "🚆",
+          "hindi": "रेलगाड़ी",
+          "sentence": "The train runs on tracks."
+        },
+        {
+          "word": "metro",
+          "emoji": "🚇",
+          "hindi": "मेट्रो",
+          "sentence": "The metro runs under the ground."
+        },
+        {
+          "word": "tram",
+          "emoji": "🚋",
+          "hindi": "ट्राम",
+          "sentence": "The tram runs on the road."
+        },
+        {
+          "word": "aeroplane",
+          "emoji": "✈️",
+          "hindi": "हवाई जहाज़",
+          "sentence": "The aeroplane flies in the sky."
+        },
+        {
+          "word": "helicopter",
+          "emoji": "🚁",
+          "hindi": "हेलीकॉप्टर",
+          "sentence": "The helicopter can fly straight up."
+        },
+        {
+          "word": "rocket",
+          "emoji": "🚀",
+          "hindi": "रॉकेट",
+          "sentence": "The rocket goes to space."
+        },
+        {
+          "word": "ship",
+          "emoji": "🚢",
+          "hindi": "पानी का जहाज़",
+          "sentence": "The ship sails on the sea."
+        },
+        {
+          "word": "boat",
+          "emoji": "⛵",
+          "hindi": "नाव",
+          "sentence": "The boat floats on the river."
+        },
+        {
+          "word": "canoe",
+          "emoji": "🛶",
+          "hindi": "डोंगी",
+          "sentence": "We row the canoe with paddles."
+        },
+        {
+          "word": "ambulance",
+          "emoji": "🚑",
+          "hindi": "एम्बुलेंस",
+          "sentence": "The ambulance takes sick people to hospital."
+        },
+        {
+          "word": "fire engine",
+          "emoji": "🚒",
+          "hindi": "दमकल",
+          "sentence": "The fire engine puts out fires."
+        },
+        {
+          "word": "police car",
+          "emoji": "🚓",
+          "hindi": "पुलिस की गाड़ी",
+          "sentence": "The police car has a siren."
+        },
+        {
+          "word": "taxi",
+          "emoji": "🚕",
+          "hindi": "टैक्सी",
+          "sentence": "The taxi is yellow and black."
+        },
+        {
+          "word": "tractor",
+          "emoji": "🚜",
+          "hindi": "ट्रैक्टर",
+          "sentence": "The farmer drives a tractor."
+        },
+        {
+          "word": "van",
+          "emoji": "🚐",
+          "hindi": "वैन",
+          "sentence": "The van carries many people."
+        },
+        {
+          "word": "jeep",
+          "emoji": "🚙",
+          "hindi": "जीप",
+          "sentence": "The jeep can go on rough roads."
+        },
+        {
+          "word": "bullock cart",
+          "emoji": "🐂",
+          "hindi": "बैलगाड़ी",
+          "sentence": "Two oxen pull the bullock cart."
+        },
+        {
+          "word": "cable car",
+          "emoji": "🚡",
+          "hindi": "रोपवे",
+          "sentence": "The cable car goes up the hill."
+        },
+        {
+          "word": "skateboard",
+          "emoji": "🛹",
+          "hindi": "स्केटबोर्ड",
+          "sentence": "He rides a skateboard."
+        },
+        {
+          "word": "crane",
+          "emoji": "🏗️",
+          "hindi": "क्रेन",
+          "sentence": "The crane lifts heavy things."
         }
       ]
     },

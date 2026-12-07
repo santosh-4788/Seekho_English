@@ -337,6 +337,7 @@ if (existsSync(kidsPath)) {
       check(f, EMOJI.test(it.emoji ?? '') && [...(it.emoji ?? '')].length <= 4, `${w}.items[${j}] "${it.word}": one emoji`)
       check(f, HINDI.test(it.hindi ?? '') && str(it.sentence) && !HINDI.test(it.sentence), `${w}.items[${j}] "${it.word}": hindi + English sentence`)
       check(f, it.color === undefined || /^#[0-9a-f]{6}$/i.test(it.color), `${w}.items[${j}] "${it.word}": color must be #rrggbb`)
+      check(f, it.shape === undefined || ['circle', 'square', 'triangle', 'rectangle', 'oval', 'star', 'heart', 'diamond', 'pentagon', 'hexagon', 'octagon', 'semicircle', 'crescent', 'trapezium', 'cross', 'arrow', 'cube', 'sphere', 'cylinder', 'cone'].includes(it.shape), `${w}.items[${j}] "${it.word}": unknown shape`)
     }
   }
   const storySlugs = new Set()

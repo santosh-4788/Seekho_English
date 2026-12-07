@@ -180,6 +180,21 @@ export async function say(text: string, opts: { slow?: boolean; voiceIndex?: num
   })
 }
 
+/** Speaks Hindi text with a Hindi browser voice when the device has one (most phones and Windows do). */
+export async function sayHindi(text: string) {
+  stopSaying()
+  if (!canSpeak) return
+  await new Promise<void>((resolve) => {
+    const u = new SpeechSynthesisUtterance(text)
+    u.lang = 'hi-IN'
+    u.rate = 0.85
+    const hi = window.speechSynthesis.getVoices().find((v) => v.lang.toLowerCase().startsWith('hi'))
+    if (hi) u.voice = hi
+    u.onend = () => resolve(); u.onerror = () => resolve()
+    window.speechSynthesis.speak(u)
+  })
+}
+
 export function stopSaying() {
   if (current) { current.pause(); current = null }
   if (canSpeak) window.speechSynthesis.cancel()
