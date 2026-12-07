@@ -61,6 +61,7 @@ export function LoginPage() {
             </button>
           </div>
         </Field>
+        {LOCAL_MODE && <p className="rounded-xl bg-teal-50 px-3 py-2 text-xs text-teal-900 dark:bg-teal-900/30 dark:text-teal-100">First sign-in on this device? Type your username and choose a password (8+ characters with a number) — it becomes your password here.</p>}
         {error && <p className="rounded-xl bg-rose-50 px-3 py-2 text-sm text-rose-700 dark:bg-rose-950/40 dark:text-rose-300" role="alert">{error}</p>}
         <Button type="submit" size="lg" className="w-full" loading={busy}>Sign in <ArrowRight className="h-4 w-4" /></Button>
       </form>

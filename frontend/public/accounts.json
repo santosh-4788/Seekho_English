@@ -1,0 +1,8 @@
+{
+  "_readme": "Accounts every device starts with in the GitHub version. No passwords here: each account's password is chosen at its first sign-in on a device. Roles: SuperAdmin, Admin, Adult, Student, Parent, Child.",
+  "accounts": [
+    { "userName": "admin", "displayName": "Administrator", "role": "SuperAdmin" },
+    { "userName": "Shivansh", "displayName": "Shivansh", "role": "Student" },
+    { "userName": "Deepa", "displayName": "Deepa", "role": "Student" }
+  ]
+}

@@ -146,7 +146,36 @@ async function createUser(userName: string, displayName: string, role: string, s
   if (role === 'Child' && opts.ageGroup && opts.ageGroup !== 'NotApplicable') await t('profiles').put({ ...p, ageGroup: opts.ageGroup })
   return u
 }
-const noAccountsYet = async () => (await users().all()).length === 0
+/**
+ * Starter accounts (public/accounts.json) created on each device (administrators only on a device with no accounts yet). They have no password until their first
+ * sign-in on this device: the person who signs in first chooses it. Nothing secret is stored in the site.
+ */
+let starting: Promise<void> | null = null
+export function ensureStarterAccounts(): Promise<void> {
+  starting ??= (async () => {
+    const existing = (await users().all()).length > 0
+    let list: { userName?: string; displayName?: string; role?: string }[] = []
+    try {
+      const res = await fetch(`${import.meta.env.BASE_URL ?? '/'}accounts.json`, { cache: 'no-cache' })
+      if (res.ok) list = ((await res.json()) as { accounts?: typeof list }).accounts ?? []
+    } catch { /* offline on first visit: fall back to creating the first account by hand */ }
+    const roles = ['SuperAdmin', 'Admin', 'Adult', 'Student', 'Parent', 'Child']
+    for (const a of list.slice(0, 20)) {
+      const name = String(a.userName ?? '')
+      if (!/^[a-zA-Z0-9._-]{3,32}$/.test(name) || !roles.includes(String(a.role))) continue
+      // A device that already has accounts gets the missing learner accounts, but never an unclaimed administrator.
+      if (existing && isAdminRole(String(a.role))) continue
+      if ((await users().all()).some((x) => x.userNameLower === name.toLowerCase())) continue
+      const u = await users().put({
+        id: newId(), userName: name, userNameLower: name.toLowerCase(), displayName: String(a.displayName ?? name).slice(0, 64), email: null, role: String(a.role),
+        passwordHash: '', salt: '', mustChangePassword: false, isDisabled: false, createdAt: nowIso(), lastLoginAt: null, failed: 0, lockoutUntil: null,
+      })
+      await profileOf(u.id)
+    }
+  })().catch(() => { starting = null })
+  return starting
+}
+const noAccountsYet = async () => { await ensureStarterAccounts(); return (await users().all()).length === 0 }
 
 // ------------------------------------------------------------------ auth
 route('GET', '/api/auth/registration', async () => ({ enabled: await noAccountsYet() }))
@@ -161,8 +190,19 @@ route('POST', '/api/auth/register', async (c) => {
 })
 route('POST', '/api/auth/login', async (c) => {
   const name = String(c.body?.userName ?? '').trim().toLowerCase()
+  await ensureStarterAccounts()
   const u = (await users().all()).find((x) => x.userNameLower === name || (x.email && x.email.toLowerCase() === name))
   if (!u) fail(401, (await noAccountsYet()) ? 'No accounts on this device yet. Choose "Create an account" below.' : 'Incorrect username or password.')
+  if (!u!.passwordHash) {
+    // First sign-in of a starter account on this device: the password typed now becomes its password.
+    const chosen = String(c.body?.password ?? '')
+    const prob = secretProblem(chosen); if (prob) fail(400, `First sign-in on this device — choose a password for ${u!.userName}: ${prob}`)
+    const { hash, salt } = await derive(chosen)
+    const set = await users().put({ ...u!, passwordHash: hash, salt, mustChangePassword: false, lastLoginAt: nowIso() })
+    await audit('password.set', u!.id, u!.id, 'first sign-in on this device')
+    session.set(u!.id)
+    return authResponse(set)
+  }
   if (u!.lockoutUntil && Date.parse(u!.lockoutUntil) > Date.now()) fail(423, 'Too many failed attempts. Try again in a few minutes.')
   const { hash } = await derive(String(c.body?.password ?? ''), u!.salt)
   if (hash !== u!.passwordHash) {
@@ -178,6 +218,7 @@ route('POST', '/api/auth/login', async (c) => {
   return authResponse(updated)
 })
 route('POST', '/api/auth/refresh', async () => {
+  await ensureStarterAccounts()
   const id = session.get()
   const u = id ? await users().get(id) : undefined
   if (!u || u.isDisabled) { session.set(null); fail(401, 'Not signed in.') }
