@@ -7,13 +7,21 @@ import type { AuthResponse } from './types'
  */
 export let API_BASE = (import.meta.env.VITE_API_BASE_URL as string | undefined)?.replace(/\/$/, '') || 'http://localhost:5080'
 
+/**
+ * GitHub-only build: there is no server. Every request is answered by the in-browser server in src/local
+ * (data stays on this device, in IndexedDB). Set VITE_LOCAL_MODE=true when building.
+ */
+export const LOCAL_MODE = import.meta.env.VITE_LOCAL_MODE === 'true'
+const localFetch = (path: string, init: { method?: string; headers?: Record<string, string>; body?: BodyInit | null }) =>
+  import('../local').then((m) => m.localFetch(path, init))
+
 const RUNTIME_KEY = 'seekho-api-base'
 /**
  * Reads `<site>/api-url.json` ({ "apiBaseUrl": "https://..." }) before the app starts. Offline, the last address that
  * worked is used. Only http(s) addresses are accepted; anything else keeps the built-in address.
  */
 export async function loadRuntimeApiBase(): Promise<void> {
-  if (import.meta.env.DEV) return   // local development always talks to the local API
+  if (import.meta.env.DEV || LOCAL_MODE) return   // local development / GitHub-only build never use api-url.json
   const accept = (u: unknown) => typeof u === 'string' && /^https?:\/\/[^\s/]+$/i.test(u.replace(/\/$/, '')) ? u.replace(/\/$/, '') : null
   try {
     const ctrl = new AbortController()
@@ -69,7 +77,9 @@ export function refreshSession(): Promise<AuthResponse | null> {
   if (refreshing) return refreshing
   const run = async (): Promise<AuthResponse | null> => {
     try {
-      const res = await fetch(`${API_BASE}/api/auth/refresh`, { method: 'POST', credentials: 'include', headers: CSRF_HEADER })
+      const res = LOCAL_MODE
+        ? await localFetch('/api/auth/refresh', { method: 'POST', headers: { ...CSRF_HEADER } })
+        : await fetch(`${API_BASE}/api/auth/refresh`, { method: 'POST', credentials: 'include', headers: CSRF_HEADER })
       if (!res.ok) {
         if (res.status === 401 || res.status === 403) applyAuth(null)
         return null
@@ -100,9 +110,11 @@ async function send(path: string, o: RequestOptions): Promise<Response> {
   const headers: Record<string, string> = { ...CSRF_HEADER }
   if (o.body !== undefined) headers['Content-Type'] = 'application/json'
   if (o.auth !== false && accessToken) headers.Authorization = `Bearer ${accessToken}`
+  const method = o.method ?? (o.body !== undefined || o.form ? 'POST' : 'GET')
+  if (LOCAL_MODE) return localFetch(path, { method, headers, body: o.form ?? (o.body !== undefined ? JSON.stringify(o.body) : null) })
   try {
     return await fetch(`${API_BASE}${path}`, {
-      method: o.method ?? (o.body !== undefined || o.form ? 'POST' : 'GET'),
+      method,
       credentials: 'include',
       headers,
       body: o.form ?? (o.body !== undefined ? JSON.stringify(o.body) : undefined),

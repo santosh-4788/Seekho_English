@@ -8,6 +8,8 @@ import { LEVEL_LABEL, LEVELS, type CurrentUser, type LoginHistory, type Profile,
 import { Avatar } from '../components/Avatar'
 import { ChangePasswordForm } from '../components/ChangePasswordForm'
 import { OfflineDataCard } from './phase7/Phase7Pages'
+import { MoveDataCard } from './MoveDataCard'
+import { LOCAL_MODE } from '../services/api'
 import { Badge, Button, Card, ErrorState, Field, Input, PageHeader, Select, Skeleton, formatDateTime } from '../components/ui'
 
 const LEARNER_TYPES: [Profile['learnerType'], string][] = [
@@ -142,6 +144,7 @@ export function ProfilePage() {
           </Card>
           <LoginHistoryCard />
           <OfflineDataCard />
+          {LOCAL_MODE && <MoveDataCard />}
         </div>
       </div>
     </div>

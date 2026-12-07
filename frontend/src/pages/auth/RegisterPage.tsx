@@ -1,6 +1,6 @@
 import { useEffect, useState, type FormEvent } from 'react'
 import { Link } from 'react-router-dom'
-import { api, applyAuth, ApiError } from '../../services/api'
+import { api, applyAuth, ApiError, LOCAL_MODE } from '../../services/api'
 import type { AuthResponse } from '../../services/types'
 import { passwordProblem } from '../../components/ChangePasswordForm'
 import { Button, Field, Input, Spinner } from '../../components/ui'
@@ -23,7 +23,7 @@ export function RegisterPage() {
   }
 
   return (
-    <AuthShell title="Create your account" subtitle="Join this private learning portal.">
+    <AuthShell title={LOCAL_MODE ? 'Set up this device' : 'Create your account'} subtitle={LOCAL_MODE ? 'Create the first account on this device. It becomes the administrator and can add your family from Admin → Users. Everything is saved on this device.' : 'Join this private learning portal.'}>
       {enabled === null ? <Spinner /> : !enabled ? (
         <p className="rounded-2xl bg-slate-100 p-4 text-sm dark:bg-slate-800">Registration is invite-only. Please ask your administrator to create an account for you.</p>
       ) : (

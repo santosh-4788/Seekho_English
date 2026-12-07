@@ -1,0 +1,23 @@
+{
+ "entries": 129725,
+ "sources": [
+  {
+   "name": "FreeDict English–Hindi 1.6",
+   "licence": "GPL-2.0-or-later",
+   "url": "https://freedict.org/",
+   "entries": 30637
+  },
+  {
+   "name": "Open English WordNet 2024",
+   "licence": "CC BY 4.0",
+   "url": "https://en-word.net/",
+   "entries": 163523
+  },
+  {
+   "name": "Wiktionary (Hindi entries, via kaikki.org)",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://kaikki.org/dictionary/Hindi/",
+   "entries": 25224
+  }
+ ]
+}

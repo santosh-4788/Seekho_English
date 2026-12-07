@@ -2,7 +2,7 @@ import { useEffect, useState, type FormEvent } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowRight, Eye, EyeOff, LockKeyhole, ServerCrash, UserRound } from 'lucide-react'
 import { useAuth } from '../../context/AuthContext'
-import { api, ApiError } from '../../services/api'
+import { api, ApiError, LOCAL_MODE } from '../../services/api'
 import { Button, Field, Input } from '../../components/ui'
 import { AuthShell } from './AuthShell'
 
@@ -67,8 +67,8 @@ export function LoginPage() {
       <div className="mt-5 flex flex-wrap justify-between gap-x-3 gap-y-1 border-t border-slate-100 pt-4 text-sm dark:border-slate-800">
         <Link to="/forgot-password" className="font-medium text-brand-600 hover:underline dark:text-brand-300">Forgot password?</Link>
         {registration
-          ? <Link to="/register" className="font-medium text-brand-600 hover:underline dark:text-brand-300">Create an account</Link>
-          : <span className="text-slate-500">Accounts are created by your admin</span>}
+          ? <Link to="/register" className="font-medium text-brand-600 hover:underline dark:text-brand-300">{LOCAL_MODE ? 'First time on this device? Create an account' : 'Create an account'}</Link>
+          : <span className="text-slate-500">{LOCAL_MODE ? 'Accounts are saved on this device — ask its admin' : 'Accounts are created by your admin'}</span>}
       </div>
     </AuthShell>
   )

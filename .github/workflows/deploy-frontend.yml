@@ -1,27 +1,20 @@
-# Builds, tests and deploys the React frontend to GitHub Pages.
-# Only static files are published. The backend is deployed separately (deployment/documentation).
+# Builds and publishes Seekho English to GitHub Pages — the whole app, no server needed.
+# The app runs in the browser ("GitHub version", VITE_LOCAL_MODE=true): lessons, quizzes, games and progress are kept
+# on each device. News headlines are fetched here every 3 hours from the feeds enabled in news/feeds.json.
 #
-# One-time setup in the GitHub repository:
-#   Settings → Pages → Source: "GitHub Actions"
-#   Settings → Secrets and variables → Actions → Variables:
-#     VITE_API_BASE_URL_PRODUCTION = https://api.your-domain.example   (public URL, not a secret)
-#     VITE_API_BASE_URL_STAGING    = https://staging-api.your-domain.example (optional)
-#     PAGES_BASE_PATH              = /english-learning-portal/   (omit or "/" for a custom domain)
+# One-time setup in the repository: Settings → Pages → Source: "GitHub Actions".
+# Optional variable PAGES_BASE_PATH (default "/<repository-name>/"; use "/" for a custom domain).
 name: Frontend → GitHub Pages
 
 on:
   push:
     branches: [main]
-    paths: ['frontend/**', 'learning-content/**', '.github/workflows/deploy-frontend.yml']
+    paths: ['frontend/**', 'learning-content/**', 'news/**', 'tools/fetch-news.mjs', '.github/workflows/deploy-frontend.yml']
   pull_request:
     paths: ['frontend/**', 'learning-content/**']
+  schedule:
+    - cron: '17 */3 * * *'   # refresh news headlines every 3 hours (free on public repositories)
   workflow_dispatch:
-    inputs:
-      environment:
-        description: Which API the build talks to
-        type: choice
-        options: [production, staging]
-        default: production
 
 permissions:
   contents: read
@@ -33,8 +26,6 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    outputs:
-      deploy: ${{ steps.build.outputs.deploy }}
     defaults:
       run:
         working-directory: frontend
@@ -47,28 +38,23 @@ jobs:
           cache-dependency-path: frontend/package-lock.json
       - run: npm ci
       - name: Unit tests
+        if: github.event_name != 'schedule'
         run: npm test
-      - name: Build
-        id: build
+      - name: Fetch news headlines
+        run: node ../tools/fetch-news.mjs
+        continue-on-error: true
+      - name: Build (GitHub version)
         env:
           VITE_BASE_PATH: ${{ vars.PAGES_BASE_PATH || format('/{0}/', github.event.repository.name) }}
-          VITE_API_BASE_URL: ${{ (github.event.inputs.environment == 'staging' && vars.VITE_API_BASE_URL_STAGING) || vars.VITE_API_BASE_URL_PRODUCTION }}
-        run: |
-          if [ -z "$VITE_API_BASE_URL" ]; then
-            echo "::warning::Not deployed: set the VITE_API_BASE_URL_PRODUCTION repository variable to your public API address (see deployment/documentation/github-pages.md)."
-            npm run build
-            echo "deploy=false" >> "$GITHUB_OUTPUT"
-            exit 0
-          fi
-          npm run build
-          echo "deploy=true" >> "$GITHUB_OUTPUT"
+          VITE_LOCAL_MODE: 'true'
+        run: npm run build
       - uses: actions/upload-pages-artifact@v3
-        if: github.event_name != 'pull_request' && steps.build.outputs.deploy == 'true'
+        if: github.event_name != 'pull_request'
         with:
           path: frontend/dist
 
   deploy:
-    if: github.event_name != 'pull_request' && needs.build.outputs.deploy == 'true'
+    if: github.event_name != 'pull_request'
     needs: build
     runs-on: ubuntu-latest
     permissions:

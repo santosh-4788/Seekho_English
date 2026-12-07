@@ -10,6 +10,7 @@ import { DashboardView } from './DashboardPage'
 import { ContentTab } from './AdminContentTab'
 import { QuestionsTab } from './AdminQuestionsTab'
 import { NewsTab } from './AdminNewsTab'
+import { LOCAL_MODE } from '../services/api'
 import { AdminStatsTab } from './phase7/Phase7Pages'
 
 type Tab = 'stats' | 'users' | 'requests' | 'content' | 'questions' | 'news' | 'audit' | 'settings'
@@ -29,7 +30,9 @@ export function AdminPage() {
   const loadRequests = useCallback(() => { api<ResetRequest[]>('/api/admin/reset-requests').then(setRequests).catch(() => {}) }, [])
   useEffect(loadRequests, [loadRequests])
 
-  const tabs: [Tab, string][] = [['users', 'Users'], ['stats', 'Statistics'], ['requests', `Password requests${requests.length ? ` (${requests.length})` : ''}`], ['content', 'Content'], ['questions', 'Questions'], ['news', 'News'], ['audit', 'Activity log'], ['settings', 'Settings']]
+  // GitHub version: accounts live on this device; content, questions and news are built into the site.
+  const allTabs: [Tab, string][] = [['users', 'Users'], ['stats', 'Statistics'], ['requests', `Password requests${requests.length ? ` (${requests.length})` : ''}`], ['content', 'Content'], ['questions', 'Questions'], ['news', 'News'], ['audit', 'Activity log'], ['settings', 'Settings']]
+  const tabs = LOCAL_MODE ? allTabs.filter(([k]) => ['users', 'stats', 'audit', 'settings'].includes(k)) : allTabs
   return (
     <div>
       <PageHeader title="Administration" subtitle="Manage accounts, roles, password resets and portal settings." />
@@ -361,10 +364,10 @@ function SettingsTab() {
   return (
     <Card className="max-w-xl space-y-5">
       {!isSuper && <p className="rounded-xl bg-slate-50 p-3 text-sm text-slate-600 dark:bg-slate-800 dark:text-slate-300">Only a Super Admin can change these settings.</p>}
-      <label className="flex items-start justify-between gap-4">
+      {!LOCAL_MODE && (<label className="flex items-start justify-between gap-4">
         <span><span className="block font-medium">Public registration</span><span className="text-sm text-slate-500">When off (recommended), only admins can create accounts.</span></span>
         <input type="checkbox" className="mt-1 h-5 w-5 accent-brand-600" disabled={!isSuper} checked={s.publicRegistrationEnabled} onChange={(e) => setS({ ...s, publicRegistrationEnabled: e.target.checked })} />
-      </label>
+      </label>)}
       <Field label="Maximum active users" htmlFor="mu" hint="Disabled accounts don't count. Designed for about 10 people on SQLite.">
         <Input id="mu" type="number" min={1} max={1000} disabled={!isSuper} value={s.maxUsers} onChange={(e) => setS({ ...s, maxUsers: Number(e.target.value) })} className="w-32" />
       </Field>

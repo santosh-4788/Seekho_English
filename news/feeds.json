@@ -1,0 +1,12 @@
+{
+  "_readme": "Headlines for the News page. A GitHub Action fetches enabled feeds every 3 hours and publishes only the headline, a short excerpt (max 400 characters), the date and the link - never the article. Before setting \"enabled\": true, read the publisher's terms (BBC allows its RSS headlines and links for personal, non-commercial use). Categories: india, world, business, stock-market, technology, science, sports, education, environment, general-knowledge.",
+  "feeds": [
+    { "url": "https://feeds.bbci.co.uk/news/world/asia/india/rss.xml", "source": "BBC News – India", "category": "india", "enabled": false },
+    { "url": "https://feeds.bbci.co.uk/news/world/rss.xml", "source": "BBC News – World", "category": "world", "enabled": false },
+    { "url": "https://feeds.bbci.co.uk/news/business/rss.xml", "source": "BBC News – Business", "category": "business", "enabled": false },
+    { "url": "https://feeds.bbci.co.uk/news/technology/rss.xml", "source": "BBC News – Technology", "category": "technology", "enabled": false },
+    { "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml", "source": "BBC News – Science & Environment", "category": "science", "enabled": false },
+    { "url": "https://feeds.bbci.co.uk/sport/rss.xml", "source": "BBC Sport", "category": "sports", "enabled": false },
+    { "url": "https://feeds.bbci.co.uk/news/education/rss.xml", "source": "BBC News – Education", "category": "education", "enabled": false }
+  ]
+}
