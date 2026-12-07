@@ -20,19 +20,19 @@ import { Stars } from '../games/GamePages'
  */
 
 const CONTENT = '/api/kids/content'
-const pick = (lines: KidLine[]) => lines[Math.floor(Math.random() * Math.max(1, lines.length))] ?? { en: 'Well done!', hi: 'शाबाश!' }
+export const pick = (lines: KidLine[]) => lines[Math.floor(Math.random() * Math.max(1, lines.length))] ?? { en: 'Well done!', hi: 'शाबाश!' }
 
-function useKids() {
+export function useKids() {
   const content = useCachedApi<KidsContent>(CONTENT)
   return content
 }
 
-function useYoung() {
+export function useYoung() {
   const { user } = useAuth()
   return user?.profile.ageGroup === 'Age4To7'
 }
 
-function KidsShell({ children, back = '/kids', title }: { children: ReactNode; back?: string | null; title?: string }) {
+export function KidsShell({ children, back = '/kids', title }: { children: ReactNode; back?: string | null; title?: string }) {
   useEffect(() => () => stopSaying(), [])
   return (
     <div className="-mx-4 -mt-6 min-h-[80vh] bg-gradient-to-b from-sky-100 via-amber-50 to-emerald-100 px-4 pb-10 pt-4 dark:from-slate-900 dark:via-slate-900 dark:to-slate-950 sm:-mx-6 sm:px-6">
@@ -49,7 +49,7 @@ function KidsShell({ children, back = '/kids', title }: { children: ReactNode; b
 }
 
 /** After an activity: stars, Mitthu cheers, results are saved (offline too). */
-function Finish({ game, result, onAgain, content }: { game: string; result: RoundResult; onAgain: () => void; content: KidsContent }) {
+export function Finish({ game, result, onAgain, content }: { game: string; result: RoundResult; onAgain: () => void; content: KidsContent }) {
   const stars = starsFor(result.correct, result.total)
   const line = stars >= 2 ? pick(content.mascot.praise) : pick(content.mascot.encourage)
   useEffect(() => { void say(line.en) }, [line.en])
@@ -67,7 +67,7 @@ function Finish({ game, result, onAgain, content }: { game: string; result: Roun
   )
 }
 
-function useRecorder(game: string, level = 1) {
+export function useRecorder(game: string, level = 1) {
   const { engine } = useAuth()
   const toast = useToast()
   const started = useRef(Date.now())
@@ -142,6 +142,22 @@ export function KidsHomePage() {
           </section>
 
           <section className="mt-6">
+            <h2 className="mb-2 text-xl font-extrabold">Draw, paint and write <span className="text-base font-normal" lang="hi">· बनाओ, रंग भरो और लिखो</span></h2>
+            <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+              {[
+                { to: '/kids/draw', emoji: '🖌️', title: 'Draw and paint' },
+                { to: '/kids/colour', emoji: '🖍️', title: 'Colouring' },
+                { to: '/kids/trace', emoji: '✏️', title: 'Trace A B C' },
+                { to: '/kids/drawings', emoji: '🖼️', title: 'My drawings' },
+              ].map((g) => (
+                <Link key={g.to} to={g.to} className="flex flex-col items-center rounded-3xl bg-gradient-to-br from-amber-300 to-orange-400 p-4 text-white shadow transition hover:scale-105">
+                  <span className="text-5xl">{g.emoji}</span><span className="mt-1 text-center text-lg font-extrabold">{g.title}</span>
+                </Link>
+              ))}
+            </div>
+          </section>
+
+          <section className="mt-6">
             <h2 className="mb-2 text-xl font-extrabold">Play <span className="text-base font-normal" lang="hi">· खेलो</span></h2>
             <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
               {[
@@ -149,6 +165,10 @@ export function KidsHomePage() {
                 { to: '/kids/play/kids-matching', emoji: '🧩', title: 'Matching' },
                 { to: '/kids/play/kids-drag-drop', emoji: '✋', title: 'Drag and drop' },
                 { to: '/kids/stories', emoji: '📖', title: 'Stories' },
+                { to: '/kids/game/kids-bubble-pop', emoji: '🫧', title: 'Bubble pop' },
+                { to: '/kids/game/kids-odd-one-out', emoji: '🔍', title: 'Odd one out' },
+                { to: '/kids/game/kids-first-letter', emoji: '🔤', title: 'First letter' },
+                { to: '/kids/game/kids-counting', emoji: '🔢', title: 'Count and tap' },
                 ...(!young ? [{ to: '/games', emoji: '🎮', title: 'More games' }] : []),
               ].map((g) => (
                 <Link key={g.to} to={g.to} className="flex flex-col items-center rounded-3xl bg-gradient-to-br from-violet-400 to-pink-400 p-4 text-white shadow transition hover:scale-105">

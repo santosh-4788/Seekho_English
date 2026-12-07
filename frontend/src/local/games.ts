@@ -49,6 +49,13 @@ export const GAMES: GameDef[] = [
   g('kids-matching', 103, 'Matching Game', 'जोड़ी मिलाओ', 'Match pictures with words.', 'kids', 'kids', 3, 'pictures', 1000),
   g('kids-drag-drop', 104, 'Drag and Drop', 'खींचो और रखो', 'Drag each word onto its picture.', 'kids', 'kids', 3, 'pictures', 1000),
   g('kids-story', 105, 'Story Time', 'कहानी का समय', 'Listen to a story and answer.', 'kids', 'kids', 1, 'stories', 1000),
+  g('kids-draw', 106, 'Draw and Paint', 'चित्र बनाओ', 'Draw and paint anything you like.', 'kids', 'kids', 1, 'pictures', 100),
+  g('kids-colouring', 107, 'Colouring', 'रंग भरो', 'Fill the pictures with colours.', 'kids', 'kids', 1, 'pictures', 100),
+  g('kids-trace', 108, 'Trace A B C', 'A B C लिखो', 'Trace letters and numbers with your finger.', 'kids', 'kids', 3, 'pictures', 100),
+  g('kids-bubble-pop', 109, 'Bubble Pop', 'बुलबुले फोड़ो', 'Pop the bubble with the letter you hear.', 'kids', 'kids', 3, 'pictures', 1000),
+  g('kids-odd-one-out', 110, 'Odd One Out', 'अलग कौन है?', 'Find the picture that does not belong.', 'kids', 'kids', 3, 'pictures', 1000),
+  g('kids-first-letter', 111, 'First Letter', 'पहला अक्षर', 'Which letter does the word start with?', 'kids', 'kids', 3, 'pictures', 1000),
+  g('kids-counting', 112, 'Count and Tap', 'गिनो और चुनो', 'Count the pictures and tap the number.', 'kids', 'kids', 3, 'pictures', 1000),
 ]
 export const findGame = (slug: string) => GAMES.find((x) => x.slug === slug)
 export const isKids = (slug: string) => slug.startsWith('kids-')
@@ -274,6 +281,8 @@ const MISSIONS: MissionTemplate[] = [
   { key: 'picture-quiz', title: 'Play a picture quiz', hindiTitle: 'चित्र क्विज़ खेलो', emoji: '❓', link: '/kids/play/kids-picture-quiz', target: 1, count: countOf('kids-picture-quiz') },
   { key: 'matching', title: 'Play the matching game', hindiTitle: 'जोड़ी मिलाओ खेलो', emoji: '🧩', link: '/kids/play/kids-matching', target: 1, count: countOf('kids-matching') },
   { key: 'drag-drop', title: 'Drag words to pictures', hindiTitle: 'शब्दों को चित्रों पर रखो', emoji: '✋', link: '/kids/play/kids-drag-drop', target: 1, count: countOf('kids-drag-drop') },
+  { key: 'draw', title: 'Draw or colour a picture', hindiTitle: 'एक चित्र बनाओ या रंग भरो', emoji: '🎨', link: '/kids/draw', target: 1, count: (rows) => rows.filter((x) => x.gameSlug === 'kids-draw' || x.gameSlug === 'kids-colouring').length },
+  { key: 'trace', title: 'Trace 3 letters', hindiTitle: '3 अक्षर लिखो', emoji: '✏️', link: '/kids/trace', target: 3, count: countOf('kids-trace') },
   { key: 'story', title: 'Listen to a story', hindiTitle: 'एक कहानी सुनो', emoji: '📖', link: '/kids/stories', target: 1, count: countOf('kids-story') },
   { key: 'stars-5', title: 'Earn 5 stars today', hindiTitle: 'आज 5 सितारे कमाओ', emoji: '⭐', link: '/kids', target: 5, count: (rows) => rows.reduce((n, x) => n + x.stars, 0) },
   { key: 'two-games', title: 'Play 2 games', hindiTitle: '2 खेल खेलो', emoji: '🎮', link: '/kids', target: 2, count: (rows) => rows.length },

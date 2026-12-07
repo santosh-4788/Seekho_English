@@ -42,6 +42,11 @@ const KidsThemePage = lazy(() => import('./pages/kids/KidsPages').then((m) => ({
 const KidsPlayPage = lazy(() => import('./pages/kids/KidsPages').then((m) => ({ default: m.KidsPlayPage })))
 const KidsStoriesPage = lazy(() => import('./pages/kids/KidsPages').then((m) => ({ default: m.KidsStoriesPage })))
 const KidsStoryPage = lazy(() => import('./pages/kids/KidsPages').then((m) => ({ default: m.KidsStoryPage })))
+const KidsDrawPage = lazy(() => import('./pages/kids/CreativePages').then((m) => ({ default: m.KidsDrawPage })))
+const KidsColourPage = lazy(() => import('./pages/kids/CreativePages').then((m) => ({ default: m.KidsColourPage })))
+const KidsDrawingsPage = lazy(() => import('./pages/kids/CreativePages').then((m) => ({ default: m.KidsDrawingsPage })))
+const KidsTracePage = lazy(() => import('./pages/kids/CreativePages').then((m) => ({ default: m.KidsTracePage })))
+const MoreKidsGamePage = lazy(() => import('./pages/kids/MoreKidsGames').then((m) => ({ default: m.MoreKidsGamePage })))
 const KidsRewardsPage = lazy(() => import('./pages/kids/KidsPages').then((m) => ({ default: m.KidsRewardsPage })))
 const NewsPage = lazy(() => import('./pages/phase6/Phase6Pages').then((m) => ({ default: m.NewsPage })))
 const NewsArticlePage = lazy(() => import('./pages/phase6/Phase6Pages').then((m) => ({ default: m.NewsArticlePage })))
@@ -110,6 +115,12 @@ function Routed() {
           <Route path="kids/stories" element={<KidsStoriesPage />} />
           <Route path="kids/story/:slug" element={<KidsStoryPage />} />
           <Route path="kids/rewards" element={<KidsRewardsPage />} />
+          <Route path="kids/draw" element={<KidsDrawPage />} />
+          <Route path="kids/colour" element={<KidsColourPage />} />
+          <Route path="kids/colour/:page" element={<KidsColourPage />} />
+          <Route path="kids/drawings" element={<KidsDrawingsPage />} />
+          <Route path="kids/trace" element={<KidsTracePage />} />
+          <Route path="kids/game/:game" element={<MoreKidsGamePage />} />
           <Route path="vocabulary" element={<VocabularyPage />} />
           <Route path="learn" element={<LearnPage />} />
           <Route path="learn/:slug" element={<LessonPage />} />

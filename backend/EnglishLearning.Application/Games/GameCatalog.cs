@@ -36,6 +36,13 @@ public static class GameCatalog
         new("kids-matching", 103, "Matching Game", "जोड़ी मिलाओ", "Match pictures with words.", "kids", "kids", 3, "pictures", 1000),
         new("kids-drag-drop", 104, "Drag and Drop", "खींचो और रखो", "Drag each word onto its picture.", "kids", "kids", 3, "pictures", 1000),
         new("kids-story", 105, "Story Time", "कहानी का समय", "Listen to a story and answer.", "kids", "kids", 1, "stories", 1000),
+        new("kids-draw", 106, "Draw and Paint", "चित्र बनाओ", "Draw and paint anything you like.", "kids", "kids", 1, "pictures", 100),
+        new("kids-colouring", 107, "Colouring", "रंग भरो", "Fill the pictures with colours.", "kids", "kids", 1, "pictures", 100),
+        new("kids-trace", 108, "Trace A B C", "A B C लिखो", "Trace letters and numbers with your finger.", "kids", "kids", 3, "pictures", 100),
+        new("kids-bubble-pop", 109, "Bubble Pop", "बुलबुले फोड़ो", "Pop the bubble with the letter you hear.", "kids", "kids", 3, "pictures", 1000),
+        new("kids-odd-one-out", 110, "Odd One Out", "अलग कौन है?", "Find the picture that does not belong.", "kids", "kids", 3, "pictures", 1000),
+        new("kids-first-letter", 111, "First Letter", "पहला अक्षर", "Which letter does the word start with?", "kids", "kids", 3, "pictures", 1000),
+        new("kids-counting", 112, "Count and Tap", "गिनो और चुनो", "Count the pictures and tap the number.", "kids", "kids", 3, "pictures", 1000),
     ];
 
     public static GameDef? Find(string slug) => All.FirstOrDefault(g => g.Slug == slug);

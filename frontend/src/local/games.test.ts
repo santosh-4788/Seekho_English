@@ -123,21 +123,22 @@ describe('local games module', () => {
     before.missions.forEach((m) => expect(m.done).toBe(false))
 
     await push(score('kids-cards', 1, 10, 10, { context: 'animals' }), score('kids-picture-quiz', 1, 5, 5), score('kids-matching', 1, 6, 6),
-      score('kids-drag-drop', 1, 4, 4), score('kids-story', 1, 3, 3, { context: content.stories[0].slug }))
+      score('kids-drag-drop', 1, 4, 4), score('kids-story', 1, 3, 3, { context: content.stories[0].slug }),
+      score('kids-draw', 1, 1, 1), score('kids-trace', 1, 1, 1, { context: 'A' }), score('kids-trace', 1, 1, 1, { context: 'B' }), score('kids-trace', 1, 1, 1, { context: 'C' }))
     const after = await get<KidsToday>('/api/kids/today')
-    expect(after.totalStars).toBe(15)
+    expect(after.totalStars).toBe(27)
     after.missions.forEach((m) => expect(m.done, m.key).toBe(true))
     expect(after.learnedThemes).toContain('animals')
     expect(after.finishedStories).toContain(content.stories[0].slug)
-    expect(after.unlockedStickers).toHaveLength(content.stickers.filter((s) => s.stars <= 15).length)
+    expect(after.unlockedStickers).toHaveLength(content.stickers.filter((s) => s.stars <= 27).length)
 
     as(parentId)
     const report = await get<ChildReport>(`/api/parent/children/${childId}/report`)
-    expect(report.totalStars).toBe(15)
-    expect(report.starsLast7Days.at(-1)).toBe(15)
+    expect(report.totalStars).toBe(27)
+    expect(report.starsLast7Days.at(-1)).toBe(27)
     expect(report.missionDaysLast14).toBe(1)
     expect(report.learnedThemes).toContain('Animals')
-    expect(report.games).toHaveLength(5)
+    expect(report.games).toHaveLength(7)
     expect(report.achievements.some((x) => x.key === 'first-star')).toBe(true)
 
     as(strangerId)
