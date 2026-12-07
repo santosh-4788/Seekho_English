@@ -11,10 +11,12 @@ import { Mascot } from '../../components/Mascot'
 import { BackLink, HindiToggle, useHindi } from '../practice/parts'
 import { OfflineNote } from '../learn/GrammarPages'
 import { QuizRunner } from '../quiz/QuizRunner'
+import { ADULT_EXTRA, AdultExtraGame } from './MoreAdultGames'
 import { ChoiceEngine, GuessEngine, MatchEngine, MemoryEngine, MistakeEngine, ScrambleEngine, SpellingEngine, StoryEngine, TilesEngine, TypedRaceEngine, WordSearchEngine, type EngineProps } from './engines'
 
 const LEVEL_NAMES = ['Starter', 'Explorer', 'Achiever', 'Expert', 'Master']
 export const GAME_EMOJI: Record<string, string> = {
+  idioms: '🗣️', 'phrasal-verbs': '🧷', 'preposition-pop': '📍', 'article-check': '🅰️', 'confusing-words': '🤔', 'word-rescue': '🛟', 'sentence-sprint': '⌨️',
   'word-guessing': '🔤', 'picture-matching': '🖼️', 'word-scramble': '🔀', 'sentence-formation': '🧱', 'spelling-challenge': '🐝',
   'grammar-battle': '⚔️', 'vocabulary-challenge': '📘', 'fill-blanks-race': '🏁', 'memory-cards': '🃏', 'synonym-antonym': '⚖️',
   'word-search': '🔍', 'daily-english-challenge': '📅', 'listening-guess': '👂', 'complete-the-sentence': '✍️', 'cartoon-story-quiz': '🦜',
@@ -33,7 +35,7 @@ export function GamesHubPage() {
   const games = o?.games.filter((g) => g.audience !== 'kids') ?? []
   return (
     <div>
-      <PageHeader title="Games" subtitle={<>Twenty games to practise words, grammar, spelling and listening — with levels, stars and achievements.{hindi.show && <span className="block" lang="hi">खेल-खेल में अंग्रेज़ी सीखिए।</span>}</>} actions={<HindiToggle {...hindi} />} />
+      <PageHeader title="Games" subtitle={<>{games.length || 27} games to practise words, grammar, idioms, spelling, typing and listening — with levels, stars and achievements.{hindi.show && <span className="block" lang="hi">खेल-खेल में अंग्रेज़ी सीखिए।</span>}</>} actions={<HindiToggle {...hindi} />} />
       {state.fromCache && !state.loading && <OfflineNote />}
       {state.error && <ErrorState message={state.error} onRetry={state.retry} />}
       {!o && !state.error && <Skeleton className="h-64" />}
@@ -126,6 +128,10 @@ export function GamePlayPage() {
 
   const start = async (lv: number) => {
     setLevel(lv); setResult(null); setLoading(true)
+    if (ADULT_EXTRA.has(slug)) {   // these games build their rounds on the device
+      setData({ game: slug, level: lv, from: 'A1', to: 'C1', seed: Date.now(), words: [], questions: [], pictures: [], stories: [] })
+      setRound((r) => r + 1); started.current = Date.now(); setLoading(false); return
+    }
     try {
       const path = `/api/games/${slug}/data?level=${lv}`
       let d: GameData
@@ -209,7 +215,9 @@ export function GamePlayPage() {
       ) : (
         <div className="mx-auto max-w-3xl">
           <div className="mb-3 flex items-center justify-between text-sm"><span className="font-medium">Level {level} · {LEVEL_NAMES[(level ?? 1) - 1]}</span><button onClick={() => setData(null)} className="text-slate-500 hover:text-brand-600">Quit</button></div>
-          <GameEngine key={round} slug={slug} data={data} level={level ?? 1} hindi={hindi.show} onFinish={(r) => void finish(r)} />
+          {ADULT_EXTRA.has(slug)
+            ? <AdultExtraGame key={round} slug={slug} level={level ?? 1} hindi={hindi.show} onFinish={(r) => void finish(r)} />
+            : <GameEngine key={round} slug={slug} data={data} level={level ?? 1} hindi={hindi.show} onFinish={(r) => void finish(r)} />}
         </div>
       )}
     </div>

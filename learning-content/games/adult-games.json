@@ -1,0 +1,1411 @@
+{
+  "_readme": "Content for the adult word games (Idioms, Phrasal Verbs, Preposition Pop, Article Check, Confusing Words). Original sentences written for this portal. In blanks, ___ marks the gap.",
+  "idioms": [
+    {
+      "phrase": "break the ice",
+      "meaning": "to make people feel relaxed at the start of a meeting or party",
+      "hindi": "झिझक दूर करना",
+      "example": "He told a joke to break the ice."
+    },
+    {
+      "phrase": "piece of cake",
+      "meaning": "something very easy",
+      "hindi": "बहुत आसान काम",
+      "example": "The test was a piece of cake."
+    },
+    {
+      "phrase": "hit the books",
+      "meaning": "to study hard",
+      "hindi": "मन लगाकर पढ़ना",
+      "example": "I have exams next week, so I must hit the books."
+    },
+    {
+      "phrase": "under the weather",
+      "meaning": "feeling a little ill",
+      "hindi": "तबीयत थोड़ी ख़राब होना",
+      "example": "I am feeling under the weather today."
+    },
+    {
+      "phrase": "once in a blue moon",
+      "meaning": "very rarely",
+      "hindi": "कभी-कभार ही",
+      "example": "We eat out once in a blue moon."
+    },
+    {
+      "phrase": "cost an arm and a leg",
+      "meaning": "to be very expensive",
+      "hindi": "बहुत महँगा होना",
+      "example": "That phone costs an arm and a leg."
+    },
+    {
+      "phrase": "call it a day",
+      "meaning": "to stop working for the day",
+      "hindi": "आज का काम ख़त्म करना",
+      "example": "It is late, let's call it a day."
+    },
+    {
+      "phrase": "the ball is in your court",
+      "meaning": "it is your turn to decide or act",
+      "hindi": "अब फ़ैसला आपके हाथ में है",
+      "example": "I have made my offer; the ball is in your court."
+    },
+    {
+      "phrase": "on the same page",
+      "meaning": "agreeing about something",
+      "hindi": "एक राय होना",
+      "example": "Before we start, let's make sure we are on the same page."
+    },
+    {
+      "phrase": "beat around the bush",
+      "meaning": "to avoid saying something directly",
+      "hindi": "घुमा-फिराकर बात करना",
+      "example": "Stop beating around the bush and tell me the truth."
+    },
+    {
+      "phrase": "spill the beans",
+      "meaning": "to tell a secret",
+      "hindi": "राज़ खोल देना",
+      "example": "Who spilled the beans about the surprise party?"
+    },
+    {
+      "phrase": "keep an eye on",
+      "meaning": "to watch or look after something",
+      "hindi": "नज़र रखना",
+      "example": "Please keep an eye on my bag."
+    },
+    {
+      "phrase": "get cold feet",
+      "meaning": "to become nervous before doing something",
+      "hindi": "ऐन वक़्त पर घबरा जाना",
+      "example": "He got cold feet before his speech."
+    },
+    {
+      "phrase": "a blessing in disguise",
+      "meaning": "something that seems bad but turns out good",
+      "hindi": "छिपा हुआ वरदान",
+      "example": "Missing the bus was a blessing in disguise."
+    },
+    {
+      "phrase": "better late than never",
+      "meaning": "it is better to do something late than not at all",
+      "hindi": "देर आए दुरुस्त आए",
+      "example": "You finished the course at last. Better late than never!"
+    },
+    {
+      "phrase": "actions speak louder than words",
+      "meaning": "what you do matters more than what you say",
+      "hindi": "करनी कथनी से बड़ी होती है",
+      "example": "Don't just promise to help; actions speak louder than words."
+    },
+    {
+      "phrase": "bite the bullet",
+      "meaning": "to do something difficult that you have been avoiding",
+      "hindi": "हिम्मत करके कठिन काम करना",
+      "example": "I bit the bullet and went to the dentist."
+    },
+    {
+      "phrase": "in hot water",
+      "meaning": "in trouble",
+      "hindi": "मुसीबत में",
+      "example": "He is in hot water for coming late again."
+    },
+    {
+      "phrase": "let the cat out of the bag",
+      "meaning": "to reveal a secret by mistake",
+      "hindi": "ग़लती से भेद खोल देना",
+      "example": "She let the cat out of the bag about the gift."
+    },
+    {
+      "phrase": "miss the boat",
+      "meaning": "to lose a chance by being too slow",
+      "hindi": "मौका हाथ से निकल जाना",
+      "example": "The offer has ended; you missed the boat."
+    },
+    {
+      "phrase": "on cloud nine",
+      "meaning": "very happy",
+      "hindi": "बेहद ख़ुश",
+      "example": "She was on cloud nine after getting the job."
+    },
+    {
+      "phrase": "pull someone's leg",
+      "meaning": "to joke with someone",
+      "hindi": "मज़ाक करना, टाँग खींचना",
+      "example": "Don't worry, I am just pulling your leg."
+    },
+    {
+      "phrase": "see eye to eye",
+      "meaning": "to agree with someone",
+      "hindi": "सहमत होना",
+      "example": "My brother and I don't always see eye to eye."
+    },
+    {
+      "phrase": "the last straw",
+      "meaning": "the final problem that makes you lose patience",
+      "hindi": "सब्र का बाँध टूटना",
+      "example": "His rude reply was the last straw."
+    },
+    {
+      "phrase": "time flies",
+      "meaning": "time passes very quickly",
+      "hindi": "समय तेज़ी से बीतता है",
+      "example": "Time flies when you are having fun."
+    },
+    {
+      "phrase": "up in the air",
+      "meaning": "not yet decided",
+      "hindi": "अभी तय नहीं",
+      "example": "Our holiday plans are still up in the air."
+    },
+    {
+      "phrase": "when pigs fly",
+      "meaning": "something that will never happen",
+      "hindi": "कभी नहीं होगा",
+      "example": "He will clean his room when pigs fly."
+    },
+    {
+      "phrase": "a dime a dozen",
+      "meaning": "very common and of little value",
+      "hindi": "आम और सस्ता",
+      "example": "Such cheap pens are a dime a dozen."
+    },
+    {
+      "phrase": "hit the nail on the head",
+      "meaning": "to describe exactly what is causing a problem",
+      "hindi": "बिल्कुल सही बात कहना",
+      "example": "You hit the nail on the head with that answer."
+    },
+    {
+      "phrase": "go the extra mile",
+      "meaning": "to make more effort than expected",
+      "hindi": "उम्मीद से ज़्यादा मेहनत करना",
+      "example": "Good teachers go the extra mile for their students."
+    },
+    {
+      "phrase": "in the same boat",
+      "meaning": "in the same difficult situation",
+      "hindi": "एक ही हालत में",
+      "example": "Don't worry, we are all in the same boat."
+    },
+    {
+      "phrase": "out of the blue",
+      "meaning": "suddenly and unexpectedly",
+      "hindi": "अचानक",
+      "example": "My old friend called me out of the blue."
+    },
+    {
+      "phrase": "speak of the devil",
+      "meaning": "said when the person you were talking about arrives",
+      "hindi": "नाम लिया और हाज़िर",
+      "example": "Speak of the devil, here comes Ravi!"
+    },
+    {
+      "phrase": "take it easy",
+      "meaning": "to relax and not worry",
+      "hindi": "आराम से, फ़िक्र मत करो",
+      "example": "Take it easy; the exam is next month."
+    },
+    {
+      "phrase": "learn the ropes",
+      "meaning": "to learn how to do a job",
+      "hindi": "काम के तौर-तरीक़े सीखना",
+      "example": "It took me a week to learn the ropes at my new office."
+    },
+    {
+      "phrase": "cut corners",
+      "meaning": "to do something badly to save time or money",
+      "hindi": "काम में शॉर्टकट मारना",
+      "example": "Never cut corners on safety."
+    },
+    {
+      "phrase": "get the hang of",
+      "meaning": "to learn how to do something",
+      "hindi": "किसी काम की समझ आ जाना",
+      "example": "You will soon get the hang of speaking English."
+    },
+    {
+      "phrase": "back to square one",
+      "meaning": "back to the start after a failure",
+      "hindi": "फिर से शुरुआत पर",
+      "example": "The plan failed, so we are back to square one."
+    },
+    {
+      "phrase": "make ends meet",
+      "meaning": "to have just enough money to live",
+      "hindi": "किसी तरह गुज़ारा करना",
+      "example": "Many families work hard to make ends meet."
+    },
+    {
+      "phrase": "rule of thumb",
+      "meaning": "a simple, practical rule",
+      "hindi": "अंदाज़े का आसान नियम",
+      "example": "As a rule of thumb, save some money every month."
+    }
+  ],
+  "phrasalVerbs": [
+    {
+      "verb": "give up",
+      "meaning": "to stop trying",
+      "hindi": "हार मान लेना",
+      "example": "Never ___ your dreams.",
+      "answerInExample": "give up"
+    },
+    {
+      "verb": "look after",
+      "meaning": "to take care of",
+      "hindi": "देखभाल करना",
+      "example": "Who will ___ the baby?",
+      "answerInExample": "look after"
+    },
+    {
+      "verb": "look for",
+      "meaning": "to search for",
+      "hindi": "ढूँढना",
+      "example": "I am ___ my keys.",
+      "answerInExample": "looking for"
+    },
+    {
+      "verb": "find out",
+      "meaning": "to discover information",
+      "hindi": "पता लगाना",
+      "example": "Please ___ when the train leaves.",
+      "answerInExample": "find out"
+    },
+    {
+      "verb": "turn on",
+      "meaning": "to start a machine or light",
+      "hindi": "चालू करना",
+      "example": "Please ___ the fan.",
+      "answerInExample": "turn on"
+    },
+    {
+      "verb": "turn off",
+      "meaning": "to stop a machine or light",
+      "hindi": "बंद करना",
+      "example": "___ the lights when you leave.",
+      "answerInExample": "Turn off"
+    },
+    {
+      "verb": "put off",
+      "meaning": "to delay to a later time",
+      "hindi": "टाल देना",
+      "example": "Don't ___ your homework.",
+      "answerInExample": "put off"
+    },
+    {
+      "verb": "set up",
+      "meaning": "to start or arrange something",
+      "hindi": "स्थापित करना, तैयार करना",
+      "example": "They ___ a small shop last year.",
+      "answerInExample": "set up"
+    },
+    {
+      "verb": "carry on",
+      "meaning": "to continue",
+      "hindi": "जारी रखना",
+      "example": "___ with your work; I will wait.",
+      "answerInExample": "Carry on"
+    },
+    {
+      "verb": "get along",
+      "meaning": "to have a friendly relationship",
+      "hindi": "अच्छे से निभना",
+      "example": "I ___ well with my colleagues.",
+      "answerInExample": "get along"
+    },
+    {
+      "verb": "run out of",
+      "meaning": "to have no more of something",
+      "hindi": "ख़त्म हो जाना",
+      "example": "We have ___ milk.",
+      "answerInExample": "run out of"
+    },
+    {
+      "verb": "come across",
+      "meaning": "to find by chance",
+      "hindi": "अचानक मिल जाना",
+      "example": "I ___ an old photo yesterday.",
+      "answerInExample": "came across"
+    },
+    {
+      "verb": "take off",
+      "meaning": "to leave the ground (a plane); to remove clothes",
+      "hindi": "उड़ान भरना; उतारना",
+      "example": "The plane will ___ at six.",
+      "answerInExample": "take off"
+    },
+    {
+      "verb": "fill in",
+      "meaning": "to complete a form",
+      "hindi": "फ़ॉर्म भरना",
+      "example": "Please ___ this form.",
+      "answerInExample": "fill in"
+    },
+    {
+      "verb": "call back",
+      "meaning": "to phone someone again",
+      "hindi": "दोबारा फ़ोन करना",
+      "example": "I will ___ you in ten minutes.",
+      "answerInExample": "call back"
+    },
+    {
+      "verb": "pick up",
+      "meaning": "to collect someone or something",
+      "hindi": "लेने जाना, उठाना",
+      "example": "I will ___ the children from school.",
+      "answerInExample": "pick up"
+    },
+    {
+      "verb": "wake up",
+      "meaning": "to stop sleeping",
+      "hindi": "जागना",
+      "example": "I ___ at six every day.",
+      "answerInExample": "wake up"
+    },
+    {
+      "verb": "get up",
+      "meaning": "to get out of bed",
+      "hindi": "बिस्तर से उठना",
+      "example": "___ now, or you will be late!",
+      "answerInExample": "Get up"
+    },
+    {
+      "verb": "sit down",
+      "meaning": "to take a seat",
+      "hindi": "बैठ जाना",
+      "example": "Please ___ and relax.",
+      "answerInExample": "sit down"
+    },
+    {
+      "verb": "go on",
+      "meaning": "to continue; to happen",
+      "hindi": "जारी रखना; हो रहा होना",
+      "example": "What is ___ here?",
+      "answerInExample": "going on"
+    },
+    {
+      "verb": "look forward to",
+      "meaning": "to feel happy about something in the future",
+      "hindi": "बेसब्री से इंतज़ार करना",
+      "example": "I ___ meeting you.",
+      "answerInExample": "look forward to"
+    },
+    {
+      "verb": "work out",
+      "meaning": "to exercise; to find a solution",
+      "hindi": "कसरत करना; हल निकालना",
+      "example": "I ___ at the gym three times a week.",
+      "answerInExample": "work out"
+    },
+    {
+      "verb": "break down",
+      "meaning": "to stop working (a machine)",
+      "hindi": "ख़राब हो जाना",
+      "example": "Our car ___ on the highway.",
+      "answerInExample": "broke down"
+    },
+    {
+      "verb": "check in",
+      "meaning": "to report arrival at a hotel or airport",
+      "hindi": "आगमन दर्ज कराना",
+      "example": "We must ___ two hours before the flight.",
+      "answerInExample": "check in"
+    },
+    {
+      "verb": "hand in",
+      "meaning": "to give work to a teacher or boss",
+      "hindi": "जमा करना",
+      "example": "Please ___ your report by Friday.",
+      "answerInExample": "hand in"
+    },
+    {
+      "verb": "hold on",
+      "meaning": "to wait for a short time",
+      "hindi": "थोड़ा रुकना",
+      "example": "___, I will get a pen.",
+      "answerInExample": "Hold on"
+    },
+    {
+      "verb": "make up",
+      "meaning": "to become friends again; to invent a story",
+      "hindi": "सुलह करना; कहानी गढ़ना",
+      "example": "They had a fight but soon ___.",
+      "answerInExample": "made up"
+    },
+    {
+      "verb": "put on",
+      "meaning": "to wear clothes",
+      "hindi": "पहनना",
+      "example": "___ your jacket; it is cold.",
+      "answerInExample": "Put on"
+    },
+    {
+      "verb": "take care of",
+      "meaning": "to look after",
+      "hindi": "ख़याल रखना",
+      "example": "Please ___ yourself.",
+      "answerInExample": "take care of"
+    },
+    {
+      "verb": "throw away",
+      "meaning": "to put something in the rubbish",
+      "hindi": "फेंक देना",
+      "example": "Don't ___ that box; I need it.",
+      "answerInExample": "throw away"
+    },
+    {
+      "verb": "try on",
+      "meaning": "to put on clothes to see if they fit",
+      "hindi": "पहनकर देखना",
+      "example": "Can I ___ this shirt?",
+      "answerInExample": "try on"
+    },
+    {
+      "verb": "turn down",
+      "meaning": "to refuse an offer; to lower the volume",
+      "hindi": "मना करना; आवाज़ कम करना",
+      "example": "She ___ the job offer.",
+      "answerInExample": "turned down"
+    },
+    {
+      "verb": "bring up",
+      "meaning": "to raise a child; to mention a topic",
+      "hindi": "पालना; ज़िक्र करना",
+      "example": "She was ___ by her grandmother.",
+      "answerInExample": "brought up"
+    },
+    {
+      "verb": "catch up",
+      "meaning": "to reach the same level as others",
+      "hindi": "बराबरी पर आना",
+      "example": "Walk faster so we can ___ with them.",
+      "answerInExample": "catch up"
+    },
+    {
+      "verb": "figure out",
+      "meaning": "to understand or solve",
+      "hindi": "समझ पाना, हल करना",
+      "example": "I can't ___ this puzzle.",
+      "answerInExample": "figure out"
+    },
+    {
+      "verb": "point out",
+      "meaning": "to show or mention something",
+      "hindi": "ध्यान दिलाना",
+      "example": "The teacher ___ my mistake.",
+      "answerInExample": "pointed out"
+    }
+  ],
+  "prepositions": [
+    {
+      "sentence": "The meeting is ___ Monday.",
+      "answer": "on",
+      "options": [
+        "on",
+        "in",
+        "at"
+      ],
+      "why": "Use 'on' with days.",
+      "hindi": "दिन के साथ on"
+    },
+    {
+      "sentence": "I was born ___ 1995.",
+      "answer": "in",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "why": "Use 'in' with years.",
+      "hindi": "साल के साथ in"
+    },
+    {
+      "sentence": "The class starts ___ 9 o'clock.",
+      "answer": "at",
+      "options": [
+        "at",
+        "on",
+        "in"
+      ],
+      "why": "Use 'at' with clock times.",
+      "hindi": "समय के साथ at"
+    },
+    {
+      "sentence": "My birthday is ___ July.",
+      "answer": "in",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "why": "Use 'in' with months.",
+      "hindi": "महीने के साथ in"
+    },
+    {
+      "sentence": "She lives ___ Mumbai.",
+      "answer": "in",
+      "options": [
+        "in",
+        "at",
+        "on"
+      ],
+      "why": "Use 'in' with cities and countries.",
+      "hindi": "शहर के साथ in"
+    },
+    {
+      "sentence": "The book is ___ the table.",
+      "answer": "on",
+      "options": [
+        "on",
+        "in",
+        "at"
+      ],
+      "why": "'On' means touching the top of a surface.",
+      "hindi": "सतह के ऊपर on"
+    },
+    {
+      "sentence": "The keys are ___ my bag.",
+      "answer": "in",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "why": "'In' means inside something.",
+      "hindi": "अंदर के लिए in"
+    },
+    {
+      "sentence": "I will meet you ___ the bus stop.",
+      "answer": "at",
+      "options": [
+        "at",
+        "in",
+        "on"
+      ],
+      "why": "Use 'at' for a point or place where we meet.",
+      "hindi": "जगह के एक बिंदु के लिए at"
+    },
+    {
+      "sentence": "We play cricket ___ the evening.",
+      "answer": "in",
+      "options": [
+        "in",
+        "at",
+        "on"
+      ],
+      "why": "Use 'in the morning / afternoon / evening'.",
+      "hindi": "शाम को — in the evening"
+    },
+    {
+      "sentence": "I sleep ___ night.",
+      "answer": "at",
+      "options": [
+        "at",
+        "in",
+        "on"
+      ],
+      "why": "We say 'at night'.",
+      "hindi": "रात को — at night"
+    },
+    {
+      "sentence": "He is good ___ maths.",
+      "answer": "at",
+      "options": [
+        "at",
+        "in",
+        "on"
+      ],
+      "why": "We say 'good at' something.",
+      "hindi": "किसी काम में अच्छा — good at"
+    },
+    {
+      "sentence": "She is afraid ___ dogs.",
+      "answer": "of",
+      "options": [
+        "of",
+        "from",
+        "with"
+      ],
+      "why": "We say 'afraid of'.",
+      "hindi": "किसी से डरना — afraid of"
+    },
+    {
+      "sentence": "I am interested ___ music.",
+      "answer": "in",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "why": "We say 'interested in'.",
+      "hindi": "किसी चीज़ में रुचि — interested in"
+    },
+    {
+      "sentence": "This gift is ___ you.",
+      "answer": "for",
+      "options": [
+        "for",
+        "to",
+        "of"
+      ],
+      "why": "Use 'for' to show who receives something.",
+      "hindi": "किसके लिए — for"
+    },
+    {
+      "sentence": "I go to office ___ bus.",
+      "answer": "by",
+      "options": [
+        "by",
+        "in",
+        "with"
+      ],
+      "why": "Use 'by' with transport: by bus, by train.",
+      "hindi": "सवारी के साथ by"
+    },
+    {
+      "sentence": "She is married ___ a doctor.",
+      "answer": "to",
+      "options": [
+        "to",
+        "with",
+        "for"
+      ],
+      "why": "We say 'married to' (not 'married with').",
+      "hindi": "किसी से शादी — married to"
+    },
+    {
+      "sentence": "I have lived here ___ 2015.",
+      "answer": "since",
+      "options": [
+        "since",
+        "for",
+        "from"
+      ],
+      "why": "'Since' with a starting point in time.",
+      "hindi": "since + शुरुआत का समय"
+    },
+    {
+      "sentence": "I have lived here ___ ten years.",
+      "answer": "for",
+      "options": [
+        "for",
+        "since",
+        "from"
+      ],
+      "why": "'For' with a length of time.",
+      "hindi": "for + अवधि"
+    },
+    {
+      "sentence": "Please wait ___ me.",
+      "answer": "for",
+      "options": [
+        "for",
+        "to",
+        "on"
+      ],
+      "why": "We say 'wait for'.",
+      "hindi": "किसी का इंतज़ार — wait for"
+    },
+    {
+      "sentence": "The cat jumped ___ the wall.",
+      "answer": "over",
+      "options": [
+        "over",
+        "on",
+        "at"
+      ],
+      "why": "'Over' means going above something.",
+      "hindi": "ऊपर से होकर — over"
+    },
+    {
+      "sentence": "The ball is ___ the chair.",
+      "answer": "under",
+      "options": [
+        "under",
+        "over",
+        "at"
+      ],
+      "why": "'Under' means below something.",
+      "hindi": "नीचे — under"
+    },
+    {
+      "sentence": "Sit ___ me.",
+      "answer": "beside",
+      "options": [
+        "beside",
+        "besides",
+        "at"
+      ],
+      "why": "'Beside' means next to.",
+      "hindi": "बगल में — beside"
+    },
+    {
+      "sentence": "The shop is ___ the bank and the school.",
+      "answer": "between",
+      "options": [
+        "between",
+        "among",
+        "in"
+      ],
+      "why": "'Between' is used for two things.",
+      "hindi": "दो के बीच — between"
+    },
+    {
+      "sentence": "Share the sweets ___ all the children.",
+      "answer": "among",
+      "options": [
+        "among",
+        "between",
+        "with"
+      ],
+      "why": "'Among' is used for more than two.",
+      "hindi": "कई के बीच — among"
+    },
+    {
+      "sentence": "He walked ___ the room.",
+      "answer": "into",
+      "options": [
+        "into",
+        "in",
+        "at"
+      ],
+      "why": "'Into' shows movement to the inside.",
+      "hindi": "अंदर की ओर जाना — into"
+    },
+    {
+      "sentence": "We will finish the work ___ Friday.",
+      "answer": "by",
+      "options": [
+        "by",
+        "until",
+        "on"
+      ],
+      "why": "'By' means not later than.",
+      "hindi": "तक (समय-सीमा) — by"
+    },
+    {
+      "sentence": "The shop is open ___ 9 a.m. to 6 p.m.",
+      "answer": "from",
+      "options": [
+        "from",
+        "since",
+        "at"
+      ],
+      "why": "'From … to' shows a range.",
+      "hindi": "से … तक — from … to"
+    },
+    {
+      "sentence": "Thank you ___ your help.",
+      "answer": "for",
+      "options": [
+        "for",
+        "to",
+        "of"
+      ],
+      "why": "We say 'thank you for'.",
+      "hindi": "किसी बात के लिए धन्यवाद — thank you for"
+    },
+    {
+      "sentence": "I agree ___ you.",
+      "answer": "with",
+      "options": [
+        "with",
+        "to",
+        "on"
+      ],
+      "why": "We agree with a person.",
+      "hindi": "किसी व्यक्ति से सहमत — agree with"
+    },
+    {
+      "sentence": "She is angry ___ her brother.",
+      "answer": "with",
+      "options": [
+        "with",
+        "on",
+        "at"
+      ],
+      "why": "We are angry with a person.",
+      "hindi": "किसी पर ग़ुस्सा — angry with"
+    },
+    {
+      "sentence": "Listen ___ the teacher.",
+      "answer": "to",
+      "options": [
+        "to",
+        "at",
+        "on"
+      ],
+      "why": "We say 'listen to'.",
+      "hindi": "किसी की बात सुनना — listen to"
+    },
+    {
+      "sentence": "We arrived ___ the airport early.",
+      "answer": "at",
+      "options": [
+        "at",
+        "to",
+        "in"
+      ],
+      "why": "'Arrive at' a place (a building or point).",
+      "hindi": "किसी इमारत या जगह पर पहुँचना — arrive at"
+    },
+    {
+      "sentence": "They arrived ___ India last week.",
+      "answer": "in",
+      "options": [
+        "in",
+        "at",
+        "to"
+      ],
+      "why": "'Arrive in' a city or country.",
+      "hindi": "शहर या देश में पहुँचना — arrive in"
+    },
+    {
+      "sentence": "He depends ___ his parents.",
+      "answer": "on",
+      "options": [
+        "on",
+        "of",
+        "from"
+      ],
+      "why": "We say 'depend on'.",
+      "hindi": "किसी पर निर्भर — depend on"
+    },
+    {
+      "sentence": "The train is ___ time.",
+      "answer": "on",
+      "options": [
+        "on",
+        "in",
+        "at"
+      ],
+      "why": "'On time' means exactly at the planned time.",
+      "hindi": "ठीक समय पर — on time"
+    },
+    {
+      "sentence": "Please reply ___ this email.",
+      "answer": "to",
+      "options": [
+        "to",
+        "on",
+        "for"
+      ],
+      "why": "We reply to an email or a person.",
+      "hindi": "किसी को जवाब देना — reply to"
+    }
+  ],
+  "articles": [
+    {
+      "sentence": "I saw ___ elephant at the zoo.",
+      "answer": "an",
+      "why": "'An' before a vowel sound (e-lephant).",
+      "hindi": "स्वर ध्वनि से पहले an"
+    },
+    {
+      "sentence": "She is ___ doctor.",
+      "answer": "a",
+      "why": "'A' before a consonant sound.",
+      "hindi": "व्यंजन ध्वनि से पहले a"
+    },
+    {
+      "sentence": "He is ___ honest man.",
+      "answer": "an",
+      "why": "'Honest' starts with a vowel sound (the h is silent).",
+      "hindi": "h चुप है, इसलिए an"
+    },
+    {
+      "sentence": "She studies at ___ university in Delhi.",
+      "answer": "a",
+      "why": "'University' starts with a 'you' sound, a consonant sound.",
+      "hindi": "'यू' ध्वनि, इसलिए a"
+    },
+    {
+      "sentence": "___ sun rises in the east.",
+      "answer": "the",
+      "why": "Use 'the' for things that are one of a kind.",
+      "hindi": "जो एक ही हो — the"
+    },
+    {
+      "sentence": "Please close ___ door.",
+      "answer": "the",
+      "why": "Both people know which door — use 'the'.",
+      "hindi": "ख़ास चीज़ — the"
+    },
+    {
+      "sentence": "I want ___ apple.",
+      "answer": "an",
+      "why": "'An' before a vowel sound.",
+      "hindi": "an apple"
+    },
+    {
+      "sentence": "We waited for ___ hour.",
+      "answer": "an",
+      "why": "'Hour' starts with a vowel sound (silent h).",
+      "hindi": "an hour"
+    },
+    {
+      "sentence": "He wants to be ___ engineer.",
+      "answer": "an",
+      "why": "'An' before a vowel sound.",
+      "hindi": "an engineer"
+    },
+    {
+      "sentence": "There is ___ cat on the roof.",
+      "answer": "a",
+      "why": "First mention of one cat — 'a'.",
+      "hindi": "पहली बार ज़िक्र — a"
+    },
+    {
+      "sentence": "The cat on the roof is mine. ___ cat is black.",
+      "answer": "The",
+      "why": "Second mention — we know which cat.",
+      "hindi": "दोबारा ज़िक्र — the"
+    },
+    {
+      "sentence": "Mount Everest is ___ highest mountain in the world.",
+      "answer": "the",
+      "why": "Use 'the' with superlatives (highest, best).",
+      "hindi": "सबसे … के साथ the"
+    },
+    {
+      "sentence": "She wore ___ uniform.",
+      "answer": "a",
+      "why": "'Uniform' starts with a 'you' sound.",
+      "hindi": "a uniform"
+    },
+    {
+      "sentence": "It was ___ unusual day.",
+      "answer": "an",
+      "why": "'Unusual' starts with a vowel sound.",
+      "hindi": "an unusual"
+    },
+    {
+      "sentence": "My father reads ___ newspaper every morning.",
+      "answer": "the",
+      "why": "We say 'read the newspaper'.",
+      "hindi": "the newspaper"
+    },
+    {
+      "sentence": "___ Ganga is a holy river.",
+      "answer": "The",
+      "why": "Use 'the' before names of rivers.",
+      "hindi": "नदियों के नाम के साथ the"
+    },
+    {
+      "sentence": "I bought ___ umbrella.",
+      "answer": "an",
+      "why": "'An' before a vowel sound.",
+      "hindi": "an umbrella"
+    },
+    {
+      "sentence": "He gave me ___ one-rupee coin.",
+      "answer": "a",
+      "why": "'One' starts with a 'w' sound, a consonant sound.",
+      "hindi": "'वन' ध्वनि, इसलिए a"
+    },
+    {
+      "sentence": "She is ___ MBA student.",
+      "answer": "an",
+      "why": "'MBA' is said 'em-bee-ay', starting with a vowel sound.",
+      "hindi": "'एम' ध्वनि, इसलिए an"
+    },
+    {
+      "sentence": "Can you play ___ guitar?",
+      "answer": "the",
+      "why": "Use 'the' with musical instruments.",
+      "hindi": "वाद्य के साथ the"
+    },
+    {
+      "sentence": "We had ___ great time.",
+      "answer": "a",
+      "why": "We say 'have a great time'.",
+      "hindi": "a great time"
+    },
+    {
+      "sentence": "She is ___ European.",
+      "answer": "a",
+      "why": "'European' starts with a 'you' sound.",
+      "hindi": "a European"
+    },
+    {
+      "sentence": "Give me ___ orange, please.",
+      "answer": "an",
+      "why": "'An' before a vowel sound.",
+      "hindi": "an orange"
+    },
+    {
+      "sentence": "___ moon looks bright tonight.",
+      "answer": "The",
+      "why": "There is only one moon.",
+      "hindi": "the moon"
+    },
+    {
+      "sentence": "My uncle is ___ army officer.",
+      "answer": "an",
+      "why": "'An' before a vowel sound.",
+      "hindi": "an army officer"
+    },
+    {
+      "sentence": "This is ___ best book I have read.",
+      "answer": "the",
+      "why": "Use 'the' with superlatives.",
+      "hindi": "the best"
+    },
+    {
+      "sentence": "She found ___ useful website.",
+      "answer": "a",
+      "why": "'Useful' starts with a 'you' sound.",
+      "hindi": "a useful"
+    },
+    {
+      "sentence": "He is ___ Indian.",
+      "answer": "an",
+      "why": "'Indian' starts with a vowel sound.",
+      "hindi": "an Indian"
+    },
+    {
+      "sentence": "We went to ___ cinema last night.",
+      "answer": "the",
+      "why": "We say 'go to the cinema'.",
+      "hindi": "the cinema"
+    },
+    {
+      "sentence": "I need ___ X-ray of my hand.",
+      "answer": "an",
+      "why": "'X' is said 'eks', starting with a vowel sound.",
+      "hindi": "'एक्स' ध्वनि, इसलिए an"
+    }
+  ],
+  "confusing": [
+    {
+      "sentence": "___ going to the market.",
+      "answer": "They're",
+      "options": [
+        "They're",
+        "Their",
+        "There"
+      ],
+      "why": "They're = they are.",
+      "hindi": "They're = they are (वे हैं)"
+    },
+    {
+      "sentence": "Put the bag over ___.",
+      "answer": "there",
+      "options": [
+        "there",
+        "their",
+        "they're"
+      ],
+      "why": "There = in that place.",
+      "hindi": "there = वहाँ"
+    },
+    {
+      "sentence": "This is ___ house.",
+      "answer": "their",
+      "options": [
+        "their",
+        "there",
+        "they're"
+      ],
+      "why": "Their = belonging to them.",
+      "hindi": "their = उनका"
+    },
+    {
+      "sentence": "___ welcome!",
+      "answer": "You're",
+      "options": [
+        "You're",
+        "Your"
+      ],
+      "why": "You're = you are.",
+      "hindi": "You're = you are (आप हैं)"
+    },
+    {
+      "sentence": "Is this ___ phone?",
+      "answer": "your",
+      "options": [
+        "your",
+        "you're"
+      ],
+      "why": "Your = belonging to you.",
+      "hindi": "your = तुम्हारा"
+    },
+    {
+      "sentence": "___ raining today.",
+      "answer": "It's",
+      "options": [
+        "It's",
+        "Its"
+      ],
+      "why": "It's = it is.",
+      "hindi": "It's = it is (यह है)"
+    },
+    {
+      "sentence": "The dog wagged ___ tail.",
+      "answer": "its",
+      "options": [
+        "its",
+        "it's"
+      ],
+      "why": "Its = belonging to it.",
+      "hindi": "its = उसका"
+    },
+    {
+      "sentence": "She is taller ___ me.",
+      "answer": "than",
+      "options": [
+        "than",
+        "then"
+      ],
+      "why": "Than is used to compare.",
+      "hindi": "तुलना — than"
+    },
+    {
+      "sentence": "Finish your work, ___ you can play.",
+      "answer": "then",
+      "options": [
+        "then",
+        "than"
+      ],
+      "why": "Then = after that.",
+      "hindi": "then = फिर"
+    },
+    {
+      "sentence": "Can you ___ me your pen?",
+      "answer": "lend",
+      "options": [
+        "lend",
+        "borrow"
+      ],
+      "why": "Lend = give for a short time.",
+      "hindi": "lend = उधार देना"
+    },
+    {
+      "sentence": "May I ___ your pen?",
+      "answer": "borrow",
+      "options": [
+        "borrow",
+        "lend"
+      ],
+      "why": "Borrow = take for a short time.",
+      "hindi": "borrow = उधार लेना"
+    },
+    {
+      "sentence": "Please be ___ in the library.",
+      "answer": "quiet",
+      "options": [
+        "quiet",
+        "quite"
+      ],
+      "why": "Quiet = making little noise.",
+      "hindi": "quiet = शांत"
+    },
+    {
+      "sentence": "The test was ___ easy.",
+      "answer": "quite",
+      "options": [
+        "quite",
+        "quiet"
+      ],
+      "why": "Quite = fairly, very.",
+      "hindi": "quite = काफ़ी"
+    },
+    {
+      "sentence": "Don't ___ your keys.",
+      "answer": "lose",
+      "options": [
+        "lose",
+        "loose"
+      ],
+      "why": "Lose = not be able to find.",
+      "hindi": "lose = खो देना"
+    },
+    {
+      "sentence": "These shoes are too ___.",
+      "answer": "loose",
+      "options": [
+        "loose",
+        "lose"
+      ],
+      "why": "Loose = not tight.",
+      "hindi": "loose = ढीला"
+    },
+    {
+      "sentence": "Can you give me some ___?",
+      "answer": "advice",
+      "options": [
+        "advice",
+        "advise"
+      ],
+      "why": "Advice is the noun.",
+      "hindi": "advice = सलाह (संज्ञा)"
+    },
+    {
+      "sentence": "I ___ you to rest.",
+      "answer": "advise",
+      "options": [
+        "advise",
+        "advice"
+      ],
+      "why": "Advise is the verb.",
+      "hindi": "advise = सलाह देना (क्रिया)"
+    },
+    {
+      "sentence": "Please ___ my apology.",
+      "answer": "accept",
+      "options": [
+        "accept",
+        "except"
+      ],
+      "why": "Accept = take or agree to.",
+      "hindi": "accept = स्वीकार करना"
+    },
+    {
+      "sentence": "Everyone came ___ Ravi.",
+      "answer": "except",
+      "options": [
+        "except",
+        "accept"
+      ],
+      "why": "Except = not including.",
+      "hindi": "except = को छोड़कर"
+    },
+    {
+      "sentence": "Rain can ___ our plans.",
+      "answer": "affect",
+      "options": [
+        "affect",
+        "effect"
+      ],
+      "why": "Affect is usually the verb.",
+      "hindi": "affect = असर डालना"
+    },
+    {
+      "sentence": "The medicine had a good ___.",
+      "answer": "effect",
+      "options": [
+        "effect",
+        "affect"
+      ],
+      "why": "Effect is usually the noun.",
+      "hindi": "effect = असर"
+    },
+    {
+      "sentence": "I ___ the answer.",
+      "answer": "know",
+      "options": [
+        "know",
+        "no",
+        "now"
+      ],
+      "why": "Know = have information.",
+      "hindi": "know = जानना"
+    },
+    {
+      "sentence": "I will go ___.",
+      "answer": "too",
+      "options": [
+        "too",
+        "to",
+        "two"
+      ],
+      "why": "Too = also.",
+      "hindi": "too = भी"
+    },
+    {
+      "sentence": "I have ___ brothers.",
+      "answer": "two",
+      "options": [
+        "two",
+        "to",
+        "too"
+      ],
+      "why": "Two = the number 2.",
+      "hindi": "two = दो"
+    },
+    {
+      "sentence": "Let's go ___ the park.",
+      "answer": "to",
+      "options": [
+        "to",
+        "too",
+        "two"
+      ],
+      "why": "To shows direction.",
+      "hindi": "to = की ओर"
+    },
+    {
+      "sentence": "___ is your bag?",
+      "answer": "Where",
+      "options": [
+        "Where",
+        "Were",
+        "Wear"
+      ],
+      "why": "Where asks about place.",
+      "hindi": "where = कहाँ"
+    },
+    {
+      "sentence": "They ___ at home yesterday.",
+      "answer": "were",
+      "options": [
+        "were",
+        "where",
+        "wear"
+      ],
+      "why": "Were is the past of 'are'.",
+      "hindi": "were = थे"
+    },
+    {
+      "sentence": "What will you ___ to the party?",
+      "answer": "wear",
+      "options": [
+        "wear",
+        "where",
+        "were"
+      ],
+      "why": "Wear = put on clothes.",
+      "hindi": "wear = पहनना"
+    },
+    {
+      "sentence": "I can ___ the music.",
+      "answer": "hear",
+      "options": [
+        "hear",
+        "here"
+      ],
+      "why": "Hear = listen with ears.",
+      "hindi": "hear = सुनना"
+    },
+    {
+      "sentence": "Come ___, please.",
+      "answer": "here",
+      "options": [
+        "here",
+        "hear"
+      ],
+      "why": "Here = in this place.",
+      "hindi": "here = यहाँ"
+    },
+    {
+      "sentence": "Have you ___ the new film?",
+      "answer": "seen",
+      "options": [
+        "seen",
+        "saw"
+      ],
+      "why": "Use 'seen' after have/has.",
+      "hindi": "have/has के बाद seen (देखा है)"
+    },
+    {
+      "sentence": "I ___ him yesterday.",
+      "answer": "saw",
+      "options": [
+        "saw",
+        "seen"
+      ],
+      "why": "Saw is the simple past.",
+      "hindi": "saw = देखा (भूतकाल)"
+    }
+  ]
+}

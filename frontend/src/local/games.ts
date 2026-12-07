@@ -43,6 +43,14 @@ export const GAMES: GameDef[] = [
   g('sentence-rearrangement', 18, 'Sentence Rearrangement', 'वाक्य क्रम', 'Put the words in the right order.', 'tiles', 'all', 5, 'rearrange', 1500),
   g('vocabulary-speed-test', 19, 'Vocabulary Speed Test', 'शब्दावली स्पीड टेस्ट', 'How many meanings can you get in 60 seconds?', 'choice', 'all', 5, 'vocabulary', 3000),
   g('grammar-treasure-hunt', 20, 'Grammar Treasure Hunt', 'व्याकरण खज़ाना खोज', 'Answer at each stop on the map to find the treasure.', 'treasure', 'all', 5, 'grammar', 1500),
+  // More word games (built on the device; the 'words' feed only keeps the shared data endpoint working)
+  g('idioms', 21, 'Idioms', 'मुहावरे', 'Learn everyday English idioms and what they mean.', 'device', 'all', 3, 'words', 1500),
+  g('phrasal-verbs', 22, 'Phrasal Verbs', 'फ़्रेज़ल वर्ब', 'Give up, look after, find out: learn the meaning and use.', 'device', 'all', 3, 'words', 1500),
+  g('preposition-pop', 23, 'Preposition Pop', 'सही प्रीपोज़िशन', 'In, on or at? Pick the right preposition.', 'device', 'all', 3, 'words', 1500),
+  g('article-check', 24, 'Article Check', 'a, an या the', 'Choose a, an or the.', 'device', 'all', 3, 'words', 1500),
+  g('confusing-words', 25, 'Confusing Words', 'उलझन वाले शब्द', 'Their or there? Lose or loose? Choose the right word.', 'device', 'all', 3, 'words', 1500),
+  g('word-rescue', 26, 'Word Rescue', 'शब्द बचाओ', 'Guess the word letter by letter before your hearts run out.', 'device', 'all', 3, 'words', 1000),
+  g('sentence-sprint', 27, 'Sentence Sprint', 'वाक्य दौड़', 'Type everyday sentences quickly and correctly.', 'device', 'all', 3, 'words', 1000),
   // Kids Zone activities (not part of the 20, but earn stars and count for missions)
   g('kids-cards', 101, 'Learn with pictures', 'चित्रों से सीखो', 'Tap each picture to hear its name.', 'kids', 'kids', 1, 'pictures', 100),
   g('kids-picture-quiz', 102, 'Picture Quiz', 'चित्र क्विज़', 'Hear a word and tap the right picture.', 'kids', 'kids', 3, 'pictures', 1000),
