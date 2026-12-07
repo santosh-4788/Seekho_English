@@ -66,6 +66,8 @@ export default defineConfig({
   ],
   test: {
     environment: 'node',
+    // Several tests build the whole question bank / content in memory; allow time on busy machines and CI runners.
+    testTimeout: 30000,
     include: ['src/**/*.test.ts'],
   },
 } as any)

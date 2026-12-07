@@ -32,9 +32,9 @@ describe.skipIf(!existsSync(join(dir, 'meta.json')))('bulk dictionary (real file
     const text = JSON.stringify(res)
     expect(text).toContain('direction')
     const word = await call('/api/dictionary/words/dire')
-    expect(JSON.stringify(word)).toContain('निराश')
+    expect(JSON.stringify(word)).toContain('गंभीर')
   })
   it('searches Hindi', async () => {
-    expect(JSON.stringify(await call('/api/dictionary/search?q=' + encodeURIComponent('निराश')))).toMatch(/desperate|dire|hopeless/i)
+    expect(JSON.stringify(await call('/api/dictionary/search?q=' + encodeURIComponent('शुभ रात्रि')))).toMatch(/good night/i)
   })
 })

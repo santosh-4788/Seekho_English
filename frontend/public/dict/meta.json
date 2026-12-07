@@ -1,11 +1,11 @@
 {
- "entries": 129725,
+ "entries": 129716,
  "sources": [
   {
    "name": "FreeDict English–Hindi 1.6",
    "licence": "GPL-2.0-or-later",
    "url": "https://freedict.org/",
-   "entries": 30637
+   "entries": 30590
   },
   {
    "name": "Open English WordNet 2024",
@@ -17,7 +17,7 @@
    "name": "Wiktionary (Hindi entries, via kaikki.org)",
    "licence": "CC BY-SA 4.0",
    "url": "https://kaikki.org/dictionary/Hindi/",
-   "entries": 25224
+   "entries": 25220
   }
  ]
 }

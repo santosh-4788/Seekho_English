@@ -55,8 +55,9 @@ export function kids(): Promise<KidsContent> {
     return {
       mascot: { name: m.name, hindiName: m.hindiName, kind: m.kind, greetings: (m.greetings ?? []).map(line), praise: (m.praise ?? []).map(line), encourage: (m.encourage ?? []).map(line) },
       themes: (k.themes ?? []).map((t: any) => ({ // eslint-disable-line @typescript-eslint/no-explicit-any
-        slug: t.slug, title: t.title, hindiTitle: t.hindiTitle, emoji: t.emoji, ages: t.ages,
-        items: (t.items ?? []).map((i: any) => ({ word: i.word, emoji: i.emoji, hindi: i.hindi, sentence: i.sentence })), // eslint-disable-line @typescript-eslint/no-explicit-any
+        slug: t.slug, title: t.title, hindiTitle: t.hindiTitle, emoji: t.emoji, ages: t.ages, pictureGames: t.pictureGames !== false,
+        // color (real colour swatch) and shape (drawn shape) are optional and must be passed through
+        items: (t.items ?? []).map((i: any) => ({ word: i.word, emoji: i.emoji, hindi: i.hindi, sentence: i.sentence, ...(i.color ? { color: i.color } : {}), ...(i.shape ? { shape: i.shape } : {}) })), // eslint-disable-line @typescript-eslint/no-explicit-any
       })),
       stories: (k.stories ?? []).map((s: any) => ({ // eslint-disable-line @typescript-eslint/no-explicit-any
         slug: s.slug, title: s.title, hindiTitle: s.hindiTitle, ages: s.ages, emoji: s.emoji,

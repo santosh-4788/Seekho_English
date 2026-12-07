@@ -1,0 +1,86 @@
+{
+  "_readme": "Preferred Hindi meanings for common words and phrases in the bulk dictionary (tools/build-dictionary.py). The first meaning of the word's first sense becomes this list; other meanings stay after it.",
+  "good night": [
+    "शुभ रात्रि",
+    "शब बख़ैर"
+  ],
+  "good morning": [
+    "सुप्रभात",
+    "नमस्ते"
+  ],
+  "good evening": [
+    "शुभ संध्या",
+    "नमस्ते"
+  ],
+  "good afternoon": [
+    "नमस्ते",
+    "नमस्कार"
+  ],
+  "hello": [
+    "नमस्ते",
+    "हेलो",
+    "प्रणाम"
+  ],
+  "hi": [
+    "नमस्ते",
+    "हाय"
+  ],
+  "bye": [
+    "अलविदा",
+    "फिर मिलेंगे"
+  ],
+  "goodbye": [
+    "अलविदा",
+    "फिर मिलेंगे",
+    "नमस्ते"
+  ],
+  "please": [
+    "कृपया",
+    "प्लीज़"
+  ],
+  "sorry": [
+    "माफ़ कीजिए",
+    "क्षमा करें",
+    "सॉरी"
+  ],
+  "thank you": [
+    "धन्यवाद",
+    "शुक्रिया"
+  ],
+  "thanks": [
+    "धन्यवाद",
+    "शुक्रिया"
+  ],
+  "welcome": [
+    "स्वागत",
+    "आपका स्वागत है"
+  ],
+  "congratulations": [
+    "बधाई हो",
+    "बधाई",
+    "शुभकामनाएँ"
+  ],
+  "excuse me": [
+    "माफ़ कीजिए",
+    "सुनिए"
+  ],
+  "yes": [
+    "हाँ",
+    "जी हाँ"
+  ],
+  "no": [
+    "नहीं",
+    "जी नहीं"
+  ],
+  "okay": [
+    "ठीक है"
+  ],
+  "ok": [
+    "ठीक है"
+  ],
+  "dire": [
+    "गंभीर",
+    "भयंकर",
+    "बेहद ख़राब"
+  ]
+}

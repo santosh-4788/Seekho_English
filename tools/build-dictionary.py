@@ -32,6 +32,21 @@ def hindi_key(s):   # identical to content.ts hindiKey / C# HindiText.Key
     d = unicodedata.normalize('NFD', s).replace('़', '').replace('ँ', 'ं')
     return re.sub(r'\s+', ' ', unicodedata.normalize('NFC', d).replace('।', ' ').strip().lower())
 
+NUKTA_OK = set('कखगजडढफयनर')
+def clean_hindi(h):
+    # FreeDict notes: {…} and the source's mismatched {…) both become a bracketed note: इक्का{ताश का) → इक्का (ताश का)
+    h = re.sub(r'\{([^})]*)[})]', lambda m: ' (' + m.group(1).strip() + ') ', h.replace('~', ' ')).replace('{', ' (').replace('}', '')
+    h = re.sub(r'\s+', ' ', h).strip(' ,;')
+    if not h or re.search(r'[A-Za-z]', h):
+        return None
+    for i, ch in enumerate(h):           # a nukta may only follow क ख ग ज ड ढ फ (and rarely य न र)
+        if ch == '\u093C' and (i == 0 or h[i - 1] not in NUKTA_OK):
+            return None
+    return h
+def clean_list(hs):
+    return list(dict.fromkeys(x for x in (clean_hindi(h) for h in hs) if x))
+has_nukta = lambda h: '\u093C' in unicodedata.normalize('NFD', h)
+
 def good_word(w):
     return bool(WORD_OK.match(w)) and len(w.split()) <= 3
 
@@ -51,8 +66,9 @@ for _, el in ET.iterparse(tei_path, events=('end',)):
         for sense in el.findall(f'{ns}sense'):
             hi = [q.text.strip() for c in sense.findall(f"{ns}cit[@type='trans']") for q in c.findall(f'{ns}quote') if q.text and q.text.strip()]
             ex = next((q.text.strip() for c in sense.findall(f"{ns}cit[@type='example']") for q in c.findall(f'{ns}quote') if q.text), None)
+            hi = clean_list(hi)
             if hi:
-                entries[w.lower()].append({'w': w, 'p': pos, 'h': list(dict.fromkeys(hi))[:6], 'd': None, 'x': ex, 's': [], 'a': [], 'src': 'freedict'})
+                entries[w.lower()].append({'w': w, 'p': pos, 'h': hi[:6], 'd': None, 'x': ex, 's': [], 'a': [], 'src': 'freedict'})
                 counts['freedict'] += 1
     el.clear()
 
@@ -119,7 +135,9 @@ with open(kaikki_path, encoding='utf-8') as f:
                     if hw not in hindi_extra[c]:
                         hindi_extra[c].append(hw)
 for w, his in hindi_extra.items():
-    his = sorted(his, key=len)[:6]
+    his = sorted(clean_list(his), key=lambda h: (has_nukta(h), len(h)))[:6]
+    if not his:
+        continue
     have = entries.get(w)
     if have:
         first = next((e for e in have if e['src'] == 'wordnet' and not e['h']), None)
@@ -136,7 +154,11 @@ for w, his in hindi_extra.items():
 
 # ---------------------------------------------------------------- Hindi through synonyms
 # A WordNet sense with no Hindi of its own borrows the Hindi of a synonym from the same synset (same meaning).
-hindi_of = {k: next((e['h'] for e in v if e['h']), None) for k, v in entries.items()}
+senses_of = defaultdict(int)
+for w0, _p0, ss in lex:
+    senses_of[w0.lower()] += len(ss)
+# own Hindi only (FreeDict / Wiktionary), and only for words with exactly one meaning, so "blue" (sad / colour) never lends नीला
+hindi_of = {k: next((e['h'] for e in v if e['h']), None) for k, v in entries.items() if senses_of.get(k, 0) == 1}
 borrowed = 0
 for key, rows in entries.items():
     for r in rows:
@@ -147,6 +169,15 @@ for key, rows in entries.items():
                     r['h'] = h[:3]; borrowed += 1
                     break
 counts['via_synonym'] = borrowed
+
+# ---------------------------------------------------------------- preferred meanings for common words
+ov_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'dictionary-overrides.json')
+if os.path.exists(ov_path):
+    for w, preferred in json.load(open(ov_path, encoding='utf-8')).items():
+        if w.startswith('_') or w not in entries:
+            continue
+        first = entries[w][0]
+        first['h'] = list(dict.fromkeys(preferred + first['h']))[:6]
 
 # ---------------------------------------------------------------- write chunks
 def en_chunk(key):

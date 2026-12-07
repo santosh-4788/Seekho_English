@@ -64,3 +64,15 @@ describe('new kids game questions', () => {
     }
   })
 })
+
+describe('kids content through the app', () => {
+  it('keeps colour swatches, drawn shapes and the learn-only flag', async () => {
+    const reg = await (await localFetch('/api/auth/login', { method: 'POST', headers: {}, body: JSON.stringify({ userName: 'parent', password: 'Family-2026' }) })).json()
+    const c = await (await localFetch('/api/kids/content', { method: 'GET', headers: { Authorization: `Bearer local.${reg.user.id}` } })).json()
+    const theme = (slug: string) => c.themes.find((t: { slug: string }) => t.slug === slug)
+    expect(theme('shapes').items.find((i: { word: string }) => i.word === 'cross').shape).toBe('cross')
+    expect(theme('colours').items.find((i: { word: string }) => i.word === 'red').color).toBe('#ef4444')
+    expect(theme('states').pictureGames).toBe(false)
+    expect(theme('animals').pictureGames).toBe(true)
+  })
+})
