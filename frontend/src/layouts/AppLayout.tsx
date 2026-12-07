@@ -183,7 +183,7 @@ export function AppLayout() {
               <NavLink to={n.to} onClick={() => setMoreOpen(false)}
                 className={({ isActive }) => cx('flex min-w-0 items-center gap-2.5 rounded-xl px-3 py-3 text-sm font-medium ring-1',
                   isActive ? 'bg-brand-50 text-brand-700 ring-brand-200 dark:bg-brand-900/40 dark:text-brand-200 dark:ring-brand-800' : 'ring-slate-200 dark:ring-slate-700')}>
-                <span className={cx('flex h-8 w-8 shrink-0 items-center justify-center rounded-lg', TONE[n.group ?? ''])}><n.icon className="h-4 w-4" /></span><span className="truncate">{n.label}</span>
+                <span className={cx('flex h-8 w-8 shrink-0 items-center justify-center rounded-lg', TONE[n.group ?? ''])}><n.icon className="h-4 w-4" /></span><span className="leading-tight">{n.label}</span>
               </NavLink>
             </div>
           ))}

@@ -132,31 +132,31 @@ function Board({ kind, background, onDone, title }: { kind: 'draw' | 'colour'; b
   const tools: [Tool, typeof Brush, string][] = [['brush', Brush, 'Brush'], ['fill', PaintBucket, 'Fill'], ['eraser', Eraser, 'Eraser'], ['stamp', ImagePlus, 'Stickers']]
   return (
     <div className="space-y-3">
-      <div className="flex flex-wrap items-center gap-2 rounded-3xl bg-white p-3 shadow dark:bg-slate-800">
+      <div className="flex flex-wrap items-center gap-1.5 rounded-3xl bg-white p-2 shadow dark:bg-slate-800 sm:gap-2 sm:p-3">
         {tools.map(([k, Icon, label]) => (
           <button key={k} onClick={() => setTool(k)} aria-pressed={tool === k}
-            className={cx('flex h-12 items-center gap-1.5 rounded-2xl px-3 text-base font-bold', tool === k ? 'bg-brand-600 text-white' : 'bg-slate-100 dark:bg-slate-700')}><Icon className="h-5 w-5" />{label}</button>
+            className={cx('flex h-10 items-center gap-1 rounded-2xl px-2.5 text-sm font-bold sm:h-12 sm:gap-1.5 sm:px-3 sm:text-base', tool === k ? 'bg-brand-600 text-white' : 'bg-slate-100 dark:bg-slate-700')}><Icon className="h-5 w-5" />{label}</button>
         ))}
         <span className="mx-1 h-8 w-px bg-slate-200 dark:bg-slate-600" />
         {SIZES.map((s) => (
           <button key={s} onClick={() => setSize(s)} aria-label={`Size ${s}`} aria-pressed={size === s}
-            className={cx('flex h-12 w-12 items-center justify-center rounded-2xl', size === s ? 'bg-brand-100 ring-2 ring-brand-500 dark:bg-brand-900/50' : 'bg-slate-100 dark:bg-slate-700')}>
+            className={cx('flex h-10 w-10 items-center justify-center rounded-2xl sm:h-12 sm:w-12', size === s ? 'bg-brand-100 ring-2 ring-brand-500 dark:bg-brand-900/50' : 'bg-slate-100 dark:bg-slate-700')}>
             <span className="rounded-full bg-slate-800 dark:bg-slate-100" style={{ width: s / 1.4 + 4, height: s / 1.4 + 4 }} />
           </button>
         ))}
         <span className="flex-1" />
-        <button onClick={undo} className="flex h-12 items-center gap-1 rounded-2xl bg-slate-100 px-3 font-bold dark:bg-slate-700"><Undo2 className="h-5 w-5" />Undo</button>
-        <button onClick={() => { remember(); reset() }} className="flex h-12 items-center gap-1 rounded-2xl bg-slate-100 px-3 font-bold dark:bg-slate-700"><RotateCcw className="h-5 w-5" />Start again</button>
+        <button onClick={undo} className="flex h-10 items-center gap-1 rounded-2xl bg-slate-100 px-2.5 text-sm font-bold dark:bg-slate-700 sm:h-12 sm:px-3 sm:text-base"><Undo2 className="h-5 w-5" />Undo</button>
+        <button onClick={() => { remember(); reset() }} className="flex h-10 items-center gap-1 rounded-2xl bg-slate-100 px-2.5 text-sm font-bold dark:bg-slate-700 sm:h-12 sm:px-3 sm:text-base"><RotateCcw className="h-5 w-5" />Clear</button>
       </div>
       {tool === 'stamp' ? (
-        <div className="flex flex-wrap gap-2 rounded-3xl bg-white p-3 shadow dark:bg-slate-800">
+        <div className="grid grid-cols-6 justify-items-center gap-1.5 rounded-3xl bg-white p-2 shadow dark:bg-slate-800 sm:flex sm:flex-wrap sm:gap-2 sm:p-3">
           {STAMPS.map((s) => <button key={s} onClick={() => setStamp(s)} aria-pressed={stamp === s} className={cx('h-12 w-12 rounded-2xl text-3xl', stamp === s ? 'bg-brand-100 ring-2 ring-brand-500' : 'bg-slate-100 dark:bg-slate-700')}>{s}</button>)}
         </div>
       ) : (
-        <div className="flex flex-wrap gap-2 rounded-3xl bg-white p-3 shadow dark:bg-slate-800" role="radiogroup" aria-label="Colours">
+        <div className="grid grid-cols-8 justify-items-center gap-1.5 rounded-3xl bg-white p-2 shadow dark:bg-slate-800 sm:flex sm:flex-wrap sm:gap-2 sm:p-3" role="radiogroup" aria-label="Colours">
           {COLOURS.map((c) => (
             <button key={c} role="radio" aria-checked={colour === c} aria-label={c} onClick={() => { setColour(c); if (tool === 'eraser') setTool('brush') }}
-              className={cx('h-11 w-11 rounded-full border-2 border-white shadow ring-2', colour === c ? 'scale-110 ring-slate-900 dark:ring-white' : 'ring-slate-200 dark:ring-slate-600')} style={{ background: c }} />
+              className={cx('h-9 w-9 rounded-full border-2 border-white shadow ring-2 sm:h-11 sm:w-11', colour === c ? 'scale-110 ring-slate-900 dark:ring-white' : 'ring-slate-200 dark:ring-slate-600')} style={{ background: c }} />
           ))}
         </div>
       )}
@@ -202,10 +202,9 @@ export function KidsDrawPage() {
   if (result) return <KidsShell title="Draw and paint"><Done dataUrl={result} kind="draw" onAgain={() => { setResult(null); setRound(round + 1); rec.restart() }} /></KidsShell>
   return (
     <KidsShell title="Draw and paint">
-      <div className="mb-3 flex flex-wrap gap-2">
-        <span className="rounded-full bg-brand-600 px-4 py-2 font-bold text-white">🖌️ Draw and paint</span>
-        <Link to="/kids/colour" className="rounded-full bg-white px-4 py-2 font-bold shadow dark:bg-slate-800">🖍️ Colouring pages</Link>
-        <Link to="/kids/drawings" className="rounded-full bg-white px-4 py-2 font-bold shadow dark:bg-slate-800">🖼️ My drawings</Link>
+      <div className="mb-3 flex flex-wrap gap-2 text-sm sm:text-base">
+        <Link to="/kids/colour" className="rounded-full bg-white px-3 py-1.5 font-bold shadow dark:bg-slate-800 sm:px-4 sm:py-2">🖍️ Colouring pages</Link>
+        <Link to="/kids/drawings" className="rounded-full bg-white px-3 py-1.5 font-bold shadow dark:bg-slate-800 sm:px-4 sm:py-2">🖼️ My drawings</Link>
       </div>
       <Board key={round} kind="draw" title="Drawing board" onDone={(url) => { setResult(url); void rec.save({ score: 100, maxScore: 100, correct: 1, total: 1, context: 'free' }) }} />
     </KidsShell>
@@ -388,7 +387,7 @@ function Tracer({ ch, hint, young, onFinished, onNext, onPick }: { ch: string; h
     }
     const coverage = letter ? covered / letter : 0
     const off = inkPx ? outside / inkPx : 1
-    let s = coverage >= 0.8 ? 3 : coverage >= 0.62 ? 2 : coverage >= 0.45 ? 1 : 0
+    let s = coverage >= 0.7 ? 3 : coverage >= 0.52 ? 2 : coverage >= 0.38 ? 1 : 0   // generous: little fingers, thick letters
     if (off > 0.45) s = Math.min(s, 1)
     setStars(s)
     onFinished(s)

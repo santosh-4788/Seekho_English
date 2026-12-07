@@ -40,6 +40,13 @@ body {
 }
 @media print { body { background: white; } }
 
+/* Tab rows: never wider than the screen; scroll sideways on small phones; one-line labels; no visible scrollbar. */
+[role="tablist"] { max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+[role="tablist"]::-webkit-scrollbar { display: none; }
+[role="tablist"] > * { flex-shrink: 0; white-space: nowrap; }
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
 /* Thin, unobtrusive scrollbars for side panels. */
 .scroll-thin { scrollbar-width: thin; scrollbar-color: rgb(148 163 184 / 0.4) transparent; }
 

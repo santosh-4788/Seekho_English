@@ -3,7 +3,7 @@ import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { Bot, BookOpen, Briefcase, CircleCheck, Flag, History, Lightbulb, MessagesSquare, Mic2, Sparkles, Theater, Trash2, Volume2, VolumeX } from 'lucide-react'
 import { useAuth } from '../../context/AuthContext'
 import { useToast } from '../../context/ToastContext'
-import { api } from '../../services/api'
+import { api, LOCAL_MODE } from '../../services/api'
 import { say, stopSaying, useSpeechCapabilities } from '../../features/speech/speech'
 import type { ReplyResponse, ScenarioSummary, SpeakingAssessment, SpeakingMessage, SpeakingSession, SpeakingSessionSummary, SpeechCapabilities } from '../../services/types'
 import { Badge, Button, Card, EmptyState, ErrorState, Modal, PageHeader, Skeleton, cx, formatDateTime } from '../../components/ui'
@@ -23,9 +23,9 @@ export function CapabilityPanel({ caps }: { caps: SpeechCapabilities }) {
   return (
     <Card className="mb-5 text-sm">
       <ul className="grid gap-1.5 md:grid-cols-2">
-        {row(caps.aiTutor, 'Tutor', `AI conversation on this server (${caps.aiModel}).`, 'Basic tutor — follows each topic’s questions and corrects common mistakes. (An admin can add a free local AI model for open conversation.)')}
+        {row(caps.aiTutor, 'Tutor', `AI conversation on this server (${caps.aiModel}).`, LOCAL_MODE ? 'Built-in tutor — follows each topic’s questions and corrects common mistakes.' : 'Basic tutor — follows each topic’s questions and corrects common mistakes. (An admin can add a free local AI model for open conversation.)')}
         {row(caps.grammarChecker === 'languagetool', 'Grammar check', 'LanguageTool on this server.', 'Built-in checker for common mistakes made by Hindi speakers.')}
-        {row(caps.serverRecognition, 'Speaking', 'Speech recognition on this server — your voice never leaves it.', caps.browserRecognitionAllowed ? 'Not installed on the server. You can type, or opt in to your browser’s recogniser.' : 'Not installed on the server. Please type your answers.')}
+        {row(caps.serverRecognition, 'Speaking', 'Speech recognition on this server — your voice never leaves it.', caps.browserRecognitionAllowed ? (LOCAL_MODE ? 'Type your answers, or turn on your browser’s speech recogniser.' : 'Not installed on the server. You can type, or opt in to your browser’s recogniser.') : (LOCAL_MODE ? 'Please type your answers.' : 'Not installed on the server. Please type your answers.'))}
         {row(caps.serverVoice, 'Voices', 'Natural voices from this server.', 'Your device’s built-in voice.')}
       </ul>
     </Card>
