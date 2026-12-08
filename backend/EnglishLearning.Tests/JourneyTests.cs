@@ -32,7 +32,7 @@ public class JourneyTests : IDisposable
         Assert.Equal(Enumerable.Range(1, c.Entries.Count), c.Entries.Select(e => e.Session.Number));
         Assert.All(c.Entries, e => Assert.Equal($"s{e.Session.Number:000}", e.Session.Id));
         var ready = c.Entries.Where(e => e.Full is not null).ToList();
-        Assert.Equal(Enumerable.Range(1, 10).Select(n => $"s{n:000}"), ready.Select(e => e.Session.Id));
+        Assert.Equal(Enumerable.Range(1, 103).Select(n => $"s{n:000}"), ready.Select(e => e.Session.Id));
         Assert.All(ready, e => Assert.Empty(JourneyContent.SessionProblems(e.Full!)));
     }
 
@@ -43,7 +43,7 @@ public class JourneyTests : IDisposable
         var o = await a.GetJsonAsync<JourneyOverviewDto>("/api/journey");
         Assert.Equal("s001", o.Current!.Id);
         Assert.Equal("locked", Cards(o)[1].Status);
-        Assert.Equal("coming-soon", Cards(o)[^1].Status);
+        Assert.Equal("locked", Cards(o)[^1].Status);
         Assert.Equal(HttpStatusCode.Forbidden, (await a.GetAsync("/api/journey/sessions/s002")).StatusCode);
 
         var view = await a.GetJsonAsync<JsonElement>("/api/journey/sessions/s001");
@@ -77,6 +77,8 @@ public class JourneyTests : IDisposable
         Assert.Equal(3, Cards(o)[0].Attempts);
         Assert.False(Cards(o)[0].MarkedRevision);
         Assert.Equal("s002", o.Current!.Id);
+        var s2 = await a.GetJsonAsync<JsonElement>("/api/journey/sessions/s002");
+        Assert.Equal(1, s2.GetProperty("recap").GetProperty("number").GetInt32());
         Assert.Equal(HttpStatusCode.OK, (await a.GetAsync("/api/journey/sessions/s001")).StatusCode);
 
         var dash = await a.GetJsonAsync<DashboardDto>("/api/dashboard");

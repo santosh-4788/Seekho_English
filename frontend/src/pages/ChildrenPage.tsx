@@ -4,7 +4,9 @@ import { useAuth } from '../context/AuthContext'
 import { api, ApiError } from '../services/api'
 import type { ChildReport, ChildSummary } from '../services/types'
 import { Avatar } from '../components/Avatar'
-import { Card, EmptyState, ErrorState, PageHeader, Skeleton, formatDateTime } from '../components/ui'
+import { Badge, Button, Card, EmptyState, ErrorState, Input, PageHeader, Skeleton, formatDateTime } from '../components/ui'
+import { useToast } from '../context/ToastContext'
+import type { JourneyOverview } from '../services/types'
 import { describeKey } from '../features/practice/content'
 import { DashboardView } from './DashboardPage'
 
@@ -34,6 +36,8 @@ export function ChildrenPage() {
               </button>
             ))}
           </div>
+          {child && <ChildControls key={child.id} id={child.id} goal={child.dashboard.dailyGoalXp} onSaved={load} />}
+          {child && <ChildJourney key={'j' + child.id} id={child.id} />}
           {child && <ChildReportView id={child.id} />}
           {child && <div className="mt-6"><DashboardView data={child.dashboard} hindi={hindi} readOnly /></div>}
         </>
@@ -93,5 +97,41 @@ function ChildReportView({ id }: { id: string }) {
         <ul className="mt-2 space-y-1 text-sm">{r.recent.slice(0, 8).map((a) => <li key={a.id} className="truncate">{describeKey(a.reference ?? a.activityType)} <span className="text-xs text-slate-500">+{a.xpEarned} XP</span></li>)}</ul>
       </Card>
     </div>
+  )
+}
+
+/** Parent controls: the child's daily goal (XP). */
+function ChildControls({ id, goal, onSaved }: { id: string; goal: number; onSaved: () => void }) {
+  const toast = useToast()
+  const [value, setValue] = useState(goal)
+  const [busy, setBusy] = useState(false)
+  const save = async () => {
+    setBusy(true)
+    try { await api(`/api/parent/children/${id}/goal`, { method: 'PUT', body: { dailyGoalXp: value } }); toast('Daily goal saved', 'success'); onSaved() }
+    catch (e) { toast((e as Error).message, 'error') } finally { setBusy(false) }
+  }
+  return (
+    <Card className="mb-4 flex flex-wrap items-end gap-3">
+      <label className="text-sm"><span className="block font-medium">Daily goal (XP)</span>
+        <Input type="number" min={10} max={200} step={5} value={value} onChange={(e) => setValue(Number(e.target.value))} className="mt-1 w-32" /></label>
+      <Button loading={busy} onClick={() => void save()}>Save goal</Button>
+      <p className="basis-full text-xs text-slate-500">About 10 XP is one short session. The child's private diary and mistakes are never shown here.</p>
+    </Card>
+  )
+}
+
+/** The child's learning journey: completed sessions and test scores. */
+function ChildJourney({ id }: { id: string }) {
+  const [o, setO] = useState<JourneyOverview | null>(null)
+  useEffect(() => { api<JourneyOverview>(`/api/parent/children/${id}/journey`).then(setO).catch(() => setO(null)) }, [id])
+  if (!o) return null
+  const done = o.levels.flatMap((l) => l.chapters.flatMap((c) => c.sessions)).filter((s) => s.status === 'completed')
+  return (
+    <Card className="mb-4">
+      <h2 className="font-semibold">Learning journey</h2>
+      <p className="text-sm text-slate-600 dark:text-slate-300">{o.completed} of {o.totalAll} sessions completed{o.current ? ` · now on session ${o.current.number}: ${o.current.title}` : ''}</p>
+      {done.length > 0 && <ul className="mt-2 flex flex-wrap gap-1.5">{done.slice(-12).map((s) => <li key={s.id}><Badge tone="green">{s.number}. {s.title} · {s.bestScore}%</Badge></li>)}</ul>}
+      {o.recentScores.length > 0 && <p className="mt-2 text-xs text-slate-500">Latest test: session {o.recentScores[0].number}, {o.recentScores[0].percent}% ({o.recentScores[0].passed ? 'passed' : 'not passed yet'})</p>}
+    </Card>
   )
 }

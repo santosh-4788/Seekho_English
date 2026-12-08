@@ -11,13 +11,15 @@ export const TABLES = [
   'pronunciation', 'gameScores', 'achievements', 'writing', 'assessments', 'goals', 'parentLinks', 'audit', 'kv',
   // version 2 (My Learning Journey): new tables only — existing tables and rows are never touched by an upgrade.
   'journey', 'journeyAttempts',
+  // version 3 (practice features): mistake history, private diary, log of thinking / picture / story practice.
+  'mistakes', 'diary', 'extrasLog',
 ] as const
 export type TableName = (typeof TABLES)[number]
 export interface Row { id: string; userId?: string; [k: string]: unknown }
 
 const DB_NAME = 'seekho-local-server'
-/** Raise by one whenever TABLES gains a table (1 = original, 2 = journey). */
-const DB_VERSION = 2
+/** Raise by one whenever TABLES gains a table (1 = original, 2 = journey, 3 = mistakes/diary/extras). */
+const DB_VERSION = 3
 let dbp: Promise<IDBPDatabase> | null = null
 function db() {
   dbp ??= openDB(DB_NAME, DB_VERSION, {

@@ -3,6 +3,7 @@ import { ArrowRight, Check, Delete, Volume2, X } from 'lucide-react'
 import { choices, shuffled, type RoundResult } from '../../features/games/games'
 import { say } from '../../features/speech/speech'
 import { Button, Card, Input, Skeleton, cx } from '../../components/ui'
+import { ARENA, ArenaGame } from './ArenaGames'
 
 /*
  * Seven word games for adults that build their rounds on the device (no server data needed):
@@ -10,7 +11,7 @@ import { Button, Card, Input, Skeleton, cx } from '../../components/ui'
  * Levels: 1 = shorter and easier, 3 = longer and harder. Scores are saved like every other game.
  */
 
-export const ADULT_EXTRA = new Set(['idioms', 'phrasal-verbs', 'preposition-pop', 'article-check', 'confusing-words', 'word-rescue', 'sentence-sprint'])
+export const ADULT_EXTRA = new Set(['idioms', 'phrasal-verbs', 'preposition-pop', 'article-check', 'confusing-words', 'word-rescue', 'sentence-sprint', ...Object.keys(ARENA)])
 
 interface Idiom { phrase: string; meaning: string; hindi: string; example: string }
 interface Phrasal { verb: string; meaning: string; hindi: string; example: string; answerInExample: string }
@@ -226,6 +227,7 @@ function SentenceSprint({ level, hindi, onFinish }: { level: number; hindi: bool
 }
 
 export function AdultExtraGame({ slug, level, hindi, onFinish }: { slug: string; level: number; hindi: boolean; onFinish: (r: RoundResult) => void }) {
+  if (slug in ARENA) return <ArenaGame slug={slug} level={level} hindi={hindi} onFinish={onFinish} />
   if (slug === 'word-rescue') return <WordRescue level={level} hindi={hindi} onFinish={onFinish} />
   if (slug === 'sentence-sprint') return <SentenceSprint level={level} hindi={hindi} onFinish={onFinish} />
   return <ChoiceGame slug={slug} level={level} hindi={hindi} onFinish={onFinish} />

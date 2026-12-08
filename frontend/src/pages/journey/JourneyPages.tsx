@@ -264,7 +264,7 @@ export function JourneySessionPage() {
 
       {step === 'learn' && (assessment
         ? <AssessmentIntro s={s} hindi={hindi.show} passMark={data.passMark} onStart={() => setStep('test')} />
-        : <LearnStep s={s} hindi={hindi.show} learned={!!p.learnedAt} onLearned={async () => {
+        : <LearnStep s={s} recap={data.recap ?? null} hindi={hindi.show} learned={!!p.learnedAt} onLearned={async () => {
           try { if (!p.learnedAt) await api(`/api/journey/sessions/${id}/learned`, { method: 'POST' }); reload(); setStep('practice') } catch (e) { toast((e as Error).message, 'error') }
         }} />)}
       {step === 'practice' && !assessment && <PracticeStep key={s.id} s={s} hindi={hindi.show} done={!!p.practiceDoneAt} required={data.requirePractice} onDone={async (correct, total) => {
@@ -304,11 +304,17 @@ function Block({ icon, title, hi, hindi, children, tone = 'brand' }: { icon: Rea
   )
 }
 
-function LearnStep({ s, hindi, learned, onLearned }: { s: JourneySession; hindi: boolean; learned: boolean; onLearned: () => Promise<void> }) {
+function LearnStep({ s, recap, hindi, learned, onLearned }: { s: JourneySession; recap: JourneySessionView['recap']; hindi: boolean; learned: boolean; onLearned: () => Promise<void> }) {
   const saved = useSavedTerms()
   const [busy, setBusy] = useState(false)
   return (
     <div className="space-y-4">
+      {recap && (
+        <Card className="bg-amber-50/70 dark:bg-amber-900/10">
+          <p className="flex items-center gap-2 text-sm font-semibold text-amber-800 dark:text-amber-200"><RotateCcw className="h-4 w-4" />Quick recap — Session {recap.number}: {recap.title}{hindi && <span className="font-normal" lang="hi"> · पिछले सत्र की याद</span>}</p>
+          <ul className="mt-2 space-y-1 text-sm">{recap.points.map((x, i) => <li key={i} className="flex items-start gap-2"><Check className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" /><span>{x.en}{hindi && <span className="block text-slate-500" lang="hi">{x.hi}</span>}</span></li>)}</ul>
+        </Card>
+      )}
       {s.objective && (
         <Card className="bg-gradient-to-br from-brand-50 to-white dark:from-brand-900/30 dark:to-slate-900">
           <p className="flex items-start gap-2 font-medium"><Target className="mt-0.5 h-5 w-5 shrink-0 text-brand-600" /><span>{s.objective.en}</span></p>
@@ -379,7 +385,11 @@ function PracticeStep({ s, hindi, done, required, onDone, onNext }: {
   s: JourneySession; hindi: boolean; done: boolean; required: boolean; onDone: (correct: number, total: number) => Promise<void>; onNext: () => void
 }) {
   const [results, setResults] = useState<Record<string, boolean>>({})
-  const record = (key: string, ok: boolean) => setResults((r) => (key in r ? r : { ...r, [key]: ok }))
+  const record = (key: string, ok: boolean, miss?: { prompt: string; correct: string; explanation?: string; options?: string[]; answer?: number }) => {
+    setResults((r) => (key in r ? r : { ...r, [key]: ok }))
+    // A wrong first try goes to My mistakes, so it comes back for revision.
+    if (!ok && miss && !(key in results)) void api('/api/mistakes', { method: 'POST', body: { source: 'journey', key: `${s.id}:${key}`, ...miss } }).catch(() => {})
+  }
   const keys = [...(s.fill ?? []).map((x) => `f:${x.id}`), ...(s.mcq ?? []).map((x) => `m:${x.id}`), ...(s.build ?? []).map((x) => `b:${x.id}`), ...(s.translate ?? []).map((x) => `t:${x.id}`)]
   const tried = keys.filter((k) => k in results).length
   const correct = keys.filter((k) => results[k]).length
@@ -397,25 +407,25 @@ function PracticeStep({ s, hindi, done, required, onDone, onNext }: {
         <Block icon={<PencilLine className="h-5 w-5" />} title="Fill in the blanks" hi="खाली जगह भरिए" hindi={hindi}>
           <div className="space-y-3">{s.fill.map((f) => (
             <TypedExercise key={f.id} label={f.sentence} answer={f.answer} accept={f.accept} explanation={f.explanation} hint={f.hint}
-              prompt={f.sentence.replace('___', '_____')} onResult={(ok) => record(`f:${f.id}`, ok)} />
+              prompt={f.sentence.replace('___', '_____')} onResult={(ok) => record(`f:${f.id}`, ok, { prompt: f.sentence, correct: f.answer, explanation: f.explanation })} />
           ))}</div>
         </Block>
       )}
       {s.mcq && s.mcq.length > 0 && (
         <Block icon={<CircleCheck className="h-5 w-5" />} title="Choose the right answer" hi="सही जवाब चुनिए" hindi={hindi}>
-          <div className="space-y-4">{s.mcq.map((q, i) => <PracticeMcq key={q.id} q={q} n={i + 1} hindi={hindi} onResult={(ok) => record(`m:${q.id}`, ok)} />)}</div>
+          <div className="space-y-4">{s.mcq.map((q, i) => <PracticeMcq key={q.id} q={q} n={i + 1} hindi={hindi} onResult={(ok) => record(`m:${q.id}`, ok, { prompt: q.question, correct: q.options[q.answer], explanation: q.explanation, options: q.options, answer: q.answer })} />)}</div>
         </Block>
       )}
       {s.build && s.build.length > 0 && (
         <Block icon={<Sparkles className="h-5 w-5" />} title="Build the sentence" hi="शब्दों से वाक्य बनाइए" hindi={hindi}>
-          <div className="space-y-3">{s.build.map((b) => <WordBuilder key={b.id} b={b} onResult={(ok) => record(`b:${b.id}`, ok)} />)}</div>
+          <div className="space-y-3">{s.build.map((b) => <WordBuilder key={b.id} b={b} onResult={(ok) => record(`b:${b.id}`, ok, { prompt: 'Put the words in order: ' + b.words.join(' / '), correct: b.answer, explanation: b.explanation })} />)}</div>
         </Block>
       )}
       {s.translate && s.translate.length > 0 && (
         <Block icon={<BookOpen className="h-5 w-5" />} title="Translate into English" hi="अंग्रेज़ी में अनुवाद कीजिए" hindi={hindi}>
           <div className="space-y-3">{s.translate.map((x) => (
             <TypedExercise key={x.id} label={x.hi} answer={x.answer} accept={x.accept} explanation={x.explanation}
-              prompt={<span lang="hi">{x.hi}</span>} onResult={(ok) => record(`t:${x.id}`, ok)} />
+              prompt={<span lang="hi">{x.hi}</span>} onResult={(ok) => record(`t:${x.id}`, ok, { prompt: x.hi, correct: x.answer, explanation: x.explanation })} />
           ))}</div>
         </Block>
       )}

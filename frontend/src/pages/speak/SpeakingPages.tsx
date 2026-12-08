@@ -16,6 +16,9 @@ const CATEGORY: Record<string, string> = {
 }
 const lvl = (l: string) => (l === 'PreA1' ? 'Pre-A1' : l)
 
+/** Beginner = Pre-A1/A1, Intermediate = A2/B1, Advanced = B2 and above. */
+const BAND: Record<string, 'beginner' | 'intermediate' | 'advanced'> = { PreA1: 'beginner', A1: 'beginner', A2: 'intermediate', B1: 'intermediate', B2: 'advanced', C1: 'advanced', C2: 'advanced' }
+
 export function CapabilityPanel({ caps }: { caps: SpeechCapabilities }) {
   const row = (ok: boolean, title: string, on: string, off: string) => (
     <li className="flex gap-2"><span className={cx('mt-1.5 h-2 w-2 shrink-0 rounded-full', ok ? 'bg-emerald-500' : 'bg-slate-300')} /><span><strong>{title}:</strong> {ok ? on : off}</span></li>
@@ -41,6 +44,7 @@ export function SpeakingHubPage() {
   const [history, setHistory] = useState<SpeakingSessionSummary[] | null>(null)
   const [params] = useSearchParams()
   const [tab, setTab] = useState<'tutor' | 'roleplay' | 'interview' | 'history'>(params.get('tab') === 'interview' ? 'interview' : 'tutor')
+  const [band, setBand] = useState<'all' | 'beginner' | 'intermediate' | 'advanced'>('all')
   const [starting, setStarting] = useState<string | null>(null)
   const [confirmClear, setConfirmClear] = useState(false)
 
@@ -76,9 +80,17 @@ export function SpeakingHubPage() {
       </div>
 
       {tab !== 'history' && (
+        <div className="mb-4 flex flex-wrap gap-2" aria-label="Level">
+          {(['all', 'beginner', 'intermediate', 'advanced'] as const).map((b) => (
+            <button key={b} onClick={() => setBand(b)} aria-pressed={band === b}
+              className={cx('rounded-full px-3 py-1 text-sm font-medium ring-1', band === b ? 'bg-brand-600 text-white ring-brand-600' : 'ring-slate-200 dark:ring-slate-700')}>{b === 'all' ? 'All levels' : b[0].toUpperCase() + b.slice(1)}</button>
+          ))}
+        </div>
+      )}
+      {tab !== 'history' && (
         !scenarios ? <Skeleton className="h-48" /> : (
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {scenarios.filter((s) => s.kind === tab).map((s) => (
+            {scenarios.filter((s) => s.kind === tab && (band === 'all' || BAND[s.level] === band)).map((s) => (
               <Card key={s.slug} className="flex flex-col">
                 <div className="flex flex-wrap gap-1.5"><Badge tone="brand">{CATEGORY[s.category] ?? s.category}</Badge><Badge>{lvl(s.level)}</Badge></div>
                 <p className="mt-2 font-semibold">{s.title}</p>

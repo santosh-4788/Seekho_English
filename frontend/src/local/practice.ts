@@ -176,10 +176,23 @@ export function sm2Review(s: Sm2, quality: number, day: string): Sm2 {
   interval = Math.min(interval, 365)
   return { ease, intervalDays: interval, repetitions: reps, lapses: s.lapses, dueDate: addDays(day, interval) }
 }
+/**
+ * Saved words follow a fixed first schedule — reviewed 1, 3, 7 and 15 days apart — then grow with SM-2.
+ * A "hard" answer (quality 3) halves the next gap; a wrong one (below 3) brings the word back tomorrow.
+ */
+export const WORD_LADDER = [1, 3, 7, 15]
+export function wordReview(s: Sm2, quality: number, day: string): Sm2 {
+  const base = sm2Review(s, quality, day)
+  if (quality < 3) return base
+  let interval = base.repetitions <= WORD_LADDER.length - 1 ? WORD_LADDER[base.repetitions] : base.intervalDays
+  if (quality === 3) interval = Math.max(1, Math.round(interval / 2))
+  return { ...base, intervalDays: interval, dueDate: addDays(day, interval) }
+}
 const revId = (userId: string, type: string, key: string) => `${userId}:${type}:${key}`
 const newRevision = (userId: string, itemType: 'question' | 'word', itemKey: string, topicKey: string | null, dueDate: string): RevisionRow =>
   ({ id: revId(userId, itemType, itemKey), userId, itemType, itemKey, topicKey, ease: 2.5, intervalDays: 0, repetitions: 0, lapses: 0, dueDate, lastQuality: null, lastReviewedAt: null })
-const applyReview = (item: RevisionRow, quality: number, day: string): RevisionRow => ({ ...item, ...sm2Review(item, quality, day), lastQuality: quality, lastReviewedAt: nowIso() })
+const applyReview = (item: RevisionRow, quality: number, day: string): RevisionRow =>
+  ({ ...item, ...(item.itemType === 'word' ? wordReview(item, quality, day) : sm2Review(item, quality, day)), lastQuality: quality, lastReviewedAt: nowIso() })
 
 /** Planned revision change for an auto-graded answer (RevisionService.OnAnsweredAsync); null = nothing to do. */
 async function onAnswered(userId: string, q: BankQuestion, correct: boolean, selfOverride: boolean, day: string): Promise<RevisionRow | null> {

@@ -1,11 +1,12 @@
 import { useState } from 'react'
 import { NavLink, Outlet, useLocation } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
-import { ArrowRightLeft, Baby, Briefcase, Newspaper, PenLine, BookA, BookMarked, Gamepad2, Gift, BookText, Brain, Headphones, Mic2, CalendarCheck, ClipboardCheck, Dumbbell, GraduationCap, LayoutDashboard, Menu, LogOut, Moon, Shield, Sun, UserRound, Users, Monitor, WifiOff, Trophy, Gauge, Palette, Route } from 'lucide-react'
+import { ArrowRightLeft, Baby, Briefcase, Newspaper, PenLine, BookA, BookMarked, Gamepad2, Gift, BookText, Brain, Headphones, Mic2, CalendarCheck, ClipboardCheck, Dumbbell, GraduationCap, LayoutDashboard, Menu, LogOut, Moon, Shield, Sun, UserRound, Users, Monitor, WifiOff, Trophy, Gauge, Palette, Route, Compass, BarChart3, CalendarDays, Users2, XCircle, NotebookPen, BookOpenText, Sparkles, AudioLines, PenSquare } from 'lucide-react'
 import { useAuth } from '../context/AuthContext'
 import { useTheme } from '../context/ThemeContext'
 import { Avatar } from '../components/Avatar'
 import { SyncIndicator } from '../components/SyncIndicator'
+import { ReminderWatcher } from '../features/ReminderWatcher'
 import { Button, Modal, cx } from '../components/ui'
 import type { ThemePreference } from '../services/types'
 
@@ -29,6 +30,8 @@ export function AppLayout() {
     { to: '/kids/rewards', label: 'Stickers', icon: Gift },
     { to: '/speak', label: 'Speaking', icon: Mic2 },
     { to: '/journey', label: 'My Learning Journey', short: 'Journey', icon: Route },
+    { to: '/stories', label: 'Stories', icon: BookOpenText },
+    { to: '/calendar', label: 'Calendar', icon: CalendarDays },
     { to: '/dashboard', label: 'My progress', icon: LayoutDashboard },
     { to: '/challenges', label: 'Challenges', icon: Trophy },
     { to: '/profile', label: 'Profile', icon: UserRound },
@@ -39,16 +42,26 @@ export function AppLayout() {
     { to: '/grammar', label: 'Grammar', icon: BookText, group: 'Learn' },
     { to: '/dictionary', label: 'Dictionary', icon: BookA, group: 'Learn' },
     { to: '/vocabulary', label: 'Vocabulary', icon: BookMarked, group: 'Learn' },
+    { to: '/words-today', label: "Today's 5 words", icon: Sparkles, group: 'Learn' },
+    { to: '/stories', label: 'Stories', icon: BookOpenText, group: 'Learn' },
     { to: '/daily', label: 'Daily practice', icon: CalendarCheck, group: 'Practise' },
     { to: '/quiz', label: 'Quiz centre', icon: ClipboardCheck, group: 'Practise' },
     { to: '/revision', label: 'Revision', icon: Brain, group: 'Practise' },
+    { to: '/mistakes', label: 'My mistakes', icon: XCircle, group: 'Practise' },
     { to: '/practice', label: 'Practice', icon: Dumbbell, group: 'Practise' },
     { to: '/speak', label: 'Speaking', icon: Mic2, group: 'Skills' },
+    { to: '/skills-lab', label: 'Speaking lab', icon: AudioLines, group: 'Skills' },
     { to: '/listening', label: 'Listening', icon: Headphones, group: 'Skills' },
     { to: '/reading-writing', label: 'Reading & writing', icon: PenLine, group: 'Skills' },
+    { to: '/writing-challenge', label: 'Daily writing', icon: PenSquare, group: 'Skills' },
+    { to: '/diary', label: 'My diary', icon: NotebookPen, group: 'Skills' },
     { to: '/academy', label: 'Interview & work', icon: Briefcase, group: 'Skills' },
     { to: '/news', label: 'News', icon: Newspaper, group: 'Skills' },
     { to: '/translate', label: 'Translate', icon: ArrowRightLeft, group: 'Skills' },
+    { to: '/coach', label: 'My coach', icon: Compass, group: 'Goals & fun' },
+    { to: '/scorecard', label: 'Scorecard', icon: BarChart3, group: 'Goals & fun' },
+    { to: '/calendar', label: 'Calendar', icon: CalendarDays, group: 'Goals & fun' },
+    { to: '/family', label: 'Family competition', icon: Users2, group: 'Goals & fun' },
     { to: '/challenges', label: 'Challenges', icon: Trophy, group: 'Goals & fun' },
     { to: '/assessment', label: 'Fluency check', icon: Gauge, group: 'Goals & fun' },
     { to: '/games', label: 'Games', icon: Gamepad2, group: 'Goals & fun' },
@@ -134,6 +147,7 @@ export function AppLayout() {
           </div>
           <div className="flex shrink-0 items-center gap-1 sm:gap-2">
             <SyncIndicator />
+            <ReminderWatcher />
             <button onClick={() => setTheme(nextTheme[theme])} className="rounded-full p-2 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800" aria-label={`Theme: ${theme}. Switch to ${nextTheme[theme]}`} title={`Theme: ${theme}`}>
               <ThemeIcon className="h-5 w-5" />
             </button>

@@ -381,6 +381,20 @@ const shuffle = <T>(items: T[], rng: DotNetRandom) => items.map((v) => ({ v, k: 
 
 const bundledSorted = async () => (await loadDictionary()).filter((e) => e.source === 'Bundled').sort((a, b) => cmp(a.key, b.key) || (a.sense - b.sense))
 
+/** Five words for today: the word of the day plus four more, the same all day for this learner. */
+export async function wordsOfTheDay(userId: string, n = 5): Promise<{ date: string; entries: DictionaryEntry[] }> {
+  const date = await learnerDay(userId)
+  const rows = await bundledSorted()
+  const out: DictionaryEntry[] = []
+  const seen = new Set<string>()
+  for (let k = 0; out.length < Math.min(n, rows.length) && k < n * 20; k++) {
+    const e = rows[(dayNumber(date) * 7919 + k * 104729) % rows.length]
+    if (seen.has(e.key)) continue
+    seen.add(e.key); out.push(e.dto)
+  }
+  return { date, entries: out }
+}
+
 export async function wordOfTheDay(userId: string): Promise<WordOfTheDay | null> {
   const date = await learnerDay(userId)
   const rows = await bundledSorted()

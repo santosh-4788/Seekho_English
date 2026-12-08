@@ -1,0 +1,304 @@
+{
+  "pictures": [
+    {
+      "id": "pic-01", "level": "beginner", "title": "Cooking in the kitchen", "hindiTitle": "रसोई में खाना बनाना",
+      "scene": ["👩‍🍳 🍳 🔥", "🍅 🥔 🥕 🥛", "👧 🍽️ 🍚"],
+      "vocabulary": [
+        { "en": "kitchen", "hi": "रसोई" }, { "en": "stove", "hi": "चूल्हा" }, { "en": "pan", "hi": "कड़ाही" },
+        { "en": "tomato", "hi": "टमाटर" }, { "en": "potato", "hi": "आलू" }, { "en": "carrot", "hi": "गाजर" },
+        { "en": "milk", "hi": "दूध" }, { "en": "plate", "hi": "थाली" }
+      ],
+      "keywords": ["kitchen", "mother", "cooking", "tomatoes", "milk", "plate"],
+      "questions": ["Who is cooking?", "What vegetables can you see?", "What is the girl doing?"],
+      "model": {
+        "en": "This is a kitchen. A mother is cooking on the stove. There are tomatoes, potatoes and carrots on the table. There is a glass of milk too. A little girl is sitting with a plate of rice.",
+        "hi": "यह एक रसोई है। एक माँ चूल्हे पर खाना बना रही हैं। मेज़ पर टमाटर, आलू और गाजर रखे हैं। एक गिलास दूध भी है। एक छोटी लड़की चावल की थाली लेकर बैठी है।"
+      }
+    },
+    {
+      "id": "pic-02", "level": "beginner", "title": "Our classroom", "hindiTitle": "हमारी कक्षा",
+      "scene": ["👩‍🏫 📚 ✏️", "👦 👧 👦 👧", "🎒 📒 📏"],
+      "vocabulary": [
+        { "en": "classroom", "hi": "कक्षा" }, { "en": "teacher", "hi": "शिक्षिका" }, { "en": "student", "hi": "विद्यार्थी" },
+        { "en": "book", "hi": "किताब" }, { "en": "pencil", "hi": "पेंसिल" }, { "en": "notebook", "hi": "कॉपी" },
+        { "en": "ruler", "hi": "पैमाना / स्केल" }, { "en": "school bag", "hi": "बस्ता" }
+      ],
+      "keywords": ["classroom", "teacher", "students", "books", "bags"],
+      "questions": ["Where are the children?", "What is the teacher doing?", "What can you see on the floor?"],
+      "model": {
+        "en": "This is a classroom. The teacher is standing in front of the class. Four students are sitting and listening to her. There are books and pencils on the desk. Their school bags are on the floor.",
+        "hi": "यह एक कक्षा है। शिक्षिका कक्षा के सामने खड़ी हैं। चार विद्यार्थी बैठकर उनकी बात सुन रहे हैं। मेज़ पर किताबें और पेंसिलें हैं। उनके बस्ते ज़मीन पर रखे हैं।"
+      }
+    },
+    {
+      "id": "pic-03", "level": "beginner", "title": "A sunny day in the park", "hindiTitle": "धूप वाले दिन पार्क में",
+      "scene": ["🌳 ☀️ 🌳", "👦 ⚽ 👧", "🐕 🌼 🌼"],
+      "vocabulary": [
+        { "en": "park", "hi": "पार्क / बगीचा" }, { "en": "sunny", "hi": "धूप वाला" }, { "en": "tree", "hi": "पेड़" },
+        { "en": "football", "hi": "फ़ुटबॉल" }, { "en": "dog", "hi": "कुत्ता" }, { "en": "grass", "hi": "घास" },
+        { "en": "flower", "hi": "फूल" }
+      ],
+      "keywords": ["park", "sunny", "boy", "girl", "football", "dog", "flowers"],
+      "questions": ["What is the weather like?", "What are the children playing?", "What is the dog doing?"],
+      "model": {
+        "en": "This is a park on a sunny day. A boy and a girl are playing football. A dog is running on the grass. There are many flowers and big trees.",
+        "hi": "यह धूप वाले दिन का एक पार्क है। एक लड़का और एक लड़की फ़ुटबॉल खेल रहे हैं। एक कुत्ता घास पर दौड़ रहा है। वहाँ बहुत सारे फूल और बड़े-बड़े पेड़ हैं।"
+      }
+    },
+    {
+      "id": "pic-04", "level": "beginner", "title": "A birthday party", "hindiTitle": "जन्मदिन की पार्टी",
+      "scene": ["🎈 🎉 🎈", "🎂 🕯️ 🎁", "👧 👦 👩 👨"],
+      "vocabulary": [
+        { "en": "birthday", "hi": "जन्मदिन" }, { "en": "balloon", "hi": "गुब्बारा" }, { "en": "cake", "hi": "केक" },
+        { "en": "candle", "hi": "मोमबत्ती" }, { "en": "gift", "hi": "उपहार / तोहफ़ा" }, { "en": "party", "hi": "पार्टी / दावत" },
+        { "en": "colourful", "hi": "रंग-बिरंगा" }
+      ],
+      "keywords": ["birthday", "cake", "balloons", "gifts", "party", "family"],
+      "questions": ["What is happening in the picture?", "What is on the table?", "How does the family feel?"],
+      "model": {
+        "en": "It is a birthday party. There are colourful balloons in the room. A big cake with a candle is on the table. There are gifts too. The whole family is happy and singing.",
+        "hi": "यह जन्मदिन की पार्टी है। कमरे में रंग-बिरंगे गुब्बारे हैं। मेज़ पर मोमबत्ती वाला एक बड़ा केक रखा है। तोहफ़े भी हैं। पूरा परिवार ख़ुश है और गाना गा रहा है।"
+      }
+    },
+    {
+      "id": "pic-05", "level": "beginner", "title": "A day at the beach", "hindiTitle": "समुद्र तट पर एक दिन",
+      "scene": ["☀️ 🌊 ⛵", "👨‍👩‍👧 🏖️ 🐚", "🍦 🦀"],
+      "vocabulary": [
+        { "en": "beach", "hi": "समुद्र तट" }, { "en": "sea", "hi": "समुद्र" }, { "en": "wave", "hi": "लहर" },
+        { "en": "boat", "hi": "नाव" }, { "en": "sand", "hi": "रेत" }, { "en": "shell", "hi": "सीप" },
+        { "en": "crab", "hi": "केकड़ा" }, { "en": "ice cream", "hi": "आइसक्रीम" }
+      ],
+      "keywords": ["beach", "sea", "boat", "shells", "ice cream", "sun"],
+      "questions": ["Where is the family?", "What can you see on the sea?", "What is the girl collecting?"],
+      "model": {
+        "en": "This is a beach. The sun is shining. There is a boat on the sea. A family is walking on the sand, and the girl is collecting shells. Someone is eating an ice cream, and a small crab is walking nearby.",
+        "hi": "यह एक समुद्र तट है। सूरज चमक रहा है। समुद्र में एक नाव है। एक परिवार रेत पर टहल रहा है, और लड़की सीपियाँ इकट्ठा कर रही है। कोई आइसक्रीम खा रहा है, और पास में एक छोटा केकड़ा चल रहा है।"
+      }
+    },
+    {
+      "id": "pic-06", "level": "beginner", "title": "A farm in the village", "hindiTitle": "गाँव का खेत",
+      "scene": ["🌾 🌾 🚜 🌾", "👨‍🌾 🐄 🐓", "🏡 🌳"],
+      "vocabulary": [
+        { "en": "farm", "hi": "खेत" }, { "en": "farmer", "hi": "किसान" }, { "en": "tractor", "hi": "ट्रैक्टर" },
+        { "en": "crops", "hi": "फ़सल" }, { "en": "cow", "hi": "गाय" }, { "en": "hen", "hi": "मुर्ग़ी" },
+        { "en": "village", "hi": "गाँव" }, { "en": "field", "hi": "खेत / मैदान" }
+      ],
+      "keywords": ["farm", "farmer", "tractor", "cow", "hen", "house"],
+      "questions": ["Who is working?", "Which animals can you see?", "What is near the crops?"],
+      "model": {
+        "en": "This is a farm in a village. A farmer is working in the field. There is a tractor near the crops. A cow and a hen are standing near the farmer. There is a small house next to a tree.",
+        "hi": "यह गाँव का एक खेत है। एक किसान खेत में काम कर रहा है। फ़सल के पास एक ट्रैक्टर है। किसान के पास एक गाय और एक मुर्ग़ी खड़ी हैं। एक पेड़ के पास एक छोटा-सा घर है।"
+      }
+    },
+    {
+      "id": "pic-07", "level": "beginner", "title": "A rainy street", "hindiTitle": "बारिश में सड़क",
+      "scene": ["🌧️ ☁️ 🌧️", "🧑 ☂️ 👧 ☂️", "🚗 💧 🐸"],
+      "vocabulary": [
+        { "en": "rain", "hi": "बारिश" }, { "en": "cloud", "hi": "बादल" }, { "en": "cloudy", "hi": "बादलों से घिरा" },
+        { "en": "umbrella", "hi": "छाता" }, { "en": "street", "hi": "सड़क / गली" }, { "en": "car", "hi": "गाड़ी" },
+        { "en": "frog", "hi": "मेंढक" }, { "en": "puddle", "hi": "पानी का गड्ढा" }
+      ],
+      "keywords": ["rain", "umbrella", "street", "car", "cloudy"],
+      "questions": ["What is the weather like?", "What are the people holding?", "What is the frog doing?"],
+      "model": {
+        "en": "It is raining. The sky is cloudy and grey. Two people are walking on the street with umbrellas. A car is moving slowly. There is a puddle on the road, and a frog is jumping in it.",
+        "hi": "बारिश हो रही है। आसमान में बादल छाए हैं और वह सलेटी है। दो लोग छाते लेकर सड़क पर चल रहे हैं। एक गाड़ी धीरे-धीरे चल रही है। सड़क पर पानी भरा है, और एक मेंढक उसमें कूद रहा है।"
+      }
+    },
+    {
+      "id": "pic-08", "level": "beginner", "title": "At the fruit market", "hindiTitle": "फल मंडी में",
+      "scene": ["🍎 🍌 🍇 🍊", "👨 ⚖️ 🛒", "👩 👜 💰"],
+      "vocabulary": [
+        { "en": "market", "hi": "बाज़ार" }, { "en": "fruit", "hi": "फल" }, { "en": "apple", "hi": "सेब" },
+        { "en": "banana", "hi": "केला" }, { "en": "grapes", "hi": "अंगूर" }, { "en": "seller", "hi": "बेचने वाला" },
+        { "en": "scale", "hi": "तराज़ू" }, { "en": "money", "hi": "पैसे" }
+      ],
+      "keywords": ["market", "fruit", "apples", "bananas", "seller", "bag"],
+      "questions": ["Which fruits can you see?", "What is the seller doing?", "What does the woman have?"],
+      "model": {
+        "en": "This is a fruit market. There are apples, bananas, grapes and oranges. The seller is weighing some fruit on a scale. A woman is buying fruit. She has a bag and some money.",
+        "hi": "यह फलों का बाज़ार है। यहाँ सेब, केले, अंगूर और संतरे हैं। बेचने वाला तराज़ू पर फल तौल रहा है। एक महिला फल ख़रीद रही है। उसके पास एक थैला और कुछ पैसे हैं।"
+      }
+    },
+    {
+      "id": "pic-09", "level": "intermediate", "title": "A busy railway station", "hindiTitle": "भीड़ भरा रेलवे स्टेशन",
+      "scene": ["🚉 🚆 🚆", "🧳 👨‍👩‍👦 ⏰", "☕ 👨‍💼 🎫"],
+      "vocabulary": [
+        { "en": "station", "hi": "स्टेशन" }, { "en": "platform", "hi": "प्लेटफ़ॉर्म" }, { "en": "luggage", "hi": "सामान" },
+        { "en": "passenger", "hi": "यात्री" }, { "en": "ticket", "hi": "टिकट" }, { "en": "arrive", "hi": "पहुँचना / आना" },
+        { "en": "departure", "hi": "रवानगी" }, { "en": "tea seller", "hi": "चायवाला" }
+      ],
+      "keywords": ["station", "train", "platform", "luggage", "tea", "ticket", "waiting"],
+      "questions": ["What is the family doing?", "What does the clock tell you?", "What is the man selling?"],
+      "model": {
+        "en": "This is a busy railway station. One train is standing at the platform, and another one is arriving. A family with heavy luggage is waiting for their train. The clock shows that it is almost time to leave. A man is selling hot tea, and another passenger is checking his ticket.",
+        "hi": "यह एक भीड़ भरा रेलवे स्टेशन है। एक ट्रेन प्लेटफ़ॉर्म पर खड़ी है, और दूसरी आ रही है। भारी सामान के साथ एक परिवार अपनी ट्रेन का इंतज़ार कर रहा है। घड़ी बता रही है कि निकलने का समय लगभग हो गया है। एक आदमी गरम चाय बेच रहा है, और एक दूसरा यात्री अपना टिकट देख रहा है।"
+      }
+    },
+    {
+      "id": "pic-10", "level": "intermediate", "title": "A cricket match", "hindiTitle": "क्रिकेट मैच",
+      "scene": ["🏟️ ☀️ 👏 👏", "👨 🏏 🏃‍♂️", "🧤 🏆"],
+      "vocabulary": [
+        { "en": "stadium", "hi": "स्टेडियम" }, { "en": "batsman", "hi": "बल्लेबाज़" }, { "en": "fielder", "hi": "क्षेत्ररक्षक / फ़ील्डर" },
+        { "en": "crowd", "hi": "भीड़ / दर्शक" }, { "en": "cheer", "hi": "हौसला बढ़ाना" }, { "en": "trophy", "hi": "ट्रॉफ़ी" },
+        { "en": "catch", "hi": "कैच / पकड़ना" }, { "en": "gloves", "hi": "दस्ताने" }
+      ],
+      "keywords": ["cricket", "batsman", "ball", "crowd", "stadium", "cheering", "trophy"],
+      "questions": ["What has the batsman just done?", "How is the crowd reacting?", "What will the winners get?"],
+      "model": {
+        "en": "This is a cricket match in a big stadium. The batsman has just hit the ball hard, and a fielder is running to catch it. The crowd is cheering and clapping. It is a sunny afternoon. At the end of the match, the winning team will lift the trophy.",
+        "hi": "यह एक बड़े स्टेडियम में क्रिकेट मैच है। बल्लेबाज़ ने अभी-अभी गेंद पर ज़ोरदार शॉट मारा है, और एक फ़ील्डर उसे पकड़ने के लिए दौड़ रहा है। दर्शक तालियाँ बजाकर हौसला बढ़ा रहे हैं। धूप वाली दोपहर है। मैच के अंत में जीतने वाली टीम ट्रॉफ़ी उठाएगी।"
+      }
+    },
+    {
+      "id": "pic-11", "level": "intermediate", "title": "At the hospital", "hindiTitle": "अस्पताल में",
+      "scene": ["🏥 🚑", "👩‍⚕️ 🛏️ 🤒", "💊 💉 🌡️"],
+      "vocabulary": [
+        { "en": "hospital", "hi": "अस्पताल" }, { "en": "ambulance", "hi": "एम्बुलेंस" }, { "en": "nurse", "hi": "नर्स" },
+        { "en": "patient", "hi": "मरीज़" }, { "en": "fever", "hi": "बुख़ार" }, { "en": "medicine", "hi": "दवाई" },
+        { "en": "injection", "hi": "इंजेक्शन / सुई" }, { "en": "thermometer", "hi": "थर्मामीटर" }
+      ],
+      "keywords": ["hospital", "ambulance", "nurse", "patient", "bed", "medicine", "fever"],
+      "questions": ["What has just arrived outside?", "Who is looking after the patient?", "What is wrong with the patient?"],
+      "model": {
+        "en": "This is a hospital. An ambulance has just arrived outside. Inside, a nurse is looking after a patient who is lying in bed. He has a high fever, so the nurse is checking his temperature with a thermometer. There is some medicine and an injection on the table.",
+        "hi": "यह एक अस्पताल है। बाहर अभी-अभी एक एम्बुलेंस आई है। अंदर एक नर्स बिस्तर पर लेटे एक मरीज़ की देखभाल कर रही है। उसे तेज़ बुख़ार है, इसलिए नर्स थर्मामीटर से उसका तापमान देख रही है। मेज़ पर कुछ दवाइयाँ और एक इंजेक्शन रखा है।"
+      }
+    },
+    {
+      "id": "pic-12", "level": "intermediate", "title": "A busy office", "hindiTitle": "व्यस्त दफ़्तर",
+      "scene": ["🏢 💻 🖥️", "👩‍💼 📞 👨‍💼", "📊 ☕ 📁"],
+      "vocabulary": [
+        { "en": "office", "hi": "दफ़्तर" }, { "en": "computer", "hi": "कंप्यूटर" }, { "en": "chart", "hi": "चार्ट / आलेख" },
+        { "en": "files", "hi": "फ़ाइलें" }, { "en": "colleague", "hi": "सहकर्मी" }, { "en": "sales", "hi": "बिक्री" },
+        { "en": "busy", "hi": "व्यस्त" }
+      ],
+      "keywords": ["office", "phone", "computer", "chart", "coffee", "files", "busy"],
+      "questions": ["Where are these people?", "What is the woman doing?", "What does the chart show?"],
+      "model": {
+        "en": "This is an office in a tall building. A woman is talking on the phone while a man is working on his computer. A chart on the screen shows the company's sales. Someone has left a cup of coffee next to a pile of files. Everyone looks very busy.",
+        "hi": "यह एक ऊँची इमारत में बना दफ़्तर है। एक महिला फ़ोन पर बात कर रही है, जबकि एक आदमी अपने कंप्यूटर पर काम कर रहा है। स्क्रीन पर एक चार्ट कंपनी की बिक्री दिखा रहा है। किसी ने फ़ाइलों के ढेर के पास कॉफ़ी का कप छोड़ दिया है। सभी बहुत व्यस्त दिख रहे हैं।"
+      }
+    },
+    {
+      "id": "pic-13", "level": "intermediate", "title": "In the library", "hindiTitle": "पुस्तकालय में",
+      "scene": ["📚 📚 📚 📚", "👧 📖 👦 📖", "🤫 🪑 💡"],
+      "vocabulary": [
+        { "en": "library", "hi": "पुस्तकालय" }, { "en": "shelf", "hi": "अलमारी का ख़ाना" }, { "en": "quietly", "hi": "चुपचाप" },
+        { "en": "borrow", "hi": "उधार लेना" }, { "en": "librarian", "hi": "पुस्तकालयाध्यक्ष" }, { "en": "sign", "hi": "सूचना-पट्ट" },
+        { "en": "lamp", "hi": "लैंप" }
+      ],
+      "keywords": ["library", "shelves", "reading", "quiet", "books", "students"],
+      "questions": ["Where are the children?", "What are they doing?", "Why must everyone be quiet?"],
+      "model": {
+        "en": "This is a library. The shelves are full of books. Two students are sitting at a table and reading quietly. A sign asks everyone to keep quiet so that others can concentrate. A lamp gives them good light to read by.",
+        "hi": "यह एक पुस्तकालय है। अलमारियाँ किताबों से भरी हैं। दो विद्यार्थी एक मेज़ पर बैठकर चुपचाप पढ़ रहे हैं। एक सूचना सबसे शांत रहने को कहती है ताकि दूसरे ध्यान लगा सकें। एक लैंप उन्हें पढ़ने के लिए अच्छी रोशनी दे रहा है।"
+      }
+    },
+    {
+      "id": "pic-14", "level": "intermediate", "title": "Dinner at a restaurant", "hindiTitle": "रेस्टोरेंट में रात का खाना",
+      "scene": ["🍽️ 🍛 🍜 🥗", "👨‍👩‍👧‍👦 🗣️", "🤵 📋 🧾"],
+      "vocabulary": [
+        { "en": "restaurant", "hi": "रेस्टोरेंट / भोजनालय" }, { "en": "waiter", "hi": "वेटर / परोसने वाला" }, { "en": "menu", "hi": "मेन्यू / व्यंजन सूची" },
+        { "en": "order", "hi": "ऑर्डर देना" }, { "en": "curry", "hi": "तरी वाली सब्ज़ी" }, { "en": "noodles", "hi": "नूडल्स" },
+        { "en": "salad", "hi": "सलाद" }, { "en": "bill", "hi": "बिल" }
+      ],
+      "keywords": ["restaurant", "waiter", "menu", "family", "curry", "bill", "order"],
+      "questions": ["What food is on the table?", "What is the waiter doing?", "What will the family ask for at the end?"],
+      "model": {
+        "en": "A family is having dinner at a restaurant. The table has curry, noodles and a salad. The family is chatting and enjoying the food. The waiter is holding a menu and writing down their order for dessert. Later he will bring them the bill.",
+        "hi": "एक परिवार रेस्टोरेंट में रात का खाना खा रहा है। मेज़ पर सब्ज़ी, नूडल्स और सलाद है। परिवार बातें कर रहा है और खाने का मज़ा ले रहा है। वेटर हाथ में मेन्यू लिए मिठाई का ऑर्डर लिख रहा है। बाद में वह उन्हें बिल लाकर देगा।"
+      }
+    },
+    {
+      "id": "pic-15", "level": "intermediate", "title": "Waiting at the bus stop", "hindiTitle": "बस स्टॉप पर इंतज़ार",
+      "scene": ["🚏 🌳 ☀️", "👵 👨 👩‍🎓 👦", "⏰ 🚌"],
+      "vocabulary": [
+        { "en": "bus stop", "hi": "बस स्टॉप" }, { "en": "queue", "hi": "क़तार / लाइन" }, { "en": "late", "hi": "देर से" },
+        { "en": "shade", "hi": "छाया" }, { "en": "passenger", "hi": "यात्री" }, { "en": "at last", "hi": "आख़िरकार" },
+        { "en": "impatient", "hi": "बेसब्र" }
+      ],
+      "keywords": ["bus stop", "bus", "queue", "waiting", "late", "student"],
+      "questions": ["Who is waiting?", "Why are the people impatient?", "What is coming at last?"],
+      "model": {
+        "en": "Several people are waiting at a bus stop in the shade of a tree. An old woman, a man, a college student and a small boy are standing in a queue. The bus is running late, so some of them keep checking the time. At last, the bus is coming.",
+        "hi": "कई लोग एक पेड़ की छाया में बस स्टॉप पर इंतज़ार कर रहे हैं। एक बूढ़ी महिला, एक आदमी, एक कॉलेज की छात्रा और एक छोटा लड़का क़तार में खड़े हैं। बस देर से चल रही है, इसलिए कुछ लोग बार-बार समय देख रहे हैं। आख़िरकार बस आ रही है।"
+      }
+    },
+    {
+      "id": "pic-16", "level": "advanced", "title": "An Indian wedding", "hindiTitle": "भारतीय शादी",
+      "scene": ["🎊 💐 🎶 🎊", "👰 🔥 🤵", "💃 🥁 🍬 📸"],
+      "vocabulary": [
+        { "en": "bride", "hi": "दुल्हन" }, { "en": "groom", "hi": "दूल्हा" }, { "en": "ceremony", "hi": "रस्म / समारोह" },
+        { "en": "sacred", "hi": "पवित्र" }, { "en": "decorated", "hi": "सजा हुआ" }, { "en": "guests", "hi": "मेहमान" },
+        { "en": "photographer", "hi": "फ़ोटोग्राफ़र" }, { "en": "capture", "hi": "क़ैद करना (तस्वीर में)" }, { "en": "celebration", "hi": "जश्न / उत्सव" }
+      ],
+      "keywords": ["wedding", "bride", "groom", "ceremony", "guests", "dancing", "celebration", "photographer"],
+      "questions": ["Where are the bride and groom sitting?", "How is the hall decorated?", "What are the guests doing?", "What is the photographer's job?"],
+      "model": {
+        "en": "This picture shows a grand Indian wedding. The bride and groom are sitting on either side of the sacred fire during the ceremony. The hall is decorated with flowers and colourful streamers. Some guests are dancing to the beat of the dhol, while others are enjoying sweets. A photographer is busy capturing every moment of the celebration.",
+        "hi": "यह तस्वीर एक भव्य भारतीय शादी की है। रस्म के दौरान दुल्हन और दूल्हा पवित्र अग्नि के दोनों ओर बैठे हैं। हॉल फूलों और रंग-बिरंगी झालरों से सजा है। कुछ मेहमान ढोल की थाप पर नाच रहे हैं, जबकि दूसरे मिठाइयों का मज़ा ले रहे हैं। एक फ़ोटोग्राफ़र इस जश्न के हर पल को कैमरे में क़ैद करने में लगा है।"
+      }
+    },
+    {
+      "id": "pic-17", "level": "advanced", "title": "Diwali night", "hindiTitle": "दीवाली की रात",
+      "scene": ["🎆 🌙 🎇", "🏠 🪔 🪔 🪔", "👨‍👩‍👧 🍬 🎁"],
+      "vocabulary": [
+        { "en": "glowing", "hi": "जगमगाता हुआ" }, { "en": "clay lamp", "hi": "मिट्टी का दीया" }, { "en": "fireworks", "hi": "आतिशबाज़ी" },
+        { "en": "neighbourhood", "hi": "मोहल्ला / पड़ोस" }, { "en": "exchange", "hi": "आदान-प्रदान करना" }, { "en": "festive", "hi": "त्योहारी" },
+        { "en": "joyful", "hi": "आनंदमय" }, { "en": "decorated", "hi": "सजाया हुआ" }
+      ],
+      "keywords": ["diwali", "lamps", "fireworks", "sweets", "decorated", "festival", "gifts"],
+      "questions": ["What festival is it?", "What has been placed outside the house?", "What is the family doing?"],
+      "model": {
+        "en": "It is Diwali night, and the whole neighbourhood is glowing. Rows of clay lamps have been placed outside a beautifully decorated house. Fireworks are lighting up the dark sky above. A family is exchanging sweets and gifts with their neighbours. Everyone is dressed in new clothes, and the festival mood is joyful.",
+        "hi": "दीवाली की रात है, और पूरा मोहल्ला जगमगा रहा है। ख़ूबसूरती से सजे एक घर के बाहर मिट्टी के दीयों की क़तारें रखी गई हैं। ऊपर अंधेरे आसमान को आतिशबाज़ी रोशन कर रही है। एक परिवार अपने पड़ोसियों के साथ मिठाइयों और तोहफ़ों का आदान-प्रदान कर रहा है। सबने नए कपड़े पहने हैं, और त्योहार का माहौल आनंद से भरा है।"
+      }
+    },
+    {
+      "id": "pic-18", "level": "advanced", "title": "A fair outside the temple", "hindiTitle": "मंदिर के बाहर मेला",
+      "scene": ["🛕 🎡 🎪", "👧 🎈 🍭 🍿", "👨‍👩‍👧 🛍️ 🔔"],
+      "vocabulary": [
+        { "en": "fair", "hi": "मेला" }, { "en": "lively", "hi": "चहल-पहल भरा" }, { "en": "giant wheel", "hi": "झूला (बड़ा पहिया)" },
+        { "en": "stall", "hi": "दुकान / ठेला" }, { "en": "crowd", "hi": "भीड़" }, { "en": "aroma", "hi": "ख़ुशबू" },
+        { "en": "background", "hi": "पृष्ठभूमि" }, { "en": "temple bells", "hi": "मंदिर की घंटियाँ" }
+      ],
+      "keywords": ["fair", "temple", "giant wheel", "crowd", "balloons", "stalls", "shopping"],
+      "questions": ["Where is the fair being held?", "What are the children holding?", "What can you hear in the background?"],
+      "model": {
+        "en": "This is a lively fair held outside a temple. A giant wheel and a circus tent stand tall against the sky. Children are holding balloons and lollipops, and the aroma of popcorn fills the air. Families are making their way through the crowd and shopping at the stalls. In the background, temple bells are ringing.",
+        "hi": "यह मंदिर के बाहर लगा एक चहल-पहल भरा मेला है। आसमान के सामने एक बड़ा झूला और सर्कस का तंबू ऊँचे खड़े हैं। बच्चों के हाथों में गुब्बारे और लॉलीपॉप हैं, और हवा में पॉपकॉर्न की ख़ुशबू फैली है। परिवार भीड़ के बीच से रास्ता बनाते हुए दुकानों पर ख़रीदारी कर रहे हैं। पीछे मंदिर की घंटियाँ बज रही हैं।"
+      }
+    },
+    {
+      "id": "pic-19", "level": "advanced", "title": "A traffic jam at rush hour", "hindiTitle": "भीड़ के समय ट्रैफ़िक जाम",
+      "scene": ["🚦 🚗 🚕 🚌", "🛺 🏍️ 🚚 🚑", "👮 📢 😤"],
+      "vocabulary": [
+        { "en": "traffic jam", "hi": "ट्रैफ़िक जाम" }, { "en": "crossing", "hi": "चौराहा" }, { "en": "bumper to bumper", "hi": "एक-दूसरे से सटे हुए" },
+        { "en": "auto-rickshaw", "hi": "ऑटो-रिक्शा" }, { "en": "frustrated", "hi": "झुँझलाया हुआ" }, { "en": "honking", "hi": "हॉर्न बजाना" },
+        { "en": "pollution", "hi": "प्रदूषण" }, { "en": "loudspeaker", "hi": "भोंपू / लाउडस्पीकर" }
+      ],
+      "keywords": ["traffic", "jam", "horns", "ambulance", "policeman", "rickshaw", "pollution"],
+      "questions": ["What is the problem at the crossing?", "Which vehicle needs to get through urgently?", "How is the policeman helping?", "How do the drivers feel?"],
+      "model": {
+        "en": "The picture shows a severe traffic jam at a busy crossing during rush hour. Cars, taxis, buses and an auto-rickshaw are stuck bumper to bumper. An ambulance is desperately trying to get through, but there is hardly any space. A traffic policeman is using a loudspeaker to guide the vehicles. The drivers look frustrated, and the constant blaring of horns adds to the noise and pollution.",
+        "hi": "तस्वीर में भीड़ के समय एक व्यस्त चौराहे पर भारी ट्रैफ़िक जाम दिख रहा है। कारें, टैक्सियाँ, बसें और एक ऑटो-रिक्शा एक-दूसरे से सटे फँसे हुए हैं। एक एम्बुलेंस निकलने की पूरी कोशिश कर रही है, लेकिन जगह बिल्कुल नहीं है। एक ट्रैफ़िक पुलिसकर्मी लाउडस्पीकर से गाड़ियों को रास्ता दिखा रहा है। ड्राइवर झुँझलाए हुए हैं, और लगातार बजते हॉर्न शोर और प्रदूषण को और बढ़ा रहे हैं।"
+      }
+    },
+    {
+      "id": "pic-20", "level": "advanced", "title": "At the doctor's clinic", "hindiTitle": "डॉक्टर के क्लिनिक में",
+      "scene": ["👨‍⚕️ 🩺 👦", "👩 🤧 📋", "⏳ 🪑 🪑 📰"],
+      "vocabulary": [
+        { "en": "clinic", "hi": "क्लिनिक / दवाख़ाना" }, { "en": "stethoscope", "hi": "आला / स्टेथोस्कोप" }, { "en": "examine", "hi": "जाँच करना" },
+        { "en": "symptoms", "hi": "लक्षण" }, { "en": "sneeze", "hi": "छींकना" }, { "en": "appointment", "hi": "मिलने का समय" },
+        { "en": "waiting area", "hi": "प्रतीक्षा कक्ष" }, { "en": "behind schedule", "hi": "तय समय से पीछे" }
+      ],
+      "keywords": ["clinic", "doctor", "stethoscope", "examining", "sneezing", "waiting", "appointment"],
+      "questions": ["What is the doctor doing?", "Who is explaining the boy's symptoms?", "What are the other patients doing?"],
+      "model": {
+        "en": "This scene takes place in a doctor's clinic. The doctor is examining a young boy with a stethoscope while his mother explains his symptoms. Another woman is sneezing into a tissue as she fills in a form. Patients in the waiting area are sitting patiently, and one of them is reading a newspaper. Everyone has an appointment, but the doctor seems to be running a little behind schedule.",
+        "hi": "यह दृश्य एक डॉक्टर के क्लिनिक का है। डॉक्टर स्टेथोस्कोप से एक छोटे लड़के की जाँच कर रहे हैं, जबकि उसकी माँ उसके लक्षण बता रही हैं। एक दूसरी महिला फ़ॉर्म भरते हुए रूमाल में छींक रही है। प्रतीक्षा कक्ष में मरीज़ धैर्य से बैठे हैं, और उनमें से एक अख़बार पढ़ रहा है। सबके पास मिलने का समय है, लेकिन लगता है डॉक्टर थोड़ा देर से चल रहे हैं।"
+      }
+    }
+  ]
+}

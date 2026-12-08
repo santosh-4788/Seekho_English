@@ -231,10 +231,12 @@ route('GET', '/api/journey', async (c) => journeyOverview(c.uid()))
 route('GET', '/api/journey/sessions/:id', async (c): Promise<JourneySessionView> => {
   const userId = c.uid()
   const { card, prev, next, entry, settings: st } = await openable(userId, c.params.id)
+  const content = await loadContent()
   return {
     session: entry.full!, card, progress: await progressOf(userId, await rowFor(userId, card.id)), passMark: st.passMark, requirePractice: st.requirePractice,
     level: { level: entry.level.level, title: entry.level.title, hindiTitle: entry.level.hindiTitle },
     chapter: { id: entry.chapter.id, title: entry.chapter.title, hindiTitle: entry.chapter.hindiTitle }, prev, next,
+    recap: (() => { const p = prev ? (content.byId.get(prev.id)?.full ?? null) : null; return p?.summary?.length ? { number: p.number, title: p.title, points: p.summary } : null })(),
   }
 })
 

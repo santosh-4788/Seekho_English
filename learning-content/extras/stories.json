@@ -1,0 +1,563 @@
+{
+  "stories": [
+    {
+      "slug": "the-broken-vase", "level": "beginner", "genre": "moral",
+      "title": "The Broken Vase", "hindiTitle": "टूटा हुआ फूलदान", "emoji": "🏺",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "text": "Riya is eight. She plays with a ball in the house. Mummy says, “Play outside, Riya.” Mummy goes to the shop. But Riya plays inside. Crash! The blue vase falls. It breaks into pieces.",
+          "hi": "रिया आठ साल की है। वह घर के अंदर गेंद से खेलती है। मम्मी कहती हैं, “रिया, बाहर खेलो।” मम्मी दुकान चली जाती हैं। लेकिन रिया अंदर ही खेलती है। धड़ाम! नीला फूलदान गिर जाता है। वह टुकड़े-टुकड़े हो जाता है।",
+          "choices": [ { "label": "Tell Mummy the truth", "next": "n2" }, { "label": "Hide the pieces", "next": "n3" } ]
+        },
+        "n2": {
+          "text": "Mummy comes home. Riya says, “Mummy, I broke the vase. I am sorry.” Mummy is sad. But she is happy that Riya told the truth.",
+          "hi": "मम्मी घर आती हैं। रिया कहती है, “मम्मी, मुझसे फूलदान टूट गया। मुझे माफ़ कर दीजिए।” मम्मी दुखी हैं। लेकिन वह ख़ुश हैं कि रिया ने सच बताया।",
+          "choices": [ { "label": "Help Mummy clean up", "next": "n4" }, { "label": "Promise to play outside", "next": "n5" } ]
+        },
+        "n3": {
+          "text": "Riya puts the pieces under her bed. Mummy comes home. “Where is my blue vase?” she asks. Riya's heart beats fast.",
+          "hi": "रिया टुकड़ों को अपने बिस्तर के नीचे रख देती है। मम्मी घर आती हैं। “मेरा नीला फूलदान कहाँ है?” वह पूछती हैं। रिया का दिल तेज़-तेज़ धड़कने लगता है।",
+          "choices": [ { "label": "Say, “I don't know.”", "next": "n6" }, { "label": "Tell the truth now", "next": "n7" } ]
+        },
+        "n4": {
+          "text": "Riya and Mummy clean the floor together. Then Mummy hugs Riya. “Thank you for being honest,” she says.",
+          "hi": "रिया और मम्मी मिलकर फ़र्श साफ़ करती हैं। फिर मम्मी रिया को गले लगाती हैं। “सच बोलने के लिए शुक्रिया,” वह कहती हैं।",
+          "end": true,
+          "moral": { "en": "Honesty makes people trust you.", "hi": "ईमानदारी से लोग आप पर भरोसा करते हैं।" }
+        },
+        "n5": {
+          "text": "Riya says, “I will play outside from now on. I promise.” The next day, she plays in the park. Mummy smiles. Riya feels light and happy.",
+          "hi": "रिया कहती है, “अब से मैं बाहर खेलूँगी। मैं वादा करती हूँ।” अगले दिन वह पार्क में खेलती है। मम्मी मुस्कुराती हैं। रिया हल्का और ख़ुश महसूस करती है।",
+          "end": true,
+          "moral": { "en": "Listen to your elders, and always tell the truth.", "hi": "बड़ों की बात मानो और हमेशा सच बोलो।" }
+        },
+        "n6": {
+          "text": "Riya says, “I don't know.” Later, Mummy finds the pieces under the bed. Now Mummy is very upset. Riya feels very bad.",
+          "hi": "रिया कहती है, “मुझे नहीं पता।” बाद में मम्मी को बिस्तर के नीचे टुकड़े मिल जाते हैं। अब मम्मी बहुत नाराज़ हैं। रिया को बहुत बुरा लगता है।",
+          "end": true,
+          "moral": { "en": "A lie makes a small problem bigger.", "hi": "झूठ छोटी समस्या को बड़ा बना देता है।" }
+        },
+        "n7": {
+          "text": "Riya starts to cry. “Mummy, I broke it. I am sorry.” Mummy holds her hand. “It is good that you told me. Next time, tell me at once.”",
+          "hi": "रिया रोने लगती है। “मम्मी, मैंने उसे तोड़ दिया। मुझे माफ़ कर दीजिए।” मम्मी उसका हाथ पकड़ती हैं। “अच्छा किया कि तुमने बता दिया। अगली बार तुरंत बताना।”",
+          "end": true,
+          "moral": { "en": "It is never too late to tell the truth.", "hi": "सच बोलने में कभी देर नहीं होती।" }
+        }
+      },
+      "vocabulary": [
+        { "word": "vase", "hi": "फूलदान", "meaning": "a pot for keeping flowers" },
+        { "word": "pieces", "hi": "टुकड़े", "meaning": "small parts of something that has broken" },
+        { "word": "crash", "hi": "धड़ाम", "meaning": "the loud sound of something falling and breaking" },
+        { "word": "hide", "hi": "छिपाना", "meaning": "to put something where others cannot see it" },
+        { "word": "truth", "hi": "सच", "meaning": "what really happened" },
+        { "word": "honest", "hi": "ईमानदार", "meaning": "someone who tells the truth" },
+        { "word": "promise", "hi": "वादा", "meaning": "to say that you will surely do something" },
+        { "word": "hug", "hi": "गले लगाना", "meaning": "to hold someone in your arms with love" }
+      ],
+      "questions": [
+        { "id": "q1", "question": "Where does Riya play with the ball?", "options": ["In the park", "In the house", "At school", "On the roof"], "answer": 1, "explanation": "Riya plays inside the house.", "explanationHindi": "रिया घर के अंदर खेलती है।" },
+        { "id": "q2", "question": "What breaks?", "options": ["A glass", "A window", "A blue vase", "A plate"], "answer": 2, "explanation": "The blue vase falls and breaks.", "explanationHindi": "नीला फूलदान गिरकर टूट जाता है।" },
+        { "id": "q3", "question": "What does Mummy tell Riya?", "options": ["Go to sleep", "Eat your food", "Do your homework", "Play outside"], "answer": 3, "explanation": "Mummy says, “Play outside, Riya.”", "explanationHindi": "मम्मी कहती हैं, “रिया, बाहर खेलो।”" },
+        { "id": "q4", "question": "What does “honest” mean?", "options": ["Someone who tells the truth", "Someone who runs fast", "Someone who is hungry", "Someone who is angry"], "answer": 0, "explanation": "An honest person tells the truth.", "explanationHindi": "ईमानदार व्यक्ति सच बोलता है।" }
+      ]
+    },
+    {
+      "slug": "the-runaway-kite", "level": "beginner", "genre": "adventure",
+      "title": "The Runaway Kite", "hindiTitle": "उड़ गई पतंग", "emoji": "🪁",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "text": "It is Sankranti. Aman flies a red kite. The wind is strong. Snap! The string breaks. The kite flies away over the houses.",
+          "hi": "संक्रांति का दिन है। अमन लाल पतंग उड़ा रहा है। हवा तेज़ है। चट! डोर टूट जाती है। पतंग घरों के ऊपर से उड़ जाती है।",
+          "choices": [ { "label": "Run after the kite", "next": "n2" }, { "label": "Ask his sister for help", "next": "n3" } ]
+        },
+        "n2": {
+          "text": "Aman runs down the lane. He sees the kite. It is stuck in a tall neem tree. A little monkey sits next to it.",
+          "hi": "अमन गली में दौड़ता है। उसे पतंग दिखती है। वह नीम के एक ऊँचे पेड़ में अटकी है। उसके पास एक छोटा बंदर बैठा है।",
+          "choices": [ { "label": "Climb the tree", "next": "n4" }, { "label": "Give the monkey a banana", "next": "n5" } ]
+        },
+        "n3": {
+          "text": "Aman runs to his big sister, Meera. “My kite is gone!” he says. Meera looks up. “I can see it. It is on Mr Khan's roof!”",
+          "hi": "अमन अपनी बड़ी बहन मीरा के पास दौड़कर जाता है। “मेरी पतंग चली गई!” वह कहता है। मीरा ऊपर देखती है। “मुझे दिख रही है। वह ख़ान अंकल की छत पर है!”",
+          "choices": [ { "label": "Knock on Mr Khan's door", "next": "n6" }, { "label": "Make a new kite", "next": "n7" } ]
+        },
+        "n4": {
+          "text": "Aman climbs a little. The branch shakes. He gets scared and comes down. A kind man brings a long stick and gets the kite. Aman says, “Thank you!”",
+          "hi": "अमन थोड़ा ऊपर चढ़ता है। डाली हिलने लगती है। वह डर जाता है और नीचे उतर आता है। एक भले आदमी लंबी छड़ी लाकर पतंग उतार देते हैं। अमन कहता है, “धन्यवाद!”",
+          "end": true,
+          "moral": { "en": "Ask for help when a job is not safe.", "hi": "जब कोई काम ख़तरनाक हो, तो मदद माँगो।" }
+        },
+        "n5": {
+          "text": "Aman holds up a banana. The monkey jumps down and takes it. Then the monkey pulls the kite and drops it! Aman catches it and laughs.",
+          "hi": "अमन एक केला ऊपर उठाता है। बंदर कूदकर नीचे आता है और केला ले लेता है। फिर बंदर पतंग खींचकर नीचे गिरा देता है! अमन उसे पकड़ लेता है और हँसता है।",
+          "end": true,
+          "moral": { "en": "A little kindness can solve a problem.", "hi": "थोड़ी-सी दया से भी समस्या हल हो सकती है।" }
+        },
+        "n6": {
+          "text": "Mr Khan opens the door. He smiles and brings the kite down. He also gives Aman some sweet til laddoos. What a happy day!",
+          "hi": "ख़ान अंकल दरवाज़ा खोलते हैं। वह मुस्कुराकर पतंग नीचे ले आते हैं। वह अमन को मीठे तिल के लड्डू भी देते हैं। कितना ख़ुशी भरा दिन है!",
+          "end": true
+        },
+        "n7": {
+          "text": "Meera and Aman make a new kite with paper and sticks. It is yellow. It flies very high. Aman says, “This one is the best!”",
+          "hi": "मीरा और अमन काग़ज़ और तीलियों से नई पतंग बनाते हैं। वह पीली है। वह बहुत ऊँची उड़ती है। अमन कहता है, “यह सबसे अच्छी है!”",
+          "end": true,
+          "moral": { "en": "When you lose something, you can make something new.", "hi": "कुछ खो जाए तो कुछ नया बनाया जा सकता है।" }
+        }
+      },
+      "vocabulary": [
+        { "word": "kite", "hi": "पतंग", "meaning": "a light toy made of paper that flies in the wind on a string" },
+        { "word": "string", "hi": "डोर", "meaning": "a thin rope that holds a kite" },
+        { "word": "wind", "hi": "हवा", "meaning": "moving air" },
+        { "word": "lane", "hi": "गली", "meaning": "a narrow road between houses" },
+        { "word": "stuck", "hi": "अटका हुआ", "meaning": "not able to move or come free" },
+        { "word": "branch", "hi": "डाली", "meaning": "a part of a tree that grows out from the trunk" },
+        { "word": "roof", "hi": "छत", "meaning": "the top part of a house" },
+        { "word": "scared", "hi": "डरा हुआ", "meaning": "afraid" }
+      ],
+      "questions": [
+        { "id": "q1", "question": "What colour is Aman's first kite?", "options": ["Yellow", "Blue", "Red", "Green"], "answer": 2, "explanation": "Aman flies a red kite.", "explanationHindi": "अमन लाल पतंग उड़ाता है।" },
+        { "id": "q2", "question": "Why does the kite fly away?", "options": ["The string breaks", "A bird takes it", "Aman lets it go", "It starts to rain"], "answer": 0, "explanation": "Snap! The string breaks.", "explanationHindi": "डोर टूट जाती है, इसलिए पतंग उड़ जाती है।" },
+        { "id": "q3", "question": "What is a “roof”?", "options": ["The floor of a room", "The top of a house", "A kind of tree", "A small window"], "answer": 1, "explanation": "A roof is the top part of a house.", "explanationHindi": "छत घर का सबसे ऊपरी हिस्सा है।" },
+        { "id": "q4", "question": "Which festival is it?", "options": ["Diwali", "Holi", "Eid", "Sankranti"], "answer": 3, "explanation": "The story says, “It is Sankranti.”", "explanationHindi": "कहानी में लिखा है कि संक्रांति का दिन है।" }
+      ]
+    },
+    {
+      "slug": "a-trip-to-the-market", "level": "beginner", "genre": "daily-life",
+      "title": "A Trip to the Market", "hindiTitle": "बाज़ार की सैर", "emoji": "🛒",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "text": "It is Saturday. Neha goes to the market with Papa. Papa has a list: tomatoes, onions and milk. The market is busy and noisy.",
+          "hi": "शनिवार है। नेहा पापा के साथ बाज़ार जाती है। पापा के पास एक सूची है: टमाटर, प्याज़ और दूध। बाज़ार में बहुत भीड़ और शोर है।",
+          "choices": [ { "label": "Go to the vegetable seller first", "next": "n2" }, { "label": "Go to the milk shop first", "next": "n3" } ]
+        },
+        "n2": {
+          "text": "The vegetable seller has red tomatoes and big onions. “How much are the tomatoes?” Neha asks. “Forty rupees a kilo,” says the seller.",
+          "hi": "सब्ज़ी वाले के पास लाल टमाटर और बड़े प्याज़ हैं। “टमाटर कितने के हैं?” नेहा पूछती है। “चालीस रुपये किलो,” सब्ज़ी वाला कहता है।",
+          "choices": [ { "label": "Buy one kilo", "next": "n4" }, { "label": "Ask for a lower price", "next": "n5" } ]
+        },
+        "n3": {
+          "text": "At the milk shop, Papa buys two packets of milk. Next to the shop, a man sells hot samosas. Neha is hungry.",
+          "hi": "दूध की दुकान पर पापा दूध के दो पैकेट ख़रीदते हैं। दुकान के पास एक आदमी गरम समोसे बेच रहा है। नेहा को भूख लगी है।",
+          "choices": [ { "label": "Ask Papa for a samosa", "next": "n6" }, { "label": "Wait until she gets home", "next": "n7" } ]
+        },
+        "n4": {
+          "text": "Neha buys one kilo of tomatoes and some onions. The seller gives her free coriander. Then they buy milk and go home. Mummy says, “Good job, Neha!”",
+          "hi": "नेहा एक किलो टमाटर और कुछ प्याज़ ख़रीदती है। सब्ज़ी वाला उसे मुफ़्त धनिया देता है। फिर वे दूध लेकर घर जाते हैं। मम्मी कहती हैं, “शाबाश, नेहा!”",
+          "end": true
+        },
+        "n5": {
+          "text": "“Thirty-five rupees, please?” Neha asks politely. The seller laughs. “Okay, for you, thirty-five!” Papa is proud. Neha saves five rupees.",
+          "hi": "“पैंतीस रुपये कर दीजिए?” नेहा विनम्रता से पूछती है। सब्ज़ी वाला हँसता है। “ठीक है, तुम्हारे लिए पैंतीस!” पापा को गर्व होता है। नेहा पाँच रुपये बचा लेती है।",
+          "end": true,
+          "moral": { "en": "Polite words open many doors.", "hi": "विनम्र शब्दों से बहुत काम बन जाते हैं।" }
+        },
+        "n6": {
+          "text": "Papa buys two samosas. They eat them and then buy the vegetables. But Neha's hands are oily, and she drops a tomato! They both laugh and go home.",
+          "hi": "पापा दो समोसे ख़रीदते हैं। वे समोसे खाते हैं और फिर सब्ज़ियाँ ख़रीदते हैं। लेकिन नेहा के हाथ चिकने हैं, और उससे एक टमाटर गिर जाता है! दोनों हँसते हैं और घर चले जाते हैं।",
+          "end": true
+        },
+        "n7": {
+          "text": "Neha says, “Let's finish the list first.” They buy tomatoes and onions. At home, Mummy makes hot pakoras for everyone.",
+          "hi": "नेहा कहती है, “पहले सूची का सामान ले लेते हैं।” वे टमाटर और प्याज़ ख़रीदते हैं। घर पर मम्मी सबके लिए गरम पकौड़े बनाती हैं।",
+          "end": true,
+          "moral": { "en": "Work first, then treats.", "hi": "पहले काम, फिर मज़ा।" }
+        }
+      },
+      "vocabulary": [
+        { "word": "market", "hi": "बाज़ार", "meaning": "a place where people buy and sell things" },
+        { "word": "list", "hi": "सूची", "meaning": "things written one below the other" },
+        { "word": "busy", "hi": "भीड़-भाड़ वाला", "meaning": "full of people and activity" },
+        { "word": "noisy", "hi": "शोर भरा", "meaning": "full of loud sounds" },
+        { "word": "seller", "hi": "बेचने वाला", "meaning": "a person who sells things" },
+        { "word": "price", "hi": "दाम", "meaning": "how much money something costs" },
+        { "word": "politely", "hi": "विनम्रता से", "meaning": "in a kind and respectful way" },
+        { "word": "hungry", "hi": "भूखा", "meaning": "wanting to eat" }
+      ],
+      "questions": [
+        { "id": "q1", "question": "What is on Papa's list?", "options": ["Tomatoes, onions and milk", "Rice, sugar and tea", "Apples and bananas", "Bread and eggs"], "answer": 0, "explanation": "The list says tomatoes, onions and milk.", "explanationHindi": "सूची में टमाटर, प्याज़ और दूध लिखे हैं।" },
+        { "id": "q2", "question": "Who goes to the market with Neha?", "options": ["Mummy", "Papa", "Her brother", "Her teacher"], "answer": 1, "explanation": "Neha goes to the market with Papa.", "explanationHindi": "नेहा पापा के साथ बाज़ार जाती है।" },
+        { "id": "q3", "question": "What does “noisy” mean?", "options": ["Very quiet", "Very clean", "Full of loud sounds", "Very cold"], "answer": 2, "explanation": "A noisy place is full of loud sounds.", "explanationHindi": "शोर भरी जगह में बहुत आवाज़ें होती हैं।" },
+        { "id": "q4", "question": "What day is it?", "options": ["Monday", "Friday", "Sunday", "Saturday"], "answer": 3, "explanation": "The story begins, “It is Saturday.”", "explanationHindi": "कहानी की शुरुआत में लिखा है कि शनिवार है।" }
+      ]
+    },
+    {
+      "slug": "the-exam-shortcut", "level": "intermediate", "genre": "moral",
+      "title": "The Exam Shortcut", "hindiTitle": "परीक्षा का शॉर्टकट", "emoji": "📝",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "text": "The night before his science exam, Kabir gets a message from a classmate, Rohan: “I've got tomorrow's question paper. Do you want a copy?” Kabir has been studying for weeks, but he still feels unsure about the chapter on electricity.",
+          "hi": "विज्ञान की परीक्षा से एक रात पहले कबीर को अपने सहपाठी रोहन का मैसेज आता है: “मेरे पास कल का प्रश्न-पत्र है। तुम्हें एक कॉपी चाहिए?” कबीर हफ़्तों से पढ़ाई कर रहा है, लेकिन बिजली वाले अध्याय को लेकर उसे अब भी पक्का भरोसा नहीं है।",
+          "choices": [ { "label": "Refuse the paper", "next": "n2" }, { "label": "Take a quick look at it", "next": "n3" } ]
+        },
+        "n2": {
+          "text": "Kabir types back, “No thanks. I'd rather do it on my own.” He opens his textbook and revises the electricity chapter one more time. Still, he wonders whether other students will score higher than him.",
+          "hi": "कबीर जवाब लिखता है, “नहीं, धन्यवाद। मैं ख़ुद करना पसंद करूँगा।” वह अपनी किताब खोलता है और बिजली वाला अध्याय एक बार फिर दोहराता है। फिर भी वह सोचता है कि कहीं दूसरे छात्र उससे ज़्यादा नंबर न ले आएँ।",
+          "choices": [ { "label": "Tell the teacher about the leak", "next": "n4" }, { "label": "Stay quiet and focus on the exam", "next": "n5" } ]
+        },
+        "n3": {
+          "text": "Kabir opens the file. His heart is pounding. The questions look real, and some are from the electricity chapter. He feels guilty, but also strangely relieved.",
+          "hi": "कबीर फ़ाइल खोलता है। उसका दिल ज़ोर-ज़ोर से धड़क रहा है। सवाल असली लगते हैं, और कुछ बिजली वाले अध्याय से हैं। उसे अपराध-बोध होता है, लेकिन अजीब-सी राहत भी मिलती है।",
+          "choices": [ { "label": "Delete the file and study", "next": "n6" }, { "label": "Memorise the answers", "next": "n7" } ]
+        },
+        "n4": {
+          "text": "The next morning, Kabir quietly tells his teacher, Mrs Iyer, about the message. The school sets a new paper at the last minute. Students who had relied on the leaked copy struggle, but Kabir does well. Mrs Iyer thanks him for his courage.",
+          "hi": "अगली सुबह कबीर चुपचाप अपनी टीचर, मिसेज़ अय्यर, को उस मैसेज के बारे में बताता है। स्कूल आख़िरी समय पर नया प्रश्न-पत्र तैयार करता है। जिन छात्रों ने लीक हुई कॉपी पर भरोसा किया था, वे मुश्किल में पड़ जाते हैं, लेकिन कबीर अच्छा करता है। मिसेज़ अय्यर उसकी हिम्मत के लिए उसे धन्यवाद देती हैं।",
+          "end": true,
+          "moral": { "en": "Doing the right thing takes courage, but it protects everyone.", "hi": "सही काम करने के लिए हिम्मत चाहिए, लेकिन इससे सबकी रक्षा होती है।" }
+        },
+        "n5": {
+          "text": "Kabir says nothing and goes to bed early. In the exam hall, the teacher announces that the paper was leaked, so she hands out a new one. Kabir stays calm because he never depended on the leak. Still, he wonders whether he should have spoken up.",
+          "hi": "कबीर कुछ नहीं कहता और जल्दी सो जाता है। परीक्षा हॉल में टीचर घोषणा करती हैं कि प्रश्न-पत्र लीक हो गया था, इसलिए वह नया पेपर बाँटती हैं। कबीर शांत रहता है क्योंकि उसने लीक पर कभी भरोसा नहीं किया था। फिर भी वह सोचता है कि क्या उसे आवाज़ उठानी चाहिए थी।",
+          "end": true,
+          "moral": { "en": "Honest effort is always worth more than a shortcut.", "hi": "ईमानदार मेहनत हमेशा शॉर्टकट से ज़्यादा क़ीमती होती है।" }
+        },
+        "n6": {
+          "text": "After a minute, Kabir deletes the file. “This isn't how I want to pass,” he tells himself, and he studies until midnight. In the exam hall, the teacher announces that the paper was leaked and hands out a new one. Kabir is glad he studied.",
+          "hi": "एक मिनट बाद कबीर फ़ाइल डिलीट कर देता है। “मैं इस तरह पास नहीं होना चाहता,” वह ख़ुद से कहता है, और आधी रात तक पढ़ता है। परीक्षा हॉल में टीचर बताती हैं कि पेपर लीक हो गया था और नया पेपर बाँटती हैं। कबीर ख़ुश है कि उसने पढ़ाई की।",
+          "end": true,
+          "moral": { "en": "It is never too late to choose the honest path.", "hi": "ईमानदारी का रास्ता चुनने में कभी देर नहीं होती।" }
+        },
+        "n7": {
+          "text": "Kabir memorises the answers and sleeps early. In the morning, the teacher hands out a completely new paper because the old one was leaked. Kabir hasn't revised properly, and he can answer only half the questions.",
+          "hi": "कबीर जवाब रट लेता है और जल्दी सो जाता है। सुबह टीचर बिल्कुल नया पेपर बाँटती हैं, क्योंकि पुराना लीक हो गया था। कबीर ने ठीक से दोहराई नहीं की थी, इसलिए वह आधे ही सवालों के जवाब दे पाता है।",
+          "end": true,
+          "moral": { "en": "Shortcuts often lead to dead ends.", "hi": "शॉर्टकट अक्सर बंद गली में ले जाते हैं।" }
+        }
+      },
+      "vocabulary": [
+        { "word": "classmate", "hi": "सहपाठी", "meaning": "a person in the same class as you" },
+        { "word": "unsure", "hi": "अनिश्चित", "meaning": "not certain or confident" },
+        { "word": "leak", "hi": "लीक होना", "meaning": "when secret information is given to people who should not have it" },
+        { "word": "revise", "hi": "दोहराना", "meaning": "to study something again before an exam" },
+        { "word": "pounding", "hi": "ज़ोर से धड़कना", "meaning": "beating very hard and fast" },
+        { "word": "guilty", "hi": "अपराध-बोध से भरा", "meaning": "feeling bad because you have done something wrong" },
+        { "word": "relieved", "hi": "राहत महसूस करना", "meaning": "happy because a worry has gone away" },
+        { "word": "memorise", "hi": "रटना / याद करना", "meaning": "to learn something by heart" },
+        { "word": "courage", "hi": "हिम्मत / साहस", "meaning": "the ability to do something right even when it is difficult" }
+      ],
+      "questions": [
+        { "id": "q1", "question": "Which exam is Kabir preparing for?", "options": ["Maths", "Science", "English", "History"], "answer": 1, "explanation": "It is the night before his science exam.", "explanationHindi": "यह उसकी विज्ञान की परीक्षा से पहले की रात है।" },
+        { "id": "q2", "question": "Who sends Kabir the message?", "options": ["Mrs Iyer", "His sister", "Rohan", "His father"], "answer": 2, "explanation": "His classmate Rohan sends the message.", "explanationHindi": "उसका सहपाठी रोहन मैसेज भेजता है।" },
+        { "id": "q3", "question": "Which chapter is Kabir unsure about?", "options": ["Electricity", "Plants", "Light", "Sound"], "answer": 0, "explanation": "He feels unsure about the chapter on electricity.", "explanationHindi": "उसे बिजली वाले अध्याय पर भरोसा नहीं है।" },
+        { "id": "q4", "question": "What does “revise” mean?", "options": ["To forget something", "To copy from a friend", "To sleep early", "To study something again"], "answer": 3, "explanation": "To revise is to study something again before an exam.", "explanationHindi": "Revise का मतलब है परीक्षा से पहले दोबारा पढ़ना।" }
+      ]
+    },
+    {
+      "slug": "lost-at-the-fort", "level": "intermediate", "genre": "adventure",
+      "title": "Lost at the Fort", "hindiTitle": "क़िले में खो गए", "emoji": "🏰",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "text": "On a school trip to an old fort near Jodhpur, Tanvi and her best friend, Ishaan, wander away from the group to explore a narrow staircase. When they come back down, the courtyard is empty. The sun is setting, and the gates will close soon.",
+          "hi": "जोधपुर के पास एक पुराने क़िले की स्कूल ट्रिप पर तन्वी और उसका सबसे अच्छा दोस्त ईशान एक तंग सीढ़ी देखने के लिए ग्रुप से अलग हो जाते हैं। जब वे वापस नीचे आते हैं, तो आँगन ख़ाली होता है। सूरज ढल रहा है, और दरवाज़े जल्दी ही बंद हो जाएँगे।",
+          "choices": [ { "label": "Search for the group", "next": "n2" }, { "label": "Call the teacher", "next": "n3" } ]
+        },
+        "n2": {
+          "text": "They hurry through a dark corridor. Suddenly they hear sounds from two directions: laughter from the left and the rumble of a bus engine from the right.",
+          "hi": "वे एक अंधेरे गलियारे से जल्दी-जल्दी गुज़रते हैं। अचानक उन्हें दो तरफ़ से आवाज़ें सुनाई देती हैं: बाईं ओर से हँसी और दाईं ओर से बस के इंजन की घरघराहट।",
+          "choices": [ { "label": "Follow the laughter", "next": "n4" }, { "label": "Follow the engine sound", "next": "n5" } ]
+        },
+        "n3": {
+          "text": "Tanvi takes out her phone. The battery is at three per cent. She manages to call Mrs Rathore before it dies. “Stay where you are,” says the teacher. Just then, a watchman appears with a torch.",
+          "hi": "तन्वी अपना फ़ोन निकालती है। बैटरी तीन प्रतिशत है। फ़ोन बंद होने से पहले वह मिसेज़ राठौड़ को कॉल कर लेती है। “जहाँ हो, वहीं रहो,” टीचर कहती हैं। तभी टॉर्च लिए एक चौकीदार आता है।",
+          "choices": [ { "label": "Wait with the watchman", "next": "n6" }, { "label": "Ask the watchman to lead them out", "next": "n7" } ]
+        },
+        "n4": {
+          "text": "The laughter belongs to a family of tourists. Their guide hears the children's story, phones the school bus driver and walks them to the main gate. Their teacher is relieved, though she gives them a long lecture on the way home.",
+          "hi": "हँसी पर्यटकों के एक परिवार की है। उनका गाइड बच्चों की बात सुनकर स्कूल बस के ड्राइवर को फ़ोन करता है और उन्हें मुख्य द्वार तक ले जाता है। उनकी टीचर को राहत मिलती है, हालाँकि घर लौटते समय वह उन्हें लंबा भाषण सुनाती हैं।",
+          "end": true,
+          "moral": { "en": "Stay with your group, and don't be afraid to ask for help.", "hi": "अपने ग्रुप के साथ रहो, और मदद माँगने से मत डरो।" }
+        },
+        "n5": {
+          "text": "They run towards the sound and reach the car park just as the school bus is about to leave. Ishaan waves wildly, and the driver stops. Everyone cheers as they climb in, out of breath.",
+          "hi": "वे आवाज़ की ओर दौड़ते हैं और ठीक उसी समय पार्किंग पहुँचते हैं जब स्कूल बस निकलने वाली होती है। ईशान ज़ोर-ज़ोर से हाथ हिलाता है, और ड्राइवर बस रोक देता है। जब वे हाँफते हुए बस में चढ़ते हैं, तो सब तालियाँ बजाते हैं।",
+          "end": true
+        },
+        "n6": {
+          "text": "They wait by an old cannon while the watchman tells them stories about the kings who once lived there. Ten minutes later, Mrs Rathore arrives. “You did the right thing by staying put,” she says.",
+          "hi": "वे एक पुरानी तोप के पास इंतज़ार करते हैं, और चौकीदार उन्हें उन राजाओं की कहानियाँ सुनाता है जो कभी वहाँ रहते थे। दस मिनट बाद मिसेज़ राठौड़ आ जाती हैं। “तुमने वहीं रुककर सही किया,” वह कहती हैं।",
+          "end": true,
+          "moral": { "en": "In an emergency, follow instructions calmly.", "hi": "मुसीबत में शांति से निर्देशों का पालन करो।" }
+        },
+        "n7": {
+          "text": "The watchman leads them through a narrow passage that he says only the guards know. It brings them out right beside the school bus. All the way home, the whole class wants to hear about the “secret tunnel”.",
+          "hi": "चौकीदार उन्हें एक तंग रास्ते से ले जाता है, जिसके बारे में वह कहता है कि उसे सिर्फ़ पहरेदार जानते हैं। वह रास्ता उन्हें ठीक स्कूल बस के पास निकालता है। घर लौटते समय पूरी कक्षा “गुप्त सुरंग” के बारे में सुनना चाहती है।",
+          "end": true
+        }
+      },
+      "vocabulary": [
+        { "word": "fort", "hi": "क़िला", "meaning": "a strong old building made to protect people from attack" },
+        { "word": "wander", "hi": "भटकना / घूमते हुए दूर निकल जाना", "meaning": "to walk around without a clear plan" },
+        { "word": "staircase", "hi": "सीढ़ी", "meaning": "a set of steps inside a building" },
+        { "word": "courtyard", "hi": "आँगन", "meaning": "an open space surrounded by walls or buildings" },
+        { "word": "corridor", "hi": "गलियारा", "meaning": "a long passage inside a building" },
+        { "word": "watchman", "hi": "चौकीदार", "meaning": "a person who guards a building" },
+        { "word": "torch", "hi": "टॉर्च", "meaning": "a small light you carry in your hand" },
+        { "word": "relieved", "hi": "राहत महसूस करना", "meaning": "no longer worried" }
+      ],
+      "questions": [
+        { "id": "q1", "question": "Where does the school trip take place?", "options": ["A beach in Goa", "A zoo in Delhi", "A museum in Mumbai", "A fort near Jodhpur"], "answer": 3, "explanation": "The trip is to an old fort near Jodhpur.", "explanationHindi": "ट्रिप जोधपुर के पास एक पुराने क़िले की है।" },
+        { "id": "q2", "question": "Why do Tanvi and Ishaan leave the group?", "options": ["To buy snacks", "To explore a staircase", "To find a toilet", "To take photos of camels"], "answer": 1, "explanation": "They wander away to explore a narrow staircase.", "explanationHindi": "वे एक तंग सीढ़ी देखने के लिए अलग हो जाते हैं।" },
+        { "id": "q3", "question": "What is a “courtyard”?", "options": ["An open space surrounded by walls or buildings", "A type of bus", "A large kitchen", "A tall tower"], "answer": 0, "explanation": "A courtyard is an open area inside walls or buildings.", "explanationHindi": "आँगन दीवारों या इमारतों से घिरी खुली जगह होती है।" },
+        { "id": "q4", "question": "What time of day is it when they find themselves alone?", "options": ["Early morning", "Noon", "Sunset", "Midnight"], "answer": 2, "explanation": "The sun is setting.", "explanationHindi": "सूरज ढल रहा है, यानी शाम का समय है।" }
+      ]
+    },
+    {
+      "slug": "dadajis-new-phone", "level": "intermediate", "genre": "daily-life",
+      "title": "Dadaji's New Phone", "hindiTitle": "दादाजी का नया फ़ोन", "emoji": "📱",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "text": "Arjun's grandfather has just got his first smartphone. “I want to video call your aunt in Canada,” Dadaji says, “but these tiny buttons confuse me.” Arjun has a test tomorrow, but he can see how excited his grandfather is.",
+          "hi": "अर्जुन के दादाजी को अभी-अभी अपना पहला स्मार्टफ़ोन मिला है। “मैं कनाडा में तुम्हारी बुआ को वीडियो कॉल करना चाहता हूँ,” दादाजी कहते हैं, “लेकिन ये छोटे-छोटे बटन मुझे उलझा देते हैं।” अर्जुन का कल टेस्ट है, लेकिन वह देख सकता है कि दादाजी कितने उत्साहित हैं।",
+          "choices": [ { "label": "Teach him right now", "next": "n2" }, { "label": "Promise to teach him after the test", "next": "n3" } ]
+        },
+        "n2": {
+          "text": "Arjun sits beside Dadaji and shows him how to unlock the phone and open his contacts. Dadaji keeps tapping the wrong icon, and soon they are both laughing.",
+          "hi": "अर्जुन दादाजी के पास बैठता है और उन्हें फ़ोन अनलॉक करना और संपर्क सूची खोलना सिखाता है। दादाजी बार-बार ग़लत आइकन दबा देते हैं, और जल्दी ही दोनों हँसने लगते हैं।",
+          "choices": [ { "label": "Make a picture guide on paper", "next": "n4" }, { "label": "Put a shortcut on the home screen", "next": "n5" } ]
+        },
+        "n3": {
+          "text": "“Tomorrow, after my test, I promise,” says Arjun. Dadaji nods, but he looks a little disappointed. The next afternoon, Arjun comes home and finds Dadaji struggling with the phone on his own.",
+          "hi": "“कल टेस्ट के बाद, पक्का वादा,” अर्जुन कहता है। दादाजी सिर हिलाते हैं, लेकिन थोड़े निराश दिखते हैं। अगली दोपहर अर्जुन घर आता है और देखता है कि दादाजी अकेले फ़ोन से जूझ रहे हैं।",
+          "choices": [ { "label": "Start the lesson immediately", "next": "n6" }, { "label": "Ask his little sister to help too", "next": "n7" } ]
+        },
+        "n4": {
+          "text": "Arjun draws each step on a sheet of paper with big arrows. Dadaji sticks it on the wall next to his chair. That evening, he calls Canada all by himself and proudly shows the drawing to Arjun's aunt.",
+          "hi": "अर्जुन काग़ज़ पर बड़े-बड़े तीरों के साथ हर क़दम बनाता है। दादाजी उसे अपनी कुर्सी के पास दीवार पर चिपका देते हैं। उसी शाम वह ख़ुद कनाडा कॉल करते हैं और गर्व से अर्जुन की बुआ को वह चित्र दिखाते हैं।",
+          "end": true,
+          "moral": { "en": "Patience is the best teacher.", "hi": "धैर्य सबसे अच्छा शिक्षक है।" }
+        },
+        "n5": {
+          "text": "Arjun puts a big photo of his aunt on the home screen. “Just tap her face, Dadaji.” It works the very first time. Later, Arjun finishes his revision late at night, tired but happy.",
+          "hi": "अर्जुन होम स्क्रीन पर बुआ की एक बड़ी फ़ोटो लगा देता है। “दादाजी, बस उनके चेहरे पर टैप कीजिए।” पहली ही बार में कॉल लग जाती है। बाद में अर्जुन देर रात तक अपनी दोहराई पूरी करता है, थका हुआ लेकिन ख़ुश।",
+          "end": true,
+          "moral": { "en": "A simple solution is often the best one.", "hi": "सरल उपाय अक्सर सबसे अच्छा होता है।" }
+        },
+        "n6": {
+          "text": "Arjun drops his school bag and sits down with Dadaji. In half an hour, Dadaji can make calls, send voice messages and even take selfies. “You kept your promise,” he says, smiling.",
+          "hi": "अर्जुन अपना बस्ता रखता है और दादाजी के साथ बैठ जाता है। आधे घंटे में दादाजी कॉल करना, वॉइस मैसेज भेजना और सेल्फ़ी लेना भी सीख जाते हैं। “तुमने अपना वादा निभाया,” वह मुस्कुराकर कहते हैं।",
+          "end": true,
+          "moral": { "en": "Keeping a promise builds trust.", "hi": "वादा निभाने से भरोसा बनता है।" }
+        },
+        "n7": {
+          "text": "Arjun and his little sister, Pihu, turn the lesson into a game. Pihu pretends to be the “caller” from the next room. By dinner, Dadaji has called both of them five times, just for fun!",
+          "hi": "अर्जुन और उसकी छोटी बहन पीहू इस सबक़ को खेल बना देते हैं। पीहू बगल के कमरे से “कॉल करने वाली” बनती है। रात के खाने तक दादाजी दोनों को पाँच बार कॉल कर चुके होते हैं, बस मज़े के लिए!",
+          "end": true
+        }
+      },
+      "vocabulary": [
+        { "word": "smartphone", "hi": "स्मार्टफ़ोन", "meaning": "a mobile phone that can use the internet and apps" },
+        { "word": "confuse", "hi": "उलझन में डालना", "meaning": "to make someone unsure or puzzled" },
+        { "word": "excited", "hi": "उत्साहित", "meaning": "very happy and eager about something" },
+        { "word": "unlock", "hi": "खोलना / अनलॉक करना", "meaning": "to open something that is locked" },
+        { "word": "contacts", "hi": "संपर्क सूची", "meaning": "the list of saved names and numbers in a phone" },
+        { "word": "icon", "hi": "आइकन / चिह्न", "meaning": "a small picture on a screen that opens an app" },
+        { "word": "disappointed", "hi": "निराश", "meaning": "sad because something did not happen as you hoped" },
+        { "word": "struggling", "hi": "जूझना", "meaning": "trying hard to do something difficult" },
+        { "word": "patience", "hi": "धैर्य", "meaning": "the ability to stay calm and wait" }
+      ],
+      "questions": [
+        { "id": "q1", "question": "Who does Dadaji want to call?", "options": ["His friend in Delhi", "Arjun's aunt in Canada", "His doctor", "Arjun's teacher"], "answer": 1, "explanation": "He wants to video call Arjun's aunt in Canada.", "explanationHindi": "वह कनाडा में अर्जुन की बुआ को वीडियो कॉल करना चाहते हैं।" },
+        { "id": "q2", "question": "Why is Arjun busy?", "options": ["He has a cricket match", "He is going to a wedding", "He is ill", "He has a test tomorrow"], "answer": 3, "explanation": "Arjun has a test the next day.", "explanationHindi": "अर्जुन का अगले दिन टेस्ट है।" },
+        { "id": "q3", "question": "What does “confuse” mean?", "options": ["To make someone unsure or puzzled", "To make someone hungry", "To help someone quickly", "To make someone angry"], "answer": 0, "explanation": "If something confuses you, you don't understand it clearly.", "explanationHindi": "Confuse का मतलब है उलझन में डालना।" },
+        { "id": "q4", "question": "How does Dadaji feel about his new phone at the start?", "options": ["Bored", "Angry", "Excited", "Sleepy"], "answer": 2, "explanation": "Arjun can see how excited his grandfather is.", "explanationHindi": "अर्जुन देख सकता है कि दादाजी कितने उत्साहित हैं।" }
+      ]
+    },
+    {
+      "slug": "the-price-of-silence", "level": "advanced", "genre": "moral",
+      "title": "The Price of Silence", "hindiTitle": "चुप्पी की क़ीमत", "emoji": "🏭",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "text": "Meenal had been working as a junior environmental engineer at a textile factory on the banks of the Sabarmati for barely six months when she noticed something unsettling. The water-quality reports she was asked to sign showed perfect readings, yet the fishermen downstream had begun complaining that their catch was dwindling. One evening, while working late, she saw a pipe behind the dyeing unit discharging dark, foul-smelling water straight into the river.",
+          "hi": "मीनल को साबरमती के किनारे एक कपड़ा कारख़ाने में जूनियर पर्यावरण इंजीनियर के रूप में काम करते हुए मुश्किल से छह महीने हुए थे, जब उसने कुछ परेशान करने वाली बात देखी। जिन जल-गुणवत्ता रिपोर्टों पर उससे हस्ताक्षर करवाए जाते थे, उनमें सब कुछ बिल्कुल ठीक दिखता था, फिर भी नदी के निचले हिस्से के मछुआरे शिकायत करने लगे थे कि उनकी मछलियाँ घटती जा रही हैं। एक शाम देर तक काम करते हुए उसने रंगाई इकाई के पीछे एक पाइप देखा, जो काला, बदबूदार पानी सीधे नदी में बहा रहा था।",
+          "choices": [ { "label": "Confront her manager", "next": "n2" }, { "label": "Quietly gather evidence first", "next": "n3" } ]
+        },
+        "n2": {
+          "text": "The next morning, Meenal raised the issue with her manager, Mr Desai. He listened without interrupting, then leaned back in his chair. “Running the treatment plant is expensive, Meenal. Everyone does this. Sign the reports, and I'll make sure you're promoted by Diwali.”",
+          "hi": "अगली सुबह मीनल ने यह मुद्दा अपने मैनेजर, मिस्टर देसाई, के सामने उठाया। उन्होंने बिना टोके बात सुनी, फिर कुर्सी पर पीछे टिक गए। “मीनल, ट्रीटमेंट प्लांट चलाना बहुत महँगा है। सब यही करते हैं। रिपोर्टों पर हस्ताक्षर करो, और मैं पक्का करूँगा कि दीवाली तक तुम्हारा प्रमोशन हो जाए।”",
+          "choices": [ { "label": "Refuse and report it to the pollution control board", "next": "n4" }, { "label": "Sign, hoping to fix things from within", "next": "n5" } ]
+        },
+        "n3": {
+          "text": "Meenal decided not to act hastily. Over the next fortnight, she collected water samples at night, photographed the discharge pipe and noted the dates and times. She also met the fishermen, who described rashes on their children's skin after swimming in the river.",
+          "hi": "मीनल ने जल्दबाज़ी न करने का फ़ैसला किया। अगले पंद्रह दिनों में उसने रात को पानी के नमूने इकट्ठे किए, पाइप की तस्वीरें लीं और तारीख़ें व समय लिखे। वह मछुआरों से भी मिली, जिन्होंने बताया कि नदी में नहाने के बाद उनके बच्चों की त्वचा पर चकत्ते पड़ जाते हैं।",
+          "choices": [ { "label": "Take the evidence to the company's director", "next": "n6" }, { "label": "Share it with a local journalist", "next": "n7" } ]
+        },
+        "n4": {
+          "text": "Meenal declined politely but firmly and submitted a detailed complaint to the state pollution control board. The weeks that followed were difficult: colleagues avoided her, and she was eventually asked to resign. But an inspection confirmed her findings, the factory was fined heavily, and the treatment plant was switched back on. Months later, the fishermen's catch began to recover.",
+          "hi": "मीनल ने विनम्रता से लेकिन दृढ़ता से मना कर दिया और राज्य प्रदूषण नियंत्रण बोर्ड को विस्तृत शिकायत भेजी। उसके बाद के हफ़्ते कठिन थे: सहकर्मी उससे कतराने लगे, और आख़िरकार उससे इस्तीफ़ा माँग लिया गया। लेकिन जाँच में उसकी बातें सही पाई गईं, कारख़ाने पर भारी जुर्माना लगा, और ट्रीटमेंट प्लांट फिर से चालू हुआ। महीनों बाद मछुआरों की मछलियाँ फिर बढ़ने लगीं।",
+          "end": true,
+          "moral": { "en": "Integrity can be costly, but silence often costs far more.", "hi": "ईमानदारी महँगी पड़ सकती है, लेकिन चुप्पी अक्सर उससे कहीं ज़्यादा महँगी पड़ती है।" }
+        },
+        "n5": {
+          "text": "Meenal signed, telling herself she would push for change once she had more authority. But every month there was another report, and each signature made it harder to speak up. When a journalist finally exposed the pollution a year later, Meenal's name was on every falsified document.",
+          "hi": "मीनल ने यह सोचकर हस्ताक्षर कर दिए कि ज़्यादा अधिकार मिलने पर वह बदलाव के लिए ज़ोर देगी। लेकिन हर महीने एक नई रिपोर्ट आती, और हर हस्ताक्षर के साथ आवाज़ उठाना और मुश्किल होता गया। जब एक साल बाद एक पत्रकार ने आख़िरकार प्रदूषण का पर्दाफ़ाश किया, तो हर जाली दस्तावेज़ पर मीनल का नाम था।",
+          "end": true,
+          "moral": { "en": "Compromising once makes it easier to compromise again.", "hi": "एक बार समझौता करने से दोबारा समझौता करना आसान हो जाता है।" }
+        },
+        "n6": {
+          "text": "The director, Mrs Mehta, was shocked; she had been assured that the plant met every standard. Within a week, she ordered an internal inquiry, suspended the manager responsible and invited the fishermen's cooperative to monitor the river together with the company. Meenal was asked to lead the new compliance team.",
+          "hi": "डायरेक्टर, मिसेज़ मेहता, हैरान रह गईं; उन्हें भरोसा दिलाया गया था कि प्लांट हर मानक पर खरा उतरता है। एक हफ़्ते के अंदर उन्होंने आंतरिक जाँच का आदेश दिया, ज़िम्मेदार मैनेजर को निलंबित किया और मछुआरों की सहकारी समिति को कंपनी के साथ मिलकर नदी की निगरानी करने का न्योता दिया। मीनल को नई अनुपालन टीम का नेतृत्व सौंपा गया।",
+          "end": true,
+          "moral": { "en": "Careful evidence and the right channel can turn a problem into reform.", "hi": "ठोस सबूत और सही रास्ता किसी समस्या को सुधार में बदल सकते हैं।" }
+        },
+        "n7": {
+          "text": "The journalist's story spread rapidly across social media, and officials raided the factory the following day. The pollution stopped, but the company accused Meenal of leaking confidential information, and a lengthy legal battle began. She never regretted her decision, though she sometimes wondered whether going to the director first might have spared her the ordeal.",
+          "hi": "पत्रकार की ख़बर सोशल मीडिया पर तेज़ी से फैल गई, और अगले ही दिन अधिकारियों ने कारख़ाने पर छापा मारा। प्रदूषण रुक गया, लेकिन कंपनी ने मीनल पर गोपनीय जानकारी लीक करने का आरोप लगाया, और एक लंबी क़ानूनी लड़ाई शुरू हो गई। उसे अपने फ़ैसले पर कभी पछतावा नहीं हुआ, हालाँकि वह कभी-कभी सोचती थी कि अगर वह पहले डायरेक्टर के पास जाती, तो शायद इस मुसीबत से बच जाती।",
+          "end": true,
+          "moral": { "en": "Doing the right thing matters, but how you do it matters too.", "hi": "सही काम करना ज़रूरी है, लेकिन उसे कैसे किया जाए, यह भी मायने रखता है।" }
+        }
+      },
+      "vocabulary": [
+        { "word": "unsettling", "hi": "परेशान करने वाला", "meaning": "making you feel worried or uncomfortable" },
+        { "word": "downstream", "hi": "नदी के बहाव की ओर", "meaning": "further along a river in the direction it flows" },
+        { "word": "dwindling", "hi": "घटता हुआ", "meaning": "becoming gradually smaller in number or amount" },
+        { "word": "discharge", "hi": "बहाना / छोड़ना", "meaning": "to let a liquid or gas flow out" },
+        { "word": "foul-smelling", "hi": "बदबूदार", "meaning": "having a very bad smell" },
+        { "word": "hastily", "hi": "जल्दबाज़ी में", "meaning": "too quickly, without enough thought" },
+        { "word": "integrity", "hi": "ईमानदारी / सत्यनिष्ठा", "meaning": "the quality of being honest and having strong moral principles" },
+        { "word": "falsified", "hi": "जाली", "meaning": "changed dishonestly so that it is not true" },
+        { "word": "inquiry", "hi": "जाँच", "meaning": "an official investigation" },
+        { "word": "ordeal", "hi": "कठिन परीक्षा / मुसीबत", "meaning": "a very difficult or painful experience" }
+      ],
+      "questions": [
+        { "id": "q1", "question": "What was Meenal's job?", "options": ["Journalist", "Junior environmental engineer", "Factory owner", "Fisherman"], "answer": 1, "explanation": "She worked as a junior environmental engineer at a textile factory.", "explanationHindi": "वह एक कपड़ा कारख़ाने में जूनियर पर्यावरण इंजीनियर थी।" },
+        { "id": "q2", "question": "What first made Meenal suspicious?", "options": ["A newspaper article", "A phone call from the director", "Perfect reports while the fishermen's catch was dwindling", "A fire in the dyeing unit"], "answer": 2, "explanation": "The reports looked perfect, yet the fishermen's catch was falling.", "explanationHindi": "रिपोर्टें बिल्कुल ठीक दिखती थीं, फिर भी मछुआरों की मछलियाँ घट रही थीं।" },
+        { "id": "q3", "question": "What does “dwindling” mean?", "options": ["Becoming gradually smaller", "Growing quickly", "Staying the same", "Changing colour"], "answer": 0, "explanation": "Something that is dwindling is slowly getting smaller.", "explanationHindi": "Dwindling का मतलब है धीरे-धीरे घटते जाना।" },
+        { "id": "q4", "question": "Where was the pipe discharging the dirty water?", "options": ["Into a lake", "Into a village well", "Into the sea", "Straight into the river"], "answer": 3, "explanation": "The pipe was discharging water straight into the river.", "explanationHindi": "पाइप गंदा पानी सीधे नदी में बहा रहा था।" }
+      ]
+    },
+    {
+      "slug": "storm-on-the-mountain", "level": "advanced", "genre": "adventure",
+      "title": "Storm on the Mountain", "hindiTitle": "पहाड़ पर तूफ़ान", "emoji": "🏔️",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "text": "Siddharth and his cousin Zoya had been trekking in the Himachal mountains for three days when the weather turned without warning. By early afternoon, slate-grey clouds had swallowed the peaks, the temperature had plummeted, and the first flakes of snow were swirling around them. Their guide, Tenzin, had twisted his ankle that morning and was moving painfully slowly.",
+          "hi": "सिद्धार्थ और उसकी कज़िन ज़ोया को हिमाचल के पहाड़ों में ट्रेकिंग करते हुए तीन दिन हुए थे, जब मौसम अचानक बदल गया। दोपहर होते-होते गहरे सलेटी बादलों ने चोटियों को ढक लिया, तापमान तेज़ी से गिर गया, और बर्फ़ के पहले फाहे उनके चारों ओर घूमने लगे। उनके गाइड, तेनज़िन, के टख़ने में उसी सुबह मोच आ गई थी, और वह दर्द के कारण बहुत धीरे चल पा रहे थे।",
+          "choices": [ { "label": "Push on towards the summit camp", "next": "n2" }, { "label": "Turn back towards the village", "next": "n3" } ]
+        },
+        "n2": {
+          "text": "They pressed on, but within an hour the trail had vanished beneath fresh snow. Tenzin pointed to a faint shape on the ridge. “A shepherds' hut,” he gasped. “Or we could try to reach the camp before dark.”",
+          "hi": "वे आगे बढ़ते रहे, लेकिन एक घंटे के भीतर रास्ता ताज़ा बर्फ़ के नीचे ग़ायब हो गया। तेनज़िन ने पहाड़ की धार पर एक धुँधली आकृति की ओर इशारा किया। “गड़रियों की झोपड़ी,” उन्होंने हाँफते हुए कहा। “या फिर हम अँधेरा होने से पहले कैंप तक पहुँचने की कोशिश कर सकते हैं।”",
+          "choices": [ { "label": "Shelter in the hut", "next": "n4" }, { "label": "Keep going to the camp", "next": "n5" } ]
+        },
+        "n3": {
+          "text": "The descent was slower than they had expected; the path was slippery, and Tenzin had to lean on Siddharth's shoulder. Halfway down, they reached a stream that had swollen dramatically with meltwater.",
+          "hi": "उतराई उनकी उम्मीद से कहीं धीमी थी; रास्ता फिसलन भरा था, और तेनज़िन को सिद्धार्थ के कंधे का सहारा लेना पड़ा। आधे रास्ते में वे एक ऐसी धारा तक पहुँचे जो पिघली बर्फ़ के पानी से बुरी तरह उफन रही थी।",
+          "choices": [ { "label": "Cross the stream on a fallen log", "next": "n6" }, { "label": "Follow the bank to find a safer crossing", "next": "n7" } ]
+        },
+        "n4": {
+          "text": "The hut was cramped and draughty, but it was dry. Zoya lit their small stove, and they shared hot noodles and dry fruit while the storm howled outside. At dawn, the sky was a dazzling blue, and a rescue team that had spotted the smoke from their stove guided them safely down.",
+          "hi": "झोपड़ी तंग थी और उसमें ठंडी हवा आ रही थी, लेकिन वह सूखी थी। ज़ोया ने उनका छोटा स्टोव जलाया, और बाहर तूफ़ान के गरजते रहने के बीच उन्होंने गरम नूडल्स और सूखे मेवे बाँटकर खाए। सुबह आसमान चमकीला नीला था, और स्टोव का धुआँ देखकर आई एक बचाव टीम उन्हें सुरक्षित नीचे ले गई।",
+          "end": true,
+          "moral": { "en": "Knowing when to stop is as important as knowing how to keep going.", "hi": "कब रुकना है, यह जानना उतना ही ज़रूरी है जितना आगे बढ़ते रहना।" }
+        },
+        "n5": {
+          "text": "They struggled on until darkness fell, guided only by their head torches. Just when exhaustion threatened to overwhelm them, they glimpsed the glowing tents of the summit camp. The camp staff rushed out with blankets and hot soup. They had made it, but Tenzin later admitted that it had been a dangerous gamble.",
+          "hi": "वे अँधेरा होने तक सिर्फ़ अपनी हेड-टॉर्च के सहारे जूझते हुए चलते रहे। जब थकान उन पर हावी होने ही वाली थी, तभी उन्हें शिखर कैंप के जगमगाते तंबू दिखाई दिए। कैंप के कर्मचारी कंबल और गरम सूप लेकर दौड़े आए। वे पहुँच तो गए, लेकिन बाद में तेनज़िन ने माना कि यह एक ख़तरनाक जोखिम था।",
+          "end": true,
+          "moral": { "en": "Courage without caution can be reckless.", "hi": "सावधानी के बिना साहस लापरवाही बन सकता है।" }
+        },
+        "n6": {
+          "text": "Zoya went first, arms outstretched for balance. Siddharth followed, half carrying Tenzin. The log creaked ominously, but it held. On the far side, they collapsed in relief, and they reached the village by nightfall, where Tenzin's family welcomed them with steaming cups of butter tea.",
+          "hi": "ज़ोया संतुलन के लिए बाँहें फैलाकर पहले गई। सिद्धार्थ तेनज़िन को लगभग उठाए हुए उसके पीछे चला। लट्ठा डरावने ढंग से चरमराया, लेकिन टिका रहा। दूसरी ओर पहुँचकर वे राहत से ज़मीन पर गिर पड़े, और रात होते-होते गाँव पहुँच गए, जहाँ तेनज़िन के परिवार ने गरमागरम बटर टी से उनका स्वागत किया।",
+          "end": true
+        },
+        "n7": {
+          "text": "They followed the bank for nearly an hour before finding a wide, shallow stretch where the water barely reached their knees. It cost them time, and they reached the village long after dark, frozen and exhausted. Yet nobody had been hurt, and Tenzin praised their patience.",
+          "hi": "वे लगभग एक घंटे तक किनारे-किनारे चलते रहे, तब जाकर उन्हें एक चौड़ा, उथला हिस्सा मिला जहाँ पानी मुश्किल से घुटनों तक था। इसमें समय लगा, और वे अँधेरा होने के काफ़ी बाद ठिठुरते और थके-हारे गाँव पहुँचे। फिर भी किसी को चोट नहीं लगी थी, और तेनज़िन ने उनके धैर्य की तारीफ़ की।",
+          "end": true,
+          "moral": { "en": "The safest path is not always the shortest one.", "hi": "सबसे सुरक्षित रास्ता हमेशा सबसे छोटा नहीं होता।" }
+        }
+      },
+      "vocabulary": [
+        { "word": "trekking", "hi": "पहाड़ी पैदल यात्रा", "meaning": "walking a long distance, usually in mountains" },
+        { "word": "plummet", "hi": "तेज़ी से गिरना", "meaning": "to fall suddenly and by a large amount" },
+        { "word": "swirl", "hi": "चक्कर खाना / घूमना", "meaning": "to move quickly round and round" },
+        { "word": "summit", "hi": "शिखर / चोटी", "meaning": "the highest point of a mountain" },
+        { "word": "ridge", "hi": "पहाड़ की धार", "meaning": "a long, narrow, raised strip of land on a mountain" },
+        { "word": "swollen", "hi": "उफनता हुआ", "meaning": "(of a river) much fuller than usual" },
+        { "word": "draughty", "hi": "जिसमें ठंडी हवा आती हो", "meaning": "letting in currents of cold air" },
+        { "word": "exhaustion", "hi": "भारी थकान", "meaning": "the state of being extremely tired" },
+        { "word": "ominously", "hi": "डरावने ढंग से", "meaning": "in a way that suggests something bad may happen" },
+        { "word": "reckless", "hi": "लापरवाह", "meaning": "doing something dangerous without thinking about the results" }
+      ],
+      "questions": [
+        { "id": "q1", "question": "Where were Siddharth and Zoya trekking?", "options": ["In the Himachal mountains", "In the Western Ghats", "In the Thar Desert", "In the Sundarbans"], "answer": 0, "explanation": "They were trekking in the Himachal mountains.", "explanationHindi": "वे हिमाचल के पहाड़ों में ट्रेकिंग कर रहे थे।" },
+        { "id": "q2", "question": "How long had they been trekking when the weather changed?", "options": ["One day", "Three days", "A week", "Two weeks"], "answer": 1, "explanation": "They had been trekking for three days.", "explanationHindi": "उन्हें ट्रेकिंग करते हुए तीन दिन हुए थे।" },
+        { "id": "q3", "question": "“The temperature had plummeted” means the temperature had …", "options": ["risen slowly", "stayed steady", "fallen sharply", "become pleasant"], "answer": 2, "explanation": "To plummet is to fall suddenly and by a lot.", "explanationHindi": "Plummet का मतलब है अचानक बहुत तेज़ी से गिरना।" },
+        { "id": "q4", "question": "Why was Tenzin moving slowly?", "options": ["He was very old", "He was carrying heavy bags", "He was afraid of snow", "He had twisted his ankle"], "answer": 3, "explanation": "Tenzin had twisted his ankle that morning.", "explanationHindi": "उसी सुबह तेनज़िन के टख़ने में मोच आ गई थी।" }
+      ]
+    },
+    {
+      "slug": "the-society-meeting", "level": "advanced", "genre": "daily-life",
+      "title": "The Society Meeting", "hindiTitle": "सोसाइटी की बैठक", "emoji": "🏢",
+      "start": "n1",
+      "nodes": {
+        "n1": {
+          "text": "Every summer, the residents of Green Meadows, a housing society on the outskirts of Bengaluru, faced the same ordeal: their borewells ran dry, and they had to depend on expensive water tankers. This year, Priya, a retired schoolteacher, decided she had had enough. At the monthly society meeting, she stood up and proposed installing a rainwater harvesting system before the monsoon arrived.",
+          "hi": "हर गर्मी में बेंगलुरु के बाहरी इलाक़े की हाउसिंग सोसाइटी ‘ग्रीन मेडोज़’ के निवासियों को एक ही मुसीबत झेलनी पड़ती थी: उनके बोरवेल सूख जाते थे, और उन्हें महँगे पानी के टैंकरों पर निर्भर रहना पड़ता था। इस साल सेवानिवृत्त शिक्षिका प्रिया ने तय किया कि अब बहुत हो गया। सोसाइटी की मासिक बैठक में उन्होंने खड़े होकर मानसून से पहले वर्षा-जल संचयन प्रणाली लगाने का प्रस्ताव रखा।",
+          "choices": [ { "label": "Present detailed cost figures", "next": "n2" }, { "label": "Appeal to the residents' sense of responsibility", "next": "n3" } ]
+        },
+        "n2": {
+          "text": "Priya handed out a neatly prepared sheet showing that the system would cost each flat about four thousand rupees but would save nearly twice that amount on tankers within a single year. Several residents nodded, but Mr Malhotra, the treasurer, frowned. “The society fund is already stretched thin,” he objected.",
+          "hi": "प्रिया ने एक साफ़-सुथरी शीट बाँटी, जिसमें दिखाया गया था कि इस प्रणाली पर हर फ़्लैट का लगभग चार हज़ार रुपये ख़र्च आएगा, लेकिन एक ही साल में टैंकरों पर इसका लगभग दोगुना बचेगा। कई निवासियों ने सहमति में सिर हिलाया, लेकिन कोषाध्यक्ष मिस्टर मल्होत्रा ने माथे पर बल डालकर आपत्ति की, “सोसाइटी का फ़ंड पहले से ही तंग है।”",
+          "choices": [ { "label": "Suggest paying in instalments", "next": "n4" }, { "label": "Offer to find a government subsidy", "next": "n5" } ]
+        },
+        "n3": {
+          "text": "Instead of numbers, Priya spoke about the future. “Our grandchildren will inherit whatever we leave behind,” she said. “If we keep pumping out groundwater without replenishing it, there will be nothing left for them.” The room fell silent, but a few younger residents looked unconvinced.",
+          "hi": "आँकड़ों के बजाय प्रिया ने भविष्य की बात की। “हम जो छोड़कर जाएँगे, वही हमारे पोते-पोतियों को मिलेगा,” उन्होंने कहा। “अगर हम भूजल को दोबारा भरे बिना ऐसे ही निकालते रहे, तो उनके लिए कुछ नहीं बचेगा।” कमरे में सन्नाटा छा गया, लेकिन कुछ युवा निवासी अब भी आश्वस्त नहीं दिखे।",
+          "choices": [ { "label": "Invite an expert to the next meeting", "next": "n6" }, { "label": "Start a pilot project in her own block", "next": "n7" } ]
+        },
+        "n4": {
+          "text": "Priya suggested that residents pay in three small instalments spread over three months. The compromise won over even Mr Malhotra, and the proposal was passed unanimously. By the time the monsoon arrived, the pits were ready, and the following summer the society did not order a single tanker.",
+          "hi": "प्रिया ने सुझाव दिया कि निवासी तीन महीनों में तीन छोटी किस्तों में भुगतान करें। इस समझौते से मिस्टर मल्होत्रा भी मान गए, और प्रस्ताव सर्वसम्मति से पास हो गया। मानसून आने तक गड्ढे तैयार हो चुके थे, और अगली गर्मी में सोसाइटी ने एक भी टैंकर नहीं मँगवाया।",
+          "end": true,
+          "moral": { "en": "A practical compromise can turn opposition into support.", "hi": "एक व्यावहारिक समझौता विरोध को समर्थन में बदल सकता है।" }
+        },
+        "n5": {
+          "text": "Priya spent the next fortnight visiting municipal offices and discovered a scheme that covered a third of the cost. Armed with the paperwork, she returned to the next meeting, and the proposal sailed through. Mr Malhotra even volunteered to supervise the contractors.",
+          "hi": "प्रिया ने अगले पंद्रह दिन नगर निगम के दफ़्तरों के चक्कर लगाए और एक ऐसी योजना ढूँढ निकाली जो एक-तिहाई ख़र्च उठाती थी। सारे काग़ज़ात लेकर वह अगली बैठक में पहुँचीं, और प्रस्ताव आसानी से पास हो गया। मिस्टर मल्होत्रा ने तो ठेकेदारों की निगरानी की ज़िम्मेदारी भी ख़ुद ले ली।",
+          "end": true,
+          "moral": { "en": "Persistence often finds a way where money seems short.", "hi": "जहाँ पैसा कम लगे, वहाँ लगन अक्सर रास्ता निकाल लेती है।" }
+        },
+        "n6": {
+          "text": "Priya invited a hydrologist from a local NGO, who explained with vivid diagrams how quickly the water table in the area was falling. The talk changed many minds, and the society agreed to install the system in phases.",
+          "hi": "प्रिया ने एक स्थानीय एनजीओ के जल-विज्ञानी को बुलाया, जिन्होंने साफ़ और असरदार चित्रों के ज़रिये समझाया कि इलाक़े का भूजल स्तर कितनी तेज़ी से गिर रहा है। इस बातचीत से कई लोगों की राय बदल गई, और सोसाइटी ने चरणों में प्रणाली लगाने पर सहमति दे दी।",
+          "end": true,
+          "moral": { "en": "Expert knowledge can persuade where emotion alone cannot.", "hi": "जहाँ सिर्फ़ भावनाएँ काम नहीं आतीं, वहाँ विशेषज्ञ का ज्ञान लोगों को मना सकता है।" }
+        },
+        "n7": {
+          "text": "Priya and her neighbours in Block C pooled their money and built a small harvesting pit. When their borewell kept running through April while the others dried up, the rest of the society asked to join. Results, it turned out, were more persuasive than any speech.",
+          "hi": "प्रिया और ब्लॉक-सी के उनके पड़ोसियों ने पैसे इकट्ठे करके एक छोटा संचयन गड्ढा बनाया। जब अप्रैल भर उनका बोरवेल चलता रहा और बाक़ी सूख गए, तो पूरी सोसाइटी ने इसमें शामिल होने की इच्छा जताई। पता चला कि नतीजे किसी भी भाषण से ज़्यादा असरदार होते हैं।",
+          "end": true,
+          "moral": { "en": "Leading by example is the most convincing argument.", "hi": "ख़ुद उदाहरण बनना सबसे असरदार तर्क है।" }
+        }
+      },
+      "vocabulary": [
+        { "word": "outskirts", "hi": "बाहरी इलाक़ा", "meaning": "the outer parts of a city, away from the centre" },
+        { "word": "ordeal", "hi": "मुसीबत", "meaning": "a very unpleasant and difficult experience" },
+        { "word": "borewell", "hi": "बोरवेल / नलकूप", "meaning": "a deep, narrow well drilled to reach groundwater" },
+        { "word": "harvesting", "hi": "संचयन", "meaning": "collecting and storing something, such as rainwater" },
+        { "word": "instalment", "hi": "किस्त", "meaning": "one of several smaller payments that make up a total" },
+        { "word": "subsidy", "hi": "सब्सिडी / सरकारी सहायता", "meaning": "money given by the government to reduce a cost" },
+        { "word": "unanimously", "hi": "सर्वसम्मति से", "meaning": "with everyone agreeing" },
+        { "word": "replenish", "hi": "दोबारा भरना", "meaning": "to fill something up again" },
+        { "word": "hydrologist", "hi": "जल-विज्ञानी", "meaning": "a scientist who studies water on and under the earth" },
+        { "word": "persuasive", "hi": "असरदार / राज़ी करने वाला", "meaning": "able to make people agree or believe something" }
+      ],
+      "questions": [
+        { "id": "q1", "question": "Who was Priya?", "options": ["A retired schoolteacher", "The society treasurer", "A hydrologist", "A water tanker driver"], "answer": 0, "explanation": "Priya was a retired schoolteacher.", "explanationHindi": "प्रिया एक सेवानिवृत्त शिक्षिका थीं।" },
+        { "id": "q2", "question": "What problem did Green Meadows face every summer?", "options": ["Power cuts", "Traffic jams", "Borewells running dry", "Noisy neighbours"], "answer": 2, "explanation": "Every summer their borewells ran dry.", "explanationHindi": "हर गर्मी में उनके बोरवेल सूख जाते थे।" },
+        { "id": "q3", "question": "What did Priya propose at the meeting?", "options": ["Buying more water tankers", "Digging a new borewell", "Moving to another city", "Installing a rainwater harvesting system"], "answer": 3, "explanation": "She proposed a rainwater harvesting system before the monsoon.", "explanationHindi": "उन्होंने मानसून से पहले वर्षा-जल संचयन प्रणाली लगाने का प्रस्ताव रखा।" },
+        { "id": "q4", "question": "A housing society “on the outskirts” of a city is …", "options": ["in the very centre", "at the edge, away from the centre", "under the ground", "on the top floor of a building"], "answer": 1, "explanation": "The outskirts are the outer parts of a city.", "explanationHindi": "Outskirts यानी शहर का बाहरी इलाक़ा।" }
+      ]
+    }
+  ]
+}

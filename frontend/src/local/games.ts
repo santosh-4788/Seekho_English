@@ -51,6 +51,16 @@ export const GAMES: GameDef[] = [
   g('confusing-words', 25, 'Confusing Words', 'उलझन वाले शब्द', 'Their or there? Lose or loose? Choose the right word.', 'device', 'all', 3, 'words', 1500),
   g('word-rescue', 26, 'Word Rescue', 'शब्द बचाओ', 'Guess the word letter by letter before your hearts run out.', 'device', 'all', 3, 'words', 1000),
   g('sentence-sprint', 27, 'Sentence Sprint', 'वाक्य दौड़', 'Type everyday sentences quickly and correctly.', 'device', 'all', 3, 'words', 1000),
+  // English Practice Arena (built on the device from learning-content/extras/games-2.json)
+  g('describe-the-picture', 28, 'Describe the Picture', 'चित्र का वर्णन', 'Pick the sentence that describes the picture.', 'device', 'all', 3, 'words', 1200),
+  g('word-association', 29, 'Word Association', 'शब्दों का संबंध', 'Which word goes with which? Find the link.', 'device', 'all', 3, 'words', 1200),
+  g('antonym-challenge', 30, 'Antonym Challenge', 'विलोम शब्द', 'Find the opposite word.', 'device', 'all', 3, 'words', 1200),
+  g('grammar-detective', 31, 'Grammar Detective', 'व्याकरण जासूस', 'Spot the mistake in each sentence.', 'device', 'all', 3, 'words', 1200),
+  g('story-completion', 32, 'Story Completion', 'कहानी पूरी करो', 'Choose the ending that makes sense.', 'device', 'all', 3, 'words', 1200),
+  g('sentence-transformation', 33, 'Sentence Transformation', 'वाक्य बदलो', 'Make it negative, a question, past, passive…', 'device', 'all', 3, 'words', 1200),
+  g('english-riddles', 34, 'English Riddles', 'अंग्रेज़ी पहेलियाँ', 'Read the riddle and find the answer.', 'device', 'all', 3, 'words', 1200),
+  g('translation-challenge', 35, 'Translation Challenge', 'अनुवाद चुनौती', 'Pick the natural English for the Hindi sentence.', 'device', 'all', 3, 'words', 1200),
+  g('conversation-completion', 36, 'Conversation Completion', 'बातचीत पूरी करो', 'Choose the best reply in the conversation.', 'device', 'all', 3, 'words', 1200),
   // Kids Zone activities (not part of the 20, but earn stars and count for missions)
   g('kids-cards', 101, 'Learn with pictures', 'चित्रों से सीखो', 'Tap each picture to hear its name.', 'kids', 'kids', 1, 'pictures', 100),
   g('kids-picture-quiz', 102, 'Picture Quiz', 'चित्र क्विज़', 'Hear a word and tap the right picture.', 'kids', 'kids', 3, 'pictures', 1000),

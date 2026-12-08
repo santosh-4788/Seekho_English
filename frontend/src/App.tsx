@@ -23,6 +23,17 @@ const PhrasesPage = lazy(() => import('./pages/practice/PhrasesPage').then((m) =
 const RepliesPage = lazy(() => import('./pages/practice/RepliesPage').then((m) => ({ default: m.RepliesPage })))
 const LearnPage = lazy(() => import('./pages/learn/LearnPages').then((m) => ({ default: m.LearnPage })))
 const LessonPage = lazy(() => import('./pages/learn/LearnPages').then((m) => ({ default: m.LessonPage })))
+const MistakesPage = lazy(() => import('./pages/extras/PracticePlusPages').then((m) => ({ default: m.MistakesPage })))
+const DiaryPage = lazy(() => import('./pages/extras/PracticePlusPages').then((m) => ({ default: m.DiaryPage })))
+const WritingChallengePage = lazy(() => import('./pages/extras/PracticePlusPages').then((m) => ({ default: m.WritingChallengePage })))
+const WordsTodayPage = lazy(() => import('./pages/extras/PracticePlusPages').then((m) => ({ default: m.WordsTodayPage })))
+const CoachPage = lazy(() => import('./pages/extras/PracticePlusPages').then((m) => ({ default: m.CoachPage })))
+const ScorecardPage = lazy(() => import('./pages/extras/PracticePlusPages').then((m) => ({ default: m.ScorecardPage })))
+const FamilyPage = lazy(() => import('./pages/extras/PracticePlusPages').then((m) => ({ default: m.FamilyPage })))
+const CalendarPage = lazy(() => import('./pages/extras/PracticePlusPages').then((m) => ({ default: m.CalendarPage })))
+const StoriesPage = lazy(() => import('./pages/extras/PracticePlusPages').then((m) => ({ default: m.StoriesPage })))
+const BranchStoryPage = lazy(() => import('./pages/extras/PracticePlusPages').then((m) => ({ default: m.StoryPage })))
+const SkillsLabPage = lazy(() => import('./pages/extras/SkillsLab').then((m) => ({ default: m.SkillsLabPage })))
 const JourneyPage = lazy(() => import('./pages/journey/JourneyPages').then((m) => ({ default: m.JourneyPage })))
 const JourneySessionPage = lazy(() => import('./pages/journey/JourneyPages').then((m) => ({ default: m.JourneySessionPage })))
 const GrammarListPage = lazy(() => import('./pages/learn/GrammarPages').then((m) => ({ default: m.GrammarListPage })))
@@ -131,6 +142,17 @@ function Routed() {
           <Route path="kids/count-write" element={<KidsCountWritePage />} />
           <Route path="vocabulary" element={<VocabularyPage />} />
           <Route path="journey" element={<JourneyPage />} />
+          <Route path="mistakes" element={<MistakesPage />} />
+          <Route path="diary" element={<DiaryPage />} />
+          <Route path="writing-challenge" element={<WritingChallengePage />} />
+          <Route path="words-today" element={<WordsTodayPage />} />
+          <Route path="coach" element={<CoachPage />} />
+          <Route path="scorecard" element={<ScorecardPage />} />
+          <Route path="family" element={<FamilyPage />} />
+          <Route path="calendar" element={<CalendarPage />} />
+          <Route path="stories" element={<StoriesPage />} />
+          <Route path="stories/:slug" element={<BranchStoryPage />} />
+          <Route path="skills-lab" element={<SkillsLabPage />} />
           <Route path="journey/session/:id" element={<JourneySessionPage />} />
           <Route path="learn" element={<LearnPage />} />
           <Route path="learn/:slug" element={<LessonPage />} />

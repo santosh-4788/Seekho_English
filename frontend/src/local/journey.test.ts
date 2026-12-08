@@ -68,7 +68,8 @@ describe('journey progress (GitHub version)', () => {
     const all = cards(o)
     expect(all[0].status).toBe('current')
     expect(all[1].status).toBe('locked')
-    expect(all.at(-1).status).toBe('coming-soon')
+    expect(all.at(-1).status).toBe('locked')
+    expect(all.every((s: any) => s.ready)).toBe(true) // eslint-disable-line @typescript-eslint/no-explicit-any
 
     // A locked session cannot be opened or tested.
     expect((await call('GET', '/api/journey/sessions/s002')).status).toBe(403)
@@ -112,6 +113,9 @@ describe('journey progress (GitHub version)', () => {
     expect(cards(o)[0].attempts).toBe(3)
     expect(o.current.id).toBe('s002')
     expect(o.recentScores[0].passed).toBe(true)
+    const s2 = (await call('GET', '/api/journey/sessions/s002')).json
+    expect(s2.recap.number).toBe(1)
+    expect(s2.recap.points.length).toBeGreaterThan(0)
 
     // Completed sessions stay open; a later lower score does not undo completion.
     expect((await call('GET', '/api/journey/sessions/s001')).status).toBe(200)

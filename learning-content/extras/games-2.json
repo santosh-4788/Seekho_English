@@ -1,0 +1,3661 @@
+{
+  "describePicture": [
+    {
+      "scene": [
+        "👧 📖",
+        "🛏️"
+      ],
+      "options": [
+        "The girl is reading a book in bed.",
+        "The girl is swimming in a pool.",
+        "The girl is cooking dinner.",
+        "The girl is riding a bicycle."
+      ],
+      "answer": 0,
+      "explanation": "The girl and the book are on the bed.",
+      "hi": "लड़की बिस्तर पर किताब पढ़ रही है।",
+      "level": "beginner"
+    },
+    {
+      "scene": [
+        "🐕 🦴"
+      ],
+      "options": [
+        "The dog is flying a kite.",
+        "The dog has a bone.",
+        "The cat has a fish.",
+        "The dog is eating an apple."
+      ],
+      "answer": 1,
+      "explanation": "We see a dog and a bone.",
+      "hi": "कुत्ते के पास एक हड्डी है।",
+      "level": "beginner"
+    },
+    {
+      "scene": [
+        "☀️ 🏖️",
+        "👦 🏊"
+      ],
+      "options": [
+        "A boy is sleeping in the snow.",
+        "It is raining at night.",
+        "A boy is swimming on a sunny day.",
+        "A boy is playing the guitar."
+      ],
+      "answer": 2,
+      "explanation": "The sun and the swimmer show a sunny day at the beach.",
+      "hi": "धूप वाले दिन एक लड़का तैर रहा है।",
+      "level": "beginner"
+    },
+    {
+      "scene": [
+        "🌧️ ☂️",
+        "👩"
+      ],
+      "options": [
+        "The woman is eating ice cream in the sun.",
+        "The woman is riding a horse.",
+        "The woman is sleeping on the sofa.",
+        "The woman is holding an umbrella in the rain."
+      ],
+      "answer": 3,
+      "explanation": "Rain and an umbrella go together.",
+      "hi": "महिला बारिश में छाता लिए हुए है।",
+      "level": "beginner"
+    },
+    {
+      "scene": [
+        "🍎 🍌 🍇"
+      ],
+      "options": [
+        "There are three cars.",
+        "There are three different fruits.",
+        "There are three dogs.",
+        "There are three pencils."
+      ],
+      "answer": 1,
+      "explanation": "An apple, a banana and grapes are all fruits.",
+      "hi": "तीन अलग-अलग फल हैं।",
+      "level": "beginner"
+    },
+    {
+      "scene": [
+        "👶 🍼"
+      ],
+      "options": [
+        "The baby is driving a bus.",
+        "The baby is writing a letter.",
+        "The baby is drinking milk.",
+        "The baby is playing cricket."
+      ],
+      "answer": 2,
+      "explanation": "A baby drinks milk from a bottle.",
+      "hi": "बच्चा दूध पी रहा है।",
+      "level": "beginner"
+    },
+    {
+      "scene": [
+        "🚌 🏫",
+        "👧 👦"
+      ],
+      "options": [
+        "The children are flying a plane.",
+        "The children are cooking dinner.",
+        "The children are swimming in a river.",
+        "The children are going to school by bus."
+      ],
+      "answer": 3,
+      "explanation": "A bus, a school and two children.",
+      "hi": "बच्चे बस से स्कूल जा रहे हैं।",
+      "level": "beginner"
+    },
+    {
+      "scene": [
+        "🐱 🛏️",
+        "🌙"
+      ],
+      "options": [
+        "The cat is sleeping at night.",
+        "The cat is playing in the morning sun.",
+        "The dog is barking at the door.",
+        "The cat is eating lunch."
+      ],
+      "answer": 0,
+      "explanation": "The moon tells us it is night.",
+      "hi": "बिल्ली रात को सो रही है।",
+      "level": "beginner"
+    },
+    {
+      "scene": [
+        "⚽ 👦 👦",
+        "🌳 🌳"
+      ],
+      "options": [
+        "Two boys are washing clothes.",
+        "Two girls are dancing at a wedding.",
+        "Two boys are playing football in the park.",
+        "Two boys are sleeping under a tree."
+      ],
+      "answer": 2,
+      "explanation": "Two boys, a ball and trees: football in a park.",
+      "hi": "दो लड़के पार्क में फ़ुटबॉल खेल रहे हैं।",
+      "level": "beginner"
+    },
+    {
+      "scene": [
+        "🎂 🕯️",
+        "🎉 🎁"
+      ],
+      "options": [
+        "It is a hospital.",
+        "It is a football match.",
+        "It is a railway station.",
+        "It is a birthday party."
+      ],
+      "answer": 3,
+      "explanation": "A cake with candles and gifts means a birthday.",
+      "hi": "यह जन्मदिन की पार्टी है।",
+      "level": "beginner"
+    },
+    {
+      "scene": [
+        "👨‍🌾 🌾",
+        "☀️"
+      ],
+      "options": [
+        "The farmer is working in the field.",
+        "The farmer is sleeping on a train.",
+        "The teacher is in a classroom.",
+        "The farmer is swimming in the sea."
+      ],
+      "answer": 0,
+      "explanation": "A farmer, crops and the sun: work in the field.",
+      "hi": "किसान खेत में काम कर रहा है।",
+      "level": "beginner"
+    },
+    {
+      "scene": [
+        "❄️ ⛄",
+        "🧒"
+      ],
+      "options": [
+        "A child is swimming in the sea.",
+        "A child is playing in the snow next to a snowman.",
+        "A child is eating mangoes in summer.",
+        "A child is sitting in a hot desert."
+      ],
+      "answer": 1,
+      "explanation": "Snow and a snowman show cold weather.",
+      "hi": "एक बच्चा बर्फ़ में स्नोमैन के पास खेल रहा है।",
+      "level": "beginner"
+    },
+    {
+      "scene": [
+        "👨‍⚕️ 🏥",
+        "🤒 🛏️"
+      ],
+      "options": [
+        "A doctor is selling vegetables.",
+        "A sick man is playing cricket.",
+        "A doctor is driving a school bus.",
+        "A doctor is looking after a sick patient."
+      ],
+      "answer": 3,
+      "explanation": "The hospital and the patient with a fever show a doctor at work.",
+      "hi": "डॉक्टर एक बीमार मरीज़ की देखभाल कर रहे हैं।",
+      "level": "intermediate"
+    },
+    {
+      "scene": [
+        "🚗 🚗 🚕 🚌",
+        "🚦"
+      ],
+      "options": [
+        "There is heavy traffic at the signal.",
+        "The road is completely empty.",
+        "The cars are parked in a garage.",
+        "People are walking in a garden."
+      ],
+      "answer": 0,
+      "explanation": "Many vehicles are waiting at a traffic light.",
+      "hi": "सिग्नल पर भारी ट्रैफ़िक है।",
+      "level": "intermediate"
+    },
+    {
+      "scene": [
+        "👩‍🍳 🍲",
+        "👨‍👩‍👧 🍽️"
+      ],
+      "options": [
+        "The family is going to the cinema.",
+        "Mother has cooked food and the family is ready to eat.",
+        "Mother is cleaning the car.",
+        "The family is sleeping after dinner."
+      ],
+      "answer": 1,
+      "explanation": "A cook, a pot of food and a family with a plate.",
+      "hi": "माँ ने खाना बनाया है और परिवार खाने के लिए तैयार है।",
+      "level": "intermediate"
+    },
+    {
+      "scene": [
+        "✈️ 🧳",
+        "👨 🎫"
+      ],
+      "options": [
+        "A man is buying vegetables at the market.",
+        "A man is repairing a bicycle.",
+        "A man with a ticket and a suitcase is going to travel by plane.",
+        "A man is cooking in the kitchen."
+      ],
+      "answer": 2,
+      "explanation": "A plane, luggage and a ticket mean a journey.",
+      "hi": "टिकट और सूटकेस के साथ एक आदमी हवाई जहाज़ से सफ़र करने वाला है।",
+      "level": "intermediate"
+    },
+    {
+      "scene": [
+        "🌧️ ⚡",
+        "🏠 🕯️"
+      ],
+      "options": [
+        "There is a storm, so the family is using candles at home.",
+        "It is a sunny day at the beach.",
+        "The family is having a picnic.",
+        "The children are flying kites outside."
+      ],
+      "answer": 0,
+      "explanation": "Lightning and candles suggest a power cut during a storm.",
+      "hi": "तूफ़ान है, इसलिए परिवार घर में मोमबत्तियाँ जला रहा है।",
+      "level": "intermediate"
+    },
+    {
+      "scene": [
+        "🏏 🏆",
+        "🙌 😃"
+      ],
+      "options": [
+        "The team is sad because they lost.",
+        "The team is happy because they won the cricket cup.",
+        "The players are sleeping in the stadium.",
+        "The team is learning to swim."
+      ],
+      "answer": 1,
+      "explanation": "A trophy and happy faces mean they won.",
+      "hi": "टीम ख़ुश है क्योंकि उसने क्रिकेट कप जीता है।",
+      "level": "intermediate"
+    },
+    {
+      "scene": [
+        "🛒 🥛 🍞",
+        "💳"
+      ],
+      "options": [
+        "Someone is cooking rice at home.",
+        "Someone is watching a film.",
+        "Someone is shopping for milk and bread.",
+        "Someone is planting a tree."
+      ],
+      "answer": 2,
+      "explanation": "A trolley, groceries and a card show shopping.",
+      "hi": "कोई दूध और ब्रेड ख़रीद रहा है।",
+      "level": "intermediate"
+    },
+    {
+      "scene": [
+        "👩‍🏫 📚",
+        "👧 👦 ✏️"
+      ],
+      "options": [
+        "The students are playing outside.",
+        "The teacher is driving a bus.",
+        "The students are sleeping at home.",
+        "The teacher is teaching and the students are writing."
+      ],
+      "answer": 3,
+      "explanation": "A teacher, books and students with pencils: a class.",
+      "hi": "अध्यापिका पढ़ा रही हैं और छात्र लिख रहे हैं।",
+      "level": "intermediate"
+    },
+    {
+      "scene": [
+        "🌅 🧘",
+        "🌳"
+      ],
+      "options": [
+        "Someone is dancing at midnight.",
+        "Someone is doing yoga at sunrise.",
+        "Someone is shopping in the evening.",
+        "Someone is swimming in the rain."
+      ],
+      "answer": 1,
+      "explanation": "The sunrise and the yoga pose show morning yoga.",
+      "hi": "कोई सूर्योदय के समय योग कर रहा है।",
+      "level": "intermediate"
+    },
+    {
+      "scene": [
+        "🚲 👴",
+        "🛣️"
+      ],
+      "options": [
+        "An old man is reading the newspaper in bed.",
+        "A young girl is flying a kite.",
+        "An old man is riding a bicycle on the road.",
+        "An old man is driving a truck."
+      ],
+      "answer": 2,
+      "explanation": "An old man, a bicycle and a road.",
+      "hi": "एक बुज़ुर्ग आदमी सड़क पर साइकिल चला रहे हैं।",
+      "level": "intermediate"
+    },
+    {
+      "scene": [
+        "🌋 🔥 💨",
+        "🏃 🏃‍♀️"
+      ],
+      "options": [
+        "People are relaxing near a calm lake.",
+        "People are queuing to buy movie tickets.",
+        "People are climbing the volcano for a picnic.",
+        "People are running away from an erupting volcano."
+      ],
+      "answer": 3,
+      "explanation": "Fire and smoke from a volcano, and people running.",
+      "hi": "लोग फटते हुए ज्वालामुखी से दूर भाग रहे हैं।",
+      "level": "advanced"
+    },
+    {
+      "scene": [
+        "⏰ 😴",
+        "🏃 🚌 💨"
+      ],
+      "options": [
+        "He overslept and is running to catch the bus that is leaving.",
+        "He woke up early and is waiting calmly for the bus.",
+        "He is sleeping peacefully on the bus.",
+        "He is driving the bus to school."
+      ],
+      "answer": 0,
+      "explanation": "The alarm and the sleeping face show he overslept; the bus is leaving.",
+      "hi": "वह देर तक सोता रहा और अब जाती हुई बस पकड़ने के लिए दौड़ रहा है।",
+      "level": "advanced"
+    },
+    {
+      "scene": [
+        "👨‍💻 ☕",
+        "🌙 🕛"
+      ],
+      "options": [
+        "A man is jogging in the morning.",
+        "A man is sleeping during the day.",
+        "A man is working late at night with a cup of coffee.",
+        "A man is having lunch with friends."
+      ],
+      "answer": 2,
+      "explanation": "The moon and midnight clock show it is late at night.",
+      "hi": "एक आदमी कॉफ़ी के साथ देर रात तक काम कर रहा है।",
+      "level": "advanced"
+    },
+    {
+      "scene": [
+        "🤕 🚑",
+        "🏥"
+      ],
+      "options": [
+        "A person is going on holiday in an ambulance.",
+        "Doctors are playing games in the ambulance.",
+        "A healthy person is walking to the market.",
+        "An injured person is being taken to hospital by ambulance."
+      ],
+      "answer": 3,
+      "explanation": "The bandaged face, the ambulance and the hospital.",
+      "hi": "एक घायल व्यक्ति को एम्बुलेंस से अस्पताल ले जाया जा रहा है।",
+      "level": "advanced"
+    },
+    {
+      "scene": [
+        "🌱 ➡️ 🌿 ➡️ 🌳"
+      ],
+      "options": [
+        "A small plant gradually grows into a big tree.",
+        "A big tree is being cut down.",
+        "Flowers are being sold in a shop.",
+        "A tree is shrinking into a seed."
+      ],
+      "answer": 0,
+      "explanation": "The arrows show growth over time from seedling to tree.",
+      "hi": "एक छोटा पौधा धीरे-धीरे बड़ा पेड़ बन जाता है।",
+      "level": "advanced"
+    },
+    {
+      "scene": [
+        "💸 🛍️ 🛍️",
+        "😟 👛"
+      ],
+      "options": [
+        "She saved a lot of money and feels relaxed.",
+        "She spent too much on shopping, and now she is worried about money.",
+        "She found money lying on the road.",
+        "She is selling her old bags to a shop."
+      ],
+      "answer": 1,
+      "explanation": "Flying money, many bags and a worried face.",
+      "hi": "उसने ख़रीदारी पर बहुत ज़्यादा ख़र्च कर दिया और अब उसे पैसों की चिंता है।",
+      "level": "advanced"
+    },
+    {
+      "scene": [
+        "🔥 🏠",
+        "🚒 👨‍🚒 💦"
+      ],
+      "options": [
+        "Firefighters are painting a house.",
+        "A family is having a barbecue in the garden.",
+        "Workers are building a new house.",
+        "Firefighters are putting out a fire at a house."
+      ],
+      "answer": 3,
+      "explanation": "A burning house, a fire engine and water.",
+      "hi": "दमकलकर्मी एक घर में लगी आग बुझा रहे हैं।",
+      "level": "advanced"
+    },
+    {
+      "scene": [
+        "📖 ✍️ 🌙",
+        "📝 💯 😃"
+      ],
+      "options": [
+        "She studied hard at night and got full marks in the test.",
+        "She did not study and failed the test.",
+        "She is teaching a class of students.",
+        "She stayed up late watching films and missed the test."
+      ],
+      "answer": 0,
+      "explanation": "Studying at night, then 100 marks and a smile.",
+      "hi": "उसने रात को मेहनत से पढ़ाई की और टेस्ट में पूरे अंक पाए।",
+      "level": "advanced"
+    }
+  ],
+  "wordAssociation": [
+    {
+      "word": "teacher",
+      "options": [
+        "school",
+        "banana",
+        "rain",
+        "shoe"
+      ],
+      "answer": 0,
+      "explanation": "A teacher works in a school.",
+      "hi": "अध्यापक — स्कूल",
+      "level": "beginner"
+    },
+    {
+      "word": "cow",
+      "options": [
+        "pencil",
+        "milk",
+        "train",
+        "cloud"
+      ],
+      "answer": 1,
+      "explanation": "We get milk from a cow.",
+      "hi": "गाय — दूध",
+      "level": "beginner"
+    },
+    {
+      "word": "rain",
+      "options": [
+        "sugar",
+        "bus",
+        "umbrella",
+        "chair"
+      ],
+      "answer": 2,
+      "explanation": "We use an umbrella in the rain.",
+      "hi": "बारिश — छाता",
+      "level": "beginner"
+    },
+    {
+      "word": "kitchen",
+      "options": [
+        "swimming",
+        "football",
+        "painting",
+        "cooking"
+      ],
+      "answer": 3,
+      "explanation": "We cook food in the kitchen.",
+      "hi": "रसोई — खाना बनाना",
+      "level": "beginner"
+    },
+    {
+      "word": "bed",
+      "options": [
+        "river",
+        "pillow",
+        "cricket",
+        "lion"
+      ],
+      "answer": 1,
+      "explanation": "A pillow is kept on a bed.",
+      "hi": "बिस्तर — तकिया",
+      "level": "beginner"
+    },
+    {
+      "word": "tooth",
+      "options": [
+        "tree",
+        "ticket",
+        "brush",
+        "cloud"
+      ],
+      "answer": 2,
+      "explanation": "We clean our teeth with a brush.",
+      "hi": "दाँत — ब्रश",
+      "level": "beginner"
+    },
+    {
+      "word": "sun",
+      "options": [
+        "sour",
+        "wet",
+        "slow",
+        "bright"
+      ],
+      "answer": 3,
+      "explanation": "The sun is bright and gives light.",
+      "hi": "सूरज — चमकीला",
+      "level": "beginner"
+    },
+    {
+      "word": "library",
+      "options": [
+        "books",
+        "cars",
+        "cows",
+        "shoes"
+      ],
+      "answer": 0,
+      "explanation": "A library is full of books.",
+      "hi": "पुस्तकालय — किताबें",
+      "level": "beginner"
+    },
+    {
+      "word": "bird",
+      "options": [
+        "shoe",
+        "oven",
+        "nest",
+        "bucket"
+      ],
+      "answer": 2,
+      "explanation": "A bird lives in a nest.",
+      "hi": "पक्षी — घोंसला",
+      "level": "beginner"
+    },
+    {
+      "word": "winter",
+      "options": [
+        "pencil",
+        "rocket",
+        "ladder",
+        "blanket"
+      ],
+      "answer": 3,
+      "explanation": "We use a blanket in cold winter.",
+      "hi": "सर्दी — कंबल",
+      "level": "beginner"
+    },
+    {
+      "word": "eye",
+      "options": [
+        "glasses",
+        "spoon",
+        "tyre",
+        "drum"
+      ],
+      "answer": 0,
+      "explanation": "Glasses help our eyes see clearly.",
+      "hi": "आँख — चश्मा",
+      "level": "beginner"
+    },
+    {
+      "word": "fish",
+      "options": [
+        "fire",
+        "water",
+        "desk",
+        "road"
+      ],
+      "answer": 1,
+      "explanation": "Fish live in water.",
+      "hi": "मछली — पानी",
+      "level": "beginner"
+    },
+    {
+      "word": "pilot",
+      "options": [
+        "sewing machine",
+        "cooking pot",
+        "cricket bat",
+        "aeroplane"
+      ],
+      "answer": 3,
+      "explanation": "A pilot flies an aeroplane.",
+      "hi": "पायलट — हवाई जहाज़",
+      "level": "intermediate"
+    },
+    {
+      "word": "bank",
+      "options": [
+        "money",
+        "grass",
+        "paint",
+        "moon"
+      ],
+      "answer": 0,
+      "explanation": "We keep money in a bank.",
+      "hi": "बैंक — पैसा",
+      "level": "intermediate"
+    },
+    {
+      "word": "thermometer",
+      "options": [
+        "painting",
+        "fever",
+        "poetry",
+        "traffic"
+      ],
+      "answer": 1,
+      "explanation": "A thermometer checks if you have a fever.",
+      "hi": "थर्मामीटर — बुख़ार",
+      "level": "intermediate"
+    },
+    {
+      "word": "passport",
+      "options": [
+        "cooking",
+        "gardening",
+        "travel",
+        "sleeping"
+      ],
+      "answer": 2,
+      "explanation": "You need a passport to travel abroad.",
+      "hi": "पासपोर्ट — यात्रा",
+      "level": "intermediate"
+    },
+    {
+      "word": "recipe",
+      "options": [
+        "cooking",
+        "driving",
+        "swimming",
+        "voting"
+      ],
+      "answer": 0,
+      "explanation": "A recipe tells you how to cook a dish.",
+      "hi": "रेसिपी — खाना बनाना",
+      "level": "intermediate"
+    },
+    {
+      "word": "stethoscope",
+      "options": [
+        "haircut",
+        "heartbeat",
+        "harvest",
+        "parcel"
+      ],
+      "answer": 1,
+      "explanation": "A doctor listens to your heartbeat with a stethoscope.",
+      "hi": "स्टेथोस्कोप — दिल की धड़कन",
+      "level": "intermediate"
+    },
+    {
+      "word": "calendar",
+      "options": [
+        "colour",
+        "smell",
+        "date",
+        "taste"
+      ],
+      "answer": 2,
+      "explanation": "A calendar shows the date.",
+      "hi": "कैलेंडर — तारीख़",
+      "level": "intermediate"
+    },
+    {
+      "word": "judge",
+      "options": [
+        "farm",
+        "kitchen",
+        "swimming pool",
+        "court"
+      ],
+      "answer": 3,
+      "explanation": "A judge works in a court.",
+      "hi": "जज — अदालत",
+      "level": "intermediate"
+    },
+    {
+      "word": "harvest",
+      "options": [
+        "emails",
+        "crops",
+        "tyres",
+        "songs"
+      ],
+      "answer": 1,
+      "explanation": "Farmers harvest crops when they are ready.",
+      "hi": "फ़सल कटाई — फ़सलें",
+      "level": "intermediate"
+    },
+    {
+      "word": "compass",
+      "options": [
+        "flavour",
+        "volume",
+        "direction",
+        "price"
+      ],
+      "answer": 2,
+      "explanation": "A compass shows direction.",
+      "hi": "कम्पास — दिशा",
+      "level": "intermediate"
+    },
+    {
+      "word": "drought",
+      "options": [
+        "ice cream",
+        "birthday",
+        "orchestra",
+        "dry land"
+      ],
+      "answer": 3,
+      "explanation": "A drought is a long time without rain, so the land becomes dry.",
+      "hi": "सूखा — सूखी ज़मीन",
+      "level": "advanced"
+    },
+    {
+      "word": "vaccine",
+      "options": [
+        "immunity",
+        "gravity",
+        "poetry",
+        "furniture"
+      ],
+      "answer": 0,
+      "explanation": "A vaccine gives the body immunity against a disease.",
+      "hi": "टीका — रोग-प्रतिरोधक क्षमता",
+      "level": "advanced"
+    },
+    {
+      "word": "architect",
+      "options": [
+        "lullaby",
+        "lemonade",
+        "blueprint",
+        "puddle"
+      ],
+      "answer": 2,
+      "explanation": "An architect draws a blueprint (plan) of a building.",
+      "hi": "वास्तुकार — नक़्शा",
+      "level": "advanced"
+    },
+    {
+      "word": "ballot",
+      "options": [
+        "bakery",
+        "earthquake",
+        "pillow",
+        "election"
+      ],
+      "answer": 3,
+      "explanation": "People cast a ballot (vote) in an election.",
+      "hi": "मतपत्र — चुनाव",
+      "level": "advanced"
+    },
+    {
+      "word": "inflation",
+      "options": [
+        "rising prices",
+        "sunburn",
+        "homework",
+        "rainbow"
+      ],
+      "answer": 0,
+      "explanation": "Inflation means prices keep going up.",
+      "hi": "महँगाई — बढ़ती क़ीमतें",
+      "level": "advanced"
+    },
+    {
+      "word": "archaeologist",
+      "options": [
+        "traffic lights",
+        "ancient ruins",
+        "nail polish",
+        "chess"
+      ],
+      "answer": 1,
+      "explanation": "An archaeologist studies ancient ruins.",
+      "hi": "पुरातत्वविद — प्राचीन खंडहर",
+      "level": "advanced"
+    },
+    {
+      "word": "orbit",
+      "options": [
+        "sandwich",
+        "umbrella",
+        "shoelace",
+        "planet"
+      ],
+      "answer": 3,
+      "explanation": "A planet moves in an orbit around the sun.",
+      "hi": "कक्षा (ऑर्बिट) — ग्रह",
+      "level": "advanced"
+    },
+    {
+      "word": "verdict",
+      "options": [
+        "trial",
+        "rainbow",
+        "harvest",
+        "picnic"
+      ],
+      "answer": 0,
+      "explanation": "A verdict is the decision at the end of a trial.",
+      "hi": "फ़ैसला — मुक़दमा",
+      "level": "advanced"
+    }
+  ],
+  "antonyms": [
+    {
+      "word": "big",
+      "options": [
+        "small",
+        "large",
+        "tall",
+        "round"
+      ],
+      "answer": 0,
+      "hi": "बड़ा ↔ छोटा",
+      "explanation": "The opposite of \"big\" is \"small\". The other words are similar or unrelated.",
+      "level": "beginner"
+    },
+    {
+      "word": "hot",
+      "options": [
+        "warm",
+        "cold",
+        "sunny",
+        "dry"
+      ],
+      "answer": 1,
+      "hi": "गरम ↔ ठंडा",
+      "explanation": "The opposite of \"hot\" is \"cold\". The other words are similar or unrelated.",
+      "level": "beginner"
+    },
+    {
+      "word": "happy",
+      "options": [
+        "glad",
+        "funny",
+        "sad",
+        "kind"
+      ],
+      "answer": 2,
+      "hi": "ख़ुश ↔ उदास",
+      "explanation": "The opposite of \"happy\" is \"sad\". The other words are similar or unrelated.",
+      "level": "beginner"
+    },
+    {
+      "word": "fast",
+      "options": [
+        "quick",
+        "loud",
+        "long",
+        "slow"
+      ],
+      "answer": 3,
+      "hi": "तेज़ ↔ धीमा",
+      "explanation": "The opposite of \"fast\" is \"slow\". The other words are similar or unrelated.",
+      "level": "beginner"
+    },
+    {
+      "word": "day",
+      "options": [
+        "sun",
+        "night",
+        "week",
+        "morning"
+      ],
+      "answer": 1,
+      "hi": "दिन ↔ रात",
+      "explanation": "The opposite of \"day\" is \"night\". The other words are similar or unrelated.",
+      "level": "beginner"
+    },
+    {
+      "word": "open",
+      "options": [
+        "begin",
+        "push",
+        "close",
+        "see"
+      ],
+      "answer": 2,
+      "hi": "खोलना ↔ बंद करना",
+      "explanation": "The opposite of \"open\" is \"close\". The other words are similar or unrelated.",
+      "level": "beginner"
+    },
+    {
+      "word": "up",
+      "options": [
+        "over",
+        "top",
+        "high",
+        "down"
+      ],
+      "answer": 3,
+      "hi": "ऊपर ↔ नीचे",
+      "explanation": "The opposite of \"up\" is \"down\". The other words are similar or unrelated.",
+      "level": "beginner"
+    },
+    {
+      "word": "old",
+      "options": [
+        "new",
+        "aged",
+        "small",
+        "kind"
+      ],
+      "answer": 0,
+      "hi": "पुराना ↔ नया",
+      "explanation": "The opposite of \"old\" is \"new\". The other words are similar or unrelated.",
+      "level": "beginner"
+    },
+    {
+      "word": "clean",
+      "options": [
+        "neat",
+        "fresh",
+        "dirty",
+        "empty"
+      ],
+      "answer": 2,
+      "hi": "साफ़ ↔ गंदा",
+      "explanation": "The opposite of \"clean\" is \"dirty\". The other words are similar or unrelated.",
+      "level": "beginner"
+    },
+    {
+      "word": "rich",
+      "options": [
+        "wealthy",
+        "kind",
+        "busy",
+        "poor"
+      ],
+      "answer": 3,
+      "hi": "अमीर ↔ ग़रीब",
+      "explanation": "The opposite of \"rich\" is \"poor\". The other words are similar or unrelated.",
+      "level": "beginner"
+    },
+    {
+      "word": "full",
+      "options": [
+        "empty",
+        "heavy",
+        "whole",
+        "round"
+      ],
+      "answer": 0,
+      "hi": "भरा ↔ ख़ाली",
+      "explanation": "The opposite of \"full\" is \"empty\". The other words are similar or unrelated.",
+      "level": "beginner"
+    },
+    {
+      "word": "early",
+      "options": [
+        "soon",
+        "late",
+        "first",
+        "quick"
+      ],
+      "answer": 1,
+      "hi": "जल्दी ↔ देर से",
+      "explanation": "The opposite of \"early\" is \"late\". The other words are similar or unrelated.",
+      "level": "beginner"
+    },
+    {
+      "word": "brave",
+      "options": [
+        "bold",
+        "strong",
+        "clever",
+        "cowardly"
+      ],
+      "answer": 3,
+      "hi": "बहादुर ↔ डरपोक",
+      "explanation": "The opposite of \"brave\" is \"cowardly\". The other words are similar or unrelated.",
+      "level": "intermediate"
+    },
+    {
+      "word": "accept",
+      "options": [
+        "refuse",
+        "receive",
+        "agree",
+        "take"
+      ],
+      "answer": 0,
+      "hi": "स्वीकार करना ↔ इनकार करना",
+      "explanation": "The opposite of \"accept\" is \"refuse\". The other words are similar or unrelated.",
+      "level": "intermediate"
+    },
+    {
+      "word": "increase",
+      "options": [
+        "grow",
+        "decrease",
+        "raise",
+        "add"
+      ],
+      "answer": 1,
+      "hi": "बढ़ना ↔ घटना",
+      "explanation": "The opposite of \"increase\" is \"decrease\". The other words are similar or unrelated.",
+      "level": "intermediate"
+    },
+    {
+      "word": "victory",
+      "options": [
+        "win",
+        "success",
+        "defeat",
+        "battle"
+      ],
+      "answer": 2,
+      "hi": "जीत ↔ हार",
+      "explanation": "The opposite of \"victory\" is \"defeat\". The other words are similar or unrelated.",
+      "level": "intermediate"
+    },
+    {
+      "word": "generous",
+      "options": [
+        "stingy",
+        "kind",
+        "giving",
+        "honest"
+      ],
+      "answer": 0,
+      "hi": "उदार ↔ कंजूस",
+      "explanation": "The opposite of \"generous\" is \"stingy\". The other words are similar or unrelated.",
+      "level": "intermediate"
+    },
+    {
+      "word": "arrive",
+      "options": [
+        "reach",
+        "depart",
+        "come",
+        "enter"
+      ],
+      "answer": 1,
+      "hi": "पहुँचना ↔ रवाना होना",
+      "explanation": "The opposite of \"arrive\" is \"depart\". The other words are similar or unrelated.",
+      "level": "intermediate"
+    },
+    {
+      "word": "temporary",
+      "options": [
+        "brief",
+        "short",
+        "permanent",
+        "quick"
+      ],
+      "answer": 2,
+      "hi": "अस्थायी ↔ स्थायी",
+      "explanation": "The opposite of \"temporary\" is \"permanent\". The other words are similar or unrelated.",
+      "level": "intermediate"
+    },
+    {
+      "word": "private",
+      "options": [
+        "secret",
+        "personal",
+        "hidden",
+        "public"
+      ],
+      "answer": 3,
+      "hi": "निजी ↔ सार्वजनिक",
+      "explanation": "The opposite of \"private\" is \"public\". The other words are similar or unrelated.",
+      "level": "intermediate"
+    },
+    {
+      "word": "ancient",
+      "options": [
+        "antique",
+        "modern",
+        "historic",
+        "famous"
+      ],
+      "answer": 1,
+      "hi": "प्राचीन ↔ आधुनिक",
+      "explanation": "The opposite of \"ancient\" is \"modern\". The other words are similar or unrelated.",
+      "level": "intermediate"
+    },
+    {
+      "word": "expand",
+      "options": [
+        "stretch",
+        "grow",
+        "shrink",
+        "widen"
+      ],
+      "answer": 2,
+      "hi": "फैलना ↔ सिकुड़ना",
+      "explanation": "The opposite of \"expand\" is \"shrink\". The other words are similar or unrelated.",
+      "level": "intermediate"
+    },
+    {
+      "word": "optimistic",
+      "options": [
+        "hopeful",
+        "cheerful",
+        "confident",
+        "pessimistic"
+      ],
+      "answer": 3,
+      "hi": "आशावादी ↔ निराशावादी",
+      "explanation": "The opposite of \"optimistic\" is \"pessimistic\". The other words are similar or unrelated.",
+      "level": "advanced"
+    },
+    {
+      "word": "transparent",
+      "options": [
+        "opaque",
+        "clear",
+        "visible",
+        "glassy"
+      ],
+      "answer": 0,
+      "hi": "पारदर्शी ↔ अपारदर्शी",
+      "explanation": "The opposite of \"transparent\" is \"opaque\". The other words are similar or unrelated.",
+      "level": "advanced"
+    },
+    {
+      "word": "abundant",
+      "options": [
+        "plentiful",
+        "ample",
+        "scarce",
+        "rich"
+      ],
+      "answer": 2,
+      "hi": "प्रचुर ↔ दुर्लभ",
+      "explanation": "The opposite of \"abundant\" is \"scarce\". The other words are similar or unrelated.",
+      "level": "advanced"
+    },
+    {
+      "word": "humble",
+      "options": [
+        "modest",
+        "polite",
+        "simple",
+        "arrogant"
+      ],
+      "answer": 3,
+      "hi": "विनम्र ↔ घमंडी",
+      "explanation": "The opposite of \"humble\" is \"arrogant\". The other words are similar or unrelated.",
+      "level": "advanced"
+    },
+    {
+      "word": "voluntary",
+      "options": [
+        "compulsory",
+        "willing",
+        "optional",
+        "free"
+      ],
+      "answer": 0,
+      "hi": "स्वैच्छिक ↔ अनिवार्य",
+      "explanation": "The opposite of \"voluntary\" is \"compulsory\". The other words are similar or unrelated.",
+      "level": "advanced"
+    },
+    {
+      "word": "genuine",
+      "options": [
+        "real",
+        "fake",
+        "authentic",
+        "honest"
+      ],
+      "answer": 1,
+      "hi": "असली ↔ नक़ली",
+      "explanation": "The opposite of \"genuine\" is \"fake\". The other words are similar or unrelated.",
+      "level": "advanced"
+    },
+    {
+      "word": "praise",
+      "options": [
+        "admire",
+        "honour",
+        "thank",
+        "criticise"
+      ],
+      "answer": 3,
+      "hi": "प्रशंसा करना ↔ आलोचना करना",
+      "explanation": "The opposite of \"praise\" is \"criticise\". The other words are similar or unrelated.",
+      "level": "advanced"
+    },
+    {
+      "word": "rigid",
+      "options": [
+        "flexible",
+        "stiff",
+        "firm",
+        "strict"
+      ],
+      "answer": 0,
+      "hi": "कठोर ↔ लचीला",
+      "explanation": "The opposite of \"rigid\" is \"flexible\". The other words are similar or unrelated.",
+      "level": "advanced"
+    }
+  ],
+  "grammarDetective": [
+    {
+      "sentence": "He go to school every day.",
+      "options": [
+        "He",
+        "go",
+        "to school",
+        "every day"
+      ],
+      "answer": 1,
+      "correct": "He goes to school every day.",
+      "explanation": "With he/she/it in the present simple, add -s: goes.",
+      "hi": "वह रोज़ स्कूल जाता है।",
+      "level": "beginner"
+    },
+    {
+      "sentence": "Childrens are playing in the park.",
+      "options": [
+        "Childrens",
+        "are playing",
+        "in the park"
+      ],
+      "answer": 0,
+      "correct": "Children are playing in the park.",
+      "explanation": "\"Children\" is already plural; \"childrens\" is not a word.",
+      "hi": "बच्चे पार्क में खेल रहे हैं।",
+      "level": "beginner"
+    },
+    {
+      "sentence": "Yesterday I go to the market.",
+      "options": [
+        "Yesterday",
+        "I",
+        "go",
+        "to the market"
+      ],
+      "answer": 2,
+      "correct": "Yesterday I went to the market.",
+      "explanation": "\"Yesterday\" needs the past tense: went.",
+      "hi": "कल मैं बाज़ार गया था।",
+      "level": "beginner"
+    },
+    {
+      "sentence": "She is more taller than her sister.",
+      "options": [
+        "She is",
+        "more taller",
+        "than",
+        "her sister"
+      ],
+      "answer": 1,
+      "correct": "She is taller than her sister.",
+      "explanation": "Do not use \"more\" with -er: taller, not more taller.",
+      "hi": "वह अपनी बहन से लंबी है।",
+      "level": "beginner"
+    },
+    {
+      "sentence": "Me and my brother play cricket.",
+      "options": [
+        "Me and my brother",
+        "play",
+        "cricket"
+      ],
+      "answer": 0,
+      "correct": "My brother and I play cricket.",
+      "explanation": "Use \"I\" as the subject, and put the other person first: my brother and I.",
+      "hi": "मैं और मेरा भाई क्रिकेट खेलते हैं।",
+      "level": "beginner"
+    },
+    {
+      "sentence": "There is many books on the table.",
+      "options": [
+        "There",
+        "is",
+        "many books",
+        "on the table"
+      ],
+      "answer": 1,
+      "correct": "There are many books on the table.",
+      "explanation": "\"Many books\" is plural, so use \"are\".",
+      "hi": "मेज़ पर बहुत सारी किताबें हैं।",
+      "level": "beginner"
+    },
+    {
+      "sentence": "He has two childs.",
+      "options": [
+        "He",
+        "has",
+        "two",
+        "childs"
+      ],
+      "answer": 3,
+      "correct": "He has two children.",
+      "explanation": "The plural of \"child\" is \"children\".",
+      "hi": "उसके दो बच्चे हैं।",
+      "level": "beginner"
+    },
+    {
+      "sentence": "Please give me a water.",
+      "options": [
+        "Please",
+        "give",
+        "me",
+        "a water"
+      ],
+      "answer": 3,
+      "correct": "Please give me some water.",
+      "explanation": "\"Water\" is uncountable, so we say \"some water\" (or \"a glass of water\").",
+      "hi": "कृपया मुझे थोड़ा पानी दीजिए।",
+      "level": "beginner"
+    },
+    {
+      "sentence": "She can sings very well.",
+      "options": [
+        "She",
+        "can sings",
+        "very",
+        "well"
+      ],
+      "answer": 1,
+      "correct": "She can sing very well.",
+      "explanation": "After \"can\", use the base verb: can sing.",
+      "hi": "वह बहुत अच्छा गा सकती है।",
+      "level": "beginner"
+    },
+    {
+      "sentence": "My father is a engineer.",
+      "options": [
+        "My father",
+        "is",
+        "a",
+        "engineer"
+      ],
+      "answer": 2,
+      "correct": "My father is an engineer.",
+      "explanation": "Use \"an\" before a vowel sound: an engineer.",
+      "hi": "मेरे पिताजी इंजीनियर हैं।",
+      "level": "beginner"
+    },
+    {
+      "sentence": "Was they at home yesterday?",
+      "options": [
+        "Was",
+        "they",
+        "at home",
+        "yesterday"
+      ],
+      "answer": 0,
+      "correct": "Were they at home yesterday?",
+      "explanation": "\"They\" takes \"were\", not \"was\".",
+      "hi": "क्या वे कल घर पर थे?",
+      "level": "beginner"
+    },
+    {
+      "sentence": "Where you are going?",
+      "options": [
+        "Where",
+        "you are",
+        "going"
+      ],
+      "answer": 1,
+      "correct": "Where are you going?",
+      "explanation": "In a question, put the helping verb before the subject: are you.",
+      "hi": "तुम कहाँ जा रहे हो?",
+      "level": "beginner"
+    },
+    {
+      "sentence": "I am living in Pune since 2015.",
+      "options": [
+        "I",
+        "am living",
+        "in Pune",
+        "since 2015"
+      ],
+      "answer": 1,
+      "correct": "I have been living in Pune since 2015.",
+      "explanation": "With \"since\", use the present perfect continuous: have been living.",
+      "hi": "मैं 2015 से पुणे में रह रहा हूँ।",
+      "level": "intermediate"
+    },
+    {
+      "sentence": "Did you went to the party?",
+      "options": [
+        "Did",
+        "you",
+        "went",
+        "to the party"
+      ],
+      "answer": 2,
+      "correct": "Did you go to the party?",
+      "explanation": "After \"did\", use the base verb: go.",
+      "hi": "क्या तुम पार्टी में गए थे?",
+      "level": "intermediate"
+    },
+    {
+      "sentence": "The news are very good today.",
+      "options": [
+        "The news are",
+        "very good",
+        "today"
+      ],
+      "answer": 0,
+      "correct": "The news is very good today.",
+      "explanation": "\"News\" is uncountable and takes a singular verb: is.",
+      "hi": "आज की ख़बर बहुत अच्छी है।",
+      "level": "intermediate"
+    },
+    {
+      "sentence": "He has been working here since five years.",
+      "options": [
+        "He has been working",
+        "here",
+        "since",
+        "five years"
+      ],
+      "answer": 2,
+      "correct": "He has been working here for five years.",
+      "explanation": "Use \"for\" with a period of time, \"since\" with a starting point.",
+      "hi": "वह पाँच साल से यहाँ काम कर रहा है।",
+      "level": "intermediate"
+    },
+    {
+      "sentence": "Each of the students have a book.",
+      "options": [
+        "Each of",
+        "the students",
+        "have",
+        "a book"
+      ],
+      "answer": 2,
+      "correct": "Each of the students has a book.",
+      "explanation": "\"Each\" is singular, so use \"has\".",
+      "hi": "हर छात्र के पास एक किताब है।",
+      "level": "intermediate"
+    },
+    {
+      "sentence": "One of my friend lives in Delhi.",
+      "options": [
+        "One of",
+        "my friend",
+        "lives",
+        "in Delhi"
+      ],
+      "answer": 1,
+      "correct": "One of my friends lives in Delhi.",
+      "explanation": "After \"one of\", use a plural noun: my friends.",
+      "hi": "मेरा एक दोस्त दिल्ली में रहता है।",
+      "level": "intermediate"
+    },
+    {
+      "sentence": "He gave me some useful informations.",
+      "options": [
+        "He gave me",
+        "some",
+        "useful",
+        "informations"
+      ],
+      "answer": 3,
+      "correct": "He gave me some useful information.",
+      "explanation": "\"Information\" is uncountable; it has no plural form.",
+      "hi": "उसने मुझे कुछ उपयोगी जानकारी दी।",
+      "level": "intermediate"
+    },
+    {
+      "sentence": "If it will rain, we will stay at home.",
+      "options": [
+        "If",
+        "it will rain",
+        "we will stay",
+        "at home"
+      ],
+      "answer": 1,
+      "correct": "If it rains, we will stay at home.",
+      "explanation": "In the \"if\" part, use the present simple, not \"will\".",
+      "hi": "अगर बारिश होगी, तो हम घर पर रहेंगे।",
+      "level": "intermediate"
+    },
+    {
+      "sentence": "Last year, my sister married with a doctor.",
+      "options": [
+        "Last year,",
+        "my sister",
+        "married with",
+        "a doctor"
+      ],
+      "answer": 2,
+      "correct": "Last year, my sister married a doctor.",
+      "explanation": "We say \"married someone\" (or \"got married to someone\"), not \"married with\".",
+      "hi": "पिछले साल मेरी बहन ने एक डॉक्टर से शादी की।",
+      "level": "intermediate"
+    },
+    {
+      "sentence": "In the meeting, we discussed about the problem.",
+      "options": [
+        "In the meeting,",
+        "we",
+        "discussed about",
+        "the problem"
+      ],
+      "answer": 2,
+      "correct": "In the meeting, we discussed the problem.",
+      "explanation": "\"Discuss\" takes a direct object; do not add \"about\".",
+      "hi": "बैठक में हमने समस्या पर चर्चा की।",
+      "level": "intermediate"
+    },
+    {
+      "sentence": "Hardly I had reached home when it started raining.",
+      "options": [
+        "Hardly",
+        "I had",
+        "reached home",
+        "when it started raining"
+      ],
+      "answer": 1,
+      "correct": "Hardly had I reached home when it started raining.",
+      "explanation": "After \"Hardly\" at the start, invert the subject and auxiliary: had I.",
+      "hi": "मैं घर पहुँचा ही था कि बारिश शुरू हो गई।",
+      "level": "advanced"
+    },
+    {
+      "sentence": "The police has arrested the thief.",
+      "options": [
+        "The police has",
+        "arrested",
+        "the thief"
+      ],
+      "answer": 0,
+      "correct": "The police have arrested the thief.",
+      "explanation": "\"Police\" is a plural noun: the police have.",
+      "hi": "पुलिस ने चोर को गिरफ़्तार कर लिया है।",
+      "level": "advanced"
+    },
+    {
+      "sentence": "I look forward to meet you.",
+      "options": [
+        "I",
+        "look forward",
+        "to meet",
+        "you"
+      ],
+      "answer": 2,
+      "correct": "I look forward to meeting you.",
+      "explanation": "In \"look forward to\", \"to\" is a preposition, so use the -ing form.",
+      "hi": "मैं आपसे मिलने का इंतज़ार कर रहा हूँ।",
+      "level": "advanced"
+    },
+    {
+      "sentence": "Unless you do not work hard, you will not pass.",
+      "options": [
+        "Unless",
+        "you do not work",
+        "hard",
+        "you will not pass"
+      ],
+      "answer": 1,
+      "correct": "Unless you work hard, you will not pass.",
+      "explanation": "\"Unless\" already means \"if not\"; do not add another \"not\".",
+      "hi": "जब तक तुम मेहनत नहीं करोगे, तुम पास नहीं होगे।",
+      "level": "advanced"
+    },
+    {
+      "sentence": "He is senior than me.",
+      "options": [
+        "He",
+        "is",
+        "senior than",
+        "me"
+      ],
+      "answer": 2,
+      "correct": "He is senior to me.",
+      "explanation": "Senior, junior, superior and inferior take \"to\", not \"than\".",
+      "hi": "वह मुझसे सीनियर है।",
+      "level": "advanced"
+    },
+    {
+      "sentence": "This is between you and I.",
+      "options": [
+        "This",
+        "is",
+        "between",
+        "you and I"
+      ],
+      "answer": 3,
+      "correct": "This is between you and me.",
+      "explanation": "After a preposition like \"between\", use the object pronoun \"me\".",
+      "hi": "यह बात तुम्हारे और मेरे बीच की है।",
+      "level": "advanced"
+    },
+    {
+      "sentence": "Despite of the rain, the match continued.",
+      "options": [
+        "Despite of",
+        "the rain",
+        "the match",
+        "continued"
+      ],
+      "answer": 0,
+      "correct": "Despite the rain, the match continued.",
+      "explanation": "Say \"despite\" or \"in spite of\", never \"despite of\".",
+      "hi": "बारिश के बावजूद मैच जारी रहा।",
+      "level": "advanced"
+    },
+    {
+      "sentence": "No sooner did he arrive than the meeting begun.",
+      "options": [
+        "No sooner",
+        "did he arrive",
+        "than the meeting",
+        "begun"
+      ],
+      "answer": 3,
+      "correct": "No sooner did he arrive than the meeting began.",
+      "explanation": "The simple past of \"begin\" is \"began\"; \"begun\" is the past participle.",
+      "hi": "उसके पहुँचते ही बैठक शुरू हो गई।",
+      "level": "advanced"
+    }
+  ],
+  "storyCompletion": [
+    {
+      "story": "Riya was very thirsty after playing in the sun, so she …",
+      "options": [
+        "drank a glass of cold water",
+        "put on her winter jacket",
+        "drinks water tomorrow yesterday",
+        "went to buy a new pencil"
+      ],
+      "answer": 0,
+      "explanation": "A thirsty person drinks water.",
+      "level": "beginner"
+    },
+    {
+      "story": "It started to rain heavily. Aman did not have an umbrella, so he …",
+      "options": [
+        "put on his sunglasses",
+        "got completely wet",
+        "are staying dry",
+        "became very hungry"
+      ],
+      "answer": 1,
+      "explanation": "Without an umbrella in heavy rain, you get wet.",
+      "level": "beginner"
+    },
+    {
+      "story": "The baby was crying because she was hungry. Her mother …",
+      "options": [
+        "turned off the fan",
+        "goes to the office tomorrow",
+        "gave her some milk",
+        "bought her a new toy car"
+      ],
+      "answer": 2,
+      "explanation": "A hungry baby needs food or milk.",
+      "level": "beginner"
+    },
+    {
+      "story": "Tina could not find her pencil in class. Her friend …",
+      "options": [
+        "ate her lunch",
+        "lend pencil yesterday her",
+        "lost his shoes",
+        "lent her one"
+      ],
+      "answer": 3,
+      "explanation": "A good friend shares a pencil.",
+      "level": "beginner"
+    },
+    {
+      "story": "It was very dark in the room, so Papa …",
+      "options": [
+        "opened his umbrella",
+        "switched on the light",
+        "switch off the moon",
+        "wore his sandals"
+      ],
+      "answer": 1,
+      "explanation": "Light helps us see in the dark.",
+      "level": "beginner"
+    },
+    {
+      "story": "The shop near our house was closed, so we …",
+      "options": [
+        "bought everything there",
+        "buying tomorrow was",
+        "went to another shop",
+        "closed our eyes"
+      ],
+      "answer": 2,
+      "explanation": "If a shop is closed, you go somewhere else.",
+      "level": "beginner"
+    },
+    {
+      "story": "Mohan's tooth was hurting a lot. The next day, he …",
+      "options": [
+        "ate more chocolates",
+        "goes the dentist yesterday",
+        "went to the barber for a haircut",
+        "went to the dentist"
+      ],
+      "answer": 3,
+      "explanation": "A dentist treats toothache.",
+      "level": "beginner"
+    },
+    {
+      "story": "The cat saw a mouse in the kitchen and …",
+      "options": [
+        "ran after it",
+        "barked loudly at it",
+        "are running quickly",
+        "cooked dinner for it"
+      ],
+      "answer": 0,
+      "explanation": "Cats chase mice; cats do not bark.",
+      "level": "beginner"
+    },
+    {
+      "story": "It was Neha's birthday. Her friends …",
+      "options": [
+        "gave her a scolding",
+        "sings birthday her for",
+        "sang 'Happy Birthday' to her",
+        "forgot their own names"
+      ],
+      "answer": 2,
+      "explanation": "On a birthday, friends sing and celebrate.",
+      "level": "beginner"
+    },
+    {
+      "story": "Someone left the ice cream out in the hot sun, so it …",
+      "options": [
+        "froze",
+        "grew bigger",
+        "is melt",
+        "melted"
+      ],
+      "answer": 3,
+      "explanation": "Heat makes ice cream melt.",
+      "level": "beginner"
+    },
+    {
+      "story": "Raju was very tired after a long day, so he …",
+      "options": [
+        "went to bed early",
+        "ran ten kilometres",
+        "is sleep",
+        "started painting the house"
+      ],
+      "answer": 0,
+      "explanation": "A tired person goes to sleep early.",
+      "level": "beginner"
+    },
+    {
+      "story": "The bus was full and Grandma had no seat, so a young man …",
+      "options": [
+        "sat down on her seat",
+        "stood up and gave her his seat",
+        "give seat yesterday",
+        "told her to stand all day"
+      ],
+      "answer": 1,
+      "explanation": "Giving your seat to an older person is polite and logical.",
+      "level": "beginner"
+    },
+    {
+      "story": "Priya studied every evening for a month. When the results came out, she …",
+      "options": [
+        "had forgotten how to read",
+        "were failing all subjects",
+        "decided never to open a book again",
+        "was happy with her good marks"
+      ],
+      "answer": 3,
+      "explanation": "Regular study usually leads to good results.",
+      "level": "intermediate"
+    },
+    {
+      "story": "The power went off in the middle of the match on TV. Dad …",
+      "options": [
+        "checked the fuse and called the electrician",
+        "kept watching the dark screen happily",
+        "switching on was the TV",
+        "turned up the volume"
+      ],
+      "answer": 0,
+      "explanation": "Without power, you try to fix the problem.",
+      "level": "intermediate"
+    },
+    {
+      "story": "Arjun had left his wallet at home. At the café, he …",
+      "options": [
+        "paid with the money in his wallet",
+        "asked his friend to pay and promised to return the money",
+        "ordering food not he",
+        "gave the waiter his wallet"
+      ],
+      "answer": 1,
+      "explanation": "He has no wallet, so he cannot pay himself.",
+      "level": "intermediate"
+    },
+    {
+      "story": "The train was two hours late. The passengers on the platform …",
+      "options": [
+        "arrived early at their destination",
+        "was happy because it come",
+        "waited impatiently",
+        "got off the train"
+      ],
+      "answer": 2,
+      "explanation": "A late train means a long wait on the platform.",
+      "level": "intermediate"
+    },
+    {
+      "story": "Meera planted some seeds and watered them every day. After two weeks, …",
+      "options": [
+        "small green shoots appeared",
+        "the seeds turned into stones",
+        "the plants are cut yesterday",
+        "the garden became a lake"
+      ],
+      "answer": 0,
+      "explanation": "Watered seeds sprout into small plants.",
+      "level": "intermediate"
+    },
+    {
+      "story": "The teacher asked a difficult question. Nobody knew the answer, so she …",
+      "options": [
+        "gave everyone a prize for the answer",
+        "explained it to the class",
+        "are asking the principal",
+        "went home for the day"
+      ],
+      "answer": 1,
+      "explanation": "If no one knows, the teacher explains.",
+      "level": "intermediate"
+    },
+    {
+      "story": "Sameer saw an old man struggling to cross the busy road. He …",
+      "options": [
+        "bought him a new car",
+        "helps him crossing yesterday",
+        "held his hand and helped him across",
+        "took a photo and walked away"
+      ],
+      "answer": 2,
+      "explanation": "Helping someone cross safely is the logical, kind action.",
+      "level": "intermediate"
+    },
+    {
+      "story": "The milk smelled sour when Mum opened the bottle, so she …",
+      "options": [
+        "made tea with it for the guests",
+        "drinking it was",
+        "put it back in the fridge for tomorrow",
+        "threw it away"
+      ],
+      "answer": 3,
+      "explanation": "Sour milk has gone bad and should not be used.",
+      "level": "intermediate"
+    },
+    {
+      "story": "Kavya's phone battery was at 2%. Before leaving for the trip, she …",
+      "options": [
+        "deleted all her photos",
+        "charged her phone",
+        "charging phone she is yesterday",
+        "switched on the torch"
+      ],
+      "answer": 1,
+      "explanation": "A nearly empty battery needs charging.",
+      "level": "intermediate"
+    },
+    {
+      "story": "The road was blocked by a fallen tree, so the driver …",
+      "options": [
+        "drove straight through the tree",
+        "is waiting tomorrow",
+        "took a different route",
+        "parked on the tree"
+      ],
+      "answer": 2,
+      "explanation": "If a road is blocked, you go another way.",
+      "level": "intermediate"
+    },
+    {
+      "story": "Despite repeated warnings about the cyclone, a few fishermen went out to sea. By evening, …",
+      "options": [
+        "the sea had turned into a desert",
+        "they has caught the cyclone",
+        "the weather office had thanked them",
+        "the coast guard had to rescue them"
+      ],
+      "answer": 3,
+      "explanation": "Going to sea in a cyclone is dangerous, so they needed rescue.",
+      "level": "advanced"
+    },
+    {
+      "story": "The company's profits had been falling for three years. To cut costs, the management …",
+      "options": [
+        "decided to reduce unnecessary expenses",
+        "gave everyone a double bonus",
+        "are deciding cut costs",
+        "opened ten expensive new offices"
+      ],
+      "answer": 0,
+      "explanation": "Cutting costs means spending less.",
+      "level": "advanced"
+    },
+    {
+      "story": "Ananya had practised her speech for weeks, but on stage her mind went blank. Taking a deep breath, she …",
+      "options": [
+        "forgot how to breathe forever",
+        "continue speaking was",
+        "glanced at her notes and continued calmly",
+        "asked the audience to give the speech"
+      ],
+      "answer": 2,
+      "explanation": "Looking at notes is a sensible way to recover.",
+      "level": "advanced"
+    },
+    {
+      "story": "The scientist repeated the experiment ten times and got the same result each time. She was finally …",
+      "options": [
+        "sure that the experiment had never happened",
+        "confidence her findings",
+        "certain that every result was different",
+        "confident that her findings were correct"
+      ],
+      "answer": 3,
+      "explanation": "The same result many times makes a finding reliable.",
+      "level": "advanced"
+    },
+    {
+      "story": "Although Rohan had never cooked before, he wanted to surprise his parents on their anniversary. He …",
+      "options": [
+        "followed a simple recipe from a cookbook",
+        "booked a flight to the moon",
+        "have cooked dinner tomorrow",
+        "forgot their anniversary completely"
+      ],
+      "answer": 0,
+      "explanation": "A beginner would follow a recipe.",
+      "level": "advanced"
+    },
+    {
+      "story": "The village had no school, so the children walked ten kilometres every day. When a new school opened nearby, the parents …",
+      "options": [
+        "were angry that their children could study",
+        "were relieved and grateful",
+        "was relieving",
+        "moved the school further away"
+      ],
+      "answer": 1,
+      "explanation": "A nearby school solves a big problem, so parents feel relief.",
+      "level": "advanced"
+    },
+    {
+      "story": "The detective noticed muddy footprints leading from the open window to the safe. He concluded that the thief …",
+      "options": [
+        "had never been in the room",
+        "has enter from the door yesterday",
+        "had been invited to dinner",
+        "had entered through the window"
+      ],
+      "answer": 3,
+      "explanation": "The footprints start at the window.",
+      "level": "advanced"
+    },
+    {
+      "story": "Years after leaving his village, Vikram returned and found that his old school had been rebuilt. Walking through its gates, he felt …",
+      "options": [
+        "both nostalgic and proud",
+        "completely unaware of the school",
+        "feeling nostalgic was",
+        "that he had never left home"
+      ],
+      "answer": 0,
+      "explanation": "Returning to a childhood place brings back memories (nostalgia).",
+      "level": "advanced"
+    }
+  ],
+  "transformation": [
+    {
+      "instruction": "Make it negative",
+      "sentence": "She likes tea.",
+      "options": [
+        "She doesn't like tea.",
+        "She don't like tea.",
+        "She not likes tea.",
+        "She doesn't likes tea."
+      ],
+      "answer": 0,
+      "explanation": "Use does not (doesn't) + base verb for he/she/it.",
+      "hi": "वह चाय पसंद नहीं करती।",
+      "level": "beginner"
+    },
+    {
+      "instruction": "Make it a question",
+      "sentence": "You are hungry.",
+      "options": [
+        "Do you are hungry?",
+        "Are you hungry?",
+        "Are hungry you?",
+        "Is you hungry?"
+      ],
+      "answer": 1,
+      "explanation": "Put \"are\" before \"you\".",
+      "hi": "क्या तुम्हें भूख लगी है?",
+      "level": "beginner"
+    },
+    {
+      "instruction": "Change to the past",
+      "sentence": "I play football.",
+      "options": [
+        "I plays football.",
+        "I playing football.",
+        "I played football.",
+        "I am play football."
+      ],
+      "answer": 2,
+      "explanation": "Add -ed for the simple past of regular verbs.",
+      "hi": "मैंने फ़ुटबॉल खेला।",
+      "level": "beginner"
+    },
+    {
+      "instruction": "Make it plural",
+      "sentence": "This is my book.",
+      "options": [
+        "This are my books.",
+        "These is my book.",
+        "These are my book.",
+        "These are my books."
+      ],
+      "answer": 3,
+      "explanation": "This → these, is → are, book → books.",
+      "hi": "ये मेरी किताबें हैं।",
+      "level": "beginner"
+    },
+    {
+      "instruction": "Make it negative",
+      "sentence": "They are at home.",
+      "options": [
+        "They do not at home.",
+        "They are not at home.",
+        "They not are at home.",
+        "They aren't be at home."
+      ],
+      "answer": 1,
+      "explanation": "Put \"not\" after \"are\".",
+      "hi": "वे घर पर नहीं हैं।",
+      "level": "beginner"
+    },
+    {
+      "instruction": "Make it a question",
+      "sentence": "He can swim.",
+      "options": [
+        "Does he can swim?",
+        "He can swim does?",
+        "Can he swim?",
+        "Can he swims?"
+      ],
+      "answer": 2,
+      "explanation": "Move \"can\" to the front.",
+      "hi": "क्या वह तैर सकता है?",
+      "level": "beginner"
+    },
+    {
+      "instruction": "Change to the past",
+      "sentence": "We go to the zoo.",
+      "options": [
+        "We goed to the zoo.",
+        "We gone to the zoo.",
+        "We goes to the zoo.",
+        "We went to the zoo."
+      ],
+      "answer": 3,
+      "explanation": "The past of \"go\" is \"went\".",
+      "hi": "हम चिड़ियाघर गए।",
+      "level": "beginner"
+    },
+    {
+      "instruction": "Change to the future (use \"will\")",
+      "sentence": "I help my mother.",
+      "options": [
+        "I will help my mother.",
+        "I will helps my mother.",
+        "I am will help my mother.",
+        "I will helped my mother."
+      ],
+      "answer": 0,
+      "explanation": "will + base verb.",
+      "hi": "मैं अपनी माँ की मदद करूँगा।",
+      "level": "beginner"
+    },
+    {
+      "instruction": "Make it negative",
+      "sentence": "I went to school yesterday.",
+      "options": [
+        "I didn't went to school yesterday.",
+        "I not went to school yesterday.",
+        "I didn't go to school yesterday.",
+        "I don't went to school yesterday."
+      ],
+      "answer": 2,
+      "explanation": "After \"didn't\", use the base verb: go.",
+      "hi": "मैं कल स्कूल नहीं गया।",
+      "level": "beginner"
+    },
+    {
+      "instruction": "Make it a question",
+      "sentence": "She lives in Jaipur.",
+      "options": [
+        "Does she lives in Jaipur?",
+        "Is she live in Jaipur?",
+        "Do she live in Jaipur?",
+        "Does she live in Jaipur?"
+      ],
+      "answer": 3,
+      "explanation": "Does + subject + base verb.",
+      "hi": "क्या वह जयपुर में रहती है?",
+      "level": "beginner"
+    },
+    {
+      "instruction": "Change to the present continuous",
+      "sentence": "He reads a book.",
+      "options": [
+        "He is reading a book.",
+        "He is read a book.",
+        "He reading a book.",
+        "He are reading a book."
+      ],
+      "answer": 0,
+      "explanation": "is + verb-ing.",
+      "hi": "वह किताब पढ़ रहा है।",
+      "level": "beginner"
+    },
+    {
+      "instruction": "Make it singular",
+      "sentence": "The dogs are barking.",
+      "options": [
+        "The dog are barking.",
+        "The dog is barking.",
+        "The dogs is barking.",
+        "The dog is barks."
+      ],
+      "answer": 1,
+      "explanation": "dogs → dog, are → is.",
+      "hi": "कुत्ता भौंक रहा है।",
+      "level": "beginner"
+    },
+    {
+      "instruction": "Change to the present perfect",
+      "sentence": "I finish my homework.",
+      "options": [
+        "I has finished my homework.",
+        "I have finish my homework.",
+        "I have finishing my homework.",
+        "I have finished my homework."
+      ],
+      "answer": 3,
+      "explanation": "have + past participle.",
+      "hi": "मैंने अपना होमवर्क पूरा कर लिया है।",
+      "level": "intermediate"
+    },
+    {
+      "instruction": "Ask a question with \"Where\"",
+      "sentence": "They live in Mumbai.",
+      "options": [
+        "Where do they live?",
+        "Where they live?",
+        "Where does they live?",
+        "Where they are live?"
+      ],
+      "answer": 0,
+      "explanation": "Where + do + subject + base verb.",
+      "hi": "वे कहाँ रहते हैं?",
+      "level": "intermediate"
+    },
+    {
+      "instruction": "Make it negative",
+      "sentence": "She has seen this film.",
+      "options": [
+        "She doesn't has seen this film.",
+        "She hasn't seen this film.",
+        "She hasn't saw this film.",
+        "She has not see this film."
+      ],
+      "answer": 1,
+      "explanation": "has not + past participle (seen).",
+      "hi": "उसने यह फ़िल्म नहीं देखी है।",
+      "level": "intermediate"
+    },
+    {
+      "instruction": "Change to the past continuous",
+      "sentence": "Ravi watches TV.",
+      "options": [
+        "Ravi were watching TV.",
+        "Ravi was watch TV.",
+        "Ravi was watching TV.",
+        "Ravi watching was TV."
+      ],
+      "answer": 2,
+      "explanation": "was + verb-ing for he/she/it.",
+      "hi": "रवि टीवी देख रहा था।",
+      "level": "intermediate"
+    },
+    {
+      "instruction": "Join with \"because\"",
+      "sentence": "I stayed at home. I was ill.",
+      "options": [
+        "I stayed at home because I was ill.",
+        "I was ill because I stayed at home.",
+        "I stayed at home because was ill.",
+        "Because I stayed at home I was ill."
+      ],
+      "answer": 0,
+      "explanation": "Being ill is the reason, so \"because\" goes before \"I was ill\".",
+      "hi": "मैं घर पर रहा क्योंकि मैं बीमार था।",
+      "level": "intermediate"
+    },
+    {
+      "instruction": "Compare the two using \"than\"",
+      "sentence": "The elephant is big. The horse is not so big.",
+      "options": [
+        "The elephant is more big than the horse.",
+        "The elephant is bigger than the horse.",
+        "The elephant is biggest than the horse.",
+        "The elephant is big than the horse."
+      ],
+      "answer": 1,
+      "explanation": "Short adjective + -er + than: bigger than.",
+      "hi": "हाथी घोड़े से बड़ा है।",
+      "level": "intermediate"
+    },
+    {
+      "instruction": "Add a question tag",
+      "sentence": "You are a teacher.",
+      "options": [
+        "You are a teacher, are you?",
+        "You are a teacher, isn't it?",
+        "You are a teacher, aren't you?",
+        "You are a teacher, don't you?"
+      ],
+      "answer": 2,
+      "explanation": "A positive sentence takes a negative tag with the same verb: aren't you?",
+      "hi": "आप अध्यापक हैं, है ना?",
+      "level": "intermediate"
+    },
+    {
+      "instruction": "Make it a question",
+      "sentence": "He bought a new phone.",
+      "options": [
+        "Did he bought a new phone?",
+        "Does he bought a new phone?",
+        "He did buy a new phone?",
+        "Did he buy a new phone?"
+      ],
+      "answer": 3,
+      "explanation": "Did + subject + base verb.",
+      "hi": "क्या उसने नया फ़ोन ख़रीदा?",
+      "level": "intermediate"
+    },
+    {
+      "instruction": "Change to the passive",
+      "sentence": "The cat drank the milk.",
+      "options": [
+        "The milk is drank by the cat.",
+        "The milk was drunk by the cat.",
+        "The milk drunk by the cat.",
+        "The milk was drank by the cat."
+      ],
+      "answer": 1,
+      "explanation": "Passive past: was + past participle (drunk).",
+      "hi": "दूध बिल्ली द्वारा पी लिया गया।",
+      "level": "intermediate"
+    },
+    {
+      "instruction": "Make it a negative command",
+      "sentence": "Open the window.",
+      "options": [
+        "Not open the window.",
+        "Doesn't open the window.",
+        "Don't open the window.",
+        "Open not the window."
+      ],
+      "answer": 2,
+      "explanation": "Negative commands start with \"Don't\".",
+      "hi": "खिड़की मत खोलो।",
+      "level": "intermediate"
+    },
+    {
+      "instruction": "Change to the passive",
+      "sentence": "The government will build a new bridge.",
+      "options": [
+        "A new bridge will built by the government.",
+        "A new bridge will be build by the government.",
+        "A new bridge is will be built by the government.",
+        "A new bridge will be built by the government."
+      ],
+      "answer": 3,
+      "explanation": "Future passive: will be + past participle.",
+      "hi": "सरकार द्वारा एक नया पुल बनाया जाएगा।",
+      "level": "advanced"
+    },
+    {
+      "instruction": "Change to reported speech",
+      "sentence": "She said, \"I am tired.\"",
+      "options": [
+        "She said that she was tired.",
+        "She said that I am tired.",
+        "She said that she is being tired.",
+        "She said that she were tired."
+      ],
+      "answer": 0,
+      "explanation": "I → she, and am → was after \"said\".",
+      "hi": "उसने कहा कि वह थकी हुई है।",
+      "level": "advanced"
+    },
+    {
+      "instruction": "Change to reported speech",
+      "sentence": "He asked me, \"Where do you live?\"",
+      "options": [
+        "He asked me where did I live.",
+        "He asked me where do you live.",
+        "He asked me where I lived.",
+        "He asked me that where I live."
+      ],
+      "answer": 2,
+      "explanation": "Reported questions use normal word order and shift the tense: where I lived.",
+      "hi": "उसने मुझसे पूछा कि मैं कहाँ रहता हूँ।",
+      "level": "advanced"
+    },
+    {
+      "instruction": "Change to the passive",
+      "sentence": "Someone has stolen my bike.",
+      "options": [
+        "My bike has stolen.",
+        "My bike has been stole.",
+        "My bike have been stolen.",
+        "My bike has been stolen."
+      ],
+      "answer": 3,
+      "explanation": "Present perfect passive: has been + past participle.",
+      "hi": "मेरी साइकिल चोरी हो गई है।",
+      "level": "advanced"
+    },
+    {
+      "instruction": "Change to reported speech",
+      "sentence": "The teacher said to us, \"Sit down.\"",
+      "options": [
+        "The teacher told us to sit down.",
+        "The teacher told us that sit down.",
+        "The teacher said us to sit down.",
+        "The teacher told to us sit down."
+      ],
+      "answer": 0,
+      "explanation": "Report a command with told + person + to + verb.",
+      "hi": "अध्यापक ने हमें बैठने के लिए कहा।",
+      "level": "advanced"
+    },
+    {
+      "instruction": "Rewrite as a second conditional",
+      "sentence": "I don't have money, so I can't buy a car.",
+      "options": [
+        "If I have money, I could buy a car.",
+        "If I had money, I could buy a car.",
+        "If I had money, I can buy a car.",
+        "If I would have money, I could buy a car."
+      ],
+      "answer": 1,
+      "explanation": "Second conditional: If + past, could/would + base verb.",
+      "hi": "अगर मेरे पास पैसे होते, तो मैं कार ख़रीद सकता।",
+      "level": "advanced"
+    },
+    {
+      "instruction": "Begin with \"Not only\"",
+      "sentence": "He is a singer and also a dancer.",
+      "options": [
+        "Not only he is a singer, but he is also a dancer.",
+        "Not only is he a singer, but also he dancer.",
+        "Not only was he a singer, but he is also dancing.",
+        "Not only is he a singer, but he is also a dancer."
+      ],
+      "answer": 3,
+      "explanation": "After \"Not only\" at the start, invert: is he.",
+      "hi": "वह न केवल गायक है, बल्कि नर्तक भी है।",
+      "level": "advanced"
+    },
+    {
+      "instruction": "Change to reported speech",
+      "sentence": "Ravi said to me, \"I will call you tomorrow.\"",
+      "options": [
+        "Ravi told me that he would call me the next day.",
+        "Ravi told me that I would call you the next day.",
+        "Ravi told me that he would calls me the next day.",
+        "Ravi told me that he will called me tomorrow."
+      ],
+      "answer": 0,
+      "explanation": "I → he, you → me, will → would, tomorrow → the next day.",
+      "hi": "रवि ने मुझसे कहा कि वह अगले दिन मुझे फ़ोन करेगा।",
+      "level": "advanced"
+    }
+  ],
+  "riddles": [
+    {
+      "riddle": "I have hands but I cannot clap. What am I?",
+      "options": [
+        "a clock",
+        "a tree",
+        "a shoe"
+      ],
+      "answer": 0,
+      "hint": "time",
+      "explanation": "A clock has hands that show the time.",
+      "hi": "घड़ी",
+      "level": "beginner"
+    },
+    {
+      "riddle": "I am full of holes, but I can still hold water. What am I?",
+      "options": [
+        "a stone",
+        "a sponge",
+        "a spoon"
+      ],
+      "answer": 1,
+      "hint": "washing",
+      "explanation": "A sponge has many tiny holes and soaks up water.",
+      "hi": "स्पंज",
+      "level": "beginner"
+    },
+    {
+      "riddle": "What gets wetter the more it dries?",
+      "options": [
+        "the sun",
+        "a fan",
+        "a towel"
+      ],
+      "answer": 2,
+      "hint": "after a bath",
+      "explanation": "A towel gets wet as it dries you.",
+      "hi": "तौलिया",
+      "level": "beginner"
+    },
+    {
+      "riddle": "What has four legs but cannot walk?",
+      "options": [
+        "a dog",
+        "a table",
+        "a horse"
+      ],
+      "answer": 1,
+      "hint": "furniture",
+      "explanation": "A table has legs but never walks.",
+      "hi": "मेज़",
+      "level": "beginner"
+    },
+    {
+      "riddle": "I go up and down, but I never move. What am I?",
+      "options": [
+        "a ball",
+        "a kite",
+        "a staircase"
+      ],
+      "answer": 2,
+      "hint": "steps",
+      "explanation": "You go up and down the stairs, but they stay still.",
+      "hi": "सीढ़ियाँ",
+      "level": "beginner"
+    },
+    {
+      "riddle": "What has one eye but cannot see?",
+      "options": [
+        "a needle",
+        "a fish",
+        "a cat"
+      ],
+      "answer": 0,
+      "hint": "sewing",
+      "explanation": "The hole in a needle is called its eye.",
+      "hi": "सुई",
+      "level": "beginner"
+    },
+    {
+      "riddle": "What has a neck but no head?",
+      "options": [
+        "a giraffe",
+        "a snake",
+        "a bottle"
+      ],
+      "answer": 2,
+      "hint": "drink",
+      "explanation": "The narrow top of a bottle is its neck.",
+      "hi": "बोतल",
+      "level": "beginner"
+    },
+    {
+      "riddle": "What can you catch but not throw?",
+      "options": [
+        "a cold",
+        "a ball",
+        "a stone"
+      ],
+      "answer": 0,
+      "hint": "achoo!",
+      "explanation": "You can \"catch a cold\", but you cannot throw it.",
+      "hi": "ज़ुकाम",
+      "level": "beginner"
+    },
+    {
+      "riddle": "The more you take, the more you leave behind. What are they?",
+      "options": [
+        "coins",
+        "footsteps",
+        "apples"
+      ],
+      "answer": 1,
+      "hint": "walking",
+      "explanation": "Each step you take leaves a footprint behind.",
+      "hi": "क़दम",
+      "level": "beginner"
+    },
+    {
+      "riddle": "What has teeth but cannot bite?",
+      "options": [
+        "a comb",
+        "a dog",
+        "a lion"
+      ],
+      "answer": 0,
+      "hint": "hair",
+      "explanation": "A comb has teeth for your hair.",
+      "hi": "कंघी",
+      "level": "beginner"
+    },
+    {
+      "riddle": "I am yellow and curved, and monkeys love me. What am I?",
+      "options": [
+        "a lemon",
+        "a banana",
+        "a carrot"
+      ],
+      "answer": 1,
+      "hint": "fruit",
+      "explanation": "Bananas are yellow, curved and a monkey favourite.",
+      "hi": "केला",
+      "level": "beginner"
+    },
+    {
+      "riddle": "What falls from the sky but never goes back up the same way?",
+      "options": [
+        "a balloon",
+        "smoke",
+        "rain"
+      ],
+      "answer": 2,
+      "hint": "weather",
+      "explanation": "Rain falls down; balloons and smoke rise.",
+      "hi": "बारिश",
+      "level": "beginner"
+    },
+    {
+      "riddle": "I have many words, but I never speak. What am I?",
+      "options": [
+        "a parrot",
+        "a book",
+        "a radio"
+      ],
+      "answer": 1,
+      "hint": "library",
+      "explanation": "A book is full of words but makes no sound.",
+      "hi": "किताब",
+      "level": "intermediate"
+    },
+    {
+      "riddle": "I run but never walk. I have a mouth but never talk. What am I?",
+      "options": [
+        "a horse",
+        "a dog",
+        "a river"
+      ],
+      "answer": 2,
+      "hint": "water",
+      "explanation": "A river runs and has a mouth where it meets the sea.",
+      "hi": "नदी",
+      "level": "intermediate"
+    },
+    {
+      "riddle": "It belongs to you, but other people use it more than you do. What is it?",
+      "options": [
+        "your name",
+        "your toothbrush",
+        "your shoes"
+      ],
+      "answer": 0,
+      "hint": "people call you",
+      "explanation": "Others say your name far more often than you do.",
+      "hi": "आपका नाम",
+      "level": "intermediate"
+    },
+    {
+      "riddle": "What has a head and a tail but no body?",
+      "options": [
+        "a snake",
+        "a cat",
+        "a coin"
+      ],
+      "answer": 2,
+      "hint": "money",
+      "explanation": "A coin has a \"head\" side and a \"tail\" side.",
+      "hi": "सिक्का",
+      "level": "intermediate"
+    },
+    {
+      "riddle": "What gets bigger the more you take away from it?",
+      "options": [
+        "a hole",
+        "a cake",
+        "a balloon"
+      ],
+      "answer": 0,
+      "hint": "digging",
+      "explanation": "The more soil you take out, the bigger the hole.",
+      "hi": "गड्ढा",
+      "level": "intermediate"
+    },
+    {
+      "riddle": "What can travel around the world while staying in one corner?",
+      "options": [
+        "a plane",
+        "a stamp",
+        "a ship"
+      ],
+      "answer": 1,
+      "hint": "letter",
+      "explanation": "A stamp stays in the corner of an envelope that travels far.",
+      "hi": "डाक टिकट",
+      "level": "intermediate"
+    },
+    {
+      "riddle": "I am tall when I am young and short when I am old. What am I?",
+      "options": [
+        "a candle",
+        "a tree",
+        "a mountain"
+      ],
+      "answer": 0,
+      "hint": "light",
+      "explanation": "A candle gets shorter as it burns.",
+      "hi": "मोमबत्ती",
+      "level": "intermediate"
+    },
+    {
+      "riddle": "I have cities but no houses, and rivers but no water. What am I?",
+      "options": [
+        "a village",
+        "a map",
+        "a desert"
+      ],
+      "answer": 1,
+      "hint": "geography",
+      "explanation": "A map shows cities and rivers as drawings.",
+      "hi": "नक़्शा",
+      "level": "intermediate"
+    },
+    {
+      "riddle": "What can you break without touching it?",
+      "options": [
+        "a glass",
+        "a pencil",
+        "a promise"
+      ],
+      "answer": 2,
+      "hint": "your word",
+      "explanation": "You break a promise by not keeping it.",
+      "hi": "वादा",
+      "level": "intermediate"
+    },
+    {
+      "riddle": "Some months have 31 days and some have 30. How many months have 28 days?",
+      "options": [
+        "only February",
+        "all twelve",
+        "none"
+      ],
+      "answer": 1,
+      "hint": "every month",
+      "explanation": "Every month has at least 28 days.",
+      "hi": "सभी बारह महीने",
+      "level": "intermediate"
+    },
+    {
+      "riddle": "What can fill a room but takes up no space?",
+      "options": [
+        "water",
+        "furniture",
+        "light"
+      ],
+      "answer": 2,
+      "hint": "switch",
+      "explanation": "Light fills a room but has no size or weight to take space.",
+      "hi": "रोशनी",
+      "level": "advanced"
+    },
+    {
+      "riddle": "I speak without a mouth and hear without ears. I have no body, but I answer you from the hills. What am I?",
+      "options": [
+        "an echo",
+        "a ghost",
+        "a radio"
+      ],
+      "answer": 0,
+      "hint": "mountains",
+      "explanation": "An echo repeats your voice back from hills and walls.",
+      "hi": "गूँज (प्रतिध्वनि)",
+      "level": "advanced"
+    },
+    {
+      "riddle": "Forward I am heavy, but backward I am not. What am I?",
+      "options": [
+        "stone",
+        "weight",
+        "ton"
+      ],
+      "answer": 2,
+      "hint": "spell it backwards",
+      "explanation": "\"Ton\" spelled backwards is \"not\".",
+      "hi": "टन (उल्टा पढ़ने पर \"not\")",
+      "level": "advanced"
+    },
+    {
+      "riddle": "What word becomes shorter when you add two letters to it?",
+      "options": [
+        "short",
+        "long",
+        "small"
+      ],
+      "answer": 0,
+      "hint": "the answer is in the question",
+      "explanation": "Add \"er\" to \"short\" and you get \"shorter\".",
+      "hi": "short → shorter (छोटा → और छोटा)",
+      "level": "advanced"
+    },
+    {
+      "riddle": "I have branches, but no fruit, trunk or leaves. What am I?",
+      "options": [
+        "a mango tree",
+        "a bank",
+        "a cloud"
+      ],
+      "answer": 1,
+      "hint": "money",
+      "explanation": "A bank can have many branches in different cities.",
+      "hi": "बैंक",
+      "level": "advanced"
+    },
+    {
+      "riddle": "The more of me there is, the less you can see. What am I?",
+      "options": [
+        "darkness",
+        "light",
+        "glasses"
+      ],
+      "answer": 0,
+      "hint": "night",
+      "explanation": "More darkness means you see less.",
+      "hi": "अंधेरा",
+      "level": "advanced"
+    },
+    {
+      "riddle": "What has thirteen hearts but no other body parts?",
+      "options": [
+        "a hospital",
+        "a pack of cards",
+        "a zoo"
+      ],
+      "answer": 1,
+      "hint": "games",
+      "explanation": "A pack of playing cards has thirteen cards in the hearts suit.",
+      "hi": "ताश की गड्डी",
+      "level": "advanced"
+    },
+    {
+      "riddle": "What starts with \"e\", ends with \"e\", and usually contains only one letter?",
+      "options": [
+        "an eagle",
+        "an engine",
+        "an envelope"
+      ],
+      "answer": 2,
+      "hint": "post",
+      "explanation": "An envelope holds a letter; the word starts and ends with \"e\".",
+      "hi": "लिफ़ाफ़ा",
+      "level": "advanced"
+    }
+  ],
+  "translation": [
+    {
+      "hi": "मेरा नाम सीमा है।",
+      "options": [
+        "My name is Seema.",
+        "My name Seema is.",
+        "Me name is Seema."
+      ],
+      "answer": 0,
+      "explanation": "English order: subject + verb + rest.",
+      "level": "beginner"
+    },
+    {
+      "hi": "मैं रोज़ स्कूल जाता हूँ।",
+      "options": [
+        "I daily school go.",
+        "I go to school every day.",
+        "I am going school daily."
+      ],
+      "answer": 1,
+      "explanation": "Use the present simple for daily habits.",
+      "level": "beginner"
+    },
+    {
+      "hi": "बाहर बारिश हो रही है।",
+      "options": [
+        "Outside rain is happening.",
+        "Outside is raining.",
+        "It is raining outside."
+      ],
+      "answer": 2,
+      "explanation": "For weather, English uses \"it\": It is raining.",
+      "level": "beginner"
+    },
+    {
+      "hi": "क्या तुम मेरी मदद करोगे?",
+      "options": [
+        "You will my help do?",
+        "Will you help me?",
+        "Will you do my help?"
+      ],
+      "answer": 1,
+      "explanation": "\"Help\" is a verb in English: help me.",
+      "level": "beginner"
+    },
+    {
+      "hi": "मुझे ठंड लग रही है।",
+      "options": [
+        "Cold is feeling to me.",
+        "To me cold is happening.",
+        "I am feeling cold."
+      ],
+      "answer": 2,
+      "explanation": "English uses \"I\" as the subject: I feel / am feeling cold.",
+      "level": "beginner"
+    },
+    {
+      "hi": "यह किताब किसकी है?",
+      "options": [
+        "Whose book is this?",
+        "This book is of whom?",
+        "Who's book this is?"
+      ],
+      "answer": 0,
+      "explanation": "\"Whose\" asks about the owner; \"who's\" means \"who is\".",
+      "level": "beginner"
+    },
+    {
+      "hi": "पानी बहुत ठंडा है।",
+      "options": [
+        "Water very cold is.",
+        "The water is too much cold.",
+        "The water is very cold."
+      ],
+      "answer": 2,
+      "explanation": "Use \"very\" for a strong adjective, not \"too much\".",
+      "level": "beginner"
+    },
+    {
+      "hi": "मेरे पास दो बिल्लियाँ हैं।",
+      "options": [
+        "I have two cats.",
+        "Near me are two cats.",
+        "I am having two cat."
+      ],
+      "answer": 0,
+      "explanation": "\"मेरे पास … है\" = I have.",
+      "level": "beginner"
+    },
+    {
+      "hi": "दरवाज़ा बंद करो।",
+      "options": [
+        "Do the door closed.",
+        "Close the door.",
+        "Door close do."
+      ],
+      "answer": 1,
+      "explanation": "A command starts with the verb.",
+      "level": "beginner"
+    },
+    {
+      "hi": "वह मेरी बहन है।",
+      "options": [
+        "She is my sister.",
+        "He is my sister.",
+        "That my sister is."
+      ],
+      "answer": 0,
+      "explanation": "Use \"she\" for a woman or girl.",
+      "level": "beginner"
+    },
+    {
+      "hi": "मुझे आम पसंद हैं।",
+      "options": [
+        "To me mangoes are liking.",
+        "I like mangoes.",
+        "I am liking mango."
+      ],
+      "answer": 1,
+      "explanation": "\"मुझे … पसंद है\" = I like …",
+      "level": "beginner"
+    },
+    {
+      "hi": "हम कल पार्क गए थे।",
+      "options": [
+        "We had gone park tomorrow.",
+        "Yesterday we go to park.",
+        "We went to the park yesterday."
+      ],
+      "answer": 2,
+      "explanation": "\"कल\" with \"गए थे\" means yesterday; use the simple past.",
+      "level": "beginner"
+    },
+    {
+      "hi": "मैं पिछले दो साल से यहाँ रह रहा हूँ।",
+      "options": [
+        "I am living here since two years.",
+        "I have been living here for two years.",
+        "I live here from two years."
+      ],
+      "answer": 1,
+      "explanation": "Use have been + -ing with \"for\" + a period of time.",
+      "level": "intermediate"
+    },
+    {
+      "hi": "उसने मुझसे पूछा कि मैं कहाँ जा रहा हूँ।",
+      "options": [
+        "He asked me that where I am going.",
+        "He asked to me where am I going.",
+        "He asked me where I was going."
+      ],
+      "answer": 2,
+      "explanation": "Reported questions: no \"that\", normal word order, past tense.",
+      "level": "intermediate"
+    },
+    {
+      "hi": "मुझे यह गाना याद नहीं है।",
+      "options": [
+        "I don't remember this song.",
+        "This song is not remembering to me.",
+        "I am not remember this song."
+      ],
+      "answer": 0,
+      "explanation": "\"याद नहीं है\" = don't remember.",
+      "level": "intermediate"
+    },
+    {
+      "hi": "मेरी बस छूट गई।",
+      "options": [
+        "My bus got left.",
+        "The bus left me missing.",
+        "I missed my bus."
+      ],
+      "answer": 2,
+      "explanation": "In English, you \"miss\" a bus.",
+      "level": "intermediate"
+    },
+    {
+      "hi": "आपसे मिलकर ख़ुशी हुई।",
+      "options": [
+        "Nice to meet you.",
+        "Meeting you happiness happened.",
+        "I got happy by meeting with you."
+      ],
+      "answer": 0,
+      "explanation": "\"Nice to meet you\" is the natural phrase.",
+      "level": "intermediate"
+    },
+    {
+      "hi": "चिंता मत करो, सब ठीक हो जाएगा।",
+      "options": [
+        "Don't take tension, all will become okay.",
+        "Don't worry, everything will be fine.",
+        "Worry not do, all fine will be."
+      ],
+      "answer": 1,
+      "explanation": "\"Don't take tension\" is not natural English; say \"Don't worry\".",
+      "level": "intermediate"
+    },
+    {
+      "hi": "मेरा सिर दर्द कर रहा है।",
+      "options": [
+        "I have a headache.",
+        "My head is paining.",
+        "My head is doing pain."
+      ],
+      "answer": 0,
+      "explanation": "English says \"I have a headache\", not \"my head is paining\".",
+      "level": "intermediate"
+    },
+    {
+      "hi": "वह मुझसे दो साल बड़ा है।",
+      "options": [
+        "He is two years bigger from me.",
+        "He is two years older than me.",
+        "He is elder to me by two year."
+      ],
+      "answer": 1,
+      "explanation": "For age, use \"older than\".",
+      "level": "intermediate"
+    },
+    {
+      "hi": "मैंने अपना होमवर्क पूरा कर लिया है।",
+      "options": [
+        "I have completed my homework doing.",
+        "I finished my homework already did.",
+        "I have finished my homework."
+      ],
+      "answer": 2,
+      "explanation": "Present perfect: have finished.",
+      "level": "intermediate"
+    },
+    {
+      "hi": "कृपया अपना फ़ोन बंद कर दीजिए।",
+      "options": [
+        "Please close your phone.",
+        "Please switch off your phone.",
+        "Kindly do your phone off."
+      ],
+      "answer": 1,
+      "explanation": "We \"switch off\" or \"turn off\" a phone, not \"close\" it.",
+      "level": "intermediate"
+    },
+    {
+      "hi": "अगर मुझे पता होता, तो मैं ज़रूर आता।",
+      "options": [
+        "If I knew, I would surely came.",
+        "If I would have known, I will come surely.",
+        "If I had known, I would definitely have come."
+      ],
+      "answer": 2,
+      "explanation": "Third conditional: If + had + past participle, would have + past participle.",
+      "level": "advanced"
+    },
+    {
+      "hi": "उसे यह नौकरी मिलने की पूरी उम्मीद है।",
+      "options": [
+        "She is very hopeful of getting this job.",
+        "She has full hope of getting this job.",
+        "To her, full hope is to get this job."
+      ],
+      "answer": 0,
+      "explanation": "\"पूरी उम्मीद\" is best expressed as \"very hopeful\" or \"confident\".",
+      "level": "advanced"
+    },
+    {
+      "hi": "जितना ज़्यादा तुम अभ्यास करोगे, उतना बेहतर बोलोगे।",
+      "options": [
+        "As much you will practise, that much better you will speak.",
+        "More you practise, more better you speak.",
+        "The more you practise, the better you will speak."
+      ],
+      "answer": 2,
+      "explanation": "Use the pattern \"The more …, the better …\".",
+      "level": "advanced"
+    },
+    {
+      "hi": "मुझे यह बताते हुए खेद है कि बैठक रद्द हो गई है।",
+      "options": [
+        "I regret to inform you that the meeting has been cancelled.",
+        "I am feeling sad to tell that meeting got cancel.",
+        "Sadness is happening to me telling meeting cancelled."
+      ],
+      "answer": 0,
+      "explanation": "\"I regret to inform you\" is the formal, natural phrase.",
+      "level": "advanced"
+    },
+    {
+      "hi": "काश मैंने उसकी बात मानी होती।",
+      "options": [
+        "Wish I would have listened his talk.",
+        "I wish I had listened to him.",
+        "I wish I listen to him."
+      ],
+      "answer": 1,
+      "explanation": "For past regrets: I wish + had + past participle.",
+      "level": "advanced"
+    },
+    {
+      "hi": "जैसे ही मैं स्टेशन पहुँचा, ट्रेन चल पड़ी।",
+      "options": [
+        "As soon as I reached the station, the train left.",
+        "As soon as I reached to the station, train started walking.",
+        "Just as I reach station, train moved."
+      ],
+      "answer": 0,
+      "explanation": "\"Reach\" takes no \"to\"; trains \"leave\", they do not \"walk\".",
+      "level": "advanced"
+    },
+    {
+      "hi": "यह काम कल तक पूरा हो जाना चाहिए।",
+      "options": [
+        "This work should get complete till tomorrow.",
+        "This work should be completed by tomorrow.",
+        "This work must complete until tomorrow."
+      ],
+      "answer": 1,
+      "explanation": "Use \"by\" for a deadline and the passive \"be completed\".",
+      "level": "advanced"
+    },
+    {
+      "hi": "उसने न केवल परीक्षा पास की, बल्कि प्रथम स्थान भी प्राप्त किया।",
+      "options": [
+        "She not only passed exam but also got first place also.",
+        "Not only she passed the exam, she also first came.",
+        "She not only passed the exam but also came first."
+      ],
+      "answer": 2,
+      "explanation": "Pattern: not only … but also …, without an extra \"also\".",
+      "level": "advanced"
+    }
+  ],
+  "conversation": [
+    {
+      "lines": [
+        "A: Good morning! How are you?",
+        "B: …"
+      ],
+      "options": [
+        "I'm fine, thank you. And you?",
+        "I am morning.",
+        "Goodbye, see you later."
+      ],
+      "answer": 0,
+      "explanation": "Answer the question and politely ask back.",
+      "hi": "मैं ठीक हूँ, धन्यवाद। और आप?",
+      "level": "beginner"
+    },
+    {
+      "lines": [
+        "A: What is your name?",
+        "B: …"
+      ],
+      "options": [
+        "I am fine.",
+        "My name is Kabir.",
+        "Yes, please."
+      ],
+      "answer": 1,
+      "explanation": "The question asks for your name.",
+      "hi": "मेरा नाम कबीर है।",
+      "level": "beginner"
+    },
+    {
+      "lines": [
+        "A: Can I borrow your pen?",
+        "B: …"
+      ],
+      "options": [
+        "No thank you, I am full.",
+        "It is Monday.",
+        "Sure, here you are."
+      ],
+      "answer": 2,
+      "explanation": "\"Here you are\" is used when giving something.",
+      "hi": "ज़रूर, यह लीजिए।",
+      "level": "beginner"
+    },
+    {
+      "lines": [
+        "A: Sorry, I am late.",
+        "B: …"
+      ],
+      "options": [
+        "You're welcome.",
+        "That's okay. Please sit down.",
+        "Happy birthday!"
+      ],
+      "answer": 1,
+      "explanation": "Accept an apology kindly.",
+      "hi": "कोई बात नहीं। बैठ जाइए।",
+      "level": "beginner"
+    },
+    {
+      "lines": [
+        "A: Would you like some tea?",
+        "B: …"
+      ],
+      "options": [
+        "Yes, I would like you.",
+        "I am tea.",
+        "Yes, please. Thank you."
+      ],
+      "answer": 2,
+      "explanation": "Accept an offer with \"Yes, please\".",
+      "hi": "जी हाँ, धन्यवाद।",
+      "level": "beginner"
+    },
+    {
+      "lines": [
+        "A: Happy birthday, Meena!",
+        "B: …"
+      ],
+      "options": [
+        "Thank you so much!",
+        "Same to you!",
+        "Sorry about that."
+      ],
+      "answer": 0,
+      "explanation": "Say thank you for birthday wishes; \"Same to you\" is wrong because it is not the other person's birthday.",
+      "hi": "बहुत-बहुत धन्यवाद!",
+      "level": "beginner"
+    },
+    {
+      "lines": [
+        "A: Where do you live?",
+        "B: …"
+      ],
+      "options": [
+        "I am living since Lucknow.",
+        "At seven o'clock.",
+        "I live in Lucknow."
+      ],
+      "answer": 2,
+      "explanation": "The question asks about a place.",
+      "hi": "मैं लखनऊ में रहता हूँ।",
+      "level": "beginner"
+    },
+    {
+      "lines": [
+        "A: Excuse me, where is the bus stop?",
+        "B: …"
+      ],
+      "options": [
+        "It's just around the corner, on the left.",
+        "I don't like buses at all.",
+        "Yes, it is."
+      ],
+      "answer": 0,
+      "explanation": "Give the directions that were asked for.",
+      "hi": "वह बस नुक्कड़ पर, बाईं तरफ़ है।",
+      "level": "beginner"
+    },
+    {
+      "lines": [
+        "A: How old are you?",
+        "B: …"
+      ],
+      "options": [
+        "I have ten years.",
+        "I am ten years old.",
+        "I'm fine, thanks."
+      ],
+      "answer": 1,
+      "explanation": "In English we say \"I am … years old\".",
+      "hi": "मैं दस साल का हूँ।",
+      "level": "beginner"
+    },
+    {
+      "lines": [
+        "A: Goodbye! See you tomorrow.",
+        "B: …"
+      ],
+      "options": [
+        "Bye! See you.",
+        "Hello, nice to meet you.",
+        "Good morning."
+      ],
+      "answer": 0,
+      "explanation": "Reply to a goodbye with a goodbye.",
+      "hi": "अलविदा! फिर मिलेंगे।",
+      "level": "beginner"
+    },
+    {
+      "lines": [
+        "A: Excuse me, what time is it?",
+        "B: …"
+      ],
+      "options": [
+        "It's Tuesday.",
+        "It's half past four.",
+        "It's very hot."
+      ],
+      "answer": 1,
+      "explanation": "The question asks for the time.",
+      "hi": "साढ़े चार बजे हैं।",
+      "level": "beginner"
+    },
+    {
+      "lines": [
+        "A: Thank you for the lovely gift!",
+        "B: …"
+      ],
+      "options": [
+        "Thank you too.",
+        "No, it is not a gift.",
+        "You're welcome. I'm glad you like it."
+      ],
+      "answer": 2,
+      "explanation": "Reply to thanks with \"You're welcome\".",
+      "hi": "आपका स्वागत है। मुझे ख़ुशी है कि आपको पसंद आया।",
+      "level": "beginner"
+    },
+    {
+      "lines": [
+        "A: Hello, is this Mr Sharma's house?",
+        "B: Yes, it is. Who is speaking?",
+        "A: This is Neeraj, his colleague. Could I speak to him, please?",
+        "B: …"
+      ],
+      "options": [
+        "Speak.",
+        "He is speaking you.",
+        "No, this is a house.",
+        "Please hold on, I'll call him."
+      ],
+      "answer": 3,
+      "explanation": "On the phone, ask the caller to wait politely.",
+      "hi": "कृपया रुकिए, मैं उन्हें बुलाता हूँ।",
+      "level": "intermediate"
+    },
+    {
+      "lines": [
+        "A: I've got a bad cold.",
+        "B: …"
+      ],
+      "options": [
+        "Oh no! You should rest and drink something warm.",
+        "That's great news!",
+        "Me too happy.",
+        "Congratulations on your cold!"
+      ],
+      "answer": 0,
+      "explanation": "Show sympathy and give advice.",
+      "hi": "अरे! आपको आराम करना चाहिए और कुछ गरम पीना चाहिए।",
+      "level": "intermediate"
+    },
+    {
+      "lines": [
+        "A: Could you tell me the way to the post office?",
+        "B: …"
+      ],
+      "options": [
+        "Yes, I could.",
+        "Go straight and take the second left.",
+        "The post office is a building.",
+        "I posted a letter yesterday."
+      ],
+      "answer": 1,
+      "explanation": "Give the directions, not just \"Yes\".",
+      "hi": "सीधे जाइए और दूसरी बाईं गली में मुड़िए।",
+      "level": "intermediate"
+    },
+    {
+      "lines": [
+        "A: I passed my driving test!",
+        "B: …"
+      ],
+      "options": [
+        "Bad luck.",
+        "I am driving.",
+        "Congratulations! That's wonderful.",
+        "Never mind, try again."
+      ],
+      "answer": 2,
+      "explanation": "Congratulate someone on good news.",
+      "hi": "बधाई हो! यह तो बहुत बढ़िया है।",
+      "level": "intermediate"
+    },
+    {
+      "lines": [
+        "A: Shall we go for a walk this evening?",
+        "B: …"
+      ],
+      "options": [
+        "That sounds lovely. Let's go at six.",
+        "No, it's a walk.",
+        "Yes, I am evening.",
+        "I shall walking."
+      ],
+      "answer": 0,
+      "explanation": "Accept a suggestion and suggest a time.",
+      "hi": "अच्छा विचार है। चलो छह बजे चलते हैं।",
+      "level": "intermediate"
+    },
+    {
+      "lines": [
+        "A: Waiter, could I see the menu, please?",
+        "B: …"
+      ],
+      "options": [
+        "I am the menu.",
+        "Of course, sir. Here it is.",
+        "No, you are the waiter.",
+        "The menu is eating."
+      ],
+      "answer": 1,
+      "explanation": "A waiter politely hands over the menu.",
+      "hi": "ज़रूर, सर। यह रहा।",
+      "level": "intermediate"
+    },
+    {
+      "lines": [
+        "A: I'm so sorry, I broke your cup.",
+        "B: …"
+      ],
+      "options": [
+        "You're welcome.",
+        "Congratulations!",
+        "Don't worry, it was an accident.",
+        "Thank you for breaking it."
+      ],
+      "answer": 2,
+      "explanation": "Accept the apology kindly.",
+      "hi": "चिंता मत करो, यह तो दुर्घटना थी।",
+      "level": "intermediate"
+    },
+    {
+      "lines": [
+        "A: Do you mind if I open the window?",
+        "B: …"
+      ],
+      "options": [
+        "Yes, please open it.",
+        "I am the window.",
+        "No, I mind it, go ahead.",
+        "Not at all. Go ahead."
+      ],
+      "answer": 3,
+      "explanation": "\"Do you mind…?\" — \"Not at all\" means you are happy for them to do it. \"Yes\" would mean you object.",
+      "hi": "बिल्कुल नहीं। खोल लीजिए।",
+      "level": "intermediate"
+    },
+    {
+      "lines": [
+        "A: How was your trip to Goa?",
+        "B: …"
+      ],
+      "options": [
+        "I will go next year.",
+        "It was amazing! The beaches were beautiful.",
+        "By train tomorrow.",
+        "Goa is going."
+      ],
+      "answer": 1,
+      "explanation": "The question asks about a past trip.",
+      "hi": "बहुत बढ़िया था! समुद्र तट बहुत सुंदर थे।",
+      "level": "intermediate"
+    },
+    {
+      "lines": [
+        "A: Can you help me carry these bags?",
+        "B: …"
+      ],
+      "options": [
+        "Yes, they are bags.",
+        "No, I can't hear.",
+        "Sure, let me take one.",
+        "Bags are heavy things."
+      ],
+      "answer": 2,
+      "explanation": "Offer help in a friendly way.",
+      "hi": "ज़रूर, एक मुझे दे दो।",
+      "level": "intermediate"
+    },
+    {
+      "lines": [
+        "A: I'm afraid I won't be able to come to the meeting tomorrow.",
+        "B: …"
+      ],
+      "options": [
+        "Great, see you there tomorrow then!",
+        "You are afraid of meetings.",
+        "Why you are not coming, tell.",
+        "No problem. I'll send you the notes afterwards."
+      ],
+      "answer": 3,
+      "explanation": "Accept politely and offer help; \"see you there\" ignores what A said.",
+      "hi": "कोई बात नहीं। मैं बाद में आपको नोट्स भेज दूँगा।",
+      "level": "advanced"
+    },
+    {
+      "lines": [
+        "A: Would you mind lending me your notes from yesterday's lecture?",
+        "B: …"
+      ],
+      "options": [
+        "Not at all. I'll bring them tomorrow.",
+        "Yes, I would mind lending.",
+        "Notes are lecture.",
+        "Lend them yourself."
+      ],
+      "answer": 0,
+      "explanation": "\"Not at all\" agrees politely to a \"Would you mind…?\" request.",
+      "hi": "बिल्कुल नहीं। मैं कल ले आऊँगा।",
+      "level": "advanced"
+    },
+    {
+      "lines": [
+        "A: I've been offered a job in Bengaluru, but I'm not sure whether to accept it.",
+        "B: …"
+      ],
+      "options": [
+        "Congratulations on rejecting it!",
+        "Bengaluru is a city in India.",
+        "What's making you hesitate?",
+        "You are being offered a job yesterday."
+      ],
+      "answer": 2,
+      "explanation": "Ask a caring question to help them decide.",
+      "hi": "आपको किस बात की हिचकिचाहट है?",
+      "level": "advanced"
+    },
+    {
+      "lines": [
+        "A (customer): I ordered this phone a week ago, but it still hasn't arrived.",
+        "B (support): …"
+      ],
+      "options": [
+        "That's your problem, not ours.",
+        "The phone is arriving yesterday.",
+        "Please order again next year.",
+        "I'm sorry for the delay. Let me check your order status."
+      ],
+      "answer": 3,
+      "explanation": "Customer service should apologise and offer to help.",
+      "hi": "देरी के लिए माफ़ी चाहते हैं। मैं आपके ऑर्डर की स्थिति देखता हूँ।",
+      "level": "advanced"
+    },
+    {
+      "lines": [
+        "A: Your presentation was excellent.",
+        "B: …"
+      ],
+      "options": [
+        "Thank you, that's very kind of you to say.",
+        "Yes, I know I am the best.",
+        "Same to you.",
+        "No, it was excellent."
+      ],
+      "answer": 0,
+      "explanation": "Accept a compliment graciously.",
+      "hi": "धन्यवाद, आपने बहुत अच्छी बात कही।",
+      "level": "advanced"
+    },
+    {
+      "lines": [
+        "A: Could we postpone our meeting to Friday?",
+        "B: …"
+      ],
+      "options": [
+        "Yes, we postponed it last Friday.",
+        "Friday works for me. Shall we say 11 a.m.?",
+        "Meeting is good.",
+        "Postpone is a verb."
+      ],
+      "answer": 1,
+      "explanation": "Agree to the change and confirm a time.",
+      "hi": "शुक्रवार मेरे लिए ठीक है। क्या 11 बजे रखें?",
+      "level": "advanced"
+    },
+    {
+      "lines": [
+        "A: I'm really sorry to hear about your grandfather.",
+        "B: …"
+      ],
+      "options": [
+        "You're welcome.",
+        "That's great!",
+        "Same to you.",
+        "Thank you. That means a lot to me."
+      ],
+      "answer": 3,
+      "explanation": "Thank people for their sympathy.",
+      "hi": "धन्यवाद। आपकी बात मेरे लिए बहुत मायने रखती है।",
+      "level": "advanced"
+    },
+    {
+      "lines": [
+        "A: Excuse me, I think you're sitting in my seat.",
+        "B: …"
+      ],
+      "options": [
+        "Oh, I'm so sorry! Let me check my ticket.",
+        "So what?",
+        "Yes, I am sitting.",
+        "Your seat is thinking."
+      ],
+      "answer": 0,
+      "explanation": "Apologise politely and check.",
+      "hi": "ओह, माफ़ कीजिए! मैं अपना टिकट देखता हूँ।",
+      "level": "advanced"
+    }
+  ]
+}

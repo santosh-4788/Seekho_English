@@ -104,11 +104,11 @@ Details: `docs/progress-and-challenges.md`.
 
 ## Enhancement plan (2026-12-07): session-wise learning journey and more — see `docs/journey.md`
 - [x] E2 — My Learning Journey engine: Level → Chapter → Session, 80 % pass mark, unlocking, retries, revision/bookmarks, dashboard Continue learning, admin rules/progress/content editor; Level 1 (sessions 1–10) with full content; roadmap of all 8 levels (103 sessions)
-- [ ] E3 — Levels 2–4 content (basic grammar, small sentences, sentence formation)
-- [ ] E4 — Levels 5–8 content (12 tenses, daily conversation, speaking & listening, advanced English)
-- [ ] E5 — Practical features: conversation partner levels, vocabulary revision 1/3/7/15, daily writing, stories, shadow speaking, thinking mode, picture description, diary, mistake history
-- [ ] E6 — Personalisation and games: 9 new games, learning coach, skill scorecard, family competition, parent goals, calendar
-- [ ] E7 — Final regression, mobile, offline and deployment checks
+- [x] E3 — Levels 2–4 content (basic grammar, small sentences, sentence formation): sessions 11–52
+- [x] E4 — Levels 5–8 content (12 tenses, daily conversation, speaking & listening, advanced English): sessions 53–103 — all 103 sessions written; each lesson opens with a recap of the previous session
+- [x] E5 — Practical features: conversation partner levels, vocabulary revision 1/3/7/15, daily writing, interactive stories, shadow speaking, thinking mode, picture description, private diary, mistake history (see docs/practice-plus.md)
+- [x] E6 — Personalisation and games: 9 new Practice Arena games (36 adult games in all), learning coach, skill scorecard, family competition, parent goals + child journey, learning calendar with free reminders
+- [x] E7 — Final regression (141 frontend + 128 server tests), phone-size checks, deployment check
 
 ## Requirement adjustments (explained, per the spec's instruction)
 | Spec item | Decision | Why |

@@ -95,6 +95,7 @@ public class JourneyService(AppDbContext db, ActivityService activity, AuditServ
     public async Task<JourneySessionViewDto> SessionAsync(Guid userId, string id, CancellationToken ct)
     {
         var (card, prev, next, entry, st, _) = await OpenableAsync(userId, id, ct);
+        var content = await ContentAsync(ct);
         var r = await db.JourneyProgress.AsNoTracking().FirstOrDefaultAsync(p => p.UserId == userId && p.SessionId == id, ct);
         var attempts = await db.JourneyAttempts.AsNoTracking().Where(a => a.UserId == userId && a.SessionId == id).OrderByDescending(a => a.At).ToListAsync(ct);
         var session = entry.Full!.DeepClone().AsObject();
@@ -102,7 +103,8 @@ public class JourneyService(AppDbContext db, ActivityService activity, AuditServ
         return new JourneySessionViewDto(session, card,
             new JourneyProgressDto(r?.LearnedAt, r?.PracticeDoneAt, r?.PracticeCorrect, r?.PracticeTotal, r?.BestScore, r?.PassedAt, attempts.Select(ToDto).ToList()),
             st.PassMark, st.RequirePractice, new JourneyLevelRefDto(entry.Level.Level, entry.Level.Title, entry.Level.HindiTitle),
-            new JourneyChapterRefDto(entry.Chapter.Id, entry.Chapter.Title, entry.Chapter.HindiTitle), prev, next);
+            new JourneyChapterRefDto(entry.Chapter.Id, entry.Chapter.Title, entry.Chapter.HindiTitle), prev, next,
+            prev is not null && content.Find(prev.Id)?.Full is { } pf && pf["summary"] is JsonArray { Count: > 0 } sum ? new JourneyRecapDto(prev.Number, prev.Title, sum.DeepClone()) : null);
     }
 
     public async Task LearnedAsync(Guid userId, string id, CancellationToken ct)

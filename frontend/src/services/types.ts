@@ -331,6 +331,8 @@ export interface JourneySessionView {
   session: JourneySession; card: JourneyCard; progress: JourneyProgress; passMark: number; requirePractice: boolean
   level: { level: number; title: string; hindiTitle: string }; chapter: { id: string; title: string; hindiTitle: string }
   prev: JourneyCard | null; next: JourneyCard | null
+  /** What the previous session taught (its summary), shown as a quick recap before the lesson. */
+  recap?: { number: number; title: string; points: EnHi[] } | null
 }
 export interface JourneyAttemptResult { attempt: JourneyAttempt; passed: boolean; completed: boolean; passMark: number; results: { id: string; picked: number | null; correct: boolean }[]; next: JourneyCard | null }
 export interface JourneySettings { passMark: number; requirePractice: boolean; unlockAll: boolean }

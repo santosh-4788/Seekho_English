@@ -20,7 +20,9 @@ public record JourneyProgressDto(DateTime? LearnedAt, DateTime? PracticeDoneAt, 
 public record JourneyLevelRefDto(int Level, string Title, string HindiTitle);
 public record JourneyChapterRefDto(string Id, string Title, string HindiTitle);
 public record JourneySessionViewDto(JsonNode Session, JourneyCardDto Card, JourneyProgressDto Progress, int PassMark, bool RequirePractice,
-    JourneyLevelRefDto Level, JourneyChapterRefDto Chapter, JourneyCardDto? Prev, JourneyCardDto? Next);
+    JourneyLevelRefDto Level, JourneyChapterRefDto Chapter, JourneyCardDto? Prev, JourneyCardDto? Next, JourneyRecapDto? Recap = null);
+/// <summary>What the previous session taught (its summary), shown as a recap before the lesson.</summary>
+public record JourneyRecapDto(int Number, string Title, JsonNode Points);
 public record JourneyResultItemDto(string Id, int? Picked, bool Correct);
 public record JourneyAttemptResultDto(JourneyAttemptDto Attempt, bool Passed, bool Completed, int PassMark, IReadOnlyList<JourneyResultItemDto> Results, JourneyCardDto? Next);
 public record JourneySettingsDto(int PassMark, bool RequirePractice, bool UnlockAll);

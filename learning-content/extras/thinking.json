@@ -1,0 +1,404 @@
+{
+  "situations": [
+    {
+      "id": "th-01", "level": "beginner", "theme": "morning",
+      "situation": { "en": "You have just woken up. Tell us about your morning.", "hi": "आप अभी-अभी उठे हैं। अपनी सुबह के बारे में बताइए।" },
+      "prompt": "What do you do first in the morning?",
+      "starters": ["First, I …", "Then I …", "After that, I …"],
+      "model": ["First, I wake up at six o'clock.", "Then I brush my teeth and wash my face.", "After that, I drink a cup of tea with my family.", "I get ready for school at seven."],
+      "expressions": [
+        { "avoid": "I am having tea daily.", "natural": "I have tea every day.", "hi": "मैं रोज़ चाय पीता हूँ।" },
+        { "avoid": "I am getting up at six daily.", "natural": "I get up at six every day.", "hi": "मैं रोज़ छह बजे उठता हूँ।" }
+      ]
+    },
+    {
+      "id": "th-02", "level": "beginner", "theme": "home",
+      "situation": { "en": "A new friend asks about your home.", "hi": "एक नया दोस्त आपके घर के बारे में पूछता है।" },
+      "prompt": "What is your home like?",
+      "starters": ["I live in …", "It has …", "My favourite place is …"],
+      "model": ["I live in a small flat with my parents.", "It has two bedrooms and a kitchen.", "My favourite place is the balcony.", "We have many plants there."],
+      "expressions": [
+        { "avoid": "My home is having two rooms.", "natural": "My home has two rooms.", "hi": "मेरे घर में दो कमरे हैं।" },
+        { "avoid": "I am staying with my parents since childhood.", "natural": "I have lived with my parents since I was a child.", "hi": "मैं बचपन से अपने माता-पिता के साथ रहता हूँ।" }
+      ]
+    },
+    {
+      "id": "th-03", "level": "beginner", "theme": "food",
+      "situation": { "en": "Your teacher asks about the food you love.", "hi": "आपकी टीचर पूछती हैं कि आपको कौन-सा खाना पसंद है।" },
+      "prompt": "What is your favourite food?",
+      "starters": ["My favourite food is …", "My mother makes it …", "I eat it with …"],
+      "model": ["My favourite food is aloo paratha.", "My mother makes it on Sundays.", "I eat it with curd and pickle.", "It is hot and tasty."],
+      "expressions": [
+        { "avoid": "I am liking parathas very much.", "natural": "I really like parathas.", "hi": "मुझे पराठे बहुत पसंद हैं।" },
+        { "avoid": "Food is very tasty, I ate full.", "natural": "The food was delicious. I'm full.", "hi": "खाना बहुत स्वादिष्ट था, मेरा पेट भर गया।" }
+      ]
+    },
+    {
+      "id": "th-04", "level": "beginner", "theme": "school",
+      "situation": { "en": "A visitor asks you about your school.", "hi": "एक मेहमान आपसे आपके स्कूल के बारे में पूछते हैं।" },
+      "prompt": "Tell me about your school.",
+      "starters": ["My school is …", "I go there by …", "I like …"],
+      "model": ["My school is near my house.", "I go there by bus.", "My class teacher is Mrs Sharma.", "I like the library the most."],
+      "expressions": [
+        { "avoid": "I am going to school by walking.", "natural": "I walk to school.", "hi": "मैं पैदल स्कूल जाता हूँ।" },
+        { "avoid": "Ma'am, I forgot my notebook at home only.", "natural": "Ma'am, I left my notebook at home.", "hi": "मैम, मेरी कॉपी घर पर ही रह गई।" }
+      ]
+    },
+    {
+      "id": "th-05", "level": "beginner", "theme": "work",
+      "situation": { "en": "Your friend asks what your father or mother does for work.", "hi": "आपका दोस्त पूछता है कि आपके पिताजी या माँ क्या काम करते हैं।" },
+      "prompt": "What does someone in your family do for work?",
+      "starters": ["My father/mother is a …", "He/She works …", "He/She comes home …"],
+      "model": ["My father is a shopkeeper.", "He sells clothes in the market.", "He opens his shop at ten o'clock.", "He comes home at eight in the evening."],
+      "expressions": [
+        { "avoid": "My father is doing business.", "natural": "My father runs a business.", "hi": "मेरे पिताजी व्यापार करते हैं।" },
+        { "avoid": "He is coming home late daily.", "natural": "He comes home late every day.", "hi": "वह रोज़ देर से घर आते हैं।" }
+      ]
+    },
+    {
+      "id": "th-06", "level": "beginner", "theme": "travel",
+      "situation": { "en": "Your cousin asks about your last trip.", "hi": "आपका कज़िन आपकी पिछली यात्रा के बारे में पूछता है।" },
+      "prompt": "Where did you go on your last trip?",
+      "starters": ["Last year, I went to …", "We travelled by …", "We saw …"],
+      "model": ["Last year, I went to Jaipur with my family.", "We travelled by train.", "We saw big forts and palaces.", "I bought a small toy camel."],
+      "expressions": [
+        { "avoid": "I am going to Jaipur last year.", "natural": "I went to Jaipur last year.", "hi": "मैं पिछले साल जयपुर गया था।" },
+        { "avoid": "We did enjoy a lot.", "natural": "We had a lot of fun.", "hi": "हमने बहुत मज़े किए।" }
+      ]
+    },
+    {
+      "id": "th-07", "level": "beginner", "theme": "shopping",
+      "situation": { "en": "You are at the vegetable market with your mother.", "hi": "आप अपनी माँ के साथ सब्ज़ी मंडी में हैं।" },
+      "prompt": "What do you buy, and what do you say to the seller?",
+      "starters": ["We buy …", "I ask, “…”", "The seller …"],
+      "model": ["We buy tomatoes, onions and potatoes.", "I ask, “How much is a kilo of tomatoes?”", "The seller weighs them on a scale.", "My mother always asks for some free coriander."],
+      "expressions": [
+        { "avoid": "How much this is?", "natural": "How much is this?", "hi": "यह कितने का है?" },
+        { "avoid": "Give one kilo tomatoes.", "natural": "Could I have a kilo of tomatoes, please?", "hi": "एक किलो टमाटर दे दीजिए।" }
+      ]
+    },
+    {
+      "id": "th-08", "level": "beginner", "theme": "feelings",
+      "situation": { "en": "Your grandmother asks what makes you happy.", "hi": "आपकी दादी पूछती हैं कि आपको किस बात से ख़ुशी मिलती है।" },
+      "prompt": "When do you feel happy?",
+      "starters": ["I feel happy when …", "I also feel happy when …", "Today I am …"],
+      "model": ["I feel happy when I play with my friends.", "I also feel happy when my grandmother tells me stories.", "Today I am happy because it is Sunday."],
+      "expressions": [
+        { "avoid": "I am feeling very much happy.", "natural": "I feel very happy.", "hi": "मुझे बहुत ख़ुशी हो रही है।" },
+        { "avoid": "My mood is off.", "natural": "I'm not in a good mood.", "hi": "मेरा मूड ख़राब है।" }
+      ]
+    },
+    {
+      "id": "th-09", "level": "beginner", "theme": "opinions",
+      "situation": { "en": "Your family is talking about tea and coffee.", "hi": "आपका परिवार चाय और कॉफ़ी के बारे में बात कर रहा है।" },
+      "prompt": "Which do you like more, tea or coffee? Why?",
+      "starters": ["I think … is better.", "It is …", "But my brother …"],
+      "model": ["I think tea is better than coffee.", "It is cheap and easy to make.", "In winter, hot ginger tea is the best.", "But my brother likes coffee more."],
+      "expressions": [
+        { "avoid": "According to me, tea is best.", "natural": "In my opinion, tea is the best.", "hi": "मेरे हिसाब से चाय सबसे अच्छी है।" },
+        { "avoid": "I am agree with you.", "natural": "I agree with you.", "hi": "मैं आपसे सहमत हूँ।" }
+      ]
+    },
+    {
+      "id": "th-10", "level": "beginner", "theme": "plans",
+      "situation": { "en": "It is four o'clock. Think about the rest of your day.", "hi": "चार बज गए हैं। बाक़ी दिन के बारे में सोचिए।" },
+      "prompt": "What will you do this evening?",
+      "starters": ["This evening, I will …", "Then I will …", "After dinner, I will …"],
+      "model": ["This evening, I will finish my homework.", "Then I will play cricket with my friends.", "After dinner, I will watch TV for a little while.", "I will go to bed at ten."],
+      "expressions": [
+        { "avoid": "I will do my homework and then only I will play.", "natural": "I will play only after I finish my homework.", "hi": "मैं होमवर्क करके ही खेलूँगा।" },
+        { "avoid": "I will go to market in evening.", "natural": "I will go to the market in the evening.", "hi": "मैं शाम को बाज़ार जाऊँगा।" }
+      ]
+    },
+    {
+      "id": "th-11", "level": "beginner", "theme": "weekend",
+      "situation": { "en": "Your friend asks how you spend your Sundays.", "hi": "आपका दोस्त पूछता है कि आप रविवार कैसे बिताते हैं।" },
+      "prompt": "What do you do on Sundays?",
+      "starters": ["On Sundays, I …", "We eat …", "In the evening, we …"],
+      "model": ["On Sundays, I wake up late.", "We eat chole bhature for breakfast.", "In the afternoon, I visit my cousins.", "In the evening, we go to the park."],
+      "expressions": [
+        { "avoid": "On Sunday I am free whole day.", "natural": "I'm free all day on Sundays.", "hi": "रविवार को मैं पूरे दिन ख़ाली रहता हूँ।" },
+        { "avoid": "We went for outing.", "natural": "We went out.", "hi": "हम घूमने गए।" }
+      ]
+    },
+    {
+      "id": "th-12", "level": "beginner", "theme": "weather",
+      "situation": { "en": "Look out of the window. Talk about the weather.", "hi": "खिड़की से बाहर देखिए। मौसम के बारे में बात कीजिए।" },
+      "prompt": "What is the weather like today?",
+      "starters": ["Today it is …", "The sun/sky is …", "I hope …"],
+      "model": ["Today it is very hot.", "The sun is shining brightly.", "I am drinking a lot of water.", "I hope it rains soon."],
+      "expressions": [
+        { "avoid": "Today is too much hot.", "natural": "It's very hot today.", "hi": "आज बहुत गर्मी है।" },
+        { "avoid": "Rain is coming.", "natural": "It's going to rain.", "hi": "बारिश आने वाली है।" }
+      ]
+    },
+    {
+      "id": "th-13", "level": "intermediate", "theme": "morning",
+      "situation": { "en": "You woke up late today and missed your usual bus.", "hi": "आज आप देर से उठे और आपकी रोज़ वाली बस छूट गई।" },
+      "prompt": "How did you manage your morning?",
+      "starters": ["I woke up late because …", "So I quickly …", "In the end, …"],
+      "model": ["I woke up late because my alarm didn't go off.", "So I skipped breakfast and got ready in ten minutes.", "I missed my usual bus, so I took an auto-rickshaw.", "In the end, I reached the office just in time.", "Tomorrow I'll set two alarms."],
+      "expressions": [
+        { "avoid": "My alarm did not rang.", "natural": "My alarm didn't ring.", "hi": "मेरा अलार्म नहीं बजा।" },
+        { "avoid": "I reached to office on time.", "natural": "I reached the office on time.", "hi": "मैं समय पर दफ़्तर पहुँच गया।" },
+        { "avoid": "I got late.", "natural": "I was late.", "hi": "मुझे देर हो गई।" }
+      ]
+    },
+    {
+      "id": "th-14", "level": "intermediate", "theme": "home",
+      "situation": { "en": "Relatives are visiting your home this weekend.", "hi": "इस हफ़्ते के आख़िर में रिश्तेदार आपके घर आ रहे हैं।" },
+      "prompt": "How is your family getting the house ready for the guests?",
+      "starters": ["… are visiting us …", "We are …", "I have to …"],
+      "model": ["My aunt and uncle are visiting us this weekend.", "We are cleaning the whole house and changing the curtains.", "My mother is planning a special menu with paneer and kheer.", "I have to tidy my room and make space for my cousins.", "We are all excited to see them."],
+      "expressions": [
+        { "avoid": "Guests are coming to our home, so we are doing cleaning.", "natural": "Guests are coming, so we're cleaning the house.", "hi": "मेहमान आ रहे हैं, इसलिए हम घर की सफ़ाई कर रहे हैं।" },
+        { "avoid": "Do one thing, keep the sweets in the fridge.", "natural": "Could you put the sweets in the fridge?", "hi": "एक काम करो, मिठाई फ़्रिज में रख दो।" }
+      ]
+    },
+    {
+      "id": "th-15", "level": "intermediate", "theme": "food",
+      "situation": { "en": "You are at a restaurant with friends. Order food and ask about the dishes.", "hi": "आप दोस्तों के साथ रेस्टोरेंट में हैं। खाना ऑर्डर कीजिए और डिश के बारे में पूछिए।" },
+      "prompt": "What would you say to the waiter?",
+      "starters": ["Excuse me, could we …", "Is the … very spicy?", "We'll have …"],
+      "model": ["Excuse me, could we see the menu, please?", "Is the paneer tikka very spicy?", "We'll have two plates of veg biryani and one dal makhani.", "Could you also bring some water, please?", "Later: Could we have the bill, please?"],
+      "expressions": [
+        { "avoid": "Bring one biryani.", "natural": "Could we have one biryani, please?", "hi": "एक बिरयानी ले आइए।" },
+        { "avoid": "Make the bill.", "natural": "Could we have the bill, please?", "hi": "बिल बना दीजिए।" },
+        { "avoid": "Less spicy make it.", "natural": "Could you make it less spicy?", "hi": "इसे कम तीखा बनाइए।" }
+      ]
+    },
+    {
+      "id": "th-16", "level": "intermediate", "theme": "school",
+      "situation": { "en": "Your exams start next week.", "hi": "अगले हफ़्ते से आपकी परीक्षाएँ शुरू हो रही हैं।" },
+      "prompt": "How are you preparing for your exams?",
+      "starters": ["My exams start …", "I study …", "I find … difficult, so …"],
+      "model": ["My exams start next Monday, so I'm revising every day.", "I study for three hours after school.", "I find maths difficult, so I practise sums every evening.", "My elder sister helps me with science.", "I'm a little nervous, but I feel prepared."],
+      "expressions": [
+        { "avoid": "I am doing preparation of exams.", "natural": "I'm preparing for my exams.", "hi": "मैं परीक्षा की तैयारी कर रहा हूँ।" },
+        { "avoid": "Maths is my weak point since always.", "natural": "Maths has always been my weak subject.", "hi": "गणित हमेशा से मेरा कमज़ोर विषय रहा है।" }
+      ]
+    },
+    {
+      "id": "th-17", "level": "intermediate", "theme": "work",
+      "situation": { "en": "Yesterday was your first day at a new job.", "hi": "कल नई नौकरी पर आपका पहला दिन था।" },
+      "prompt": "How was your first day at work?",
+      "starters": ["Yesterday was my first day at …", "My manager …", "Everyone was …"],
+      "model": ["Yesterday was my first day at a software company in Pune.", "My manager introduced me to the whole team.", "I filled in some forms and got my laptop.", "Everyone was friendly and helpful.", "I'm looking forward to learning a lot here."],
+      "expressions": [
+        { "avoid": "I joined the company yesterday only.", "natural": "I joined the company just yesterday.", "hi": "मैंने कल ही कंपनी जॉइन की।" },
+        { "avoid": "My manager is very cooperative.", "natural": "My manager is very supportive.", "hi": "मेरे मैनेजर बहुत मदद करते हैं।" },
+        { "avoid": "Please do the needful.", "natural": "Could you please take care of this?", "hi": "कृपया ज़रूरी काम कर दीजिए।" }
+      ]
+    },
+    {
+      "id": "th-18", "level": "intermediate", "theme": "travel",
+      "situation": { "en": "You are at a big railway station and can't find your platform.", "hi": "आप एक बड़े रेलवे स्टेशन पर हैं और आपको अपना प्लेटफ़ॉर्म नहीं मिल रहा।" },
+      "prompt": "How would you ask someone for help?",
+      "starters": ["Excuse me, could you tell me …", "Is it …", "Where can I …"],
+      "model": ["Excuse me, could you tell me which platform the Rajdhani Express leaves from?", "Is it on time, or is it running late?", "Where can I find the lift to the platform?", "Thank you so much for your help."],
+      "expressions": [
+        { "avoid": "Which platform train will come?", "natural": "Which platform does the train leave from?", "hi": "ट्रेन किस प्लेटफ़ॉर्म पर आएगी?" },
+        { "avoid": "Train is late by one hour.", "natural": "The train is running an hour late.", "hi": "ट्रेन एक घंटा लेट है।" }
+      ]
+    },
+    {
+      "id": "th-19", "level": "intermediate", "theme": "shopping",
+      "situation": { "en": "You bought a pair of shoes, but the sole came off after two days.", "hi": "आपने जूते ख़रीदे, लेकिन दो दिन में ही उनका तला उखड़ गया।" },
+      "prompt": "What do you say to the shopkeeper?",
+      "starters": ["I bought these … ago.", "The … has already …", "Could you …"],
+      "model": ["I bought these shoes here two days ago.", "The sole has already come off.", "Here is my bill.", "Could you exchange them for a new pair?", "If not, I'd like a refund, please."],
+      "expressions": [
+        { "avoid": "I want to return back these shoes.", "natural": "I want to return these shoes.", "hi": "मैं ये जूते वापस करना चाहता हूँ।" },
+        { "avoid": "Give me my money back.", "natural": "Could I get a refund, please?", "hi": "मेरे पैसे वापस कर दीजिए।" }
+      ]
+    },
+    {
+      "id": "th-20", "level": "intermediate", "theme": "feelings",
+      "situation": { "en": "You have to give a speech in front of the whole school tomorrow.", "hi": "कल आपको पूरे स्कूल के सामने भाषण देना है।" },
+      "prompt": "How do you feel, and what will you do about it?",
+      "starters": ["I feel … because …", "I've practised …", "Before I start, I'll …"],
+      "model": ["I have to give a speech at the school assembly tomorrow.", "I feel nervous because I've never spoken in front of so many people.", "I've practised my speech in front of the mirror five times.", "My friend says I'll do well.", "I'll take a deep breath before I start."],
+      "expressions": [
+        { "avoid": "I am getting tension.", "natural": "I'm feeling nervous.", "hi": "मुझे टेंशन हो रही है।" },
+        { "avoid": "Don't take tension.", "natural": "Don't worry.", "hi": "टेंशन मत लो।" }
+      ]
+    },
+    {
+      "id": "th-21", "level": "intermediate", "theme": "opinions",
+      "situation": { "en": "Parents at a meeting are discussing mobile phones for young children.", "hi": "एक मीटिंग में माता-पिता छोटे बच्चों के मोबाइल फ़ोन के बारे में चर्चा कर रहे हैं।" },
+      "prompt": "Should children under twelve have their own mobile phones?",
+      "starters": ["In my opinion, …", "They …", "However, …", "So I think …"],
+      "model": ["In my opinion, young children don't need their own phones.", "They often spend too much time playing games.", "Phones can also affect their eyes and their sleep.", "However, a basic phone can be useful for safety.", "So I think parents should set clear rules."],
+      "expressions": [
+        { "avoid": "According to me, phones are bad for kids.", "natural": "I think phones can be harmful for kids.", "hi": "मेरे हिसाब से फ़ोन बच्चों के लिए ठीक नहीं हैं।" },
+        { "avoid": "I am not agree.", "natural": "I don't agree.", "hi": "मैं सहमत नहीं हूँ।" }
+      ]
+    },
+    {
+      "id": "th-22", "level": "intermediate", "theme": "plans",
+      "situation": { "en": "The summer holidays start next week.", "hi": "अगले हफ़्ते से गर्मी की छुट्टियाँ शुरू हो रही हैं।" },
+      "prompt": "What are your plans for the summer holidays?",
+      "starters": ["This summer, we're planning to …", "I'm going to …", "If we have time, we might …"],
+      "model": ["This summer, we're planning to visit my grandparents in Lucknow.", "I'm going to join a swimming class.", "I also want to read at least five storybooks.", "If we have time, we might go to Nainital for a few days."],
+      "expressions": [
+        { "avoid": "I am thinking to learn swimming.", "natural": "I'm thinking of learning to swim.", "hi": "मैं तैराकी सीखने की सोच रहा हूँ।" },
+        { "avoid": "We will go to native place.", "natural": "We'll go to our hometown.", "hi": "हम अपने गाँव जाएँगे।" }
+      ]
+    },
+    {
+      "id": "th-23", "level": "intermediate", "theme": "weekend",
+      "situation": { "en": "Last weekend, your family went on a picnic.", "hi": "पिछले हफ़्ते के आख़िर में आपका परिवार पिकनिक पर गया था।" },
+      "prompt": "Describe the picnic.",
+      "starters": ["Last Sunday, we went …", "We carried …", "We came back …"],
+      "model": ["Last Sunday, my family went on a picnic to Lodhi Garden.", "We carried sandwiches, fruit and a flask of tea.", "My brother and I played badminton.", "My parents sat on a mat and chatted with our neighbours.", "We came back tired but happy."],
+      "expressions": [
+        { "avoid": "We did picnic.", "natural": "We went on a picnic.", "hi": "हमने पिकनिक मनाई।" },
+        { "avoid": "We enjoyed there a lot.", "natural": "We had a great time there.", "hi": "हमने वहाँ बहुत मज़े किए।" }
+      ]
+    },
+    {
+      "id": "th-24", "level": "intermediate", "theme": "weather",
+      "situation": { "en": "It has been raining heavily in your city for three days.", "hi": "आपके शहर में तीन दिन से तेज़ बारिश हो रही है।" },
+      "prompt": "How is the rain affecting daily life?",
+      "starters": ["It has been raining …", "Some roads …", "Still, …"],
+      "model": ["It has been raining non-stop for three days.", "Some roads near the market are flooded.", "Schools were closed yesterday.", "The buses are running late, so people are waiting for a long time.", "Still, the weather is cool and pleasant."],
+      "expressions": [
+        { "avoid": "It is raining since three days.", "natural": "It has been raining for three days.", "hi": "तीन दिन से बारिश हो रही है।" },
+        { "avoid": "Water is filled on the road.", "natural": "The road is waterlogged.", "hi": "सड़क पर पानी भर गया है।" }
+      ]
+    },
+    {
+      "id": "th-25", "level": "advanced", "theme": "morning",
+      "situation": { "en": "A colleague asks how you manage to stay so productive in the mornings.", "hi": "एक सहकर्मी पूछता है कि आप सुबह के समय इतना अच्छा काम कैसे कर लेते हैं।" },
+      "prompt": "Explain your morning routine and why it works for you.",
+      "starters": ["I've found that …", "Instead of …, I …", "By the time …", "It took …, but …"],
+      "model": ["I've found that the first hour of the day sets the tone for everything else.", "I wake up at half past five and avoid checking my phone for at least thirty minutes.", "Instead, I go for a brisk walk and then plan my three most important tasks.", "By the time I reach the office, I already feel focused and in control.", "It took a few weeks to build the habit, but it has been well worth it."],
+      "expressions": [
+        { "avoid": "I am having this habit since two years.", "natural": "I've had this habit for two years.", "hi": "मुझे दो साल से यह आदत है।" },
+        { "avoid": "Morning time is very productive for me only.", "natural": "Mornings are when I'm most productive.", "hi": "सुबह का समय ही मेरे लिए सबसे ज़्यादा काम का होता है।" }
+      ]
+    },
+    {
+      "id": "th-26", "level": "advanced", "theme": "home",
+      "situation": { "en": "Your neighbour's renovation work has been noisy for weeks, and your son has board exams soon.", "hi": "आपके पड़ोसी के घर में हफ़्तों से मरम्मत का शोर हो रहा है, और आपके बेटे की बोर्ड परीक्षाएँ जल्दी ही हैं।" },
+      "prompt": "How would you raise the issue politely?",
+      "starters": ["I hope you don't mind me …", "I completely understand …", "Would it be possible to …"],
+      "model": ["I hope you don't mind me bringing this up.", "My son has his board exams next month, and the drilling makes it hard for him to concentrate.", "I completely understand that the work needs to be done.", "Would it be possible to avoid the noisiest work in the evenings, say after six?", "I'd really appreciate it."],
+      "expressions": [
+        { "avoid": "Your work is giving us too much disturbance.", "natural": "The work is really disturbing us.", "hi": "आपके काम से हमें बहुत परेशानी हो रही है।" },
+        { "avoid": "Kindly adjust.", "natural": "Would it be possible to work around this?", "hi": "कृपया थोड़ा एडजस्ट कर लीजिए।" }
+      ]
+    },
+    {
+      "id": "th-27", "level": "advanced", "theme": "food",
+      "situation": { "en": "A friend says Indian street food is unhealthy and should be avoided completely.", "hi": "एक दोस्त कहता है कि भारतीय स्ट्रीट फ़ूड सेहत के लिए ख़राब है और इसे बिल्कुल नहीं खाना चाहिए।" },
+      "prompt": "Give a balanced response.",
+      "starters": ["I see your point, but …", "It's true that …", "On the other hand, …", "The key is …"],
+      "model": ["I see your point, but I don't think we need to avoid street food completely.", "It's true that many stalls use too much oil and the hygiene can be poor.", "On the other hand, dishes like sprouts chaat or idli can be quite nutritious.", "The key is to choose clean stalls and eat fried snacks only occasionally.", "Moderation matters more than strict rules."],
+      "expressions": [
+        { "avoid": "Your point is correct but …", "natural": "You have a point, but …", "hi": "आपकी बात सही है, लेकिन …" },
+        { "avoid": "Oily food is not good for health.", "natural": "Oily food is bad for your health.", "hi": "तला हुआ खाना सेहत के लिए अच्छा नहीं है।" }
+      ]
+    },
+    {
+      "id": "th-28", "level": "advanced", "theme": "school",
+      "situation": { "en": "You are at a parent-teacher meeting. Your daughter's marks have dropped this term.", "hi": "आप पेरेंट-टीचर मीटिंग में हैं। इस टर्म में आपकी बेटी के नंबर कम आए हैं।" },
+      "prompt": "Discuss the problem with her teacher.",
+      "starters": ["Thank you for …", "I've noticed that …", "Could you tell me whether …", "What would you suggest …"],
+      "model": ["Thank you for making time to meet me.", "I've noticed that Anaya's marks in science have dropped this term.", "Could you tell me whether she has been participating in class?", "At home she seems distracted, and I'd like to understand what's going on.", "What would you suggest we do together to help her improve?"],
+      "expressions": [
+        { "avoid": "Her marks are coming less.", "natural": "Her marks have dropped.", "hi": "उसके नंबर कम आ रहे हैं।" },
+        { "avoid": "Please tell me what I should do for her.", "natural": "What would you suggest?", "hi": "बताइए, मुझे उसके लिए क्या करना चाहिए।" }
+      ]
+    },
+    {
+      "id": "th-29", "level": "advanced", "theme": "work",
+      "situation": { "en": "During your annual appraisal, you want to ask for a salary increase.", "hi": "सालाना अप्रेज़ल में आप तनख़्वाह बढ़ाने की बात करना चाहते हैं।" },
+      "prompt": "Make your case to your manager.",
+      "starters": ["Over the past year, I've …", "I also …", "Given this, I'd like to …"],
+      "model": ["Over the past year, I've taken on several new responsibilities.", "I led the billing migration project, which was completed two weeks ahead of schedule.", "I've also been training the two new members of the team.", "Given this, I'd like to discuss a revision of my salary.", "I'm keen to keep growing with the company."],
+      "expressions": [
+        { "avoid": "I want hike.", "natural": "I'd like to discuss a salary increase.", "hi": "मुझे हाइक चाहिए।" },
+        { "avoid": "I have done many works this year.", "natural": "I've done a lot of work this year.", "hi": "मैंने इस साल बहुत काम किया है।" },
+        { "avoid": "Please revert back to me.", "natural": "Please get back to me.", "hi": "कृपया मुझे जवाब दीजिए।" }
+      ]
+    },
+    {
+      "id": "th-30", "level": "advanced", "theme": "travel",
+      "situation": { "en": "Your flight has been cancelled, and you have an important meeting tomorrow morning.", "hi": "आपकी फ़्लाइट कैंसल हो गई है, और कल सुबह आपकी एक ज़रूरी मीटिंग है।" },
+      "prompt": "Speak to the airline staff.",
+      "starters": ["I've just been told that …", "I need to …", "Could you …", "If that isn't possible, …"],
+      "model": ["I've just been told that my flight to Bengaluru has been cancelled.", "I have an important meeting there tomorrow morning, so I need to get there tonight.", "Could you put me on the next available flight, even if it's with a partner airline?", "If that isn't possible, I'd like to know what compensation I'm entitled to.", "I'd appreciate it if you could look into this urgently."],
+      "expressions": [
+        { "avoid": "My flight got cancelled, what to do now?", "natural": "My flight has been cancelled. What are my options?", "hi": "मेरी फ़्लाइट कैंसल हो गई, अब क्या करूँ?" },
+        { "avoid": "I need to reach there by tonight itself.", "natural": "I need to get there tonight.", "hi": "मुझे आज रात तक ही वहाँ पहुँचना है।" }
+      ]
+    },
+    {
+      "id": "th-31", "level": "advanced", "theme": "shopping",
+      "situation": { "en": "Your friends are debating online shopping versus local shops.", "hi": "आपके दोस्त ऑनलाइन शॉपिंग और लोकल दुकानों पर बहस कर रहे हैं।" },
+      "prompt": "Do you prefer shopping online or at local shops? Explain.",
+      "starters": ["I tend to …", "However, for …, I prefer …", "Besides, …", "So, for me, it depends on …"],
+      "model": ["I tend to buy electronics online because the prices are usually lower and the choice is wider.", "However, for groceries and clothes, I prefer our local market.", "I like being able to feel the fabric and try things on.", "Besides, buying from local shopkeepers supports small businesses in my neighbourhood.", "So, for me, it really depends on what I'm buying."],
+      "expressions": [
+        { "avoid": "Online is having more variety.", "natural": "Online stores have a wider range.", "hi": "ऑनलाइन ज़्यादा वैरायटी मिलती है।" },
+        { "avoid": "I prefer local shops than online.", "natural": "I prefer local shops to online stores.", "hi": "मुझे ऑनलाइन से ज़्यादा लोकल दुकानें पसंद हैं।" }
+      ]
+    },
+    {
+      "id": "th-32", "level": "advanced", "theme": "feelings",
+      "situation": { "en": "You were not selected for a job you really wanted.", "hi": "जिस नौकरी को आप सच में चाहते थे, उसमें आपका चयन नहीं हुआ।" },
+      "prompt": "Talk about how you feel and what you'll do next.",
+      "starters": ["Honestly, I was …", "After a day or two, though, …", "I've asked …", "I'm determined to …"],
+      "model": ["Honestly, I was quite disappointed when I got the email.", "I had prepared thoroughly and felt the interview had gone well.", "After a day or two, though, I decided to treat it as a learning experience.", "I've asked the recruiter for feedback so that I can work on my weak areas.", "I'm determined to do better in my next interview."],
+      "expressions": [
+        { "avoid": "I gave my best but still not selected.", "natural": "I did my best, but I still wasn't selected.", "hi": "मैंने पूरी कोशिश की, फिर भी मेरा चयन नहीं हुआ।" },
+        { "avoid": "I was very much upset.", "natural": "I was really upset.", "hi": "मैं बहुत परेशान था।" }
+      ]
+    },
+    {
+      "id": "th-33", "level": "advanced", "theme": "opinions",
+      "situation": { "en": "In a group discussion, you are asked about working from home.", "hi": "एक ग्रुप डिस्कशन में आपसे घर से काम करने के बारे में पूछा जाता है।" },
+      "prompt": "Should companies allow employees to work from home permanently?",
+      "starters": ["I believe …", "On the one hand, …", "On the other hand, …", "So, rather than …"],
+      "model": ["I believe a hybrid model works best for most companies.", "On the one hand, working from home saves hours of commuting, especially in cities like Mumbai or Bengaluru.", "On the other hand, new employees often learn faster when they sit with experienced colleagues.", "Face-to-face meetings also help teams build trust.", "So, rather than choosing one extreme, companies should offer flexibility."],
+      "expressions": [
+        { "avoid": "WFH is having many benefits.", "natural": "Working from home has many benefits.", "hi": "घर से काम करने के कई फ़ायदे हैं।" },
+        { "avoid": "Both sides have their own pros and cons, no?", "natural": "Both options have their pros and cons.", "hi": "दोनों के अपने फ़ायदे और नुक़सान हैं।" }
+      ]
+    },
+    {
+      "id": "th-34", "level": "advanced", "theme": "plans",
+      "situation": { "en": "An interviewer asks: “Where do you see yourself in five years?”", "hi": "इंटरव्यू में पूछा जाता है: “पाँच साल बाद आप ख़ुद को कहाँ देखते हैं?”" },
+      "prompt": "Answer the interviewer's question.",
+      "starters": ["In five years, I see myself …", "Over the next two years, I'd like to …", "I'm also keen to …", "Ultimately, …"],
+      "model": ["In five years, I see myself leading a small team in this field.", "Over the next two years, I'd like to deepen my technical skills and earn a professional certification.", "I'm also keen to improve my communication skills so that I can work closely with clients.", "Ultimately, I want to grow within an organisation that values learning."],
+      "expressions": [
+        { "avoid": "I am planning to do MBA.", "natural": "I'm planning to do an MBA.", "hi": "मैं MBA करने की योजना बना रहा हूँ।" },
+        { "avoid": "I want to settle in a good post.", "natural": "I want to reach a senior position.", "hi": "मैं किसी अच्छे पद पर पहुँचना चाहता हूँ।" }
+      ]
+    },
+    {
+      "id": "th-35", "level": "advanced", "theme": "weekend",
+      "situation": { "en": "Describe a weekend that felt truly meaningful.", "hi": "ऐसे वीकेंड के बारे में बताइए जो सच में सार्थक लगा।" },
+      "prompt": "What did you do, and why did it matter to you?",
+      "starters": ["Last weekend, I volunteered …", "I helped …", "Seeing … was …", "I'd definitely …"],
+      "model": ["Last weekend, I volunteered at a blood donation camp organised by our housing society.", "I helped register donors and served juice and biscuits after they had donated.", "Over sixty people turned up, which was far more than we'd expected.", "Seeing so many neighbours come together for a good cause was truly inspiring.", "I'd definitely like to do it again."],
+      "expressions": [
+        { "avoid": "I gave my blood donation.", "natural": "I donated blood.", "hi": "मैंने रक्तदान किया।" },
+        { "avoid": "Crowd was too much.", "natural": "There was a huge crowd.", "hi": "बहुत भीड़ थी।" }
+      ]
+    },
+    {
+      "id": "th-36", "level": "advanced", "theme": "weather",
+      "situation": { "en": "Summers in your city are getting hotter every year.", "hi": "आपके शहर में हर साल गर्मी बढ़ती जा रही है।" },
+      "prompt": "Explain the problem and suggest what people can do.",
+      "starters": ["Over the last decade, …", "… have made the problem worse.", "Individuals can …", "However, real change …"],
+      "model": ["Over the last decade, summers in Delhi have become noticeably hotter.", "Temperatures now regularly cross forty-five degrees in May and June.", "Cutting down trees and the growing number of vehicles have made the problem worse.", "Individuals can plant trees, use public transport and save electricity.", "However, real change also requires strong action from the government."],
+      "expressions": [
+        { "avoid": "Day by day the heat is increasing.", "natural": "It's getting hotter every year.", "hi": "दिन-ब-दिन गर्मी बढ़ती जा रही है।" },
+        { "avoid": "We should do something for this problem.", "natural": "We need to do something about this problem.", "hi": "हमें इस समस्या के लिए कुछ करना चाहिए।" }
+      ]
+    }
+  ]
+}
