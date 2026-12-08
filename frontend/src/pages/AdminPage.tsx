@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState, type FormEvent } from 'react'
-import { BarChart3, Ban, CheckCircle2, KeyRound, Link2, Pencil, Plus, RefreshCw, ShieldCheck, UserPlus } from 'lucide-react'
+import { BarChart3, Ban, CheckCircle2, Download, KeyRound, Link2, Pencil, Plus, RefreshCw, ShieldCheck, UserPlus } from 'lucide-react'
 import { useAuth } from '../context/AuthContext'
 import { useToast } from '../context/ToastContext'
 import { api, ApiError } from '../services/api'
@@ -90,6 +90,7 @@ function UsersTab({ onChanged }: { onChanged: () => void }) {
           <Button onClick={() => setCreating(true)}><UserPlus className="h-4 w-4" /> New user</Button>
         </div>
       </div>
+      <PublishPasswords />
       <div className="grid gap-3">
         {users.map((u) => (
           <Card key={u.id} className={cx('p-4', u.isDisabled && 'opacity-60')}>
@@ -374,6 +375,31 @@ function SettingsTab() {
         <Input id="mu" type="number" min={1} max={1000} disabled={!isSuper} value={s.maxUsers} onChange={(e) => setS({ ...s, maxUsers: Number(e.target.value) })} className="w-32" />
       </Field>
       {isSuper && <div className="flex justify-end"><Button loading={busy} onClick={save}>Save settings</Button></div>}
+    </Card>
+  )
+}
+
+/**
+ * GitHub version: accounts live on each device. Publishing makes every device use the same accounts and passwords:
+ * the file holds each password only as a salted hash. Upload it as frontend/public/accounts.json in the repository.
+ */
+function PublishPasswords() {
+  const toast = useToast()
+  const { user } = useAuth()
+  if (import.meta.env.VITE_LOCAL_MODE !== 'true' || !user?.roles.includes('SuperAdmin')) return null
+  const download = async () => {
+    try {
+      const doc = await api<unknown>('/api/admin/accounts-file')
+      const url = URL.createObjectURL(new Blob([JSON.stringify(doc, null, 2) + '\n'], { type: 'application/json' }))
+      const a = document.createElement('a'); a.href = url; a.download = 'accounts.json'; a.click(); setTimeout(() => URL.revokeObjectURL(url), 1000)
+      toast('accounts.json downloaded — add it to the repository to apply it on every device', 'success')
+    } catch (e) { toast((e as Error).message, 'error') }
+  }
+  return (
+    <Card className="mb-4 flex flex-wrap items-center gap-3 bg-amber-50/60 dark:bg-amber-900/10">
+      <KeyRound className="h-5 w-5 shrink-0 text-amber-600" />
+      <p className="min-w-0 flex-1 basis-64 text-sm"><b>Same passwords on every device.</b> After adding people or changing passwords here, publish them: the file keeps each password only as a scrambled code. Put it in the repository as <code>frontend/public/accounts.json</code>.</p>
+      <Button variant="secondary" onClick={() => void download()}><Download className="h-4 w-4" />Publish sign-in passwords</Button>
     </Card>
   )
 }

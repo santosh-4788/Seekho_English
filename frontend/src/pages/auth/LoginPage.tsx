@@ -61,7 +61,7 @@ export function LoginPage() {
             </button>
           </div>
         </Field>
-        {LOCAL_MODE && <p className="rounded-xl bg-teal-50 px-3 py-2 text-xs text-teal-900 tiny:py-1.5 tiny:text-[11px] dark:bg-teal-900/30 dark:text-teal-100">First sign-in on this device? Type your username and choose a password (8+ characters with a number) — it becomes your password here.</p>}
+        {LOCAL_MODE && <p className="rounded-xl bg-teal-50 px-3 py-2 text-xs text-teal-900 tiny:py-1.5 tiny:text-[11px] dark:bg-teal-900/30 dark:text-teal-100">Sign in with the username and password your family administrator gave you. The same password works on every device.</p>}
         {error && <p className="rounded-xl bg-rose-50 px-3 py-2 text-sm text-rose-700 dark:bg-rose-950/40 dark:text-rose-300" role="alert">{error}</p>}
         <Button type="submit" size="lg" className="w-full" loading={busy}>Sign in <ArrowRight className="h-4 w-4" /></Button>
       </form>
@@ -69,7 +69,7 @@ export function LoginPage() {
         <Link to="/forgot-password" className="font-medium text-brand-600 hover:underline dark:text-brand-300">Forgot password?</Link>
         {registration
           ? <Link to="/register" className="font-medium text-brand-600 hover:underline dark:text-brand-300">{LOCAL_MODE ? 'First time on this device? Create an account' : 'Create an account'}</Link>
-          : <span className="text-xs text-slate-500">{LOCAL_MODE ? 'Accounts are saved on this device — ask its admin' : 'Accounts are created by your admin'}</span>}
+          : <span className="text-xs text-slate-500">{LOCAL_MODE ? 'New account? Ask the family administrator' : 'Accounts are created by your admin'}</span>}
       </div>
     </AuthShell>
   )

@@ -45,7 +45,7 @@ export const XP: Record<string, (pct?: number) => number> = {
 }
 export const xpFor = (type: string, pct?: number) => XP[type]?.(pct) ?? 0
 
-export interface UserRow extends Row { id: string; userName: string; userNameLower: string; displayName: string; email: string | null; role: string; passwordHash: string; salt: string; mustChangePassword: boolean; isDisabled: boolean; createdAt: string; lastLoginAt: string | null; failed: number; lockoutUntil: string | null }
+export interface UserRow extends Row { id: string; userName: string; userNameLower: string; displayName: string; email: string | null; role: string; passwordHash: string; salt: string; mustChangePassword: boolean; isDisabled: boolean; createdAt: string; lastLoginAt: string | null; failed: number; lockoutUntil: string | null; /** When this device took the admin's published password (accounts.json passwordSetAt). */ publishedAt?: string }
 export interface ProfileRow extends Row { learnerType: string; explanationLanguage: string; currentLevel: string; ageGroup: string; dailyGoalXp: number; timeZone: string; theme: string; onboardingCompleted: boolean; leaderboardOptIn: boolean }
 export interface ActivityRow extends Row { userId: string; activityType: string; reference: string | null; xpEarned: number; occurredAt: string; recordedAt: string; localDate: string }
 
@@ -147,28 +147,47 @@ async function createUser(userName: string, displayName: string, role: string, s
   return u
 }
 /**
- * Starter accounts (public/accounts.json) created on each device (administrators only on a device with no accounts yet). They have no password until their first
- * sign-in on this device: the person who signs in first chooses it. Nothing secret is stored in the site.
+ * Family accounts (public/accounts.json) are created on every device. A published account carries its password only as a
+ * salted PBKDF2 hash (passwordHash + salt, made by Admin → Users → "Publish sign-in passwords") — never the password itself —
+ * so it signs in with the same password on every device. An account without a published password cannot be used on a new
+ * device until the admin publishes one: nobody can claim an account by typing a new password.
+ * While the file lists accounts, nobody can create the first account of a device (which would make them its administrator).
  */
 let starting: Promise<void> | null = null
+let familyListed = false
+/** The file is read once per app load; tests read it again after changing it. */
+export const resetStarterForTests = () => { starting = null }
 export function ensureStarterAccounts(): Promise<void> {
   starting ??= (async () => {
     const existing = (await users().all()).length > 0
-    let list: { userName?: string; displayName?: string; role?: string }[] = []
+    let list: { userName?: string; displayName?: string; role?: string; passwordHash?: string; salt?: string; passwordSetAt?: string }[] = []
     try {
       const res = await fetch(`${import.meta.env.BASE_URL ?? '/'}accounts.json`, { cache: 'no-cache' })
       if (res.ok) list = ((await res.json()) as { accounts?: typeof list }).accounts ?? []
     } catch { /* offline on first visit: fall back to creating the first account by hand */ }
+    familyListed = list.length > 0
+    const B64 = /^[A-Za-z0-9+/=]{16,200}$/
+    const published = (a: (typeof list)[number]) =>
+      (typeof a.passwordHash === 'string' && B64.test(a.passwordHash) && typeof a.salt === 'string' && B64.test(a.salt) ? { passwordHash: a.passwordHash, salt: a.salt } : null)
     const roles = ['SuperAdmin', 'Admin', 'Adult', 'Student', 'Parent', 'Child']
     for (const a of list.slice(0, 20)) {
       const name = String(a.userName ?? '')
       if (!/^[a-zA-Z0-9._-]{3,32}$/.test(name) || !roles.includes(String(a.role))) continue
-      // A device that already has accounts gets the missing learner accounts, but never an unclaimed administrator.
-      if (existing && isAdminRole(String(a.role))) continue
-      if ((await users().all()).some((x) => x.userNameLower === name.toLowerCase())) continue
+      const pw = published(a)
+      const setAt = typeof a.passwordSetAt === 'string' && !Number.isNaN(Date.parse(a.passwordSetAt)) ? a.passwordSetAt : null
+      const here = (await users().all()).find((x) => x.userNameLower === name.toLowerCase())
+      if (here) {
+        // A newer published password replaces this device's password (the admin's latest publish wins everywhere);
+        // otherwise an account that never had a password here takes the published one.
+        const newer = pw && setAt && (!here.publishedAt || String(here.publishedAt) < setAt)
+        if (newer || (!here.passwordHash && pw)) await users().put({ ...here, ...pw!, publishedAt: setAt ?? nowIso(), failed: 0, lockoutUntil: null, mustChangePassword: false })
+        continue
+      }
+      // A device that already has accounts never gets an extra administrator without a published password.
+      if (existing && isAdminRole(String(a.role)) && !pw) continue
       const u = await users().put({
         id: newId(), userName: name, userNameLower: name.toLowerCase(), displayName: String(a.displayName ?? name).slice(0, 64), email: null, role: String(a.role),
-        passwordHash: '', salt: '', mustChangePassword: false, isDisabled: false, createdAt: nowIso(), lastLoginAt: null, failed: 0, lockoutUntil: null,
+        passwordHash: pw?.passwordHash ?? '', salt: pw?.salt ?? '', publishedAt: pw ? (setAt ?? nowIso()) : undefined, mustChangePassword: false, isDisabled: false, createdAt: nowIso(), lastLoginAt: null, failed: 0, lockoutUntil: null,
       })
       await profileOf(u.id)
     }
@@ -176,12 +195,14 @@ export function ensureStarterAccounts(): Promise<void> {
   return starting
 }
 const noAccountsYet = async () => { await ensureStarterAccounts(); return (await users().all()).length === 0 }
+/** The first account of a device may register itself only when the site lists no family accounts. */
+const registrationOpen = async () => (await noAccountsYet()) && !familyListed
 
 // ------------------------------------------------------------------ auth
-route('GET', '/api/auth/registration', async () => ({ enabled: await noAccountsYet() }))
+route('GET', '/api/auth/registration', async () => ({ enabled: await registrationOpen() }))
 /** Only the very first account on a device can register itself (it becomes the device administrator). */
 route('POST', '/api/auth/register', async (c) => {
-  if (!(await noAccountsYet())) fail(403, 'Ask the administrator on this device to create your account (Admin → Users).')
+  if (!(await registrationOpen())) fail(403, 'Accounts are created by the family administrator. Ask them to add you (Admin → Users).')
   const b = c.body ?? {}
   const u = await createUser(String(b.userName ?? ''), String(b.displayName ?? ''), 'SuperAdmin', String(b.password ?? ''), { email: b.email, mustChange: false })
   await audit('user.created', u.id, u.id, 'first account on this device')
@@ -193,16 +214,8 @@ route('POST', '/api/auth/login', async (c) => {
   await ensureStarterAccounts()
   const u = (await users().all()).find((x) => x.userNameLower === name || (x.email && x.email.toLowerCase() === name))
   if (!u) fail(401, (await noAccountsYet()) ? 'No accounts on this device yet. Choose "Create an account" below.' : 'Incorrect username or password.')
-  if (!u!.passwordHash) {
-    // First sign-in of a starter account on this device: the password typed now becomes its password.
-    const chosen = String(c.body?.password ?? '')
-    const prob = secretProblem(chosen); if (prob) fail(400, `First sign-in on this device — choose a password for ${u!.userName}: ${prob}`)
-    const { hash, salt } = await derive(chosen)
-    const set = await users().put({ ...u!, passwordHash: hash, salt, mustChangePassword: false, lastLoginAt: nowIso() })
-    await audit('password.set', u!.id, u!.id, 'first sign-in on this device')
-    session.set(u!.id)
-    return authResponse(set)
-  }
+  // An account with no password on this device cannot be claimed by typing one: the admin must publish its password first.
+  if (!u!.passwordHash) fail(401, 'This account has no password on this device yet. Ask the family administrator to publish the sign-in passwords (Admin → Users).')
   if (u!.lockoutUntil && Date.parse(u!.lockoutUntil) > Date.now()) fail(423, 'Too many failed attempts. Try again in a few minutes.')
   const { hash } = await derive(String(c.body?.password ?? ''), u!.salt)
   if (hash !== u!.passwordHash) {
@@ -291,6 +304,15 @@ async function adminUserDto(u: UserRow) {
 }
 const SETTINGS = 'settings'
 async function maxUsers() { return ((await t('kv').get(SETTINGS)) as { maxUsers?: number } | undefined)?.maxUsers ?? 10 }
+/** The family accounts file (public/accounts.json) with every active account's password as a salted hash — never the password. */
+route('GET', '/api/admin/accounts-file', async (c) => {
+  const me = await requireAdmin(c.uid()); if (me.role !== 'SuperAdmin') fail(403, 'Only a Super Admin can publish sign-in passwords.')
+  const at = nowIso()
+  const accounts = (await users().all()).filter((u) => !u.isDisabled && u.passwordHash).sort((a, b) => a.createdAt.localeCompare(b.createdAt))
+    .map((u) => ({ userName: u.userName, displayName: u.displayName, role: u.role, passwordHash: u.passwordHash, salt: u.salt, passwordSetAt: at }))
+  await audit('accounts.published', null, me.id, `${accounts.length} accounts`)
+  return { _readme: 'Family accounts for every device. Passwords are stored only as salted PBKDF2-SHA256 hashes (120,000 rounds) — never as text. Made by Admin → Users → Publish sign-in passwords.', accounts }
+})
 route('GET', '/api/admin/users', async (c) => { await requireAdmin(c.uid()); return Promise.all((await users().all()).sort((a, b) => a.createdAt.localeCompare(b.createdAt)).map(adminUserDto)) })
 route('POST', '/api/admin/users', async (c) => {
   const me = await requireAdmin(c.uid())

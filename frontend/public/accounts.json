@@ -1,8 +1,29 @@
 {
-  "_readme": "Accounts every device starts with in the GitHub version. No passwords here: each account's password is chosen at its first sign-in on a device. Roles: SuperAdmin, Admin, Adult, Student, Parent, Child.",
+  "_readme": "Family accounts for every device. Passwords are stored only as salted PBKDF2-SHA256 hashes (120,000 rounds) — never as text. Made by Admin → Users → Publish sign-in passwords. Roles: SuperAdmin, Admin, Adult, Student, Parent, Child.",
   "accounts": [
-    { "userName": "admin", "displayName": "Administrator", "role": "SuperAdmin" },
-    { "userName": "Shivansh", "displayName": "Shivansh", "role": "Student" },
-    { "userName": "Deepa", "displayName": "Deepa", "role": "Student" }
+    {
+      "userName": "admin",
+      "displayName": "Administrator",
+      "role": "SuperAdmin",
+      "passwordHash": "48NIs/Oqjhv5zdwfPFkxEZg2/xVgrVlIhaL/421EeGU=",
+      "salt": "DJ1gEq6aVVVSTb6PSfMcUQ==",
+      "passwordSetAt": "2026-12-08T15:07:00.056Z"
+    },
+    {
+      "userName": "Shivansh",
+      "displayName": "Shivansh",
+      "role": "Student",
+      "passwordHash": "mpOEIRUc5wG5XEks0mz0UMXpQ6LqVdxbkJxcWdDzseA=",
+      "salt": "alW5EcEh8mZMPiPVq9pvqw==",
+      "passwordSetAt": "2026-12-08T15:07:00.056Z"
+    },
+    {
+      "userName": "Deepa",
+      "displayName": "Deepa",
+      "role": "Student",
+      "passwordHash": "E30jJgCi+SIcEYOfmNIWVunt7SPEBUaKPLFp9WPOQKw=",
+      "salt": "TeDXAuNocFcOnhZGdPHj0w==",
+      "passwordSetAt": "2026-12-08T15:07:00.056Z"
+    }
   ]
 }
