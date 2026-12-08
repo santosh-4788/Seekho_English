@@ -18,6 +18,21 @@ window.addEventListener('vite:preloadError', (event) => {
   window.location.reload()
 })
 
+// Updates: the app keeps an offline copy of itself. When a new version is published, check for it on every open and
+// whenever the app comes back to the screen, and switch to it at once (one reload) instead of showing the old copy.
+if ('serviceWorker' in navigator && !import.meta.env.DEV) {
+  const hadController = !!navigator.serviceWorker.controller
+  let reloading = false
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!hadController || reloading) return   // first install: nothing old on screen
+    reloading = true
+    window.location.reload()
+  })
+  const check = () => { void navigator.serviceWorker.getRegistration().then((r) => r?.update()).catch(() => {}) }
+  window.addEventListener('load', check)
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') check() })
+}
+
 // The API address may come from api-url.json (home server behind a changing tunnel); read it before anything calls the API.
 void loadRuntimeApiBase().finally(() => createRoot(document.getElementById('root')!).render(
   <StrictMode>
