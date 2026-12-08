@@ -40,7 +40,7 @@ export function AuthShell({ title, subtitle, children }: { title: string; subtit
         <div className="relative flex items-center gap-3">
           <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" className="h-11 w-11 rounded-xl shadow-lg shadow-black/20 ring-2 ring-white/25" />
           <div>
-            <span className="block text-lg font-bold leading-tight">Seekho English</span>
+            <span className="block text-lg font-bold leading-tight">SpeakEase</span>
             <span className="text-xs text-teal-100/80">Learn · Practise · Speak</span>
           </div>
         </div>
@@ -105,7 +105,7 @@ export function AuthShell({ title, subtitle, children }: { title: string; subtit
           <div className="pointer-events-none absolute inset-0 opacity-[0.06]" style={{ backgroundImage: 'radial-gradient(circle at 1px 1px, white 1px, transparent 0)', backgroundSize: '18px 18px' }} aria-hidden />
           <div className="relative flex flex-col items-center shortest:flex-row shortest:justify-center shortest:gap-2.5">
             <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" className="h-14 w-14 rounded-2xl shadow-lg shadow-black/25 ring-2 ring-white/30 shortest:h-9 shortest:w-9 shortest:rounded-xl" />
-            <p className="mt-3 text-2xl font-extrabold tracking-tight shortest:mt-0 shortest:text-xl">Seekho English</p>
+            <p className="mt-3 text-2xl font-extrabold tracking-tight shortest:mt-0 shortest:text-xl">SpeakEase</p>
           </div>
           <p className="relative mt-0.5 text-sm text-amber-100" lang="hi">अंग्रेज़ी सीखिए, हिंदी में समझिए</p>
           <div className="relative mt-4 flex flex-wrap justify-center gap-1.5 shorter:hidden" aria-hidden>

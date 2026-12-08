@@ -526,7 +526,7 @@ export function CertificatePrintPage() {
         <p className="mt-4 text-sm text-slate-500">has completed</p>
         <p className="mt-1 text-2xl font-semibold">{c.title}</p>
         <p className="mx-auto mt-2 max-w-lg text-sm text-slate-600">{c.description}</p>
-        <p className="mt-8 text-sm">on {formatDate(c.earnedOn)} · Seekho English</p>
+        <p className="mt-8 text-sm">on {formatDate(c.earnedOn)} · SpeakEase</p>
         <p className="mt-6 text-xs text-slate-500">Certificate code {c.code}</p>
         <p className="mx-auto mt-2 max-w-lg text-[11px] text-slate-400">This certificate records completion of learning activities in this app. It is not an official CEFR qualification or language test result.</p>
       </div>

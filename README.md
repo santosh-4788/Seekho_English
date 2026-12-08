@@ -1,4 +1,4 @@
-# Seekho English — English Learning Portal
+# SpeakEase — English Learning Portal
 
 A private English learning portal for a family or small group (about 10 accounts) — children through
 working professionals — with Hindi explanations, offline support and progress that follows each learner

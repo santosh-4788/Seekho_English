@@ -36,7 +36,7 @@ export function MoveDataCard() {
   const restore = async (f: File) => {
     setBusy(true)
     try {
-      if (f.size > 50_000_000) throw new Error('This file is too large to be a Seekho English backup.')
+      if (f.size > 50_000_000) throw new Error('This file is too large to be a SpeakEase backup.')
       const { importUser } = await import('../local/transfer')
       const name = await importUser(JSON.parse(await f.text()))
       // The page keeps a cached copy of the signed-in learner's data; rebuild it from the imported data.

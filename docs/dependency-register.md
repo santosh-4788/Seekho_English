@@ -35,7 +35,7 @@ Nothing below costs money. Items marked *(later phase)* are planned, not install
 ### Content data
 | Data | License | Purpose | Notes |
 |---|---|---|---|
-| Seekho English curriculum, grammar, curated dictionary (`learning-content/`) | Original to this portal | Lessons, Grammar Academy, 280 dictionary entries | No copied text |
+| SpeakEase curriculum, grammar, curated dictionary (`learning-content/`) | Original to this portal | Lessons, Grammar Academy, 280 dictionary entries | No copied text |
 | FreeDict English–Hindi 1.6 (optional, not in the repo) | GPL-2.0-or-later | ≈25 600 extra headwords with Hindi meanings | Downloaded by `database/scripts/get-freedict.*` (checksum-verified); quality rated "low" by FreeDict, shown as "basic" entries after curated ones; attribution on the Sources page |
 
 ### Hosting & HTTPS (pick one per deployment; all free)

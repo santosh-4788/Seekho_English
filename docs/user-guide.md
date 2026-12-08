@@ -1,4 +1,4 @@
-# Seekho English — learner's guide
+# SpeakEase — learner's guide
 
 *For everyone who learns on the portal: adults, students, parents and older children.
 Younger children use the Kids Zone with a parent nearby.*

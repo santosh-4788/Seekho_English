@@ -421,7 +421,7 @@ export async function dailyChallenge(userId: string): Promise<DailyChallenge | n
 
 export async function dictionarySources(): Promise<DictionarySource[]> {
   const n = (await loadDictionary()).length
-  const out: DictionarySource[] = n ? [{ name: 'Seekho English curated dictionary', entries: n, licence: 'Original content of this portal', note: 'Full entries: pronunciation, examples, synonyms, idioms.' }] : []
+  const out: DictionarySource[] = n ? [{ name: 'SpeakEase curated dictionary', entries: n, licence: 'Original content of this portal', note: 'Full entries: pronunciation, examples, synonyms, idioms.' }] : []
   const meta = await bulkMeta()
   for (const s of Array.isArray(meta?.sources) ? meta!.sources : [])
     out.push({ name: s.name, entries: s.entries, licence: s.licence, note: ['Basic entries; quality varies. Curated entries are shown first.', s.url].filter(Boolean).join(' ') })

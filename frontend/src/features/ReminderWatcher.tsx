@@ -29,7 +29,7 @@ export function ReminderWatcher() {
       } catch { return }
       const msg = 'Time for English! A short session keeps your streak going.'
       if ('Notification' in window && Notification.permission === 'granted') {
-        try { new Notification('Seekho English', { body: msg, icon: `${import.meta.env.BASE_URL}icons/icon-192.png` }); return } catch { /* some phones only allow notifications from a service worker */ }
+        try { new Notification('SpeakEase', { body: msg, icon: `${import.meta.env.BASE_URL}icons/icon-192.png` }); return } catch { /* some phones only allow notifications from a service worker */ }
       }
       toast(msg, 'info')
     }

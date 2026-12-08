@@ -124,7 +124,7 @@ describe('local content server', () => {
     expect(c.questions).toHaveLength(5)
     for (const q of c.questions) { expect(q.options).toHaveLength(4); expect(q.answer).toBeGreaterThanOrEqual(0) }
     const s = await get<DictionarySource[]>('/api/dictionary/sources')
-    expect(s.map((x) => x.name)).toEqual(['Seekho English curated dictionary', 'FreeDict English–Hindi', 'Open English WordNet'])
+    expect(s.map((x) => x.name)).toEqual(['SpeakEase curated dictionary', 'FreeDict English–Hindi', 'Open English WordNet'])
     expect((await get<unknown[]>('/api/dictionary/curated')).length).toBe(s[0].entries)
   })
 

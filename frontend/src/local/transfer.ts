@@ -23,7 +23,7 @@ export async function exportUser(userId: string): Promise<Backup> {
 
 /** Returns the imported account's user name. Refuses a file whose user name belongs to a different account here. */
 export async function importUser(b: Backup): Promise<string> {
-  if (b?.format !== 'seekho-english-backup' || b.version !== 1 || !b.tables?.users?.length) throw new Error('This is not a Seekho English backup file.')
+  if (b?.format !== 'seekho-english-backup' || b.version !== 1 || !b.tables?.users?.length) throw new Error('This is not a SpeakEase backup file.')
   const incoming = b.tables.users[0]
   const clash = (await t('users').all()).find((u) => String(u.userNameLower) === String(incoming.userNameLower) && u.id !== incoming.id)
   if (clash) throw new Error(`An account named "${incoming.userName}" already exists on this device. Remove it or rename it first.`)

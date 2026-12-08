@@ -42,8 +42,8 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.svg', 'icons/*.png'],
       manifest: {
-        name: 'Seekho English — Learning Portal',
-        short_name: 'Seekho English',
+        name: 'SpeakEase — Learning Portal',
+        short_name: 'SpeakEase',
         description: 'Learn English from beginner to professional, with Hindi explanations.',
         theme_color: '#0a8074',
         background_color: '#f8fafc',

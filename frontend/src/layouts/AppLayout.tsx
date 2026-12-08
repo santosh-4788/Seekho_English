@@ -104,7 +104,7 @@ export function AppLayout() {
         <div className="mb-5 flex shrink-0 items-center gap-2.5 px-2">
           <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" className="h-10 w-10 rounded-xl shadow-md shadow-brand-600/30" />
           <div>
-            <div className="bg-gradient-to-r from-brand-700 to-amber-600 bg-clip-text font-bold leading-tight text-transparent dark:from-brand-300 dark:to-amber-300">Seekho English</div>
+            <div className="bg-gradient-to-r from-brand-700 to-amber-600 bg-clip-text font-bold leading-tight text-transparent dark:from-brand-300 dark:to-amber-300">SpeakEase</div>
             <div className="text-xs text-slate-500">Learn · Practise · Speak</div>
           </div>
         </div>
@@ -138,7 +138,7 @@ export function AppLayout() {
         <header className="print:hidden sticky top-0 z-20 flex h-[calc(3.5rem+env(safe-area-inset-top))] items-center justify-between gap-2 pt-[env(safe-area-inset-top)] sm:gap-3 border-b border-slate-200/60 bg-white/70 px-4 backdrop-blur-xl dark:border-slate-800 dark:bg-slate-950/70 sm:px-6">
           <div className="flex min-w-0 items-center gap-2 lg:hidden">
             <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" className="h-8 w-8 shrink-0 rounded-lg shadow-sm" />
-            <span className="truncate whitespace-nowrap bg-gradient-to-r from-brand-700 to-amber-600 bg-clip-text font-bold text-transparent dark:from-brand-300 dark:to-amber-300">Seekho English</span>
+            <span className="truncate whitespace-nowrap bg-gradient-to-r from-brand-700 to-amber-600 bg-clip-text font-bold text-transparent dark:from-brand-300 dark:to-amber-300">SpeakEase</span>
           </div>
           <div className="hidden items-center gap-2 text-sm lg:flex">
             {current && <><span className={cx('flex h-7 w-7 items-center justify-center rounded-lg', TONE[current.group ?? ''])}><current.icon className="h-4 w-4" /></span>

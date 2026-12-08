@@ -1,4 +1,4 @@
-# Seekho English — administrator's guide
+# SpeakEase — administrator's guide
 
 *For the person who runs the portal: creates accounts, manages content and looks after the server.*
 

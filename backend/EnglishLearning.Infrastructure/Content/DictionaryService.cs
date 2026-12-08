@@ -128,7 +128,7 @@ public class DictionaryService(AppDbContext db)
         var freedictNote = await db.ContentImports.AsNoTracking().Where(i => i.Kind == "dictionary-freedict").OrderByDescending(i => i.Id).Select(i => i.Name).FirstOrDefaultAsync(ct);
         return counts.OrderBy(c => c.Key).Select(c => c.Key switch
         {
-            ContentSource.Bundled => new DictionarySourceDto("Seekho English curated dictionary", c.Count, "Original content of this portal", "Full entries: pronunciation, examples, synonyms, idioms."),
+            ContentSource.Bundled => new DictionarySourceDto("SpeakEase curated dictionary", c.Count, "Original content of this portal", "Full entries: pronunciation, examples, synonyms, idioms."),
             ContentSource.Admin => new DictionarySourceDto("Added by your administrator", c.Count, "Provided by the portal administrator", null),
             ContentSource.CsvImport => new DictionarySourceDto("Imported word lists", c.Count, "Provided by the portal administrator", null),
             _ => new DictionarySourceDto("FreeDict English–Hindi", c.Count, ContentImporter.FreeDictLicence,
