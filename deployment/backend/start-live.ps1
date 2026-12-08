@@ -92,7 +92,7 @@ try {
       git add -- frontend/public/api-url.json 2>&1 | Out-Null
       git commit -q -m "Update live API address" -- frontend/public/api-url.json 2>&1 | Out-Null
       git push -q 2>&1 | Out-Null
-      if ($LASTEXITCODE -eq 0) { Write-Host "Pushed. The site updates in about 2 minutes: $SiteOrigin/Seekho_English/" -ForegroundColor Green }
+      if ($LASTEXITCODE -eq 0) { Write-Host "Pushed. The site updates in about 2 minutes: $SiteOrigin/SpeakEase/" -ForegroundColor Green }
       else { Write-Warning "git push failed. Push frontend/public/api-url.json yourself, or run with -NoPush and update it later." }
     } finally { $ErrorActionPreference = $prev; Pop-Location }
   }

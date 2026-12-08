@@ -9,7 +9,7 @@ across phone, tablet, laptop and desktop.
 * **No paid APIs, subscriptions or mandatory third-party services** — see `docs/dependency-register.md`
 
 ## Live site — GitHub only, no server
-**https://santosh-4788.github.io/Seekho_English/** runs entirely in the browser (`VITE_LOCAL_MODE=true`, code in
+**https://santosh-4788.github.io/SpeakEase/** runs entirely in the browser (`VITE_LOCAL_MODE=true`, code in
 `frontend/src/local/`): every feature works from GitHub Pages with no server, no PC and no paid service.
 * Accounts and progress are stored **on each device**. The first person to open the site on a device creates an account
   there and becomes that device's admin (Admin → Users to add family members). Profile → *Move to another device*
