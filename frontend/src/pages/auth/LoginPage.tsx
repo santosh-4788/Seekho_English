@@ -65,11 +65,11 @@ export function LoginPage() {
         {error && <p className="rounded-xl bg-rose-50 px-3 py-2 text-sm text-rose-700 dark:bg-rose-950/40 dark:text-rose-300" role="alert">{error}</p>}
         <Button type="submit" size="lg" className="w-full" loading={busy}>Sign in <ArrowRight className="h-4 w-4" /></Button>
       </form>
-      <div className="mt-5 flex flex-wrap justify-between gap-x-3 gap-y-1 border-t border-slate-100 pt-4 text-sm dark:border-slate-800">
+      <div className="mt-5 flex flex-col items-center gap-1.5 border-t border-slate-100 pt-4 text-center text-sm dark:border-slate-800 sm:flex-row sm:flex-wrap sm:justify-between sm:text-left">
         <Link to="/forgot-password" className="font-medium text-brand-600 hover:underline dark:text-brand-300">Forgot password?</Link>
         {registration
           ? <Link to="/register" className="font-medium text-brand-600 hover:underline dark:text-brand-300">{LOCAL_MODE ? 'First time on this device? Create an account' : 'Create an account'}</Link>
-          : <span className="text-slate-500">{LOCAL_MODE ? 'Accounts are saved on this device — ask its admin' : 'Accounts are created by your admin'}</span>}
+          : <span className="text-xs text-slate-500">{LOCAL_MODE ? 'Accounts are saved on this device — ask its admin' : 'Accounts are created by your admin'}</span>}
       </div>
     </AuthShell>
   )

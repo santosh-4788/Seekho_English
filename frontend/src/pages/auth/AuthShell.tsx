@@ -98,26 +98,40 @@ export function AuthShell({ title, subtitle, children }: { title: string; subtit
           <div className="absolute -bottom-40 -left-20 h-80 w-80 rounded-full bg-amber-200/40 blur-3xl dark:bg-amber-900/10" />
         </div>
 
-        {/* Phone header */}
-        <div className="relative overflow-hidden bg-gradient-to-br from-[#06302e] via-brand-700 to-cyan-800 px-6 pb-12 pt-6 text-white lg:hidden tiny:pb-10 tiny:pt-4">
-          <div className="pointer-events-none absolute -right-10 -top-10 h-40 w-40 rounded-full bg-amber-400/30 blur-2xl" />
-          <div className="relative flex items-center gap-3">
-            <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" className="h-10 w-10 rounded-xl ring-2 ring-white/25" />
-            <div>
-              <span className="block text-lg font-bold leading-tight">Seekho English</span>
-              <span className="text-xs text-amber-100" lang="hi">अंग्रेज़ी सीखिए, हिंदी में समझिए</span>
-            </div>
+        {/* Phone header: centred brand on a curved band; the card overlaps only its empty bottom edge. */}
+        <div className="relative shrink-0 overflow-hidden rounded-b-[2rem] bg-gradient-to-br from-[#06302e] via-brand-700 to-cyan-800 px-6 pb-16 pt-[calc(env(safe-area-inset-top)+1.75rem)] text-center text-white lg:hidden shortest:pb-12 shortest:pt-[calc(env(safe-area-inset-top)+1rem)]">
+          <div className="pointer-events-none absolute -right-12 -top-12 h-44 w-44 rounded-full bg-amber-400/30 blur-2xl" aria-hidden />
+          <div className="pointer-events-none absolute -bottom-16 -left-10 h-40 w-40 rounded-full bg-teal-300/20 blur-2xl" aria-hidden />
+          <div className="pointer-events-none absolute inset-0 opacity-[0.06]" style={{ backgroundImage: 'radial-gradient(circle at 1px 1px, white 1px, transparent 0)', backgroundSize: '18px 18px' }} aria-hidden />
+          <div className="relative flex flex-col items-center shortest:flex-row shortest:justify-center shortest:gap-2.5">
+            <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" className="h-14 w-14 rounded-2xl shadow-lg shadow-black/25 ring-2 ring-white/30 shortest:h-9 shortest:w-9 shortest:rounded-xl" />
+            <p className="mt-3 text-2xl font-extrabold tracking-tight shortest:mt-0 shortest:text-xl">Seekho English</p>
+          </div>
+          <p className="relative mt-0.5 text-sm text-amber-100" lang="hi">अंग्रेज़ी सीखिए, हिंदी में समझिए</p>
+          <div className="relative mt-4 flex flex-wrap justify-center gap-1.5 shorter:hidden" aria-hidden>
+            {PHRASES.slice(0, 3).map((p) => <span key={p} className="rounded-full bg-white/10 px-2.5 py-1 text-xs font-medium text-white/90 ring-1 ring-white/20">{p}</span>)}
           </div>
         </div>
 
-        <div className="relative flex flex-1 items-start justify-center px-4 pb-6 lg:items-center lg:py-8">
+        <div className="relative flex flex-1 flex-col items-center px-4 pb-[calc(env(safe-area-inset-bottom)+1.5rem)] lg:justify-center lg:py-8">
           <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.35 }}
-            className="relative -mt-8 w-full max-w-sm overflow-hidden rounded-3xl bg-white p-6 shadow-2xl shadow-brand-900/10 ring-1 ring-slate-200/70 dark:bg-slate-900 dark:ring-slate-800 lg:mt-0 sm:p-8">
+            className="relative -mt-10 w-full max-w-sm overflow-hidden rounded-3xl bg-white p-5 shadow-2xl shadow-brand-900/15 ring-1 ring-slate-200/70 dark:bg-slate-900 dark:ring-slate-800 min-[380px]:p-6 lg:mt-0 sm:p-8">
             <span className="absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r from-brand-500 via-cyan-500 to-amber-400" aria-hidden />
             <h1 className="text-2xl font-bold tracking-tight">{title}</h1>
             {subtitle && <p className="mt-1.5 text-sm text-slate-500 dark:text-slate-400">{subtitle}</p>}
-            <div className="mt-6">{children}</div>
+            <div className="mt-5 sm:mt-6">{children}</div>
           </motion.div>
+
+          {/* Phones: what the app offers, filling the space under the card (hidden when the screen is short). */}
+          <div className="mt-6 hidden w-full max-w-sm grid-cols-3 gap-2 tall:grid lg:hidden" aria-hidden>
+            {FEATURES.map((f) => (
+              <div key={f.title} className="rounded-2xl bg-white/70 p-3 text-center ring-1 ring-slate-200/70 dark:bg-slate-900/70 dark:ring-slate-800">
+                <span className="mx-auto flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-amber-300 to-orange-400 text-[#06302e]"><f.icon className="h-4 w-4" /></span>
+                <p className="mt-1.5 text-xs font-semibold leading-tight text-slate-700 dark:text-slate-200">{f.title}</p>
+                <p className="text-[11px] text-slate-500" lang="hi">{f.hi}</p>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </div>
