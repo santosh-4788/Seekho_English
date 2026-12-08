@@ -45,7 +45,7 @@ export function LoginPage() {
           </div>
         </div>
       )}
-      <form onSubmit={submit} className="space-y-4" noValidate>
+      <form onSubmit={submit} className="space-y-4 tiny:space-y-2.5" noValidate>
         <Field label="Username or email" htmlFor="u">
           <div className="relative">
             <UserRound className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
@@ -61,11 +61,11 @@ export function LoginPage() {
             </button>
           </div>
         </Field>
-        {LOCAL_MODE && <p className="rounded-xl bg-teal-50 px-3 py-2 text-xs text-teal-900 dark:bg-teal-900/30 dark:text-teal-100">First sign-in on this device? Type your username and choose a password (8+ characters with a number) — it becomes your password here.</p>}
+        {LOCAL_MODE && <p className="rounded-xl bg-teal-50 px-3 py-2 text-xs text-teal-900 tiny:py-1.5 tiny:text-[11px] dark:bg-teal-900/30 dark:text-teal-100">First sign-in on this device? Type your username and choose a password (8+ characters with a number) — it becomes your password here.</p>}
         {error && <p className="rounded-xl bg-rose-50 px-3 py-2 text-sm text-rose-700 dark:bg-rose-950/40 dark:text-rose-300" role="alert">{error}</p>}
         <Button type="submit" size="lg" className="w-full" loading={busy}>Sign in <ArrowRight className="h-4 w-4" /></Button>
       </form>
-      <div className="mt-5 flex flex-col items-center gap-1.5 border-t border-slate-100 pt-4 text-center text-sm dark:border-slate-800 sm:flex-row sm:flex-wrap sm:justify-between sm:text-left">
+      <div className="mt-5 flex flex-col items-center gap-1.5 border-t tiny:mt-3 tiny:pt-2 border-slate-100 pt-4 text-center text-sm dark:border-slate-800 sm:flex-row sm:flex-wrap sm:justify-between sm:text-left">
         <Link to="/forgot-password" className="font-medium text-brand-600 hover:underline dark:text-brand-300">Forgot password?</Link>
         {registration
           ? <Link to="/register" className="font-medium text-brand-600 hover:underline dark:text-brand-300">{LOCAL_MODE ? 'First time on this device? Create an account' : 'Create an account'}</Link>

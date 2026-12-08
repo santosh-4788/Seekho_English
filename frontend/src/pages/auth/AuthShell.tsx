@@ -98,8 +98,8 @@ export function AuthShell({ title, subtitle, children }: { title: string; subtit
           <div className="absolute -bottom-40 -left-20 h-80 w-80 rounded-full bg-amber-200/40 blur-3xl dark:bg-amber-900/10" />
         </div>
 
-        {/* Phone header: centred brand on a curved band; the card overlaps only its empty bottom edge. */}
-        <div className="relative shrink-0 overflow-hidden rounded-b-[2rem] bg-gradient-to-br from-[#06302e] via-brand-700 to-cyan-800 px-6 pb-16 pt-[calc(env(safe-area-inset-top)+1.75rem)] text-center text-white lg:hidden shortest:pb-12 shortest:pt-[calc(env(safe-area-inset-top)+1rem)]">
+        {/* Phone header: centred brand on a curved band; the card sits centred in the space below it. */}
+        <div className="relative shrink-0 overflow-hidden rounded-b-[2rem] bg-gradient-to-br from-[#06302e] via-brand-700 to-cyan-800 px-6 pb-8 pt-[calc(env(safe-area-inset-top)+1.75rem)] text-center text-white lg:hidden shortest:pb-5 shortest:pt-[calc(env(safe-area-inset-top)+1rem)] tiny:pb-3 tiny:pt-[calc(env(safe-area-inset-top)+0.6rem)]">
           <div className="pointer-events-none absolute -right-12 -top-12 h-44 w-44 rounded-full bg-amber-400/30 blur-2xl" aria-hidden />
           <div className="pointer-events-none absolute -bottom-16 -left-10 h-40 w-40 rounded-full bg-teal-300/20 blur-2xl" aria-hidden />
           <div className="pointer-events-none absolute inset-0 opacity-[0.06]" style={{ backgroundImage: 'radial-gradient(circle at 1px 1px, white 1px, transparent 0)', backgroundSize: '18px 18px' }} aria-hidden />
@@ -113,13 +113,13 @@ export function AuthShell({ title, subtitle, children }: { title: string; subtit
           </div>
         </div>
 
-        <div className="relative flex flex-1 flex-col items-center px-4 pb-[calc(env(safe-area-inset-bottom)+1.5rem)] lg:justify-center lg:py-8">
+        <div className="relative flex flex-1 flex-col items-center justify-center px-4 pb-[calc(env(safe-area-inset-bottom)+1rem)] pt-4 lg:py-8">
           <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.35 }}
-            className="relative -mt-10 w-full max-w-sm overflow-hidden rounded-3xl bg-white p-5 shadow-2xl shadow-brand-900/15 ring-1 ring-slate-200/70 dark:bg-slate-900 dark:ring-slate-800 min-[380px]:p-6 lg:mt-0 sm:p-8">
+            className="relative w-full max-w-sm overflow-hidden rounded-3xl bg-white p-5 shadow-2xl shadow-brand-900/15 ring-1 ring-slate-200/70 dark:bg-slate-900 dark:ring-slate-800 min-[380px]:p-6 lg:mt-0 sm:p-8 tiny:p-4">
             <span className="absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r from-brand-500 via-cyan-500 to-amber-400" aria-hidden />
-            <h1 className="text-2xl font-bold tracking-tight">{title}</h1>
-            {subtitle && <p className="mt-1.5 text-sm text-slate-500 dark:text-slate-400">{subtitle}</p>}
-            <div className="mt-5 sm:mt-6">{children}</div>
+            <h1 className="text-2xl font-bold tracking-tight tiny:text-xl">{title}</h1>
+            {subtitle && <p className="mt-1.5 text-sm text-slate-500 dark:text-slate-400 tiny:hidden">{subtitle}</p>}
+            <div className="mt-5 sm:mt-6 tiny:mt-3">{children}</div>
           </motion.div>
 
           {/* Phones: what the app offers, filling the space under the card (hidden when the screen is short). */}
