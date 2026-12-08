@@ -34,7 +34,9 @@ export interface JourneyRow extends Row {
   userId: string; sessionId: string; learnedAt: string | null; practiceDoneAt: string | null; practiceCorrect: number | null; practiceTotal: number | null
   bestScore: number | null; lastScore: number | null; attempts: number; passedAt: string | null; bookmarked: boolean; markedRevision: boolean; updatedAt: string
 }
-interface AttemptRow extends Row, Omit<JourneyAttempt, 'id'> { userId: string }
+interface AttemptRow extends Row, Omit<JourneyAttempt, 'id'> { userId: string; ord?: number }
+/** Newest first. Two attempts can share a millisecond, so the per-learner running number decides. */
+const newestFirst = (a: AttemptRow, b: AttemptRow) => (b.ord ?? 0) - (a.ord ?? 0) || b.at.localeCompare(a.at)
 
 const SETTINGS = 'journey-settings'
 const LEVEL_KEY = (n: number) => `journey-level:${n}`
@@ -196,7 +198,7 @@ export async function journeyOverview(userId: string): Promise<JourneyOverview> 
   })
   const completed = cards.filter((c) => c.status === 'completed').length
   const totalReady = cards.filter((c) => c.ready).length
-  const attempts = (await t<AttemptRow>('journeyAttempts').byUser(userId)).sort((a, b) => b.at.localeCompare(a.at)).slice(0, 10)
+  const attempts = (await t<AttemptRow>('journeyAttempts').byUser(userId)).sort(newestFirst).slice(0, 10)
   return {
     ...st, levels, current: cards.find((c) => c.status === 'current') ?? null, completed, totalReady, totalAll: cards.length,
     percent: cards.length ? Math.round((100 * completed) / cards.length) : 0,
@@ -218,7 +220,7 @@ async function openable(userId: string, id: string) {
 
 const progressOf = async (userId: string, r: JourneyRow): Promise<JourneyProgress> => ({
   learnedAt: r.learnedAt, practiceDoneAt: r.practiceDoneAt, practiceCorrect: r.practiceCorrect, practiceTotal: r.practiceTotal, bestScore: r.bestScore, passedAt: r.passedAt,
-  attempts: (await t<AttemptRow>('journeyAttempts').where(userId, (a) => a.sessionId === r.sessionId)).sort((a, b) => b.at.localeCompare(a.at))
+  attempts: (await t<AttemptRow>('journeyAttempts').where(userId, (a) => a.sessionId === r.sessionId)).sort(newestFirst)
     .map(({ id, sessionId, score, max, percent, passed, at, wrong }) => ({ id, sessionId, score, max, percent, passed, at, wrong })),
 })
 
@@ -290,6 +292,7 @@ route('POST', '/api/journey/sessions/:id/attempt', async (c): Promise<JourneyAtt
   const passed = percent >= st.passMark
   const attempt: AttemptRow = {
     id: newId(), userId, sessionId: s.id, score, max: s.test.length, percent, passed, at: nowIso(),
+    ord: (await t<AttemptRow>('journeyAttempts').byUser(userId)).reduce((m, a) => Math.max(m, a.ord ?? 0), 0) + 1,
     wrong: results.filter((x) => !x.correct).map((x) => { const q = s.test.find((y) => y.id === x.id)!; return { id: q.id, question: q.question, picked: x.picked === null ? null : q.options[x.picked], answer: q.options[q.answer] } }),
   }
   await t<AttemptRow>('journeyAttempts').put(attempt)

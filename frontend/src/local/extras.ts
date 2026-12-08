@@ -107,15 +107,17 @@ async function mistakeItems(userId: string): Promise<MistakeItem[]> {
   }
 
   // Journey session tests. Corrected = a later attempt of that session got the question right.
-  const attempts = (await t('journeyAttempts').byUser(userId)).sort((a: Json, b: Json) => String(a.at).localeCompare(String(b.at)))
+  const attempts = (await t('journeyAttempts').byUser(userId)).sort((a: Json, b: Json) => (a.ord ?? 0) - (b.ord ?? 0) || String(a.at).localeCompare(String(b.at)))
   const seen = new Map<string, MistakeItem>()
-  for (const a of attempts as Json[]) {
+  const lastIdx = new Map<string, number>()
+  for (const [idx, a] of (attempts as Json[]).entries()) {
     for (const w of a.wrong ?? []) {
       const k = `journey:${a.sessionId}:${w.id}`
       const prev = seen.get(k)
+      lastIdx.set(k, idx)
       seen.set(k, { id: k, source: 'journey', prompt: w.question, given: w.picked, correct: w.answer, explanation: null, count: (prev?.count ?? 0) + 1, lastAt: a.at, corrected: false, practice: null, link: `/journey/session/${a.sessionId}` })
     }
-    for (const [k, item] of seen) if (k.startsWith(`journey:${a.sessionId}:`) && item.lastAt < a.at && !(a.wrong ?? []).some((w: Json) => k.endsWith(`:${w.id}`))) item.corrected = true
+    for (const [k, item] of seen) if (k.startsWith(`journey:${a.sessionId}:`) && (lastIdx.get(k) ?? idx) < idx && !(a.wrong ?? []).some((w: Json) => k.endsWith(`:${w.id}`))) item.corrected = true
   }
   out.push(...seen.values())
 
