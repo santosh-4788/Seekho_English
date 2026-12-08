@@ -3,7 +3,7 @@
 # on each device. News headlines are fetched here every 3 hours from the feeds enabled in news/feeds.json.
 #
 # One-time setup in the repository: Settings → Pages → Source: "GitHub Actions".
-# Optional variable PAGES_BASE_PATH (default "/<repository-name>/"; use "/" for a custom domain).
+# Optional variable PAGES_BASE_PATH (default "/<repository-name>/", e.g. /SpeakEase/; use "/" for a custom domain).
 name: Frontend → GitHub Pages
 
 on:
