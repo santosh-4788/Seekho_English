@@ -45,7 +45,7 @@ export function arenaRound(items: Item[], level: number, n = [8, 10, 12][level -
 }
 
 function promptOf(slug: string, x: Item): { body: ReactNode; speak?: string } {
-  const scene = (rows: unknown) => <div className="my-2 space-y-1 text-center text-4xl leading-snug" role="img" aria-label="picture">{(rows as string[]).map((r, i) => <div key={i}>{r}</div>)}</div>
+  const scene = (rows: unknown) => <div className="my-2 space-y-1 text-center text-3xl leading-snug sm:text-4xl" role="img" aria-label="picture">{(rows as string[]).map((r, i) => <div key={i} className="whitespace-nowrap">{r}</div>)}</div>
   switch (slug) {
     case 'describe-the-picture': return { body: <>{ARENA[slug].ask}{scene(x.scene)}</> }
     case 'word-association': case 'antonym-challenge': return { body: <>{ARENA[slug].ask} <b>“{String(x.word)}”</b>?</>, speak: String(x.word) }

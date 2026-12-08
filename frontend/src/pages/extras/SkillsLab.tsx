@@ -197,7 +197,7 @@ function Pictures({ hindi }: { hindi: boolean }) {
     <div className="grid gap-5 lg:grid-cols-3">
       <Card className="space-y-3 lg:col-span-2">
         <div className="flex flex-wrap items-center gap-2"><Badge tone="brand">{p.level}</Badge><span className="font-semibold">{p.title}</span>{hindi && <span className="text-sm text-slate-500" lang="hi">{p.hindiTitle}</span>}</div>
-        <div className="rounded-2xl bg-gradient-to-b from-sky-50 to-emerald-50 p-4 text-center text-5xl leading-snug dark:from-slate-800 dark:to-slate-900" role="img" aria-label={p.title}>{p.scene.map((r, i) => <div key={i}>{r}</div>)}</div>
+        <div className="rounded-2xl bg-gradient-to-b from-sky-50 to-emerald-50 p-4 text-center text-3xl leading-snug dark:from-slate-800 dark:to-slate-900 sm:text-5xl" role="img" aria-label={p.title}>{p.scene.map((r, i) => <div key={i} className="whitespace-nowrap">{r}</div>)}</div>
         <ul className="list-disc pl-5 text-sm text-slate-600 dark:text-slate-300">{p.questions.map((q) => <li key={q}>{q}</li>)}</ul>
         <Textarea aria-label="Your description" value={text} onChange={(e) => { setText(e.target.value); setSpoken(false); setRes(null) }} placeholder="In this picture, I can see …" className="min-h-[120px]" maxLength={3000} />
         <div className="flex flex-wrap gap-2">
